@@ -19,20 +19,15 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq iverilog verilator > /dev/null
           pip install -q numpy scikit-learn
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-      - name: lint
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - name: simulate
+        run: tools/ci_sim.sh
+      - name: keep trained networks
         run: |
-          verilator --lint-only -Wall -Wno-fatal -Wno-DECLFILENAME -Wno-UNUSEDSIGNAL -Wno-UNUSEDPARAM \
-            --top-module ak130_pico rtl/*.v 2>&1 | tee lint.log | head -150
-      - name: train + golden model
-        run: |
-          mkdir -p build
-          cd model && python3 train_digits.py ../build/pico
-      - name: rtl simulation
-        run: |
-          iverilog -g2012 -I build -o build/tb_pico tb/tb_pico.v rtl/*.v
-          vvp build/tb_pico | tee build/sim_pico.log
-          grep -q '^PASS' build/sim_pico.log
+          git config user.name "ak130-ci"; git config user.email "ci@users.noreply.github.com"
+          git add nets 2>/dev/null || true
+          git commit -qm "nets: trained by run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
       - uses: actions/upload-artifact@v4
         if: always()
         with:

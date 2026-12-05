@@ -13,7 +13,7 @@
 //  w1 [8:0] cin  [17:9] f  [23:18] wout  [29:24] hout
 //  w2 [15:0] fstride  [27:16] pstride
 //  w3 [15:0] wbase  [31:16] bbase
-//  w4 [15:0] pbase
+//  w4 [15:0] pbase  [23:16] channel offset of the output events
 module ak_core #(parameter PA = 10, parameter WA = 10) (
     input               clk,
     input               rst,
@@ -60,15 +60,18 @@ module ak_core #(parameter PA = 10, parameter WA = 10) (
     reg [2:0]  ld_cnt;
     reg        chain;       // load happens inside a frame (then start the scan)
     reg        is_last;
+    reg        clr;         // power-up: write zero to every potential
+    reg [PA-1:0] clr_addr;
 
     // accumulator config bank
     reg [31:0] a0, a1, a2, a3;
-    reg [15:0] a4;
+    reg [23:0] a4;
     // scan config bank
     reg [5:0]  s_wout, s_hout;
     reg [8:0]  s_f;
     reg [15:0] s_pbase, s_bbase;
     reg [3:0]  s_shift, s_amax;
+    reg [7:0]  s_coff;
 
     wire        acc_ready, acc_busy;
     wire        acc_w_re, acc_p_re, acc_p_we;
@@ -105,7 +108,7 @@ module ak_core #(parameter PA = 10, parameter WA = 10) (
         .cfg_wmode(a0[8:7]), .cfg_win(a0[23:18]),
         .cfg_cin(a1[8:0]), .cfg_f(a1[17:9]), .cfg_wout(a1[23:18]), .cfg_hout(a1[29:24]),
         .cfg_fstride(a2[15:0]), .cfg_pstride(a2[27:16]),
-        .cfg_wbase(a3[15:0]), .cfg_pbase(a4),
+        .cfg_wbase(a3[15:0]), .cfg_pbase(a4[15:0]),
         .ev_valid(acc_valid), .ev_ready(acc_ready),
         .ev_x(host_phase ? in_x : sc_x), .ev_y(host_phase ? in_y : sc_y),
         .ev_c(host_phase ? in_c : sc_c), .ev_v(host_phase ? in_v : sc_v),
@@ -118,7 +121,7 @@ module ak_core #(parameter PA = 10, parameter WA = 10) (
     ak_scan #(.PA(PA), .WA(WA)) u_scan (
         .clk(clk), .rst(rst),
         .cfg_wout(s_wout), .cfg_hout(s_hout), .cfg_f(s_f),
-        .cfg_pbase(s_pbase), .cfg_bbase(s_bbase), .cfg_shift(s_shift), .cfg_amax(s_amax),
+        .cfg_pbase(s_pbase), .cfg_bbase(s_bbase), .cfg_shift(s_shift), .cfg_amax(s_amax), .cfg_coff(s_coff),
         .start(st == C_START), .done(sc_done), .hold(acc_busy),
         .w_re(sc_w_re), .w_addr(sc_w_addr), .w_rdata(w_rdata),
         .p_re(sc_p_re), .p_raddr(sc_p_raddr), .p_rdata(p_rdata),
@@ -136,9 +139,9 @@ module ak_core #(parameter PA = 10, parameter WA = 10) (
     assign w_addr  = ld_re ? ld_addr[WA-1:0] : acc_w_re ? acc_w_addr : sc_w_addr;
     assign p_re    = acc_p_re | sc_p_re;
     assign p_raddr = acc_p_re ? acc_p_raddr : sc_p_raddr;
-    assign p_we    = acc_p_we | sc_p_we;
-    assign p_waddr = acc_p_we ? acc_p_waddr : sc_p_waddr;
-    assign p_wdata = acc_p_we ? acc_p_wdata : sc_p_wdata;
+    assign p_we    = clr | acc_p_we | sc_p_we;
+    assign p_waddr = clr ? clr_addr : acc_p_we ? acc_p_waddr : sc_p_waddr;
+    assign p_wdata = clr ? 16'd0 : acc_p_we ? acc_p_wdata : sc_p_wdata;
 
     assign busy = (st != C_ACC) | acc_busy;
 
@@ -146,14 +149,18 @@ module ak_core #(parameter PA = 10, parameter WA = 10) (
         if (rst) begin
             st <= C_RESET; layer <= 0; ld_layer <= 0; ld_cnt <= 0; chain <= 1'b0; is_last <= 1'b0;
             a0 <= 0; a1 <= 0; a2 <= 0; a3 <= 0; a4 <= 0;
-            s_wout <= 0; s_hout <= 0; s_f <= 0; s_pbase <= 0; s_bbase <= 0; s_shift <= 0; s_amax <= 0;
-            frame_done <= 1'b0; res_idx <= 0; res_val <= 0;
+            s_wout <= 0; s_hout <= 0; s_f <= 0; s_pbase <= 0; s_bbase <= 0; s_shift <= 0; s_amax <= 0; s_coff <= 0;
+            frame_done <= 1'b0; res_idx <= 0; res_val <= 0; clr <= 1'b0; clr_addr <= 0;
         end else begin
             frame_done <= 1'b0;
             if (init) begin
-                st <= C_LOAD; layer <= 0; ld_layer <= 0; ld_cnt <= 0; chain <= 1'b0;
+                st <= C_RESET; clr <= 1'b1; clr_addr <= 0;
+                layer <= 0; ld_layer <= 0; ld_cnt <= 0; chain <= 1'b0;
             end else case (st)
-                C_RESET: ;
+                C_RESET: if (clr) begin
+                    clr_addr <= clr_addr + 1'b1;
+                    if (&clr_addr) begin clr <= 1'b0; st <= C_LOAD; end
+                end
                 C_LOAD: begin
                     ld_cnt <= ld_cnt + 3'd1;
                     case (ld_cnt)
@@ -161,14 +168,14 @@ module ak_core #(parameter PA = 10, parameter WA = 10) (
                         3'd2: a1 <= w_rdata;
                         3'd3: a2 <= w_rdata;
                         3'd4: a3 <= w_rdata;
-                        3'd5: begin a4 <= w_rdata[15:0]; st <= chain ? C_START : C_ACC; end
+                        3'd5: begin a4 <= w_rdata[23:0]; st <= chain ? C_START : C_ACC; end
                         default: ;
                     endcase
                 end
                 C_ACC: if (eof_take) st <= C_SHIFT;
                 C_SHIFT: begin
                     s_wout <= a1[23:18]; s_hout <= a1[29:24]; s_f <= a1[17:9];
-                    s_pbase <= a4; s_bbase <= a3[31:16];
+                    s_pbase <= a4[15:0]; s_bbase <= a3[31:16]; s_coff <= a4[23:16];
                     s_shift <= a0[12:9]; s_amax <= a0[16:13];
                     if (layer == n_layers - 4'd1) begin
                         is_last <= 1'b1; st <= C_START;

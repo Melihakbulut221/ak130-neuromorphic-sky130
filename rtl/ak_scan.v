@@ -14,6 +14,7 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     input  [15:0]       cfg_bbase,
     input  [3:0]        cfg_shift,
     input  [3:0]        cfg_amax,
+    input  [7:0]        cfg_coff,      // added to the output channel (layer split over several processors)
     input               start,
     output reg          done,
     input               hold,          // memories are busy (accumulator running)
@@ -68,7 +69,7 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     assign o_valid = (st == S_EMIT);
     assign o_x = x[4:0];
     assign o_y = y[4:0];
-    assign o_c = f[7:0];
+    assign o_c = f[7:0] + cfg_coff;
     assign o_v = act_q;
 
     wire last_x = (x == cfg_wout - 6'd1);

@@ -63,7 +63,7 @@ def compile_net(layers, in_shape, wa_words, pa_words):
         w1 = cin | (f << 9) | (wo << 18) | (ho << 24)
         w2 = fstride | (pstride << 16)
         w3 = wbase | (bbase << 16)
-        w4 = pbase
+        w4 = pbase | (L.get('coff', 0) << 16)
         assert fstride < 65536 and pstride < 4096
         mem[8 * i:8 * i + 5] = [w0, w1, w2, w3, w4]
         pbase += f * pstride

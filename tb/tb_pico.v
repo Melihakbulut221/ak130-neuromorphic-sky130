@@ -16,7 +16,7 @@ module tb_pico;
     reg [23:0] vec [0:NVEC-1];
     reg [31:0] exp [0:2*NIMG-1];
     reg [31:0] rd;
-    integer i, img, vi, bad, hit, ovf;
+    integer i, img, vi, bad, hit, ovf, t, lim;
     reg [63:0] cyc_sum;
 
     task spi_bits(input [31:0] d, input integer n);
@@ -50,13 +50,19 @@ module tb_pico;
         for (i = 0; i < NWORDS; i = i + 1) spi_bits(mem[i], 32);
         #160 csn = 1; #320;
         wreg(8'h00, 32'h100 | NLAYERS);
+        #2000; t = 0;
+        while (busy && t < 100000) begin #400; t = t + 1; end
         bad = 0; hit = 0; vi = 0; cyc_sum = 0;
-        for (img = 0; img < NIMG; img = img + 1) begin
+        if (!$value$plusargs("nimg=%d", lim)) lim = NIMG;
+        for (img = 0; img < lim; img = img + 1) begin
             csn = 0; #160; spi_bits(8'h04, 8);
-            while (vec[vi][22] !== 1'b1) begin spi_bits(vec[vi], 24); vi = vi + 1; end
-            spi_bits(vec[vi], 24); vi = vi + 1;
+            while (vec[vi][22] !== 1'b1) begin spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1; end
+            spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1;
             #160 csn = 1;
-            wait (irq);
+            #2000;
+            t = 0;
+            while (!irq && t < 100000) begin #400; t = t + 1; end
+            if (!irq) begin $display("FAIL: no result for image %0d", img); $finish; end
             #320;
             rreg(8'h02);
             if (rd !== exp[2*img]) begin
@@ -64,14 +70,13 @@ module tb_pico;
                 if (bad < 10) $display("MISMATCH img %0d: got %h expected %h", img, rd, exp[2*img]);
             end
             if (rd[8:0] == exp[2*img+1][8:0]) hit = hit + 1;
-            rreg(8'h05); cyc_sum = cyc_sum + rd;
+            rreg(8'h05); cyc_sum = cyc_sum + {32'd0, rd};
         end
-        rreg(8'h01); ovf = rd[2];
+        rreg(8'h01); ovf = {31'd0, rd[2]};
         rreg(8'h04);
         $display("frames %0d  mismatches %0d  overflow %0d  correct %0d / %0d  avg cycles after last event %0d",
-                 rd, bad, ovf, hit, NIMG, cyc_sum / NIMG);
-        if (bad == 0 && ovf == 0 && rd == NIMG) $display("PASS"); else $display("FAIL");
+                 rd, bad, ovf, hit, lim, cyc_sum / lim);
+        if (bad == 0 && ovf == 0 && rd == lim) $display("PASS"); else $display("FAIL");
         $finish;
     end
-    initial begin #2000000000; $display("FAIL: timeout"); $finish; end
 endmodule
