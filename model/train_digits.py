@@ -102,7 +102,7 @@ layers = [
          w=q(net.f1).reshape(10, 4, 4, 6),
          b=torch.round(net.f1.b).detach().numpy().astype(np.int64)),
 ]
-info = aknet.export(out, layers, (8, 8, 1), X[te], y[te], wa_words=256, pa_words=128)
+info = aknet.export(out, layers, (8, 8, 1), X[te], y[te], wa_words=256, pa_words=512)
 with torch.no_grad():
     info['torch_test_acc'] = (net(Xte).argmax(1) == yte).float().mean().item()
 print(json.dumps(info, indent=1))

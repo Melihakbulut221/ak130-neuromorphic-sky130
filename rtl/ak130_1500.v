@@ -112,9 +112,9 @@ module ak130_1500 (
                 .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(), .lw_wdata(), .learn_swapped()
             );
             assign src_data[23*(i+1) +: 23] = oeof ? {1'b1, 22'd0} : {1'b0, oc, oy, ox, ov};
-            ak_wmem u_wmem (.clk(clk), .we(wsel), .waddr(mem_addr[8:0]), .wdata(mem_wdata),
+            ak_wmem #(.AW(9)) u_wmem (.clk(clk), .we(wsel), .waddr(mem_addr[8:0]), .wdata(mem_wdata),
                             .re(w_re), .raddr(w_addr), .rdata(w_rdata));
-            ak_pmem u_pmem (.clk(clk), .we(p_we), .waddr(p_waddr), .wdata(p_wdata),
+            ak_pmem #(.AW(9)) u_pmem (.clk(clk), .we(p_we), .waddr(p_waddr), .wdata(p_wdata),
                             .re(p_re), .raddr(p_raddr), .rdata(p_rdata));
         end
     endgenerate

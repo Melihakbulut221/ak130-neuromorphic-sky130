@@ -1,5 +1,5 @@
 // AK130-Pico: one neural processor, time-multiplexed over all layers,
-// with flip-flop memories and an SPI port. The smallest chip of the family
+// two 1 kbyte SRAM macros (256 weight words, 512 potentials) and an SPI port. The smallest chip of the family
 // (the counterpart of Akida Pico: a single engine, co-processor use).
 //
 // Registers (SPI 0x02 / 0x03):
@@ -9,7 +9,7 @@
 //  0x03 ID      r  0xA1300001
 //  0x04 FRAMES  r  frames processed
 //  0x05 CYCLES  r  clock cycles from end-of-frame event to result (last frame)
-module ak130_pico #(parameter WA = 8, parameter PA = 7) (
+module ak130_pico #(parameter WA = 8, parameter PA = 9) (
     input  clk,
     input  rst_n,
     input  sck,
@@ -68,11 +68,11 @@ module ak130_pico #(parameter WA = 8, parameter PA = 7) (
         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(), .lw_wdata(), .learn_swapped()
     );
 
-    ak_ram #(.AW(WA), .DW(32)) u_wram (
+    ak_wmem #(.AW(WA)) u_wmem (
         .clk(clk), .we(mem_we), .waddr(mem_addr[WA-1:0]), .wdata(mem_wdata),
         .re(w_re), .raddr(w_addr), .rdata(w_rdata)
     );
-    ak_ram #(.AW(PA), .DW(16)) u_pram (
+    ak_pmem #(.AW(PA-1)) u_pmem (
         .clk(clk), .we(p_we), .waddr(p_waddr), .wdata(p_wdata),
         .re(p_re), .raddr(p_raddr), .rdata(p_rdata)
     );

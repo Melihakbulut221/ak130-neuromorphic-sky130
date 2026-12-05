@@ -6,18 +6,61 @@
         "dir::../../rtl/ak_core.v",
         "dir::../../rtl/ak_acc.v",
         "dir::../../rtl/ak_scan.v",
+        "dir::../../rtl/ak_learn.v",
+        "dir::../../rtl/ak_mem.v",
         "dir::../../rtl/ak_ram.v"
+    ],
+    "VERILOG_DEFINES": [
+        "AK_SRAM_MACRO"
     ],
     "CLOCK_PORT": "clk",
     "CLOCK_PERIOD": 40,
-    "FP_SIZING": "relative",
-    "FP_CORE_UTIL": 40,
-    "FP_ASPECT_RATIO": 1,
-    "PL_TARGET_DENSITY_PCT": 50,
-    "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
-    "DESIGN_REPAIR_MAX_CAP_PCT": 40,
-    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 50,
-    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 40,
-    "RUN_POST_GRT_DESIGN_REPAIR": true,
-    "CTS_SINK_CLUSTERING_SIZE": 8
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        1350,
+        620
+    ],
+    "PL_TARGET_DENSITY_PCT": 35,
+    "MACROS": {
+        "sky130_sram_1kbyte_1rw1r_32x256_8": {
+            "gds": [
+                "pdk_dir::libs.ref/sky130_sram_macros/gds/sky130_sram_1kbyte_1rw1r_32x256_8.gds"
+            ],
+            "lef": [
+                "pdk_dir::libs.ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_32x256_8.lef"
+            ],
+            "lib": {
+                "*": [
+                    "pdk_dir::libs.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib"
+                ]
+            },
+            "instances": {
+                "u_wmem.g256.u_sram": {
+                    "location": [
+                        60,
+                        110
+                    ],
+                    "orientation": "N"
+                },
+                "u_pmem.g256.u_sram": {
+                    "location": [
+                        810,
+                        110
+                    ],
+                    "orientation": "N"
+                }
+            }
+        }
+    },
+    "PDN_MACRO_CONNECTIONS": [
+        ".*u_sram VPWR VGND vccd1 vssd1"
+    ],
+    "MAGIC_EXT_ABSTRACT_CELLS": [
+        "sky130_sram_.*"
+    ],
+    "ERROR_ON_MAGIC_DRC": false,
+    "ERROR_ON_KLAYOUT_DRC": false,
+    "ERROR_ON_LVS_ERROR": false
 }

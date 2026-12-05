@@ -38,56 +38,56 @@
                 ]
             },
             "instances": {
-                "g_npu[0].u_wmem.u_sram": {
+                "g_npu[0].u_wmem.g512.u_sram": {
                     "location": [
                         70,
                         70
                     ],
                     "orientation": "N"
                 },
-                "g_npu[0].u_pmem.u_sram": {
+                "g_npu[0].u_pmem.g512.u_sram": {
                     "location": [
                         1245,
                         70
                     ],
                     "orientation": "N"
                 },
-                "g_npu[1].u_wmem.u_sram": {
+                "g_npu[1].u_wmem.g512.u_sram": {
                     "location": [
                         70,
                         540
                     ],
                     "orientation": "N"
                 },
-                "g_npu[1].u_pmem.u_sram": {
+                "g_npu[1].u_pmem.g512.u_sram": {
                     "location": [
                         1245,
                         540
                     ],
                     "orientation": "N"
                 },
-                "g_npu[2].u_wmem.u_sram": {
+                "g_npu[2].u_wmem.g512.u_sram": {
                     "location": [
                         70,
                         1010
                     ],
                     "orientation": "N"
                 },
-                "g_npu[2].u_pmem.u_sram": {
+                "g_npu[2].u_pmem.g512.u_sram": {
                     "location": [
                         1245,
                         1010
                     ],
                     "orientation": "N"
                 },
-                "g_npu[3].u_wmem.u_sram": {
+                "g_npu[3].u_wmem.g512.u_sram": {
                     "location": [
                         70,
                         1480
                     ],
                     "orientation": "N"
                 },
-                "g_npu[3].u_pmem.u_sram": {
+                "g_npu[3].u_pmem.g512.u_sram": {
                     "location": [
                         1245,
                         1480
