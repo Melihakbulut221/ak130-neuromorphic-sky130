@@ -106,7 +106,14 @@ module tb_chain;
             #2000;
             t = 0;
             while (!irq_b && t < 100000) begin #400; t = t + 1; end
-            if (!irq_b) begin $display("FAIL: no result for image %0d", img); $finish; end
+            if (!irq_b) begin
+                $display("FAIL: no result for image %0d (link events %0d, link valid %b ready %b, busy a %b b %b, irq a %b)",
+                         img, link_events, link_valid, link_ready, busy_a, busy_b, irq_a);
+                sel_b = 0; rreg(8'h01); $display("  chip A status %h", rd); rreg(8'h08); $display("  chip A route %h", rd);
+                sel_b = 1; rreg(8'h01); $display("  chip B status %h", rd); rreg(8'h08); $display("  chip B route %h", rd);
+                rreg(8'h10); $display("  chip B layers of p0 %h", rd);
+                $finish;
+            end
             #320;
             sel_b = 1;
             rreg(8'h02);
