@@ -29,7 +29,19 @@ Mimari: [docs/mimari.md](docs/mimari.md).
 Her çip, bit düzeyinde aynı sonucu veren bir yazılım modeliyle ([model/aknet.py](model/aknet.py)) karşılaştırılır.
 Tüm testler her itmede CI'da koşar ([tools/ci_sim.sh](tools/ci_sim.sh)).
 
-RESULTS_VERIFICATION
+| Test | Çip | Kapsam | Sonuç |
+|---|---|---|---|
+| Rastgele ağ taraması | Pico | 300 rastgele ağ (1–3 katman, her ağırlık genişliği, zamansal katmanlar), 2245 çerçeve | hepsi modelle bit düzeyinde aynı |
+| El yazısı rakam (8×8) | Pico | 360 çerçeve | modelle aynı, 350 doğru |
+| MNIST (28×28) | 1500 | 200 çerçeve, 4 işlemci olay ağı üzerinden | modelle aynı, 196 doğru, ~86 bin çevrim/çerçeve |
+| İki çip zincir | 2 × 1500 | 50 çerçeve, ağ iki çipe bölünmüş, 10 328 olay çipler arası | modelle aynı, 49 doğru |
+| Zamansal ağ (satır satır MNIST) | 1500 | 100 dizi, 2800 çerçeve | modelle aynı, 99 doğru |
+| Anahtar sözcük (yes/no/stop/go/diğer) | Pico | 100 kayıt, 5000 çerçeve | modelle aynı, 93 doğru, ~3650 çevrim/çerçeve |
+| Yazılım + çip üstü öğrenme | 1000 | C yazılımı RISC-V'de, 300 çerçeve | modelle aynı; sınıf başına 20 örnekle 76/100 |
+| Bellek kapısı çakışması | hepsi | aynı sözcüğe aynı çevrimde okuma + yazma | 0 |
+
+Anahtar sözcük ağının 2071 kayıtlık test kümesindeki doğruluğu %85,1'dir (Speech Commands v0.02, 172 ağırlık sözcüğü, 453 potansiyel).
+Yerleşim sonrası kapı düzeyi benzetim sonuçları: `results/<çip>/gls.log`.
 
 ## RTL'den GDS'ye
 
@@ -41,7 +53,14 @@ Yerleşim resimleri (hücreler bloğa göre renkli): `results/<çip>/layout.svg`
 
 ## Sınırlar
 
-LIMITS
+- **Pad halkası:** AK130-1500 ve AK130-1000 çekirdek (makro) düzeyinde serilmiştir; uçları metal iğnelerdir. Pad halkalı tam çip denemesi yalnız Pico için yapılmıştır (`flow/pico_chip`, aşağıdaki tabloya bakın).
+- **SRAM zamanlaması:** OpenRAM makrolarının yalnız tipik köşe (TT, 1,8 V, 25 °C) kitaplığı vardır; yavaş ve hızlı köşe çözümlemelerinde makro gecikmeleri tipik değerdedir.
+- **Magic DRC:** kalan hataların hepsi soyut alınan SRAM makrolarının içindeki `nwell.4` kuralıdır (makro içi kuyu bağlantıları soyut görünümde yok). KLayout DRC tam GDS üzerinde koşar.
+- **Yavaş köşe eğim ihlalleri:** tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşar; zamanlama payları yine de artıdır. Sayılar tabloda.
+- **Güç:** OpenSTA kestirimidir; ölçüm değildir. SRAM makrolarının gücü kitaplık değeridir.
+- **Çip üstü öğrenme:** 1 bit ağırlıklı son katmanda sınıf başına 10–20 örnekle ~%75; aynı özniteliklerle en yakın merkez sınıflayıcısı %83 verir, yani sınır özniteliklerde ve 1 bit ağırlıktadır.
+- **Akida ile fark:** gerçek Akida çipleri 28 nm'de 80 işlemci düğümü taşır; burada 130 nm'de 1 ve 4 işlemci vardır. Yayımlanmamış ayrıntılar (veri yolu, olay ağı, öğrenme devresi) özgün tasarımdır, Akida'nınkiyle aynı olduğu iddia edilmez.
+- Üretime gönderilmedi; silikon ölçümü yok.
 
 ## Depo düzeni
 
