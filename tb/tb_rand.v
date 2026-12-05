@@ -80,6 +80,7 @@ module tb_rand;
             end
             rreg(8'h01); if (rd[2]) ovf = ovf + 1;
             if (nb != 0) badnets = badnets + 1;
+            if (net < 8 || net % 50 == 0) $display("  after network %0d: frames %0d vectors %0d want %0d", net, ei, vi, want);
         end
         $display("random networks %0d  frames %0d  mismatching frames %0d in %0d networks  overflow %0d", lim, ei, bad, badnets, ovf);
         if (bad == 0 && ovf == 0 && ei == want && want != 0) $display("PASS"); else $display("FAIL");
