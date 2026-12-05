@@ -50,7 +50,7 @@ jobs:
           echo "chips=$json" >> "$GITHUB_OUTPUT"
           echo "chips: $json"
   flow:
-    needs: plan
+    needs: [plan, sim]
     if: needs.plan.outputs.chips != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 300
@@ -91,6 +91,17 @@ jobs:
           python3 flow/draw_layout.py flow/${{ matrix.chip }}/runs/ci $D $(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1) results/${{ matrix.chip }}/layout.svg || true
           ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/ || true
           ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/sky130_sram_macros/* 2>/dev/null | head -40 || true
+      - uses: actions/download-artifact@v4
+        if: always()
+        with:
+          name: build
+          path: build
+      - name: gate-level simulation
+        if: always()
+        run: |
+          sudo apt-get install -y -qq iverilog > /dev/null
+          mkdir -p results/${{ matrix.chip }}
+          flow/gls.sh ${{ matrix.chip }} 2>&1 | tee results/${{ matrix.chip }}/gls.log || true
       - name: publish results
         if: always()
         run: |

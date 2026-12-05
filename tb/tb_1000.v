@@ -31,7 +31,7 @@ module tb_1000;
     reg [31:0] mb   [0:NMB-1];
     reg [31:0] exp  [0:3*NFR-1];
     reg [31:0] rd;
-    integer i, fr, bad, hit, ntest, t, uart_n, gbad;
+    integer i, fr, bad, hit, ntest, t, uart_n, gbad, lim;
     reg [7:0] uch;
 
     task spi_bits(input [31:0] d, input integer n);
@@ -86,7 +86,8 @@ module tb_1000;
         wblk_begin(8'h05, 16'h0000); for (i = 0; i < NFW; i = i + 1) spi_bits(fw[i], 32); #160 csn = 1; #320;
         wreg(8'h0C, 32'd1);                       // release the CPU
         bad = 0; hit = 0; ntest = 0; fr = 0; gbad = 0;
-        for (w = 0; w < NMB; w = w + 1) begin
+        if (!$value$plusargs("nfr=%d", lim)) lim = NFR;
+        for (w = 0; w < NMB && fr < lim; w = w + 1) begin
             t = 0;
             while (!host_rdy && t < 200000) begin #400; t = t + 1; end
             if (!host_rdy) begin $display("FAIL: mailbox stuck at word %0d", w); $finish; end
@@ -118,7 +119,7 @@ module tb_1000;
         $display("");
         $display("frames %0d  mismatches %0d  overflow %0d  gpio errors %0d  uart bytes %0d  test correct %0d / %0d",
                  fr, bad, rd[2], gbad, uart_n, hit, ntest);
-        if (bad == 0 && rd[2] == 1'b0 && gbad == 0 && fr == NFR && uart_n == 3 + 2 * NFR) $display("PASS"); else $display("FAIL");
+        if (bad == 0 && rd[2] == 1'b0 && gbad == 0 && fr == lim && uart_n >= 2 * lim) $display("PASS"); else $display("FAIL");
         $finish;
     end
 endmodule

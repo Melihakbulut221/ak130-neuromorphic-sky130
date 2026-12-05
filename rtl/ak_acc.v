@@ -1,7 +1,7 @@
 // Event accumulator: the "integrate" half of a neural processor.
 // One input event (x, y, c, v) is scattered through the kernel: every
 // neuron whose receptive field contains the event gets v * w added to its
-// potential. Silent inputs cost nothing - this is the event-based
+// potential (one kernel tap per clock cycle). Silent inputs cost nothing - this is the event-based
 // convolution that the Akida NPUs are built around.
 //
 // conv mode : weight index n = f*fstride + c*K*K + ky*K + kx
@@ -60,7 +60,8 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
     output              ib_valid,
     output [15:0]       ib
 );
-    localparam S_IDLE = 3'd0, S_PRE1 = 3'd1, S_PRE2 = 3'd2, S_RD = 3'd3, S_WR = 3'd4;
+    localparam S_IDLE = 3'd0, S_PRE1 = 3'd1, S_PRE2 = 3'd2, S_RD = 3'd3;
+    reg        wr_v;       // a read was issued last cycle: write the updated potential now
     reg [2:0]  st;
     reg [4:0]  x, y;
     reg [7:0]  c;
@@ -72,7 +73,7 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
     reg [4:0]  sel;
     reg [PA-1:0] paddr_q;
 
-    assign busy     = (st != S_IDLE);
+    assign busy     = (st != S_IDLE) | wr_v;
     wire [15:0] inbase_fc = t1[10:0] * cfg_cin + {8'b0, c};
     assign ib_valid = (st == S_PRE2) & cfg_fc;
     assign ib       = inbase_fc;
@@ -123,7 +124,7 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
     wire [15:0] sat = (sum > 17'sd32767)  ? 16'h7fff :
                       (sum < -17'sd32768) ? 16'h8000 : sum[15:0];
 
-    assign p_we    = (st == S_WR);
+    assign p_we    = wr_v;
     assign p_waddr = paddr_q;
     assign p_wdata = sat;
 
@@ -134,10 +135,11 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
 
     always @(posedge clk) begin
         if (rst) begin
-            st <= S_IDLE;
+            st <= S_IDLE; wr_v <= 1'b0;
             x <= 0; y <= 0; c <= 0; v <= 0; f <= 0; kx <= 0; ky <= 0; kt <= 0; kcnt <= 0;
             wacc <= 0; pacc <= 0; t1 <= 0; sel <= 0; paddr_q <= 0;
         end else begin
+            wr_v <= (st == S_RD) & hit;
             case (st)
                 S_IDLE: if (ev_valid) begin
                     x <= ev_x; y <= ev_y; c <= ev_c; v <= ev_v;
@@ -153,16 +155,16 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
                     f <= 0; kx <= 0; ky <= 0; kt <= 0; kcnt <= 0;
                     st <= S_RD;
                 end
-                S_RD, S_WR: begin
-                    if (st == S_RD && hit) begin
+                // one tap per cycle: the read of tap n overlaps the write of tap n-1
+                // (two consecutive taps never address the same potential)
+                S_RD: begin
+                    if (hit) begin
                         sel     <= (cfg_wmode == 2'd3) ? {3'b0, n[1:0]} :
                                    (cfg_wmode == 2'd2) ? {2'b0, n[2:0]} :
                                    (cfg_wmode == 2'd1) ? {1'b0, n[3:0]} : n[4:0];
                         paddr_q <= paddr_full[PA-1:0];
-                        st <= S_WR;
-                    end else begin
-                        // advance to the next tap / filter
-                        st <= S_RD;
+                    end
+                    begin
                         kcnt <= kcnt + 9'd1;
                         if (last_kx) begin
                             kx <= 0;
