@@ -41,6 +41,13 @@ module tb_seq;
             end
         end
     endtask
+    // one event word; the host honours in_rdy (the chip has a one-event input register)
+    task ev24(input [23:0] e);
+        begin
+            while (!in_rdy) #40;
+            spi_bits({8'd0, e}, 24);
+        end
+    endtask
     task wreg(input [7:0] a, input [31:0] d);
         begin csn = 0; #160; spi_bits(8'h02, 8); spi_bits(a, 8); spi_bits(d, 32); #160 csn = 1; #320; end
     endtask
@@ -78,8 +85,8 @@ module tb_seq;
             last = 0;
             while (!last) begin
                 csn = 0; #160; spi_bits(8'h04, 8);
-                while (vec[vi][22] !== 1'b1) begin spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1; end
-                spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1;
+                while (vec[vi][22] !== 1'b1) begin ev24(vec[vi]); vi = vi + 1; end
+                ev24(vec[vi]); vi = vi + 1;
                 #160 csn = 1;
                 #2000; t = 0;
                 while (!irq && t < 100000) begin #400; t = t + 1; end
