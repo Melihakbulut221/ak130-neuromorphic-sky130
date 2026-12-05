@@ -1,0 +1,46 @@
+Sat Dec  5 23:32:40 UTC 2026
+error.log
+flow.log
+resolved.json
+tmp
+warning.log
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner min_ff_n40C_1v95…                              
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[23:31:08] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+[23:31:09] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading OpenROAD database at                                                    
+'/work/flow/pico_b/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…         
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 4 sky130_fd_sc_hd__buf_1 input buffers.                
+[INFO RSZ-0028] Inserted 3 sky130_fd_sc_hd__buf_1 output buffers.               
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 75.0 -cap_margin 30.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |      5312           
