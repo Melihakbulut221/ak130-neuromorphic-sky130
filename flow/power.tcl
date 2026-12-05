@@ -1,5 +1,5 @@
 # Activity-based power of the routed design from the gate-level simulation VCD.
-# Run inside the LibreLane container: openroad -exit flow/power.tcl  (env: PDK DESIGN CHIP SCOPE)
+# Run inside the LibreLane container: sta -exit flow/power.tcl  (env: PDK DESIGN CHIP SCOPE VCD)
 set pdk $::env(PDK)
 set design $::env(DESIGN)
 set chip $::env(CHIP)
@@ -12,7 +12,7 @@ link_design $design
 set spef [glob -nocomplain /work/flow/$chip/runs/ci/final/spef/nom_*/*.spef /work/flow/$chip/runs/ci/final/spef/nom/*.spef]
 if {[llength $spef]} { read_spef [lindex $spef 0] }
 create_clock -name clk -period 50 [get_ports clk]
-set vcd /work/build/gls/$chip.vcd
+set vcd $::env(VCD)
 puts "== default activity"
 report_power
 if {[file exists $vcd]} {

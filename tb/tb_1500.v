@@ -88,14 +88,14 @@ module tb_1500;
         bad = 0; hit = 0; vi = 0; cyc_sum = 0;
         if (!$value$plusargs("nimg=%d", lim)) lim = NIMG;
         for (img = 0; img < lim; img = img + 1) begin
-`ifndef VERILATOR
-            if (vcd_on && img == 1) $dumpon;
-            if (vcd_on && img == 2) $dumpoff;
-`endif
             csn = 0; #160; spi_bits(8'h04, 8);
             while (vec[vi][22] !== 1'b1) begin ev24(vec[vi]); vi = vi + 1; end
             ev24(vec[vi]); vi = vi + 1;
             #160 csn = 1;
+`ifndef VERILATOR
+            // activity window for the power estimate: 20000 clock cycles of frame 1, from its last event
+            if (vcd_on && img == 1) begin $dumpon; #800000 $dumpoff; end
+`endif
             #2000;
             t = 0;
             while (!irq && t < 100000) begin #400; t = t + 1; end
