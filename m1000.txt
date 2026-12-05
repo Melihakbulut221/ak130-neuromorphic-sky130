@@ -1,46 +1,46 @@
-Sat Dec  5 23:22:34 UTC 2026
+Sat Dec  5 23:25:55 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:00:55, memory = 3010.23 (MB).                             
-    Completing 80% with 41 violations.                                          
-    elapsed time = 00:01:06, memory = 3010.23 (MB).                             
-    Completing 90% with 41 violations.                                          
-    elapsed time = 00:01:16, memory = 3010.23 (MB).                             
-    Completing 100% with 41 violations.                                         
-    elapsed time = 00:01:26, memory = 3010.23 (MB).                             
-[INFO DRT-0199]   Number of violations = 54.                                    
-Viol/Layer        met1   met2                                                   
-Metal Spacing        3      0                                                   
-Recheck              4      9                                                   
-Short               26     12                                                   
-[INFO DRT-0267] cpu time = 00:02:46, elapsed time = 00:01:26, memory = 3010.23  
-(MB), peak = 3084.15 (MB)                                                       
-Total wire length = 2824487 um.                                                 
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 1197041 um.                                   
-Total wire length on LAYER met2 = 1232522 um.                                   
-Total wire length on LAYER met3 = 285368 um.                                    
-Total wire length on LAYER met4 = 98301 um.                                     
-Total wire length on LAYER met5 = 11253 um.                                     
-Total number of vias = 307979.                                                  
-Up-via summary (total 307979):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    137636                                                       
-           met1    159320                                                       
-           met2      8191                                                       
-           met3      2375                                                       
-           met4       457                                                       
--------------------------                                                       
-               307979                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 1st optimization iteration.                               
-    Completing 10% with 54 violations.                                          
-    elapsed time = 00:00:05, memory = 3010.23 (MB).                             
-    Completing 20% with 54 violations.                                          
-    elapsed time = 00:00:15, memory = 3010.23 (MB).                             
+[23:24:59] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000/runs/ci/54-openroad-rcx/m                 
+                    ax/rcx.log)…                                                
+[23:24:59] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
+[23:24:59] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/54-openroad-rcx/max/rcx.log'…                      
+[23:25:16] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
+────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
+[23:25:16] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
+                    'runs/ci/55-openroad-stapostpnr'…                           
+[23:25:16] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[23:25:16] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[23:25:16] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[23:25:16] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-stapostpnr/nom_ss_100C_1v6             
+                    0/sta.log'…                                                 
+[23:25:51] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
+                    corner.                                                     
+[23:25:51] INFO     Finished STA for the nom_ss_100C_1v60 timing openroad.py:764
+                    corner.                                                     
+[23:25:51] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-stapostpnr/nom_ss_100C_1v6             
+                    0/filter_unannotated.log'…                                  
+[23:25:51] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/filter_unannotated.log'…                                  
+[23:25:55] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
+                    corner…                                                     
+[23:25:55] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-stapostpnr/nom_ff_n40C_1v9             
+                    5/sta.log'…                                                 
+[23:25:55] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[23:25:55] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-stapostpnr/min_tt_025C_1v8             
+                    0/sta.log'…                                                 
