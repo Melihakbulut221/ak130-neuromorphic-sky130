@@ -65,8 +65,12 @@ module tb_1500;
         $readmemh("build/m1500_mem3.hex", mem3);
         $readmemh("build/m1500_vec.hex", vec);
         $readmemh("build/m1500_exp.hex", exp);
+`ifndef VERILATOR
         vcd_on = $value$plusargs("vcd=%s", vcd_file);
         if (vcd_on) begin $dumpfile(vcd_file); $dumpvars(0, dut); $dumpoff; end
+`else
+        vcd_on = 0;
+`endif
         #400 rst_n = 1; #400;
         rreg(8'h03);
         if (rd !== 32'hA1301500) begin $display("FAIL: ID %h", rd); $finish; end
@@ -84,8 +88,10 @@ module tb_1500;
         bad = 0; hit = 0; vi = 0; cyc_sum = 0;
         if (!$value$plusargs("nimg=%d", lim)) lim = NIMG;
         for (img = 0; img < lim; img = img + 1) begin
+`ifndef VERILATOR
             if (vcd_on && img == 1) $dumpon;
             if (vcd_on && img == 2) $dumpoff;
+`endif
             csn = 0; #160; spi_bits(8'h04, 8);
             while (vec[vi][22] !== 1'b1) begin ev24(vec[vi]); vi = vi + 1; end
             ev24(vec[vi]); vi = vi + 1;

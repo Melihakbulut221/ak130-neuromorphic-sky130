@@ -43,8 +43,12 @@ module tb_pico;
         $readmemh("build/pico_mem.hex", mem);
         $readmemh("build/pico_vec.hex", vec);
         $readmemh("build/pico_exp.hex", exp);
+`ifndef VERILATOR
         vcd_on = $value$plusargs("vcd=%s", vcd_file);
         if (vcd_on) begin $dumpfile(vcd_file); $dumpvars(0, dut); $dumpoff; end
+`else
+        vcd_on = 0;
+`endif
         #400 rst_n = 1; #400;
         rreg(8'h03);
         if (rd !== 32'hA1300001) begin $display("FAIL: ID %h", rd); $finish; end
@@ -58,8 +62,10 @@ module tb_pico;
         bad = 0; hit = 0; vi = 0; cyc_sum = 0;
         if (!$value$plusargs("nimg=%d", lim)) lim = NIMG;
         for (img = 0; img < lim; img = img + 1) begin
+`ifndef VERILATOR
             if (vcd_on && img == 1) $dumpon;
             if (vcd_on && img == 2) $dumpoff;
+`endif
             csn = 0; #160; spi_bits(8'h04, 8);
             while (vec[vi][22] !== 1'b1) begin spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1; end
             spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1;
