@@ -2,6 +2,8 @@
 # The sky130 pads face the core with their y = 0 edge and the corner cell is
 # a top-right corner, so: north row R0, west column R90, south row R180,
 # east column R270; outer cell edges sit on the die boundary.
+# (the flow sources this file inside a proc: run it at global scope)
+uplevel #0 {
 set block [ord::get_db_block]
 set db    [ord::get_db]
 set dbu   [$block getDbUnitsPerMicron]
@@ -142,3 +144,4 @@ foreach p {clk rst_n sck csn mosi miso irq busy} {
     place_io_terminals u_pad_$p/PAD
 }
 puts "\[INFO\] pad ring done: [llength [$block getInsts]] instances"
+}
