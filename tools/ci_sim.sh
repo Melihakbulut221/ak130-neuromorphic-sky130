@@ -39,7 +39,7 @@ grep -q '^PASS' build/sim_seq.log
 echo "== 1000: firmware + on-chip learning"
 [ -f nets/mnist_learn.json ] || (cd model && python3 train_mnist.py ../nets/mnist_learn.json 12 learn)
 fw/build.sh ../build/m1000_fw.hex
-(cd model && python3 build_1000.py ../nets/mnist_learn.json ../build/m1000 10 100)
+(cd model && python3 build_1000.py ../nets/mnist_learn.json ../build/m1000 20 100)
 verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1000 -Mdir build/vl_1000 \
     tb/tb_1000.v rtl/*.v build/picorv32.v > build/vl_1000.log 2>&1 || (tail -40 build/vl_1000.log; exit 1)
 build/vl_1000/Vtb_1000 | tee build/sim_1000.log

@@ -36,13 +36,15 @@ def features(img8):
 # learning set: SHOTS examples per class, interleaved 0,1,...,9,0,1,...
 order = []
 per = [np.where(ytr == c)[0] for c in range(10)]
-MAXS = 20
+MAXS = max(20, SHOTS)
 for s in range(MAXS):
     order += [int(per[c][s]) for c in range(10)]
 Ftr = np.array([features(Xtr[i]) for i in order])
 Ltr = np.array([int(ytr[i]) for i in order])
-NT_SWEEP = 500
+NT_SWEEP = 1000
+VAL0 = 1000                      # parameters are chosen on test images 1000..1999, reported on 0..999
 Fte = np.array([features(Xte[i]) for i in range(NT_SWEEP)])
+Fva = np.array([features(Xte[VAL0 + i]) for i in range(NT_SWEEP)])
 med = int(np.median(Ftr.sum(1)))
 print('active features per image: median %d, min %d, max %d' % (med, Ftr.sum(1).min(), Ftr.sum(1).max()))
 
@@ -55,24 +57,29 @@ def init_w(nw, seed=1):
     return W
 
 
-def trial(shots, nw, comp, decay_frac=0.25, nmin_frac=0.1):
+def trial(shots, nw, comp, decay_frac, F, labels, nmin_frac=0.1):
     ln = aknet.Learner(init_w(nw), NPC, nw, max(1, int(nw * nmin_frac)), max(1, int(nw * decay_frac)), comp)
     for i in range(shots * 10):
         ln.learn(Ftr[i], int(Ltr[i]))
-    hit = sum(int(ln.infer(Fte[i])[0] // NPC == yte[i]) for i in range(NT_SWEEP))
-    return hit / NT_SWEEP, ln
+    hit = sum(int(ln.infer(F[i])[0] // NPC == labels[i]) for i in range(len(F)))
+    return hit / len(F), ln
 
 
+best, bestacc = None, -1
+for nw in sorted({min(200, max(8, v)) for v in (med // 2, med, int(1.3 * med))}):
+    for comp in (0, 4, 8, 15):
+        for dec in (0.25, 0.5):
+            acc, _ = trial(SHOTS, nw, comp, dec, Fva, yte[VAL0:VAL0 + NT_SWEEP])
+            print('num_weights %3d  competition %2d  decay %.2f  validation accuracy %.3f' % (nw, comp, dec, acc), flush=True)
+            if acc > bestacc:
+                best, bestacc = (nw, comp, dec), acc
+NW, COMP, DEC = best
 sweep = {}
-for nw in sorted({min(200, max(8, v)) for v in (med // 2, med, int(1.2 * med), int(1.6 * med))}):
-    for comp in (0, 2, 6):
-        for shots in (1, 5, 10, 20):
-            acc, _ = trial(shots, nw, comp)
-            sweep['nw%d_comp%d_shots%d' % (nw, comp, shots)] = acc
-            print('num_weights %3d  competition %d  shots %2d  accuracy %.3f' % (nw, comp, shots, acc), flush=True)
-best = max((k for k in sweep if k.endswith('shots%d' % SHOTS)), key=lambda k: sweep[k])
-NW, COMP = int(best.split('_')[0][2:]), int(best.split('_')[1][4:])
-print('chosen for the chip test:', best, sweep[best])
+for shots in (1, 2, 5, 10, 20):
+    acc, ln_ = trial(shots, NW, COMP, DEC, Fte, yte[:NT_SWEEP])
+    sweep['shots%d' % shots] = acc
+    print('chosen (num_weights %d, competition %d, decay %.2f): shots %2d -> test accuracy %.3f, %d neurons used'
+          % (NW, COMP, DEC, shots, acc, int((ln_.cnt > 0).sum())), flush=True)
 
 # ---- hardware images
 L1, L2, L3 = layers
@@ -80,7 +87,7 @@ half = L1['w'].shape[0] // 2
 a = dict(L1, w=L1['w'][:half], b=L1['b'][:half])
 b = dict(L1, w=L1['w'][half:], b=L1['b'][half:], coff=half)
 shp = aknet.shapes(layers, in_shape)
-nmin, decay = max(1, int(NW * 0.1)), max(1, int(NW * 0.25))
+nmin, decay = max(1, int(NW * 0.1)), max(1, int(NW * DEC))
 W0 = init_w(NW)
 fc = dict(type='fc', wbits=1, shift=0, amax=0, w=W0.reshape(10 * NPC, 4, 4, 16), b=np.zeros(10 * NPC, dtype=np.int64),
           learn=dict(npc=NPC, nswap=NW, nmin=nmin, decay=decay, comp=COMP))
@@ -123,9 +130,10 @@ for i in range(NTEST):
 open(prefix + '_mbox.hex', 'w').write('\n'.join('%08x' % w for w in words) + '\n')
 open(prefix + '_exp.hex', 'w').write('\n'.join('%08x %x %x' % e for e in exp) + '\n')
 open(prefix + '_tb.vh', 'w').write('localparam NMB = %d;\nlocalparam NFR = %d;\n' % (len(words), len(exp)))
-info = {'shots_per_class': SHOTS, 'neurons_per_class': NPC, 'num_weights': NW, 'competition': COMP,
+info = {'shots_per_class': SHOTS, 'neurons_per_class': NPC, 'num_weights': NW, 'competition': COMP, 'decay': DEC,
+        'accuracy_vs_shots_1000_images': sweep,
         'test_images': NTEST, 'golden_accuracy_after_learning': hits / NTEST,
-        'neurons_that_learned': int((ln.cnt > 0).sum()), 'sweep': sweep,
+        'neurons_that_learned': int((ln.cnt > 0).sum()),
         'extractor_torch_acc': meta['torch_test_acc'], 'memory': used}
-print(json.dumps({k: v for k, v in info.items() if k != 'sweep'}, indent=1))
+print(json.dumps(info, indent=1))
 json.dump(info, open(prefix + '_info.json', 'w'), indent=1)
