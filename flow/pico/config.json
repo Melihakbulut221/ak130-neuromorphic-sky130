@@ -1,0 +1,23 @@
+{
+    "DESIGN_NAME": "ak130_pico",
+    "VERILOG_FILES": [
+        "dir::../../rtl/ak130_pico.v",
+        "dir::../../rtl/ak_spi.v",
+        "dir::../../rtl/ak_core.v",
+        "dir::../../rtl/ak_acc.v",
+        "dir::../../rtl/ak_scan.v",
+        "dir::../../rtl/ak_ram.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 40,
+    "FP_SIZING": "relative",
+    "FP_CORE_UTIL": 40,
+    "FP_ASPECT_RATIO": 1,
+    "PL_TARGET_DENSITY_PCT": 50,
+    "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "DESIGN_REPAIR_MAX_CAP_PCT": 40,
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 40,
+    "RUN_POST_GRT_DESIGN_REPAIR": true,
+    "CTS_SINK_CLUSTERING_SIZE": 8
+}

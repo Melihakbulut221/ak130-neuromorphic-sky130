@@ -1,0 +1,103 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      flow:
+        description: "chips to harden (space separated, e.g. 'pico')"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  sim:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq iverilog verilator > /dev/null
+          pip install -q numpy scikit-learn
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - name: lint
+        run: |
+          verilator --lint-only -Wall -Wno-fatal -Wno-DECLFILENAME -Wno-UNUSEDSIGNAL -Wno-UNUSEDPARAM \
+            --top-module ak130_pico rtl/*.v 2>&1 | tee lint.log | head -150
+      - name: train + golden model
+        run: |
+          mkdir -p build
+          cd model && python3 train_digits.py ../build/pico
+      - name: rtl simulation
+        run: |
+          iverilog -g2012 -I build -o build/tb_pico tb/tb_pico.v rtl/*.v
+          vvp build/tb_pico | tee build/sim_pico.log
+          grep -q '^PASS' build/sim_pico.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build
+          path: build
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      chips: ${{ steps.p.outputs.chips }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          MSG: ${{ github.event.head_commit.message }}
+          INP: ${{ github.event.inputs.flow }}
+        run: |
+          chips="$INP"
+          if [ -z "$chips" ]; then chips=$(printf '%s' "$MSG" | sed -n 's/.*\[flow:\([^]]*\)\].*/\1/p' | head -1); fi
+          json=$(printf '%s' "$chips" | tr ' ,' '\n\n' | grep -v '^$' | jq -R . | jq -sc .)
+          echo "chips=$json" >> "$GITHUB_OUTPUT"
+          echo "chips: $json"
+  flow:
+    needs: plan
+    if: needs.plan.outputs.chips != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        chip: ${{ fromJson(needs.plan.outputs.chips) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/pdk
+          key: pdk-sky130A-librelane-3.0.17
+      - name: librelane
+        run: |
+          mkdir -p ~/pdk
+          if [ -x flow/${{ matrix.chip }}/prepare.sh ]; then flow/${{ matrix.chip }}/prepare.sh; fi
+          docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.chip }} \
+            ghcr.io/librelane/librelane:3.0.17 \
+            librelane --pdk-root /pdk --pdk sky130A --run-tag ci config.json 2>&1 | tee flow.log | tail -400
+          sudo chown -R $USER flow ~/pdk
+      - name: summary
+        if: always()
+        run: |
+          python3 flow/summary.py flow/${{ matrix.chip }}/runs/ci results/${{ matrix.chip }} || true
+          ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/ || true
+          ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/sky130_sram_macros/* 2>/dev/null | head -40 || true
+      - name: publish results
+        if: always()
+        run: |
+          git config user.name "ak130-ci"; git config user.email "ci@users.noreply.github.com"
+          cp flow.log results/${{ matrix.chip }}/flow_tail.log 2>/dev/null || true
+          tail -300 flow.log > results/${{ matrix.chip }}/flow_tail.log || true
+          git add -f results/${{ matrix.chip }}
+          git commit -qm "results: ${{ matrix.chip }} (run ${{ github.run_id }})" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: flow-${{ matrix.chip }}
+          path: |
+            flow/${{ matrix.chip }}/runs/ci/final
+            flow/${{ matrix.chip }}/runs/ci/*.log
+            flow/${{ matrix.chip }}/runs/ci/**/*.rpt
+          retention-days: 14

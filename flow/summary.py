@@ -1,0 +1,39 @@
+"""Collect the sign-off numbers of a LibreLane run into results/<chip>/."""
+import json, os, sys, glob, shutil
+run, out = sys.argv[1], sys.argv[2]
+os.makedirs(out, exist_ok=True)
+mfile = os.path.join(run, 'final', 'metrics.json')
+if not os.path.exists(mfile):
+    cands = sorted(glob.glob(os.path.join(run, '*', 'state_out.json')))
+    print('no final metrics; last step:', cands[-1] if cands else None)
+    m = json.load(open(cands[-1])).get('metrics', {}) if cands else {}
+else:
+    m = json.load(open(mfile))
+keys = ['design__instance__count', 'design__instance__count__stdcell', 'design__instance__area',
+        'design__die__area', 'design__core__area', 'design__instance__utilization',
+        'timing__setup__ws', 'timing__hold__ws', 'timing__setup__tns', 'timing__hold__tns',
+        'timing__setup_vio__count', 'timing__hold_vio__count',
+        'design__max_slew_violation__count', 'design__max_cap_violation__count',
+        'design__max_fanout_violation__count', 'power__total', 'power__internal__total',
+        'power__switching__total', 'power__leakage__total', 'route__wirelength',
+        'route__drc_errors', 'magic__drc_error__count', 'klayout__drc_error__count',
+        'design__lvs_error__count', 'design__xor_difference__count',
+        'antenna__violating__nets', 'antenna__violating__pins', 'route__antenna_violation__count',
+        'design__instance__count__macros', 'ir__drop__worst']
+sel = {k: v for k, v in m.items() if any(k == x or k.startswith(x + '__corner') for x in keys)}
+json.dump(m, open(os.path.join(out, 'metrics_all.json'), 'w'), indent=1, sort_keys=True)
+json.dump(sel, open(os.path.join(out, 'metrics.json'), 'w'), indent=1, sort_keys=True)
+for k in keys:
+    if k in m:
+        print(f'{k:45s} {m[k]}')
+for k in sorted(m):
+    if ('setup__ws' in k or 'hold__ws' in k or 'max_slew' in k) and 'corner' in k:
+        print(f'{k:70s} {m[k]}')
+steps = sorted(os.path.basename(p) for p in glob.glob(os.path.join(run, '[0-9]*')))
+open(os.path.join(out, 'steps.txt'), 'w').write('\n'.join(steps) + '\n')
+print('steps:', len(steps), 'last:', steps[-1] if steps else None)
+for pat in ('final/render/*.png', '*-klayout-render/*.png', 'final/*.png'):
+    for p in glob.glob(os.path.join(run, pat)):
+        shutil.copy(p, os.path.join(out, 'layout.png')); print('render', p)
+for p in glob.glob(os.path.join(run, 'error.log')) + glob.glob(os.path.join(run, 'warning.log')):
+    shutil.copy(p, out)

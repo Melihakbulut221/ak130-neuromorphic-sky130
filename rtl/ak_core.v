@@ -1,0 +1,201 @@
+// One neural processor: accumulator + scan + layer sequencer.
+//
+// The layer descriptors live in the weight memory (8 words per layer,
+// 5 used). With n_layers = 1 the core is a plain single-layer node:
+// events in, events out. With n_layers > 1 the same hardware is reused for
+// every layer in turn: while layer L is scanned, each event it produces is
+// scattered straight into the potentials of layer L+1, so no event buffer
+// is needed between layers. The last layer's events leave on the out port.
+//
+// Descriptor (word address = layer*8 + i):
+//  w0 [0] fc  [3:1] k  [5:4] pad  [6] stride2  [8:7] wmode  [12:9] shift
+//     [16:13] amax  [23:18] win  [29:24] hin
+//  w1 [8:0] cin  [17:9] f  [23:18] wout  [29:24] hout
+//  w2 [15:0] fstride  [27:16] pstride
+//  w3 [15:0] wbase  [31:16] bbase
+//  w4 [15:0] pbase
+module ak_core #(parameter PA = 10, parameter WA = 10) (
+    input               clk,
+    input               rst,
+    input  [3:0]        n_layers,
+    input               init,          // pulse: (re)load layer 0, start accepting events
+    // event in
+    input               in_valid,
+    output              in_ready,
+    input               in_eof,
+    input  [4:0]        in_x,
+    input  [4:0]        in_y,
+    input  [7:0]        in_c,
+    input  [3:0]        in_v,
+    // event out (last layer)
+    output              out_valid,
+    input               out_ready,
+    output              out_eof,
+    output [4:0]        out_x,
+    output [4:0]        out_y,
+    output [7:0]        out_c,
+    output [3:0]        out_v,
+    // weight memory read port
+    output              w_re,
+    output [WA-1:0]     w_addr,
+    input  [31:0]       w_rdata,
+    // potential memory
+    output              p_re,
+    output [PA-1:0]     p_raddr,
+    input  [15:0]       p_rdata,
+    output              p_we,
+    output [PA-1:0]     p_waddr,
+    output [15:0]       p_wdata,
+    // status
+    output reg          frame_done,
+    output reg [8:0]    res_idx,
+    output reg [16:0]   res_val,
+    output              busy
+);
+    localparam C_RESET = 3'd0, C_LOAD = 3'd1, C_ACC = 3'd2, C_SHIFT = 3'd3,
+               C_START = 3'd4, C_SCAN = 3'd5, C_EOF = 3'd6, C_WAIT = 3'd7;
+    reg [2:0]  st;
+    reg [3:0]  layer;       // layer currently held by the accumulator config
+    reg [3:0]  ld_layer;
+    reg [2:0]  ld_cnt;
+    reg        chain;       // load happens inside a frame (then start the scan)
+    reg        is_last;
+
+    // accumulator config bank
+    reg [31:0] a0, a1, a2, a3;
+    reg [15:0] a4;
+    // scan config bank
+    reg [5:0]  s_wout, s_hout;
+    reg [8:0]  s_f;
+    reg [15:0] s_pbase, s_bbase;
+    reg [3:0]  s_shift, s_amax;
+
+    wire        acc_ready, acc_busy;
+    wire        acc_w_re, acc_p_re, acc_p_we;
+    wire [WA-1:0] acc_w_addr;
+    wire [PA-1:0] acc_p_raddr, acc_p_waddr;
+    wire [15:0] acc_p_wdata;
+
+    wire        sc_w_re, sc_p_re, sc_p_we, sc_busy, sc_done;
+    wire [WA-1:0] sc_w_addr;
+    wire [PA-1:0] sc_p_raddr, sc_p_waddr;
+    wire [15:0] sc_p_wdata;
+    wire        sc_valid;
+    wire [4:0]  sc_x, sc_y;
+    wire [7:0]  sc_c;
+    wire [3:0]  sc_v;
+    wire [8:0]  win_idx;
+    wire signed [16:0] win_val;
+
+    wire loop_phase = (st == C_SCAN) & ~is_last;
+    wire host_phase = (st == C_ACC);
+
+    wire acc_valid = host_phase ? (in_valid & ~in_eof) : (loop_phase & sc_valid);
+    assign in_ready = host_phase & acc_ready;
+    wire eof_take   = host_phase & acc_ready & in_valid & in_eof;
+
+    wire sc_ready = is_last ? out_ready : acc_ready;
+    assign out_valid = ((st == C_SCAN) & is_last & sc_valid) | (st == C_EOF);
+    assign out_eof   = (st == C_EOF);
+    assign out_x = sc_x; assign out_y = sc_y; assign out_c = sc_c; assign out_v = sc_v;
+
+    ak_acc #(.PA(PA), .WA(WA)) u_acc (
+        .clk(clk), .rst(rst),
+        .cfg_fc(a0[0]), .cfg_k(a0[3:1]), .cfg_pad(a0[5:4]), .cfg_s2(a0[6]),
+        .cfg_wmode(a0[8:7]), .cfg_win(a0[23:18]),
+        .cfg_cin(a1[8:0]), .cfg_f(a1[17:9]), .cfg_wout(a1[23:18]), .cfg_hout(a1[29:24]),
+        .cfg_fstride(a2[15:0]), .cfg_pstride(a2[27:16]),
+        .cfg_wbase(a3[15:0]), .cfg_pbase(a4),
+        .ev_valid(acc_valid), .ev_ready(acc_ready),
+        .ev_x(host_phase ? in_x : sc_x), .ev_y(host_phase ? in_y : sc_y),
+        .ev_c(host_phase ? in_c : sc_c), .ev_v(host_phase ? in_v : sc_v),
+        .w_re(acc_w_re), .w_addr(acc_w_addr), .w_rdata(w_rdata),
+        .p_re(acc_p_re), .p_raddr(acc_p_raddr), .p_rdata(p_rdata),
+        .p_we(acc_p_we), .p_waddr(acc_p_waddr), .p_wdata(acc_p_wdata),
+        .busy(acc_busy)
+    );
+
+    ak_scan #(.PA(PA), .WA(WA)) u_scan (
+        .clk(clk), .rst(rst),
+        .cfg_wout(s_wout), .cfg_hout(s_hout), .cfg_f(s_f),
+        .cfg_pbase(s_pbase), .cfg_bbase(s_bbase), .cfg_shift(s_shift), .cfg_amax(s_amax),
+        .start(st == C_START), .done(sc_done), .hold(acc_busy),
+        .w_re(sc_w_re), .w_addr(sc_w_addr), .w_rdata(w_rdata),
+        .p_re(sc_p_re), .p_raddr(sc_p_raddr), .p_rdata(p_rdata),
+        .p_we(sc_p_we), .p_waddr(sc_p_waddr), .p_wdata(sc_p_wdata),
+        .o_valid(sc_valid), .o_ready(sc_ready & (st == C_SCAN)),
+        .o_x(sc_x), .o_y(sc_y), .o_c(sc_c), .o_v(sc_v),
+        .win_idx(win_idx), .win_val(win_val), .busy(sc_busy)
+    );
+
+    // descriptor loader
+    wire        ld_re   = (st == C_LOAD) & (ld_cnt < 3'd5);
+    wire [15:0] ld_addr = {9'b0, ld_layer, 3'b0} + {13'b0, ld_cnt};
+
+    assign w_re    = ld_re | acc_w_re | sc_w_re;
+    assign w_addr  = ld_re ? ld_addr[WA-1:0] : acc_w_re ? acc_w_addr : sc_w_addr;
+    assign p_re    = acc_p_re | sc_p_re;
+    assign p_raddr = acc_p_re ? acc_p_raddr : sc_p_raddr;
+    assign p_we    = acc_p_we | sc_p_we;
+    assign p_waddr = acc_p_we ? acc_p_waddr : sc_p_waddr;
+    assign p_wdata = acc_p_we ? acc_p_wdata : sc_p_wdata;
+
+    assign busy = (st != C_ACC) | acc_busy;
+
+    always @(posedge clk) begin
+        if (rst) begin
+            st <= C_RESET; layer <= 0; ld_layer <= 0; ld_cnt <= 0; chain <= 1'b0; is_last <= 1'b0;
+            a0 <= 0; a1 <= 0; a2 <= 0; a3 <= 0; a4 <= 0;
+            s_wout <= 0; s_hout <= 0; s_f <= 0; s_pbase <= 0; s_bbase <= 0; s_shift <= 0; s_amax <= 0;
+            frame_done <= 1'b0; res_idx <= 0; res_val <= 0;
+        end else begin
+            frame_done <= 1'b0;
+            if (init) begin
+                st <= C_LOAD; layer <= 0; ld_layer <= 0; ld_cnt <= 0; chain <= 1'b0;
+            end else case (st)
+                C_RESET: ;
+                C_LOAD: begin
+                    ld_cnt <= ld_cnt + 3'd1;
+                    case (ld_cnt)
+                        3'd1: a0 <= w_rdata;
+                        3'd2: a1 <= w_rdata;
+                        3'd3: a2 <= w_rdata;
+                        3'd4: a3 <= w_rdata;
+                        3'd5: begin a4 <= w_rdata[15:0]; st <= chain ? C_START : C_ACC; end
+                        default: ;
+                    endcase
+                end
+                C_ACC: if (eof_take) st <= C_SHIFT;
+                C_SHIFT: begin
+                    s_wout <= a1[23:18]; s_hout <= a1[29:24]; s_f <= a1[17:9];
+                    s_pbase <= a4; s_bbase <= a3[31:16];
+                    s_shift <= a0[12:9]; s_amax <= a0[16:13];
+                    if (layer == n_layers - 4'd1) begin
+                        is_last <= 1'b1; st <= C_START;
+                    end else begin
+                        is_last <= 1'b0; chain <= 1'b1;
+                        ld_layer <= layer + 4'd1; ld_cnt <= 0; st <= C_LOAD;
+                    end
+                end
+                C_START: st <= C_SCAN;
+                C_SCAN: if (sc_done) st <= C_WAIT;
+                // the accumulator may still be working on the scan's last event
+                C_WAIT: if (!acc_busy) begin
+                    if (is_last) begin
+                        res_idx <= win_idx; res_val <= win_val;
+                        st <= C_EOF;
+                    end else begin
+                        layer <= layer + 4'd1;
+                        st <= C_SHIFT;
+                    end
+                end
+                C_EOF: if (out_ready) begin
+                    frame_done <= 1'b1;
+                    layer <= 0; ld_layer <= 0; ld_cnt <= 0; chain <= 1'b0;
+                    st <= C_LOAD;
+                end
+                default: st <= C_RESET;
+            endcase
+        end
+    end
+endmodule

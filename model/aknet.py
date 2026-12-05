@@ -1,0 +1,171 @@
+"""Bit-exact software model of the AK130 neural processor and its memory compiler.
+
+A network is a list of layer dicts:
+  type 'conv' | 'fc', k, stride, pad, wbits (1/2/4), shift, amax,
+  w : int array  conv [F, C, K, K]   fc [F, Hin, Win, Cin]
+  b : int array [F]
+"""
+import numpy as np
+
+WMODE = {1: 0, 2: 1, 4: 2}
+
+
+def shapes(layers, in_shape):
+    """in_shape = (H, W, C). Returns per-layer (Hin, Win, Cin, Hout, Wout, F)."""
+    h, w, c = in_shape
+    out = []
+    for L in layers:
+        f = L['w'].shape[0]
+        if L['type'] == 'conv':
+            s, k, p = L['stride'], L['k'], L['pad']
+            ho = (h + 2 * p - k) // s + 1
+            wo = (w + 2 * p - k) // s + 1
+        else:
+            ho = wo = 1
+        out.append((h, w, c, ho, wo, f))
+        h, w, c = ho, wo, f
+    return out
+
+
+def compile_net(layers, in_shape, wa_words, pa_words):
+    """Returns the weight-memory image (list of 32-bit words)."""
+    shp = shapes(layers, in_shape)
+    mem = [0] * (8 * len(layers))
+    pbase = 0
+    for i, (L, (hin, win, cin, ho, wo, f)) in enumerate(zip(layers, shp)):
+        fc = L['type'] == 'fc'
+        k = 1 if fc else L['k']
+        pad = 0 if fc else L['pad']
+        s2 = 0 if fc else int(L['stride'] == 2)
+        wb = L['wbits']
+        per = 32 // wb
+        flat = L['w'].reshape(f, -1)            # conv: c, ky, kx   fc: y, x, c
+        fstride = flat.shape[1]
+        pstride = 1 if fc else ho * wo
+        wbase = len(mem)
+        allw = flat.reshape(-1)
+        nwords = (len(allw) + per - 1) // per
+        words = [0] * nwords
+        mask = (1 << wb) - 1
+        for n, v in enumerate(allw):
+            v = int(v)
+            if wb == 1:
+                assert v in (0, 1)
+            else:
+                assert -(1 << (wb - 1)) <= v < (1 << (wb - 1))
+            words[n // per] |= (v & mask) << ((n % per) * wb)
+        mem += words
+        bbase = len(mem)
+        mem += [int(b) & 0xFFFF for b in L['b']]
+        assert all(-32768 <= int(b) <= 32767 for b in L['b'])
+        w0 = (int(fc) | (k << 1) | (pad << 4) | (s2 << 6) | (WMODE[wb] << 7)
+              | (L['shift'] << 9) | (L['amax'] << 13) | (win << 18) | (hin << 24))
+        w1 = cin | (f << 9) | (wo << 18) | (ho << 24)
+        w2 = fstride | (pstride << 16)
+        w3 = wbase | (bbase << 16)
+        w4 = pbase
+        assert fstride < 65536 and pstride < 4096
+        mem[8 * i:8 * i + 5] = [w0, w1, w2, w3, w4]
+        pbase += f * pstride
+    assert len(mem) <= wa_words, f'weight memory {len(mem)} > {wa_words} words'
+    assert pbase <= pa_words, f'potential memory {pbase} > {pa_words}'
+    return mem, pbase
+
+
+def sat16(v):
+    return max(-32768, min(32767, v))
+
+
+def run(layers, in_shape, events):
+    """events: list of (x, y, c, v). Returns (win_idx, win_val, stats).
+    Mirrors the hardware order: accumulate, then scan f, y, x."""
+    shp = shapes(layers, in_shape)
+    stats = {'events': [len(events)], 'updates': 0}
+    win = (0, 0)
+    for L, (hin, win_, cin, ho, wo, f) in zip(layers, shp):
+        fc = L['type'] == 'fc'
+        if fc:
+            pot = np.zeros(f, dtype=np.int64)
+            w = L['w'].reshape(f, -1)
+            for (x, y, c, v) in events:
+                idx = (y * win_ + x) * cin + c
+                pot += v * w[:, idx]
+                stats['updates'] += f
+            pot = np.clip(pot, -32768, 32767)   # no intermediate saturation expected
+            pot = pot.reshape(f, 1, 1)
+        else:
+            k, s, p = L['k'], L['stride'], L['pad']
+            pot = np.zeros((f, ho, wo), dtype=np.int64)
+            w = L['w']
+            for (x, y, c, v) in events:
+                for ky in range(k):
+                    ty = y + p - ky
+                    if ty < 0 or ty % s or ty // s >= ho:
+                        continue
+                    for kx in range(k):
+                        tx = x + p - kx
+                        if tx < 0 or tx % s or tx // s >= wo:
+                            continue
+                        pot[:, ty // s, tx // s] += v * w[:, c, ky, kx]
+                        stats['updates'] += f
+            assert pot.max() <= 32767 and pot.min() >= -32768, 'potential overflow'
+        tot = pot + np.asarray(L['b'], dtype=np.int64).reshape(f, 1, 1)
+        act = np.minimum(np.maximum(tot, 0) >> L['shift'], L['amax'])
+        flat = tot.reshape(-1)
+        wi = int(np.argmax(flat))              # first maximum, scan order
+        win = (wi // (ho * wo), int(flat[wi]))
+        events = [(x, y, c, int(act[c, y, x]))
+                  for c in range(f) for y in range(ho) for x in range(wo) if act[c, y, x]]
+        stats['events'].append(len(events))
+    return win[0], win[1], stats
+
+
+def image_events(img):
+    """img: int array [H, W] or [H, W, C] with values 0..15 -> events, row-major."""
+    if img.ndim == 2:
+        img = img[:, :, None]
+    ev = []
+    h, w, c = img.shape
+    for y in range(h):
+        for x in range(w):
+            for ch in range(c):
+                if img[y, x, ch]:
+                    ev.append((x, y, ch, int(img[y, x, ch])))
+    return ev
+
+
+def ev_word(x, y, c, v, eof=0):
+    return (eof << 22) | (c << 14) | (y << 9) | (x << 4) | v
+
+
+def result_word(idx, val):
+    return ((val & 0x1FFFF) << 15) | idx
+
+
+def export(prefix, layers, in_shape, images, labels, wa_words, pa_words):
+    """Write memory image, event vectors, expected results and TB parameters."""
+    mem, pots = compile_net(layers, in_shape, wa_words, pa_words)
+    with open(prefix + '_mem.hex', 'w') as fh:
+        fh.write('\n'.join('%08x' % (w & 0xFFFFFFFF) for w in mem) + '\n')
+    vec, exp, correct, tot_ev, tot_upd = [], [], 0, 0, 0
+    layer_ev = None
+    for img, lab in zip(images, labels):
+        ev = image_events(img)
+        idx, val, st = run(layers, in_shape, ev)
+        vec += [ev_word(*e) for e in ev] + [ev_word(0, 0, 0, 0, 1)]
+        exp.append((result_word(idx, val), int(lab)))
+        correct += int(idx == lab)
+        tot_upd += st['updates']
+        layer_ev = st['events'] if layer_ev is None else [a + b for a, b in zip(layer_ev, st['events'])]
+    with open(prefix + '_vec.hex', 'w') as fh:
+        fh.write('\n'.join('%06x' % v for v in vec) + '\n')
+    with open(prefix + '_exp.hex', 'w') as fh:
+        fh.write('\n'.join('%08x %x' % e for e in exp) + '\n')
+    with open(prefix + '_tb.vh', 'w') as fh:
+        fh.write('localparam NWORDS = %d;\nlocalparam NVEC = %d;\nlocalparam NIMG = %d;\n'
+                 'localparam NLAYERS = %d;\n' % (len(mem), len(vec), len(images), len(layers)))
+    n = len(images)
+    info = {'mem_words': len(mem), 'potentials': pots, 'images': n,
+            'accuracy': correct / n, 'avg_events_per_layer': [e / n for e in layer_ev],
+            'avg_updates': tot_upd / n}
+    return info
