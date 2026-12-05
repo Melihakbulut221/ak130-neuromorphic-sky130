@@ -94,6 +94,7 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
             case (st)
                 S_IDLE: if (start) begin
                     f <= 0; x <= 0; y <= 0; paddr <= cfg_pbase; first <= 1'b1; gfirst <= 1'b1;
+                    win_idx <= 0; win_val <= 0; gwin_idx <= 0; gwin_val <= 0;
                     st <= S_BRD;
                 end
                 S_BRD: if (!hold) st <= S_BLT;

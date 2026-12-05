@@ -6,20 +6,31 @@ VL="verilator -Wall -Wno-fatal -Wno-DECLFILENAME -Wno-UNUSEDSIGNAL -Wno-UNUSEDPA
 echo "== lint"
 $VL --lint-only --top-module ak130_pico rtl/*.v 2>&1 | head -80
 $VL --lint-only --top-module ak130_1500 rtl/*.v 2>&1 | head -80
+[ -f build/picorv32.v ] || curl -sL -o build/picorv32.v https://raw.githubusercontent.com/YosysHQ/picorv32/ef203c2b0a3fb793280f5114941416c425c5b461/picorv32.v
+$VL -Wno-lint --lint-only --top-module ak130_1000 rtl/*.v build/picorv32.v 2>&1 | head -60
 
 echo "== pico: digits network"
 (cd model && python3 train_digits.py ../build/pico) | tail -25
-iverilog -g2012 -I build -o build/tb_pico -s tb_pico tb/tb_pico.v rtl/*.v
+iverilog -g2012 -I build -o build/tb_pico -s tb_pico tb/tb_pico.v rtl/*.v build/picorv32.v
 vvp build/tb_pico | tee build/sim_pico.log
 grep -q '^PASS' build/sim_pico.log
 
 echo "== 1500: MNIST network"
 [ -f nets/mnist.json ] || (cd model && python3 train_mnist.py ../nets/mnist.json)
 (cd model && python3 build_1500.py ../nets/mnist.json ../build/m1500 200 1000)
-iverilog -g2012 -I build -o build/tb_1500 -s tb_1500 tb/tb_1500.v rtl/*.v
+iverilog -g2012 -I build -o build/tb_1500 -s tb_1500 tb/tb_1500.v rtl/*.v build/picorv32.v
 vvp build/tb_1500 +nimg=3 | tee build/sim_1500_iv.log
 grep -q '^PASS' build/sim_1500_iv.log
 verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1500 -Mdir build/vl_1500 \
-    tb/tb_1500.v rtl/*.v > build/vl_1500.log 2>&1 || (tail -40 build/vl_1500.log; exit 1)
+    tb/tb_1500.v rtl/*.v build/picorv32.v > build/vl_1500.log 2>&1 || (tail -40 build/vl_1500.log; exit 1)
 build/vl_1500/Vtb_1500 | tee build/sim_1500.log
 grep -q '^PASS' build/sim_1500.log
+
+echo "== 1000: firmware + on-chip learning"
+[ -f nets/mnist_learn.json ] || (cd model && python3 train_mnist.py ../nets/mnist_learn.json 12 learn)
+fw/build.sh ../build/m1000_fw.hex
+(cd model && python3 build_1000.py ../nets/mnist_learn.json ../build/m1000 10 100)
+verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1000 -Mdir build/vl_1000 \
+    tb/tb_1000.v rtl/*.v build/picorv32.v > build/vl_1000.log 2>&1 || (tail -40 build/vl_1000.log; exit 1)
+build/vl_1000/Vtb_1000 | tee build/sim_1000.log
+grep -q '^PASS' build/sim_1000.log

@@ -9,6 +9,7 @@ from qat import QLayer, flat_hwc, save_net
 torch.manual_seed(0); np.random.seed(0)
 out = sys.argv[1] if len(sys.argv) > 1 else '../nets/mnist.json'
 EPOCHS = int(sys.argv[2]) if len(sys.argv) > 2 else 12
+LEARN = len(sys.argv) > 3 and sys.argv[3] == 'learn'   # feature extractor for on-chip learning
 
 tr = datasets.MNIST('/tmp/mnist', train=True, download=True)
 te = datasets.MNIST('/tmp/mnist', train=False, download=True)
@@ -20,8 +21,9 @@ class Net(nn.Module):
     def __init__(self):
         super().__init__()
         self.c1 = QLayer('conv', 1, 8, k=3, stride=2, pad=1)
-        self.c2 = QLayer('conv', 8, 16, k=3, stride=2, pad=1)
-        self.c3 = QLayer('conv', 16, 16, k=3, stride=2, pad=1)
+        f2 = 15 if LEARN else 16
+        self.c2 = QLayer('conv', 8, f2, k=3, stride=2, pad=1)
+        self.c3 = QLayer('conv', f2, 16, k=3, stride=2, pad=1, amax=1 if LEARN else 15)
         self.f1 = QLayer('fc', 16, 10, wbits=2, amax=0, fan_hw=16)
         self.T = 1.0
 
@@ -62,5 +64,7 @@ for ep in range(EPOCHS):
     print(f'epoch {ep + 1} loss {loss.item():.3f} test acc {acc:.4f}', flush=True)
 
 layers = [net.c1.export(), net.c2.export(), net.c3.export(), net.f1.export(hwc=(4, 4, 16))]
+if LEARN:
+    layers = layers[:3]          # the classifier is learned on the chip
 save_net(out, layers, {'dataset': 'mnist', 'in_shape': [28, 28, 1], 'torch_test_acc': acc, 'epochs': EPOCHS})
 print('saved', out)

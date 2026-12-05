@@ -120,6 +120,7 @@ def run(layers, in_shape, events):
         events = [(x, y, c, int(act[c, y, x]))
                   for c in range(f) for y in range(ho) for x in range(wo) if act[c, y, x]]
         stats['events'].append(len(events))
+    stats['out_events'] = events
     return win[0], win[1], stats
 
 

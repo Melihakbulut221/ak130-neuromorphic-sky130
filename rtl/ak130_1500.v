@@ -49,7 +49,7 @@ module ak130_1500 (
 
     ak_spi u_spi (
         .clk(clk), .rst(rst), .sck(sck), .csn(csn), .mosi(mosi), .miso(miso),
-        .mem_we(mem_we), .mem_addr(mem_addr), .mem_wdata(mem_wdata),
+        .mem_we(mem_we), .ram_we(), .mem_addr(mem_addr), .mem_wdata(mem_wdata),
         .reg_we(reg_we), .reg_addr(reg_addr), .reg_wdata(reg_wdata), .reg_rdata(reg_rdata),
         .ev_push(ev_push), .ev_data(ev_data)
     );

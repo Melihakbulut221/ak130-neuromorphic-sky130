@@ -4,6 +4,7 @@
 //   0x02 addr8  data32      write register
 //   0x03 addr8  -> data32   read register
 //   0x04 event24...         push input events
+//   0x05 addr16 data32...   write CPU program memory (AK130-1000), address auto-increments
 // event24 = {1'b0, eof, c[7:0], y[4:0], x[4:0], v[3:0]}
 module ak_spi (
     input             clk,
@@ -13,6 +14,7 @@ module ak_spi (
     input             mosi,
     output            miso,
     output reg        mem_we,
+    output reg        ram_we,
     output reg [15:0] mem_addr,
     output reg [31:0] mem_wdata,
     output reg        reg_we,
@@ -46,15 +48,16 @@ module ak_spi (
     reg        ld_tx, first, addr_inc;
 
     wire [31:0] shn = {sh[30:0], din};
+    wire wide = (cmd == 8'h01) | (cmd == 8'h05);
     assign miso = tx[31];
 
     always @(posedge clk) begin
         if (rst) begin
             phase <= P_CMD; cmd <= 0; cnt <= 0; sh <= 0; tx <= 0; ld_tx <= 0; first <= 0; addr_inc <= 0;
-            mem_we <= 0; mem_addr <= 0; mem_wdata <= 0;
+            mem_we <= 0; ram_we <= 0; mem_addr <= 0; mem_wdata <= 0;
             reg_we <= 0; reg_addr <= 0; reg_wdata <= 0; ev_push <= 0; ev_data <= 0;
         end else begin
-            mem_we <= 1'b0; reg_we <= 1'b0; ev_push <= 1'b0; ld_tx <= 1'b0;
+            mem_we <= 1'b0; ram_we <= 1'b0; reg_we <= 1'b0; ev_push <= 1'b0; ld_tx <= 1'b0;
             if (addr_inc) begin mem_addr <= mem_addr + 16'd1; addr_inc <= 1'b0; end
             if (ld_tx) begin tx <= reg_rdata; first <= 1'b1; end
             if (!sel) begin
@@ -69,17 +72,18 @@ module ak_spi (
                             phase <= (shn[7:0] == 8'h04) ? P_DATA : P_ADDR;
                         end
                         P_ADDR: begin
-                            if (cmd == 8'h01 && cnt == 6'd15) begin
+                            if (wide && cnt == 6'd15) begin
                                 mem_addr <= shn[15:0]; cnt <= 0; phase <= P_DATA;
                             end
-                            if (cmd != 8'h01 && cnt == 6'd7) begin
+                            if (!wide && cnt == 6'd7) begin
                                 reg_addr <= shn[7:0]; cnt <= 0; phase <= P_DATA;
                                 if (cmd == 8'h03) ld_tx <= 1'b1;
                             end
                         end
                         default: begin
-                            if (cmd == 8'h01 && cnt == 6'd31) begin
-                                mem_wdata <= shn; mem_we <= 1'b1; addr_inc <= 1'b1; cnt <= 0;
+                            if (wide && cnt == 6'd31) begin
+                                mem_wdata <= shn; mem_we <= (cmd == 8'h01); ram_we <= (cmd == 8'h05);
+                                addr_inc <= 1'b1; cnt <= 0;
                             end
                             if (cmd == 8'h02 && cnt == 6'd31) begin
                                 reg_wdata <= shn; reg_we <= 1'b1; cnt <= 0;
