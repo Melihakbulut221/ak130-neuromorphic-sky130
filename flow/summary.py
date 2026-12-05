@@ -57,3 +57,23 @@ if sta:
             print('=====', name, len(lines), 'lines')
             print(''.join(lines[:70])[:6000])
             shutil.copy(f, os.path.join(out, 'ss_' + name))
+
+# what the Magic DRC and the XOR found
+import re, collections
+for rpt in glob.glob(os.path.join(run, '*-magic-drc', 'reports', '*.rpt')) + glob.glob(os.path.join(run, '*-magic-drc', '*.rpt')):
+    txt = open(rpt, errors='replace').read()
+    print('=====', rpt, len(txt), 'bytes')
+    rules = collections.Counter()
+    cur = None
+    for line in txt.splitlines():
+        if line.strip() and not re.match(r'^[-0-9. ]+(um)?( |$)', line.strip()) and not line.startswith('-') and not line.startswith('['):
+            cur = line.strip()[:110]
+        elif cur and re.match(r'^-?[0-9.]+(um)? ', line.strip()):
+            rules[cur] += 1
+    for r, n in rules.most_common(12):
+        print('%8d  %s' % (n, r))
+    open(os.path.join(out, 'magic_drc_rules.txt'), 'w').write('\n'.join('%d\t%s' % (n, r) for r, n in rules.most_common()) + '\n')
+    break
+for rpt in glob.glob(os.path.join(run, '*-klayout-xor', '*.log')) + glob.glob(os.path.join(run, '*-klayout-xor', 'reports', '*')):
+    if os.path.isfile(rpt) and os.path.getsize(rpt) < 200000:
+        print('=====', rpt); print(open(rpt, errors='replace').read()[-1500:])

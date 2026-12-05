@@ -9,6 +9,17 @@ $VL --lint-only --top-module ak130_1500 rtl/*.v 2>&1 | head -80
 [ -f build/picorv32.v ] || curl -sL -o build/picorv32.v https://raw.githubusercontent.com/YosysHQ/picorv32/ef203c2b0a3fb793280f5114941416c425c5b461/picorv32.v
 $VL -Wno-lint --lint-only --top-module ak130_1000 rtl/*.v build/picorv32.v 2>&1 | head -60
 
+echo "== random-network regression"
+(cd model && python3 random_nets.py ../build/rand 300 1)
+verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_rand -Mdir build/vl_rand \
+    tb/tb_rand.v rtl/*.v > build/vl_rand.log 2>&1 || (tail -40 build/vl_rand.log; exit 1)
+iverilog -g2012 -I build -o build/tb_rand -s tb_rand tb/tb_rand.v rtl/*.v build/picorv32.v
+vvp build/tb_rand +nnet=12 | tee build/sim_rand_iv.log
+grep -q '^PASS' build/sim_rand_iv.log || RAND_FAIL=1
+grep -i "warn\|error" build/vl_rand.log | head -20
+build/vl_rand/Vtb_rand | tee build/sim_rand.log
+grep -q '^PASS' build/sim_rand.log || RAND_FAIL=1
+
 echo "== pico: digits network"
 (cd model && python3 train_digits.py ../build/pico) | tail -25
 iverilog -g2012 -I build -o build/tb_pico -s tb_pico tb/tb_pico.v rtl/*.v build/picorv32.v
@@ -55,9 +66,6 @@ verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_kws -Md
 build/vl_kws/Vtb_kws | tee build/sim_kws.log
 grep -q '^PASS' build/sim_kws.log
 
-echo "== random-network regression"
-(cd model && python3 random_nets.py ../build/rand 300 1)
-verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_rand -Mdir build/vl_rand \
-    tb/tb_rand.v rtl/*.v > build/vl_rand.log 2>&1 || (tail -40 build/vl_rand.log; exit 1)
-build/vl_rand/Vtb_rand | tee build/sim_rand.log
-grep -q '^PASS' build/sim_rand.log
+echo "== memory port collisions"
+if grep -l "PMEM-COLLISION" build/sim_*.log; then grep -h "PMEM-COLLISION" build/sim_*.log | head; exit 1; else echo none; fi
+[ -z "$RAND_FAIL" ] || { echo "random regression failed"; exit 1; }

@@ -43,27 +43,38 @@ module ak_pmem #(parameter AW = 9) (
     output [15:0]   rdata
 );
 `ifdef AK_SRAM_MACRO
+    // The upper address bit selects the half of the word, so that neighbouring
+    // potentials are in different words: the accumulator writes potential n-1
+    // while it reads potential n, and the two ports of the macro must not
+    // touch the same word in the same cycle.
     reg half;
-    always @(posedge clk) if (re) half <= raddr[0];
+    always @(posedge clk) if (re) half <= raddr[AW];
     wire [31:0] nc, q;
-    wire [3:0]  wm = waddr[0] ? 4'b1100 : 4'b0011;
+    wire [3:0]  wm = waddr[AW] ? 4'b1100 : 4'b0011;
     generate
         if (AW == 9) begin : g512
             sky130_sram_2kbyte_1rw1r_32x512_8 u_sram (
                 .clk0(clk), .csb0(~we), .web0(1'b0), .wmask0(wm),
-                .addr0(waddr[AW:1]), .din0({wdata, wdata}), .dout0(nc),
-                .clk1(clk), .csb1(~re), .addr1(raddr[AW:1]), .dout1(q));
+                .addr0(waddr[AW-1:0]), .din0({wdata, wdata}), .dout0(nc),
+                .clk1(clk), .csb1(~re), .addr1(raddr[AW-1:0]), .dout1(q));
         end else begin : g256
             sky130_sram_1kbyte_1rw1r_32x256_8 u_sram (
                 .clk0(clk), .csb0(~we), .web0(1'b0), .wmask0(wm),
-                .addr0(waddr[AW:1]), .din0({wdata, wdata}), .dout0(nc),
-                .clk1(clk), .csb1(~re), .addr1(raddr[AW:1]), .dout1(q));
+                .addr0(waddr[AW-1:0]), .din0({wdata, wdata}), .dout0(nc),
+                .clk1(clk), .csb1(~re), .addr1(raddr[AW-1:0]), .dout1(q));
         end
     endgenerate
     assign rdata = half ? q[31:16] : q[15:0];
 `else
     ak_ram #(.AW(AW+1), .DW(16)) u_ram (.clk(clk), .we(we), .waddr(waddr), .wdata(wdata),
                                         .re(re), .raddr(raddr), .rdata(rdata));
+    // simulation check: the two ports of the macro never use one word in the same cycle
+    integer collisions = 0;
+    always @(posedge clk)
+        if (we && re && waddr[AW-1:0] == raddr[AW-1:0]) begin
+            collisions = collisions + 1;
+            if (collisions <= 5) $display("PMEM-COLLISION %m: write %h read %h", waddr, raddr);
+        end
 `endif
 endmodule
 

@@ -68,5 +68,7 @@
     "ERROR_ON_LVS_ERROR": false,
     "MAGIC_DRC_USE_GDS": false,
     "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
-    "ERROR_ON_XOR_ERROR": false
+    "ERROR_ON_XOR_ERROR": false,
+    "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "DESIGN_REPAIR_MAX_CAP_PCT": 30
 }
