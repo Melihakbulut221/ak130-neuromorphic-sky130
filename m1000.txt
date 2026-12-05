@@ -1,46 +1,46 @@
-Sat Dec  5 23:25:55 UTC 2026
+Sat Dec  5 23:29:17 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[23:24:59] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000/runs/ci/54-openroad-rcx/m                 
-                    ax/rcx.log)…                                                
-[23:24:59] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-[23:24:59] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/54-openroad-rcx/max/rcx.log'…                      
-[23:25:16] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[23:25:16] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/55-openroad-stapostpnr'…                           
-[23:25:16] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[23:25:16] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[23:25:16] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[23:25:16] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[23:25:51] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
-                    corner.                                                     
-[23:25:51] INFO     Finished STA for the nom_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[23:25:51] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
-[23:25:51] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/filter_unannotated.log'…                                  
-[23:25:55] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[23:25:55] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
-[23:25:55] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[23:25:55] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-stapostpnr/min_tt_025C_1v8             
-                    0/sta.log'…                                                 
+│ min_ss_100C_1v60     │ -… │ -… │ -… │ 2  │ 2  │ … │ -… │ … │ 20 │ … │ 3… │ … │
+│ min_ff_n40C_1v95     │ -… │ -… │ -… │ 80 │ 80 │ … │ 1… │ … │ 0  │ 0 │ 2… │ … │
+│ max_tt_025C_1v80     │ -… │ -… │ -… │ 58 │ 58 │ … │ 1… │ … │ 0  │ 0 │ 3… │ … │
+│ max_ss_100C_1v60     │ -… │ -… │ -… │ 18 │ 18 │ … │ -… │ … │ 26 │ … │ 5… │ … │
+│ max_ff_n40C_1v95     │ -… │ -… │ -… │ 95 │ 95 │ … │ 1… │ … │ 0  │ 0 │ 3… │ … │
+└──────────────────────┴────┴────┴────┴────┴────┴───┴────┴───┴────┴───┴────┴───┘
+─────────────────────────── Generate IR Drop Report ────────────────────────────
+[23:28:18] VERBOSE  Running 'OpenROAD.IRDropReport' at              step.py:1138
+                    'runs/ci/56-openroad-irdropreport'…                         
+[23:28:18] WARNING  'VSRC_LOC_FILES' was not given a value,     openroad.py:2249
+                    which may make the results of IR drop                       
+                    analysis inaccurate. If you are not                         
+                    integrating a top-level chip for                            
+                    manufacture, you may ignore this warning,                   
+                    otherwise, see the documentation for                        
+                    'VSRC_LOC_FILES'.                                           
+[23:28:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-irdropreport/openroad-irdr             
+                    opreport.log'…                                              
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading OpenROAD database at                                                    
+'/work/flow/m1000/runs/ci/53-odb-cellfrequencytables/ak130_1000.odb'…           
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO] Using voltage extracted from lib (1.8000000000V) for power nets and 0V   
+for ground nets…                                                                
