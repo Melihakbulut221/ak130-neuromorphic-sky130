@@ -68,9 +68,19 @@ jobs:
         run: |
           mkdir -p ~/pdk
           if [ -x flow/${{ matrix.chip }}/prepare.sh ]; then flow/${{ matrix.chip }}/prepare.sh; fi
+          # push the tail of the log to the "progress" branch every few minutes (job logs are not readable while it runs)
+          ( git config user.name "ak130-ci"; git config user.email "ci@users.noreply.github.com"
+            while sleep 240; do
+              mkdir -p /tmp/prog && cd /tmp/prog && { [ -d .git ] || git clone -q --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" . ; }
+              git checkout -q -B progress
+              { date -u; ls "$GITHUB_WORKSPACE/flow/${{ matrix.chip }}/runs/ci" 2>/dev/null | tail -5; tail -40 "$GITHUB_WORKSPACE/flow.log"; } > ${{ matrix.chip }}.txt 2>&1
+              git add ${{ matrix.chip }}.txt && git commit -qm "progress ${{ matrix.chip }}" && git push -qf origin progress
+              cd "$GITHUB_WORKSPACE"
+            done ) > /dev/null 2>&1 &
           docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.chip }} \
             ghcr.io/librelane/librelane:3.0.17 \
-            librelane --pdk-root /pdk --pdk sky130A --run-tag ci config.json 2>&1 | tee flow.log | tail -400
+            librelane --pdk-root /pdk --pdk sky130A --run-tag ci config.json > flow.log 2>&1 || echo "FLOW FAILED"
+          tail -300 flow.log
           sudo chown -R $USER flow ~/pdk
       - name: summary
         if: always()
