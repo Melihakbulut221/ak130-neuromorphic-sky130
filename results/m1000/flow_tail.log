@@ -1,0 +1,300 @@
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.sdc'…     
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[21:55:40] VERBOSE  Running 'OpenROAD.STAMidPNR-2' at               step.py:1138
+                    'runs/ci/38-openroad-stamidpnr-2'…                          
+[21:55:40] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/38-openroad-stamidpnr-2/openroad-stami             
+                    dpnr-2.log'…                                                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading OpenROAD database at                                                    
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.odb'…     
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+──────────────────────────────── Global Routing ────────────────────────────────
+[21:55:49] VERBOSE  Running 'OpenROAD.GlobalRouting' at             step.py:1138
+                    'runs/ci/39-openroad-globalrouting'…                        
+[21:55:49] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/39-openroad-globalrouting/openroad-glo             
+                    balrouting.log'…                                            
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading OpenROAD database at                                                    
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.odb'…     
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 50 -verbose                               
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 10                                                      
+[INFO GRT-0004] Blockages: 85334                                                
+[INFO GRT-0019] Found 666 clock nets.                                           
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 12                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal     729199        487067          33.21%                  
+met2       Vertical       689718        458893          33.47%                  
+met3       Horizontal     476110        326423          31.44%                  
+met4       Vertical       344291        207741          39.66%                  
+met5       Horizontal      87423         45585          47.86%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0102] Start extra iteration 24/50                                     
+[INFO GRT-0102] Start extra iteration 25/50                                     
+[INFO GRT-0102] Start extra iteration 26/50                                     
+[INFO GRT-0102] Start extra iteration 27/50                                     
+[INFO GRT-0102] Start extra iteration 28/50                                     
+[INFO GRT-0102] Start extra iteration 29/50                                     
+[INFO GRT-0102] Start extra iteration 30/50                                     
+[INFO GRT-0102] Start extra iteration 31/50                                     
+[INFO GRT-0102] Start extra iteration 32/50                                     
+[INFO GRT-0102] Start extra iteration 33/50                                     
+[INFO GRT-0102] Start extra iteration 34/50                                     
+[INFO GRT-0102] Start extra iteration 35/50                                     
+[INFO GRT-0102] Start extra iteration 36/50                                     
+[INFO GRT-0102] Start extra iteration 37/50                                     
+[INFO GRT-0102] Start extra iteration 38/50                                     
+[INFO GRT-0102] Start extra iteration 39/50                                     
+[INFO GRT-0102] Start extra iteration 40/50                                     
+[INFO GRT-0102] Start extra iteration 41/50                                     
+[INFO GRT-0102] Start extra iteration 42/50                                     
+[INFO GRT-0102] Start extra iteration 43/50                                     
+[INFO GRT-0102] Start extra iteration 44/50                                     
+[INFO GRT-0102] Start extra iteration 45/50                                     
+[INFO GRT-0102] Start extra iteration 46/50                                     
+[INFO GRT-0102] Start extra iteration 47/50                                     
+[INFO GRT-0102] Start extra iteration 48/50                                     
+[INFO GRT-0102] Start extra iteration 49/50                                     
+[21:58:12] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
+                    congestion) for net: clknet_2_2_0_clk_regs                  
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0102] Start extra iteration 24/50                                     
+[INFO GRT-0102] Start extra iteration 25/50                                     
+[INFO GRT-0102] Start extra iteration 26/50                                     
+[INFO GRT-0102] Start extra iteration 27/50                                     
+[INFO GRT-0102] Start extra iteration 28/50                                     
+[INFO GRT-0102] Start extra iteration 29/50                                     
+[INFO GRT-0102] Start extra iteration 30/50                                     
+[INFO GRT-0102] Start extra iteration 31/50                                     
+[INFO GRT-0102] Start extra iteration 32/50                                     
+[INFO GRT-0102] Start extra iteration 33/50                                     
+[INFO GRT-0102] Start extra iteration 34/50                                     
+[INFO GRT-0102] Start extra iteration 35/50                                     
+[INFO GRT-0102] Start extra iteration 36/50                                     
+[INFO GRT-0102] Start extra iteration 37/50                                     
+[INFO GRT-0102] Start extra iteration 38/50                                     
+[INFO GRT-0102] Start extra iteration 39/50                                     
+[INFO GRT-0102] Start extra iteration 40/50                                     
+[INFO GRT-0102] Start extra iteration 41/50                                     
+[INFO GRT-0102] Start extra iteration 42/50                                     
+[INFO GRT-0102] Start extra iteration 43/50                                     
+[INFO GRT-0102] Start extra iteration 44/50                                     
+[INFO GRT-0102] Start extra iteration 45/50                                     
+[INFO GRT-0102] Start extra iteration 46/50                                     
+[INFO GRT-0102] Start extra iteration 47/50                                     
+[INFO GRT-0102] Start extra iteration 48/50                                     
+[INFO GRT-0102] Start extra iteration 49/50                                     
+[22:00:32] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
+                    congestion) for net: clk                                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0102] Start extra iteration 24/50                                     
+[INFO GRT-0102] Start extra iteration 25/50                                     
+[INFO GRT-0102] Start extra iteration 26/50                                     
+[INFO GRT-0102] Start extra iteration 27/50                                     
+[INFO GRT-0102] Start extra iteration 28/50                                     
+[INFO GRT-0102] Start extra iteration 29/50                                     
+[INFO GRT-0102] Start extra iteration 30/50                                     
+[INFO GRT-0102] Start extra iteration 31/50                                     
+[INFO GRT-0102] Start extra iteration 32/50                                     
+[INFO GRT-0102] Start extra iteration 33/50                                     
+[INFO GRT-0102] Start extra iteration 34/50                                     
+[INFO GRT-0102] Start extra iteration 35/50                                     
+[INFO GRT-0102] Start extra iteration 36/50                                     
+[INFO GRT-0102] Start extra iteration 37/50                                     
+[INFO GRT-0102] Start extra iteration 38/50                                     
+[INFO GRT-0102] Start extra iteration 39/50                                     
+[INFO GRT-0102] Start extra iteration 40/50                                     
+[INFO GRT-0102] Start extra iteration 41/50                                     
+[INFO GRT-0102] Start extra iteration 42/50                                     
+[INFO GRT-0102] Start extra iteration 43/50                                     
+[INFO GRT-0102] Start extra iteration 44/50                                     
+[INFO GRT-0102] Start extra iteration 45/50                                     
+[INFO GRT-0102] Start extra iteration 46/50                                     
+[INFO GRT-0102] Start extra iteration 47/50                                     
+[INFO GRT-0102] Start extra iteration 48/50                                     
+[INFO GRT-0102] Start extra iteration 49/50                                     
+[INFO GRT-0102] Start extra iteration 50/50                                     
+[INFO GRT-0197] Via related to pin nodes: 241065                                
+[INFO GRT-0198] Via related Steiner nodes: 6355                                 
+[INFO GRT-0199] Via filling finished.                                           
+[INFO GRT-0111] Final number of vias: 331638                                    
+[INFO GRT-0112] Final usage 3D: 1456956                                         
+                                                                                
+[INFO GRT-0096] Final congestion report:                                        
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
+Overflow                                                                        
+--------------------------------------------------------------------------------
+-------                                                                         
+li1                  0             0            0.00%             0 /  0 /  0   
+met1            487067        182472           37.46%             2 /  1 / 274  
+met2            458893        201912           44.00%             1 /  1 / 184  
+met3            326423         44659           13.68%             2 /  1 / 71   
+met4            207741         30006           14.44%             0 /  1 / 13   
+met5             45585          2993            6.57%             1 /  0 / 11   
+--------------------------------------------------------------------------------
+-------                                                                         
+Total          1525709        462042           30.28%             6 /  4 / 553  
+                                                                                
+[INFO GRT-0018] Total wirelength: 4040674 um                                    
+[INFO GRT-0014] Routed nets: 40706                                              
+[22:02:46] ERROR    [GRT-0116] Global routing finished with      openroad.py:312
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
+Error: grt.tcl, 20 GRT-0116                                                     
+Classic - Stage 39 - Global Routing ━━━━━━━━━━━━━━                 38/80 0:12:52
+[22:02:46] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[22:02:46] WARNING  [Checker.LintWarnings] 551 Lint warnings found.  flow.py:701
+[22:02:46] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+                    defined. Using generic fallback SDC for OpenROAD            
+                    PnR steps.                                                  
+[22:02:46] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+                    not defined. Using generic fallback SDC for                 
+                    OpenROAD PnR steps.                                         
+[22:02:46] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+                    'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
+                    input pin(s) without antenna gate information.              
+                    They might not be connected to a gate. (and 1               
+                    similar warnings)                                           
+[22:02:46] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net        flow.py:701
+                    _25879_ has a large fanout of 1919 terminals.               
+                    (and 1 similar warnings)                                    
+[22:02:46] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
+                    12_8_TT_1p8V_25C.lib line 1, library                        
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
+                    b already exists. (and 41 similar warnings)                 
+[22:02:46] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[22:02:46] WARNING  [OpenROAD.GlobalRouting] [GRT-0273] Disabled NDR flow.py:701
+                    (to reduce congestion) for net:                             
+                    clknet_2_2_0_clk_regs (and 1 similar warnings)              
+[22:02:46] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    OpenROAD.GlobalRouting failed with the                      
+                    following errors:                                           
+                    [GRT-0116] Global routing finished with                     
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
+[22:02:46] ERROR    LibreLane will now quit.                     __main__.py:190
