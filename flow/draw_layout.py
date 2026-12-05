@@ -78,6 +78,8 @@ S = 1000.0 / max(W, H)
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="Helvetica,Arial,sans-serif">' % (W * S + 250, H * S + 20),
        '<rect x="0" y="0" width="%.1f" height="%.1f" fill="#fbfbfb" stroke="#333"/>' % (W * S, H * S)]
 area = collections.Counter(); count = collections.Counter()
+rects = collections.defaultdict(list)                 # block -> (y, x, w, h) in picture units
+macros = []
 for m in re.finditer(r'-\s+(\S+)\s+(\S+)[^;]*?\+\s+(?:PLACED|FIXED)\s+\(\s*(-?\d+)\s+(-?\d+)\s*\)\s+(\S+)', comp):
     name, cell, x, y, ori = m.group(1).replace('\\', ''), m.group(2), float(m.group(3)) / dbu, float(m.group(4)) / dbu, m.group(5)
     if cell not in size or re.search(r'fill|decap|tapvpwr|tap_|diode', cell):
@@ -90,20 +92,37 @@ for m in re.finditer(r'-\s+(\S+)\s+(\S+)[^;]*?\+\s+(?:PLACED|FIXED)\s+\(\s*(-?\d
         label = 'CPU RAM' if 'u_ram' in name else ('weights' if 'wmem' in name else 'potentials')
         pm = re.search(r'g_npu\[(\d)\]', name)
         label += (' P%s' % pm.group(1)) if pm else ''
-        svg.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s" stroke="#8a7a50"/>' % (x * S, (H - y - h) * S, w * S, h * S, COL[b]))
-        svg.append('<text x="%.1f" y="%.1f" font-size="15" text-anchor="middle" fill="#5a4a20">SRAM %s</text>' % ((x + w / 2) * S, (H - y - h / 2) * S, label))
+        macros.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s" stroke="#8a7a50"/>' % (x * S, (H - y - h) * S, w * S, h * S, COL[b]))
+        macros.append('<text x="%.1f" y="%.1f" font-size="15" text-anchor="middle" fill="#5a4a20">SRAM %s</text>' % ((x + w / 2) * S, (H - y - h / 2) * S, label))
     else:
         b = blk.get(name) or 'Registers / glue'
-        svg.append('<rect x="%.2f" y="%.2f" width="%.2f" height="%.2f" fill="%s"/>' % (x * S, (H - y - h) * S, max(w * S, 0.6), h * S, COL[b]))
+        rects[b].append((round((H - y - h) * S, 1), round(x * S, 1), round(max(w * S, 0.6), 1), round(h * S, 1)))
     area[b] += w * h; count[b] += 1
+svg += macros
+# one path per block; neighbouring cells of a row are merged into one rectangle
+for b, rs in rects.items():
+    rs.sort()
+    d, cur = [], None
+    for (y, x, w, h) in rs:
+        if cur and cur[0] == y and cur[3] == h and x - (cur[1] + cur[2]) < 0.35:
+            cur[2] = round(x + w - cur[1], 1)
+        else:
+            if cur:
+                d.append('M%g %gh%gv%gh-%gz' % (cur[1], cur[0], cur[2], cur[3], cur[2]))
+            cur = [y, x, w, h]
+    if cur:
+        d.append('M%g %gh%gv%gh-%gz' % (cur[1], cur[0], cur[2], cur[3], cur[2]))
+    svg.append('<path fill="%s" data-block="%s" d="%s"/>' % (COL[b], b, ''.join(d)))
+svg.append('<g class="legend">')
 ly = 20
 svg.append('<text x="%.0f" y="%d" font-size="16" font-weight="bold">%s  %.2f x %.2f mm</text>' % (W * S + 12, ly, design, W / 1000, H / 1000))
 for b, a in sorted(area.items(), key=lambda kv: -kv[1]):
     ly += 26
     svg.append('<rect x="%.0f" y="%d" width="16" height="16" fill="%s" stroke="#555"/>' % (W * S + 12, ly - 13, COL[b]))
     svg.append('<text x="%.0f" y="%d" font-size="13">%s: %d cells, %.3f mm2</text>' % (W * S + 34, ly, b, count[b], a / 1e6))
+svg.append('</g>')
 svg.append('</svg>')
 open(out, 'w').write('\n'.join(svg))
 import json
-json.dump({b: {'cells': count[b], 'area_um2': round(area[b], 1)} for b in area}, open(out.replace('.svg', '_blocks.json'), 'w'), indent=1)
+json.dump({'die_um': [W, H], 'blocks': {b: {'cells': count[b], 'area_um2': round(area[b], 1), 'color': COL[b]} for b in area}}, open(out.replace('.svg', '_blocks.json'), 'w'), indent=1)
 print('layout picture:', out, dict(count))

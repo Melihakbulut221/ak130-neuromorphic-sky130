@@ -56,7 +56,7 @@ if sta:
             lines = open(f, errors='replace').readlines()
             print('=====', name, len(lines), 'lines')
             print(''.join(lines[:70])[:6000])
-            shutil.copy(f, os.path.join(out, 'ss_' + name))
+            open(os.path.join(out, 'ss_' + name), 'w').write(''.join(lines[:400] if name == 'max.rpt' else lines[:3000]))
 
 # what the Magic DRC and the XOR found
 import re, collections
