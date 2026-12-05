@@ -51,7 +51,7 @@ jobs:
           echo "chips: $json"
   flow:
     needs: [plan, sim]
-    if: needs.plan.outputs.chips != '[]'
+    if: always() && needs.plan.outputs.chips != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     strategy:
@@ -93,6 +93,7 @@ jobs:
           ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/sky130_sram_macros/* 2>/dev/null | head -40 || true
       - uses: actions/download-artifact@v4
         if: always()
+        continue-on-error: true
         with:
           name: build
           path: build
