@@ -17,7 +17,7 @@ module tb_rand;
     reg [31:0] exp [0:NFR-1];
     reg [31:0] tab [0:4*NNET-1];
     reg [31:0] rd;
-    integer i, net, fr, vi, ei, bad, badnets, nb, ovf, t;
+    integer i, net, fr, vi, ei, bad, badnets, nb, ovf, t, m_off, m_n, n_lay, n_fr;
 
     task spi_bits(input [31:0] d, input integer n);
         integer k;
@@ -44,15 +44,17 @@ module tb_rand;
         $readmemh("build/rand_tab.hex", tab);
         bad = 0; badnets = 0; ovf = 0; vi = 0; ei = 0;
         for (net = 0; net < NNET; net = net + 1) begin
+            m_off = tab[4*net]; m_n = tab[4*net+1]; n_lay = tab[4*net+2]; n_fr = tab[4*net+3];
+            if (net < 3) $display("network %0d: %0d words, %0d layers, %0d frames", net, m_n, n_lay, n_fr);
             rst_n = 0; #400 rst_n = 1; #400;
             csn = 0; #160; spi_bits(8'h01, 8); spi_bits(16'h0000, 16);
-            for (i = 0; i < tab[4*net+1]; i = i + 1) spi_bits(mem[tab[4*net] + i], 32);
+            for (i = 0; i < m_n; i = i + 1) spi_bits(mem[m_off + i], 32);
             #160 csn = 1; #320;
-            wreg(8'h00, 32'h100 | tab[4*net+2]);
+            wreg(8'h00, 32'h100 | n_lay);
             #2000; t = 0;
             while (busy && t < 100000) begin #400; t = t + 1; end
             nb = 0;
-            for (fr = 0; fr < tab[4*net+3]; fr = fr + 1) begin
+            for (fr = 0; fr < n_fr; fr = fr + 1) begin
                 csn = 0; #160; spi_bits(8'h04, 8);
                 while (vec[vi][22] !== 1'b1) begin
                     t = 0; while (busy && t < 100000) begin #400; t = t + 1; end
@@ -68,7 +70,7 @@ module tb_rand;
                 rreg(8'h02);
                 if (rd !== exp[ei]) begin
                     nb = nb + 1;
-                    if (bad < 12) $display("MISMATCH net %0d (%0d layers) frame %0d: got %h expected %h", net, tab[4*net+2], fr, rd, exp[ei]);
+                    if (bad < 12) $display("MISMATCH net %0d (%0d layers) frame %0d: got %h expected %h", net, n_lay, fr, rd, exp[ei]);
                     bad = bad + 1;
                 end
                 ei = ei + 1;
@@ -77,7 +79,7 @@ module tb_rand;
             if (nb != 0) badnets = badnets + 1;
         end
         $display("random networks %0d  frames %0d  mismatching frames %0d in %0d networks  overflow %0d", NNET, ei, bad, badnets, ovf);
-        if (bad == 0 && ovf == 0) $display("PASS"); else $display("FAIL");
+        if (bad == 0 && ovf == 0 && ei == NFR) $display("PASS"); else $display("FAIL");
         $finish;
     end
 endmodule
