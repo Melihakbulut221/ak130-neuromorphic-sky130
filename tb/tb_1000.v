@@ -33,6 +33,8 @@ module tb_1000;
     reg [31:0] rd;
     integer i, fr, bad, hit, ntest, t, uart_n, gbad, lim;
     reg [7:0] uch;
+    reg [1023:0] vcd_file;
+    integer vcd_on;
 
     task spi_bits(input [31:0] d, input integer n);
         integer k;
@@ -76,6 +78,11 @@ module tb_1000;
         $readmemh("build/m1000_fw.hex", fw);
         $readmemh("build/m1000_mbox.hex", mb);
         $readmemh("build/m1000_exp.hex", exp);
+`ifndef VERILATOR
+        vcd_on = $value$plusargs("vcd=%s", vcd_file);
+`else
+        vcd_on = 0;
+`endif
         #400 rst_n = 1; #400;
         rreg(8'h03);
         if (rd !== 32'hA1301000) begin $display("FAIL: ID %h", rd); $finish; end
@@ -93,6 +100,13 @@ module tb_1000;
             if (!host_rdy) begin $display("FAIL: mailbox stuck at word %0d", w); $finish; end
             wreg(8'h30, mb[w]);
             if (mb[w][31:28] == 4'd2) begin
+`ifndef VERILATOR
+                // activity window for the power estimate: 20000 clock cycles of frame 1, from its last pixel
+                if (vcd_on && fr == 1) begin
+                    $dumpfile(vcd_file); $dumpvars(0, dut); #800000;
+                    $display("activity window written"); $finish;
+                end
+`endif
                 t = 0;
                 while (!irq && t < 200000) begin #400; t = t + 1; end
                 if (!irq) begin $display("FAIL: no result for frame %0d", fr); $finish; end
