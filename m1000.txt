@@ -1,46 +1,46 @@
-Sat Dec  5 23:54:38 UTC 2026
+Sat Dec  5 23:58:00 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-      150 |   0.8029 |  1.499739e+06 |   +0.19% |  2.05e-12 |                   
-      160 |   0.8021 |  1.504873e+06 |   +0.34% |  3.33e-12 |                   
-      170 |   0.8013 |  1.514920e+06 |   +0.67% |  5.42e-12 |                   
-      180 |   0.7988 |  1.531083e+06 |   +1.07% |  8.82e-12 |                   
-      190 |   0.7936 |  1.556289e+06 |   +1.65% |  1.43e-11 |                   
-      200 |   0.7830 |  1.592415e+06 |   +2.32% |  2.32e-11 |                   
-      210 |   0.7653 |  1.636793e+06 |   +2.79% |  3.77e-11 |                   
-      220 |   0.7411 |  1.678517e+06 |   +2.55% |  6.11e-11 |                   
-      230 |   0.7142 |  1.710777e+06 |   +1.92% |  9.92e-11 |                   
-      240 |   0.6880 |  1.738794e+06 |   +1.64% |  1.61e-10 |                   
-      250 |   0.6573 |  1.737697e+06 |   -0.06% |  2.62e-10 |                   
-      260 |   0.6251 |  1.778183e+06 |   +2.33% |  4.25e-10 |                   
-      270 |   0.5923 |  1.821912e+06 |   +2.46% |  6.89e-10 |                   
-      280 |   0.5592 |  1.813304e+06 |   -0.47% |  1.12e-09 |                   
-      290 |   0.5218 |  1.816322e+06 |   +0.17% |  1.83e-09 |                   
-      300 |   0.4776 |  1.814345e+06 |   -0.11% |  2.97e-09 |                   
-      310 |   0.4376 |  1.815136e+06 |   +0.04% |  4.84e-09 |                   
-      320 |   0.3908 |  1.811597e+06 |   -0.19% |  7.88e-09 |                   
-      330 |   0.3518 |  1.802822e+06 |   -0.48% |  1.28e-08 |                   
-      340 |   0.3200 |  1.786116e+06 |   -0.93% |  1.93e-08 |                   
-      350 |   0.2886 |  1.771890e+06 |   -0.80% |  2.84e-08 |                   
-      360 |   0.2593 |  1.762358e+06 |   -0.54% |  4.19e-08 |                   
-      370 |   0.2321 |  1.754630e+06 |   -0.44% |  6.17e-08 |                   
-      380 |   0.2058 |  1.750748e+06 |   -0.22% |  9.09e-08 |                   
-      390 |   0.1813 |  1.748097e+06 |   -0.15% |  1.34e-07 |                   
-      400 |   0.1580 |  1.746678e+06 |   -0.08% |  1.97e-07 |                   
-      410 |   0.1377 |  1.746461e+06 |   -0.01% |  2.90e-07 |                   
-      420 |   0.1194 |  1.747326e+06 |   +0.05% |  4.28e-07 |                   
-      430 |   0.1016 |  1.745123e+06 |   -0.13% |  6.30e-07 |                   
-      432 |   0.0991 |  1.742720e+06 |          |  7.08e-07 |                   
----------------------------------------------------------------                 
-[INFO GPL-1001] Global placement finished at iteration 432                      
-[INFO GPL-1002] Placed Cell Area            396480.9308                         
-[INFO GPL-1003] Available Free Area         3227066.2624                        
-[INFO GPL-1004] Minimum Feasible Density        0.1300 (cell_area / free_area)  
-[INFO GPL-1006]   Suggested Target Densities:                                   
-[INFO GPL-1007]     - For 90% usage of free space: 0.1365                       
-[INFO GPL-1008]     - For 80% usage of free space: 0.1536                       
-[INFO GPL-1009]     - For 50% usage of free space: 0.2457                       
-[INFO GPL-1014] Final placement area: 396480.93 (+0.00%)                        
+  Clock buffer                            953   12999.97                        
+  Timing Repair Buffer                   6057   34924.75                        
+  Inverter                                583    2188.35                        
+  Clock inverter                          131    1610.29                        
+  Sequential cell                        4510   95963.29                        
+  Multi-Input combinational cell        25804  249390.44                        
+  Total                                 90617 3321318.70                        
+Writing OpenROAD database to                                                    
+'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.odb'…                      
+Writing netlist to '/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.nl.v'…  
+Writing powered netlist to                                                      
+'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.pnl.v'…                    
+Writing layout to '/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.def'…    
+Writing timing constraints to                                                   
+'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.sdc'…                      
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[23:57:59] VERBOSE  Running 'OpenROAD.STAMidPNR-1' at               step.py:1138
+                    'runs/ci/36-openroad-stamidpnr-1'…                          
+[23:57:59] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/36-openroad-stamidpnr-1/openroad-stami             
+                    dpnr-1.log'…                                                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading OpenROAD database at                                                    
+'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.odb'…                      
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
