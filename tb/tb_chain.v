@@ -98,6 +98,7 @@ module tb_chain;
         bad = 0; hit = 0; vi = 0;
         if (!$value$plusargs("nimg=%d", lim)) lim = NIMG;
         for (img = 0; img < lim; img = img + 1) begin
+            sel_b = 1; wreg(8'h01, 32'd0);           // clear chip B's result flag
             sel_b = 0;
             cs(0); #160; spi_bits(8'h04, 8);
             while (vec[vi][22] !== 1'b1) begin ev24(vec[vi]); vi = vi + 1; end
