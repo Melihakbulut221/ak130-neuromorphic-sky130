@@ -78,9 +78,9 @@ jobs:
           ( git config user.name "ak130-ci"; git config user.email "ci@users.noreply.github.com"
             while sleep 200; do
               mkdir -p /tmp/prog && cd /tmp/prog && { [ -d .git ] || git clone -q --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" . ; }
-              git checkout -q -B progress
+              { git fetch -q origin progress && git checkout -q -B progress FETCH_HEAD; } || git checkout -q -B progress
               { date -u; ls "$GITHUB_WORKSPACE/flow/${{ matrix.chip }}/runs/ci" 2>/dev/null | tail -5; tail -40 "$GITHUB_WORKSPACE/flow.log"; } > ${{ matrix.chip }}.txt 2>&1
-              git add ${{ matrix.chip }}.txt && git -c user.name=ak130-ci -c user.email=ci@users.noreply.github.com commit -qm "progress ${{ matrix.chip }}" && git push -qf origin progress
+              git add ${{ matrix.chip }}.txt && git -c user.name=ak130-ci -c user.email=ci@users.noreply.github.com commit -qm "progress ${{ matrix.chip }}" && git push -q origin progress
               cd "$GITHUB_WORKSPACE"
             done ) > /dev/null 2>&1 &
           docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.chip }} \
