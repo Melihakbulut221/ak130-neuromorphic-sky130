@@ -1,46 +1,46 @@
-Sat Dec  5 22:55:43 UTC 2026
+Sat Dec  5 22:59:04 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Min Hole             0      3      0      0      0      0                       
-Short                0   4917      1    549     12      2                       
-[INFO DRT-0267] cpu time = 00:08:43, elapsed time = 00:04:30, memory = 2124.55  
-(MB), peak = 2192.81 (MB)                                                       
-Total wire length = 2824598 um.                                                 
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 1212250 um.                                   
-Total wire length on LAYER met2 = 1232372 um.                                   
-Total wire length on LAYER met3 = 271573 um.                                    
-Total wire length on LAYER met4 = 97058 um.                                     
-Total wire length on LAYER met5 = 11344 um.                                     
-Total number of vias = 303323.                                                  
-Up-via summary (total 303323):                                                  
-                                                                                
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
-            li1    137362                                                       
-           met1    157048                                                       
-           met2      6188                                                       
-           met3      2251                                                       
-           met4       474                                                       
+            li1    137364                                                       
+           met1    158990                                                       
+           met2      8248                                                       
+           met3      2396                                                       
+           met4       463                                                       
 -------------------------                                                       
-               303323                                                           
+               307461                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 6617 violations.                                        
-    elapsed time = 00:00:08, memory = 2124.61 (MB).                             
-    Completing 20% with 6617 violations.                                        
-    elapsed time = 00:00:16, memory = 2124.61 (MB).                             
-    Completing 30% with 5139 violations.                                        
-    elapsed time = 00:00:49, memory = 2124.61 (MB).                             
-    Completing 40% with 5139 violations.                                        
-    elapsed time = 00:01:01, memory = 2124.61 (MB).                             
-    Completing 50% with 5139 violations.                                        
-    elapsed time = 00:01:52, memory = 2130.61 (MB).                             
-    Completing 60% with 3651 violations.                                        
-    elapsed time = 00:01:59, memory = 2130.61 (MB).                             
-    Completing 70% with 3651 violations.                                        
-    elapsed time = 00:02:02, memory = 2130.61 (MB).                             
+[INFO DRT-0267] cpu time = 00:39:01, elapsed time = 00:20:21, memory = 2130.67  
+(MB), peak = 2216.08 (MB)                                                       
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
+[INFO ANT-0002] Found 129 net violations.                                       
+[INFO ANT-0001] Found 144 pin violations.                                       
+[INFO] Running antenna repair iteration 1…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 10                     
+[INFO GRT-0012] Found 163 antenna violations.                                   
+[22:58:58] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 180 diodes.                                            
++ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
+/work/flow/m1000/runs/ci/44-openroad-detailedrouting/drt-run-1/ak130_1000.drc   
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0165] Start pin access.                                               
