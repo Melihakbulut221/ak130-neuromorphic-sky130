@@ -1,0 +1,16 @@
+name: explore
+on:
+  workflow_dispatch:
+    inputs:
+      cmd:
+        description: "command to run in model/"
+        default: "python3 explore_learning.py ../nets/mnist_learn.json"
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q numpy scikit-learn
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          cd model && ${{ github.event.inputs.cmd }}
