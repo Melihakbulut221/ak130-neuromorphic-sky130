@@ -1,15 +1,76 @@
-[INFO GPL-1003] Routability mode iteration count: 795                           
-[INFO GPL-1005] Routability final weighted congestion: 1.0712                   
-[INFO GPL-1002] Placed Cell Area            248278.8549                         
-[INFO GPL-1003] Available Free Area         1418077.5488                        
-[INFO GPL-1004] Minimum Feasible Density        0.1800 (cell_area / free_area)  
-[INFO GPL-1006]   Suggested Target Densities:                                   
-[INFO GPL-1007]     - For 90% usage of free space: 0.1945                       
-[INFO GPL-1008]     - For 80% usage of free space: 0.2189                       
-[INFO GPL-1009]     - For 50% usage of free space: 0.3502                       
-[INFO GPL-1011] Original area (um^2): 246068.30                                 
-[INFO GPL-1012] Total routability artificial inflation: 1274.91 (+0.52%)        
-[INFO GPL-1014] Final placement area: 248278.85 (+0.90%)                        
+     3650 |      72 |    9015 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3660 |      72 |    9024 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3670 |      72 |    9034 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3680 |      72 |    9043 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3690 |      72 |    9054 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3700 |      72 |    9064 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3710 |      72 |    9074 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3720 |      72 |    9083 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3730 |      72 |    9093 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3740 |      72 |    9104 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3750 |      72 |    9115 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3760 |      72 |    9123 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3770 |      72 |    9134 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3780 |      72 |    9143 |            0 |    +1.8% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3790 |      72 |    9150 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3800 |      72 |    9159 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3810 |      72 |    9167 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3820 |      72 |    9175 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3830 |      72 |    9183 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3840 |      72 |    9189 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3850 |      72 |    9197 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3860 |      72 |    9204 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3870 |      72 |    9211 |            0 |    +1.9% |   0.129 |   0.000 |   
+_36599_/D                                                                       
+     3880 |      72 |    9228 |            0 |    +1.9% |   0.247 |   0.000 |   
+_36479_/D                                                                       
+     3890 |      72 |    9237 |            0 |    +1.9% |   0.279 |   0.000 |   
+_36330_/D                                                                       
+     3900 |      72 |    9247 |            0 |    +1.9% |   0.286 |   0.000 |   
+_36580_/D                                                                       
+     3910 |      72 |    9254 |            0 |    +1.9% |   0.295 |   0.000 |   
+_36465_/D                                                                       
+    final |      72 |    9263 |            0 |    +1.9% |   0.300 |   0.000 |   
+_36242_/D                                                                       
+--------------------------------------------------------------------------------
+------                                                                          
+[INFO RSZ-0032] Inserted 9263 hold buffers.                                     
++ detailed_placement -max_displacement  500 100                                 
+Placement Analysis                                                              
+---------------------------------                                               
+total displacement      32148.5 u                                               
+average displacement        0.5 u                                               
+max displacement          207.9 u                                               
+original HPWL         1492245.8 u                                               
+legalized HPWL        1537037.7 u                                               
+delta HPWL                    3 %                                               
+                                                                                
+[INFO DPL-0020] Mirrored 14296 instances                                        
+[INFO DPL-0021] HPWL before          1537037.7 u                                
+[INFO DPL-0022] HPWL after           1515483.9 u                                
+[INFO DPL-0023] HPWL delta               -1.4 %                                 
 Setting global connections for newly added cells…                               
 [INFO] Setting global connections...                                            
 .*u_sram matched with g_npu\[0\].u_pmem.g512.u_sram                             
@@ -20,44 +81,35 @@ Setting global connections for newly added cells…
 .*u_sram matched with g_npu\[2\].u_wmem.g512.u_sram                             
 .*u_sram matched with g_npu\[3\].u_pmem.g512.u_sram                             
 .*u_sram matched with g_npu\[3\].u_wmem.g512.u_sram                             
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+[INFO ODB-0403] 37052 connections made, 0 conflicts skipped.                    
 Updating metrics…                                                               
 Cell type report:                       Count       Area                        
   Macro                                     8 2276307.79                        
   Fill cell                              4038   15157.04                        
   Tap cell                              21219   26549.21                        
-  Inverter                                426    1599.03                        
-  Sequential cell                        2259   48059.84                        
-  Multi-Input combinational cell        17590  164497.77                        
-  Total                                 45540 2532170.68                        
+  Clock buffer                            486    6625.10                        
+  Timing Repair Buffer                  12719   66472.50                        
+  Inverter                                426    1600.28                        
+  Clock inverter                           77    1005.96                        
+  Sequential cell                        2259   48162.44                        
+  Multi-Input combinational cell        17590  165278.52                        
+  Total                                 58822 2607158.85                        
 Writing OpenROAD database to                                                    
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.odb'…          
+'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.odb'…     
 Writing netlist to                                                              
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.nl.v'…         
+'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.nl.v'…    
 Writing powered netlist to                                                      
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.pnl.v'…        
+'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.pnl.v'…   
 Writing layout to                                                               
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.def'…          
+'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.def'…     
 Writing timing constraints to                                                   
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.sdc'…          
-───────────────────────────── Write Verilog Header ─────────────────────────────
-[23:19:45] VERBOSE  Running 'Odb.WriteVerilogHeader' at             step.py:1138
-                    'runs/ci/29-odb-writeverilogheader'…                        
-[23:19:45] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/29-odb-writeverilogheader/odb-writever             
-                    ilogheader.log'…                                            
-───────────────────────── Power Grid Violation Checker ─────────────────────────
-[23:19:46] VERBOSE  Running 'Checker.PowerGridViolations' at        step.py:1138
-                    'runs/ci/30-checker-powergridviolations'…                   
-[23:19:46] INFO     Check for power grid violations (as reported  checker.py:131
-                    by OpenROAD PSM- you may ignore these if LVS                
-                    passes) clear.                                              
+'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.sdc'…     
 ─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[23:19:46] VERBOSE  Running 'OpenROAD.STAMidPNR' at                 step.py:1138
-                    'runs/ci/31-openroad-stamidpnr'…                            
-[23:19:46] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/31-openroad-stamidpnr/openroad-stamidp             
-                    nr.log'…                                                    
+[23:58:16] VERBOSE  Running 'OpenROAD.STAMidPNR-2' at               step.py:1138
+                    'runs/ci/38-openroad-stamidpnr-2'…                          
+[23:58:16] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/38-openroad-stamidpnr-2/openroad-stami             
+                    dpnr-2.log'…                                                
 Reading timing models for corner nom_tt_025C_1v80…                              
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
@@ -65,7 +117,7 @@ Reading timing library for the 'nom_tt_025C_1v80' corner at
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
 Reading OpenROAD database at                                                    
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.odb'…          
+'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.odb'…     
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
@@ -77,150 +129,20 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
-──────────────────── Repair Design (Post-Global Placement) ─────────────────────
-[23:19:58] VERBOSE  Running 'OpenROAD.RepairDesignPostGPL' at       step.py:1138
-                    'runs/ci/32-openroad-repairdesignpostgpl'…                  
-[23:19:58] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/32-openroad-repairdesignpostgpl/openro             
-                    ad-repairdesignpostgpl.log'…                                
-Reading timing models for corner max_tt_025C_1v80…                              
-Reading timing library for the 'max_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'max_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing models for corner min_ss_100C_1v60…                              
-Reading timing library for the 'min_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-Reading timing library for the 'min_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:19:58] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
+──────────────────────────────── Global Routing ────────────────────────────────
+[23:58:22] VERBOSE  Running 'OpenROAD.GlobalRouting' at             step.py:1138
+                    'runs/ci/39-openroad-globalrouting'…                        
+[23:58:22] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/39-openroad-globalrouting/openroad-glo             
+                    balrouting.log'…                                            
 Reading timing models for corner nom_tt_025C_1v80…                              
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[23:19:58] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:19:59] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner max_ff_n40C_1v95…                              
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:19:59] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner nom_ff_n40C_1v95…                              
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[23:19:59] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:19:59] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner max_ss_100C_1v60…                              
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[23:19:59] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:19:59] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner min_tt_025C_1v80…                              
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[23:19:59] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:20:00] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner nom_ss_100C_1v60…                              
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[23:20:00] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:20:00] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[23:20:00] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[23:20:00] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
 Reading OpenROAD database at                                                    
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.odb'…          
+'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.odb'…     
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
@@ -232,69 +154,147 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 29 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 29 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 50.0 -cap_margin 30.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     20900           
-     1000 |     +0.1% |      92 |     278 |           157 |     19900           
-     2000 |     +0.1% |     122 |     408 |           234 |     18900           
-     3000 |     +0.1% |     135 |     498 |           280 |     17900           
-     4000 |     +0.2% |     143 |     548 |           311 |     16900           
-     5000 |     +0.2% |     153 |     594 |           346 |     15900           
-     6000 |     +0.2% |     167 |     673 |           389 |     14900           
-Classic - Stage 32 - Repair Design (Post-Global Placement) ━━╸     31/80 0:06:07
-[23:24:04] WARNING  The following warnings were generated by the     flow.py:699
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 50 -verbose                               
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 8                                                       
+[INFO GRT-0004] Blockages: 43833                                                
+[INFO GRT-0019] Found 341 clock nets.                                           
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 12                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal     548042        366281          33.17%                  
+met2       Vertical       511792        340588          33.45%                  
+met3       Horizontal     352645        242066          31.36%                  
+met4       Vertical       255737        154537          39.57%                  
+met5       Horizontal      64072         33105          48.33%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0102] Start extra iteration 24/50                                     
+[INFO GRT-0102] Start extra iteration 25/50                                     
+[INFO GRT-0102] Start extra iteration 26/50                                     
+[INFO GRT-0102] Start extra iteration 27/50                                     
+[INFO GRT-0102] Start extra iteration 28/50                                     
+[INFO GRT-0102] Start extra iteration 29/50                                     
+[INFO GRT-0102] Start extra iteration 30/50                                     
+[INFO GRT-0102] Start extra iteration 31/50                                     
+[INFO GRT-0102] Start extra iteration 32/50                                     
+[INFO GRT-0102] Start extra iteration 33/50                                     
+[INFO GRT-0102] Start extra iteration 34/50                                     
+[INFO GRT-0102] Start extra iteration 35/50                                     
+[INFO GRT-0102] Start extra iteration 36/50                                     
+[INFO GRT-0102] Start extra iteration 37/50                                     
+[INFO GRT-0102] Start extra iteration 38/50                                     
+[INFO GRT-0102] Start extra iteration 39/50                                     
+[INFO GRT-0102] Start extra iteration 40/50                                     
+[INFO GRT-0102] Start extra iteration 41/50                                     
+[INFO GRT-0102] Start extra iteration 42/50                                     
+[INFO GRT-0102] Start extra iteration 43/50                                     
+[INFO GRT-0102] Start extra iteration 44/50                                     
+[INFO GRT-0102] Start extra iteration 45/50                                     
+[INFO GRT-0102] Start extra iteration 46/50                                     
+[INFO GRT-0102] Start extra iteration 47/50                                     
+[INFO GRT-0102] Start extra iteration 48/50                                     
+[INFO GRT-0102] Start extra iteration 49/50                                     
+[INFO GRT-0102] Start extra iteration 50/50                                     
+[INFO GRT-0197] Via related to pin nodes: 170038                                
+[INFO GRT-0198] Via related Steiner nodes: 3685                                 
+[INFO GRT-0199] Via filling finished.                                           
+[INFO GRT-0111] Final number of vias: 223281                                    
+[INFO GRT-0112] Final usage 3D: 915889                                          
+                                                                                
+[INFO GRT-0096] Final congestion report:                                        
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
+Overflow                                                                        
+--------------------------------------------------------------------------------
+-------                                                                         
+li1                  0             0            0.00%             0 /  0 /  0   
+met1            366281        101310           27.66%             0 /  0 /  0   
+met2            340588        109022           32.01%             0 /  0 /  0   
+met3            242066         17945            7.41%             0 /  0 /  0   
+met4            154537         16885           10.93%             0 /  1 /  1   
+met5             33105           884            2.67%             0 /  0 /  0   
+--------------------------------------------------------------------------------
+-------                                                                         
+Total          1136577        246046           21.65%             0 /  1 /  1   
+                                                                                
+[INFO GRT-0018] Total wirelength: 2210780 um                                    
+[INFO GRT-0014] Routed nets: 33620                                              
+[23:59:03] ERROR    [GRT-0116] Global routing finished with      openroad.py:312
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
+Error: grt.tcl, 20 GRT-0116                                                     
+Classic - Stage 39 - Global Routing ━━━━━━━━━━━━━━                 38/80 0:06:33
+[23:59:03] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[23:24:04] WARNING  [Checker.LintWarnings] 43 Lint warnings found.   flow.py:701
-[23:24:04] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+[23:59:03] WARNING  [Checker.LintWarnings] 43 Lint warnings found.   flow.py:701
+[23:59:04] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
                     defined. Using generic fallback SDC for OpenROAD            
                     PnR steps.                                                  
-[23:24:04] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+[23:59:04] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
                     not defined. Using generic fallback SDC for                 
                     OpenROAD PnR steps.                                         
-[23:24:04] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+[23:59:04] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
                     'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
                     input pin(s) without antenna gate information.              
                     They might not be connected to a gate. (and 1               
                     similar warnings)                                           
-[23:24:04] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net        flow.py:701
+[23:59:04] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net        flow.py:701
                     _13192_ has a large fanout of 1514 terminals.               
                     (and 1 similar warnings)                                    
-[23:24:04] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+[23:59:04] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
                     12_8_TT_1p8V_25C.lib line 1, library                        
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
-                    b already exists. (and 13 similar warnings)                 
-[23:24:04] ERROR    The flow has encountered an unexpected       __main__.py:185
-                    error:                                                      
-                    OpenROAD.RepairDesignPostGPL failed with an                 
-                    unexpected error. Please check                              
-                    'runs/ci/32-openroad-repairdesignpostgpl/ope                
-                    nroad-repairdesignpostgpl.log' and unless                   
-                    you wrote the step yourself, file an issue.                 
-                    Last 10 lines:                                              
-                            + repair_design -verbose                            
-                    -max_wire_length 0.0 -slew_margin 50.0                      
-                    -cap_margin 30.0                                            
-                            Iteration |   Area    | Resized |                   
-                    Buffers | Nets repaired | Remaining                         
-                            ------------------------------------                
-                    ---------------------------------                           
-                                    0 |     +0.0% |       0 |                   
-                    0 |             0 |     20900                               
-                                 1000 |     +0.1% |      92 |                   
-                    278 |           157 |     19900                             
-                                 2000 |     +0.1% |     122 |                   
-                    408 |           234 |     18900                             
-                                 3000 |     +0.1% |     135 |                   
-                    498 |           280 |     17900                             
-                                 4000 |     +0.2% |     143 |                   
-                    548 |           311 |     16900                             
-                                 5000 |     +0.2% |     153 |                   
-                    594 |           346 |     15900                             
-                                 6000 |     +0.2% |     167 |                   
-                    673 |           389 |     14900                             
-                                                                                
-[23:24:04] ERROR    LibreLane will now quit.                     __main__.py:186
+                    b already exists. (and 41 similar warnings)                 
+[23:59:04] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[23:59:04] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    OpenROAD.GlobalRouting failed with the                      
+                    following errors:                                           
+                    [GRT-0116] Global routing finished with                     
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
+[23:59:04] ERROR    LibreLane will now quit.                     __main__.py:190
