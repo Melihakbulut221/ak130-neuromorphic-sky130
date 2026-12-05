@@ -1,46 +1,46 @@
-Sat Dec  5 22:32:13 UTC 2026
+Sat Dec  5 22:35:34 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[22:31:34] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
-                    'runs/ci/41-odb-diodesonports'…                             
-[22:31:34] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-[22:31:34] INFO     Gating variable for step                   sequential.py:362
-                    'Odb.HeuristicDiodeInsertion' set to                        
-                    'False'- the step will be skipped.                          
-[22:31:34] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[22:31:34] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
-                    'runs/ci/42-openroad-repairantennas'…                       
-─────────────────────────────── Diode Insertion ────────────────────────────────
-[22:31:34] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
-                    'runs/ci/42-openroad-repairantennas/1-openroad-             
-                    diodeinsertion'…                                            
-[22:31:34] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/42-openroad-repairantennas/1-openroad-             
-                    diodeinsertion/openroad-diodeinsertion.log'…                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading OpenROAD database at                                                    
-'/work/flow/m1000/runs/ci/39-openroad-globalrouting/ak130_1000.odb'…            
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 3 -ratio_margin 10       
-[INFO GRT-0012] Found 894 antenna violations.                                   
-[INFO GRT-0302] Inserted 914 jumpers for 777 nets.                              
+    default via: M4M5_PR                                                        
+[INFO DRT-0162] Library cell analysis.                                          
+[INFO DRT-0163] Instance analysis.                                              
+[INFO DRT-0164] Number of unique instances = 240.                               
+[INFO DRT-0168] Init region query.                                              
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
+[INFO DRT-0033] licon shape region query size = 0.                              
+[INFO DRT-0033] li1 shape region query size = 1480631.                          
+[INFO DRT-0033] mcon shape region query size = 0.                               
+[INFO DRT-0033] met1 shape region query size = 255669.                          
+[INFO DRT-0033] via shape region query size = 46805.                            
+[INFO DRT-0033] met2 shape region query size = 28110.                           
+[INFO DRT-0033] via2 shape region query size = 37444.                           
+[INFO DRT-0033] met3 shape region query size = 28692.                           
+[INFO DRT-0033] via3 shape region query size = 37444.                           
+[INFO DRT-0033] met4 shape region query size = 12489.                           
+[INFO DRT-0033] via4 shape region query size = 504.                             
+[INFO DRT-0033] met5 shape region query size = 592.                             
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0078]   Complete 3096 pins.                                           
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0081]   Complete 230 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
