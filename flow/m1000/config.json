@@ -1,0 +1,127 @@
+{
+    "DESIGN_NAME": "ak130_1000",
+    "VERILOG_FILES": [
+        "dir::../../rtl/ak130_1000.v",
+        "dir::picorv32.v",
+        "dir::../../rtl/ak_spi.v",
+        "dir::../../rtl/ak_mesh.v",
+        "dir::../../rtl/ak_core.v",
+        "dir::../../rtl/ak_acc.v",
+        "dir::../../rtl/ak_scan.v",
+        "dir::../../rtl/ak_learn.v",
+        "dir::../../rtl/ak_mem.v",
+        "dir::../../rtl/ak_ram.v"
+    ],
+    "VERILOG_DEFINES": [
+        "AK_SRAM_MACRO"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 40,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        2100,
+        2450
+    ],
+    "PL_TARGET_DENSITY_PCT": 25,
+    "MACROS": {
+        "sky130_sram_2kbyte_1rw1r_32x512_8": {
+            "gds": [
+                "pdk_dir::libs.ref/sky130_sram_macros/gds/sky130_sram_2kbyte_1rw1r_32x512_8.gds"
+            ],
+            "lef": [
+                "pdk_dir::libs.ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef"
+            ],
+            "lib": {
+                "*": [
+                    "dir::../sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib"
+                ]
+            },
+            "vh": [
+                "dir::../sram_bb.v"
+            ],
+            "instances": {
+                "g_npu[0].u_wmem.g512.u_sram": {
+                    "location": [
+                        70,
+                        70
+                    ],
+                    "orientation": "N"
+                },
+                "g_npu[0].u_pmem.g512.u_sram": {
+                    "location": [
+                        1345,
+                        70
+                    ],
+                    "orientation": "N"
+                },
+                "g_npu[1].u_wmem.g512.u_sram": {
+                    "location": [
+                        70,
+                        540
+                    ],
+                    "orientation": "N"
+                },
+                "g_npu[1].u_pmem.g512.u_sram": {
+                    "location": [
+                        1345,
+                        540
+                    ],
+                    "orientation": "N"
+                },
+                "g_npu[2].u_wmem.g512.u_sram": {
+                    "location": [
+                        70,
+                        1010
+                    ],
+                    "orientation": "N"
+                },
+                "g_npu[2].u_pmem.g512.u_sram": {
+                    "location": [
+                        1345,
+                        1010
+                    ],
+                    "orientation": "N"
+                },
+                "g_npu[3].u_wmem.g512.u_sram": {
+                    "location": [
+                        70,
+                        1480
+                    ],
+                    "orientation": "N"
+                },
+                "g_npu[3].u_pmem.g512.u_sram": {
+                    "location": [
+                        1345,
+                        1480
+                    ],
+                    "orientation": "N"
+                },
+                "u_ram.u_sram0": {
+                    "location": [
+                        70,
+                        1950
+                    ],
+                    "orientation": "N"
+                },
+                "u_ram.u_sram1": {
+                    "location": [
+                        1345,
+                        1950
+                    ],
+                    "orientation": "N"
+                }
+            }
+        }
+    },
+    "PDN_MACRO_CONNECTIONS": [
+        ".*u_sram.* VPWR VGND vccd1 vssd1"
+    ],
+    "MAGIC_EXT_ABSTRACT_CELLS": [
+        "sky130_sram_.*"
+    ],
+    "ERROR_ON_MAGIC_DRC": false,
+    "ERROR_ON_KLAYOUT_DRC": false,
+    "ERROR_ON_LVS_ERROR": false
+}
