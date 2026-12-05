@@ -37,3 +37,10 @@ for pat in ('final/render/*.png', '*-klayout-render/*.png', 'final/*.png'):
         shutil.copy(p, os.path.join(out, 'layout.png')); print('render', p)
 for p in glob.glob(os.path.join(run, 'error.log')) + glob.glob(os.path.join(run, 'warning.log')):
     shutil.copy(p, out)
+
+if not os.path.exists(mfile):
+    last = sorted(glob.glob(os.path.join(run, '[0-9]*')))
+    if last:
+        for lg in sorted(glob.glob(os.path.join(last[-1], '*.log')) + glob.glob(os.path.join(last[-1], '*.rpt'))):
+            print('=====', lg)
+            print(''.join(open(lg, errors='replace').readlines()[-60:]))

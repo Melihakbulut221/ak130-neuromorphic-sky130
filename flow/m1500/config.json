@@ -94,7 +94,10 @@
                     ],
                     "orientation": "N"
                 }
-            }
+            },
+            "vh": [
+                "dir::../sram_bb.v"
+            ]
         }
     },
     "PDN_MACRO_CONNECTIONS": [
