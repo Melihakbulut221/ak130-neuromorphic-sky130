@@ -43,4 +43,4 @@ if not os.path.exists(mfile):
     if last:
         for lg in sorted(glob.glob(os.path.join(last[-1], '*.log')) + glob.glob(os.path.join(last[-1], '*.rpt'))):
             print('=====', lg)
-            print(''.join(open(lg, errors='replace').readlines()[-60:]))
+            print(''.join(l for l in open(lg, errors='replace').readlines() if 'STA-1140' not in l and 'Reading timing' not in l)[-5000:])

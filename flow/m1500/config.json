@@ -34,7 +34,7 @@
             ],
             "lib": {
                 "*": [
-                    "pdk_dir::libs.ref/sky130_sram_macros/lib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib"
+                    "dir::../sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib"
                 ]
             },
             "instances": {
@@ -108,11 +108,5 @@
     ],
     "ERROR_ON_MAGIC_DRC": false,
     "ERROR_ON_KLAYOUT_DRC": false,
-    "ERROR_ON_LVS_ERROR": false,
-    "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
-    "DESIGN_REPAIR_MAX_CAP_PCT": 40,
-    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 50,
-    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 40,
-    "RUN_POST_GRT_DESIGN_REPAIR": true,
-    "CTS_SINK_CLUSTERING_SIZE": 8
+    "ERROR_ON_LVS_ERROR": false
 }
