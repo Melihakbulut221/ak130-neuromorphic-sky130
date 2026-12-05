@@ -87,6 +87,8 @@ jobs:
         if: always()
         run: |
           python3 flow/summary.py flow/${{ matrix.chip }}/runs/ci results/${{ matrix.chip }} || true
+          D=$(python3 -c "import json;print(json.load(open('flow/${{ matrix.chip }}/config.json'))['DESIGN_NAME'])")
+          python3 flow/draw_layout.py flow/${{ matrix.chip }}/runs/ci $D $(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1) results/${{ matrix.chip }}/layout.svg || true
           ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/ || true
           ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/sky130_sram_macros/* 2>/dev/null | head -40 || true
       - name: publish results
