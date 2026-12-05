@@ -1,0 +1,15 @@
+            10230700 WARNING: Writing and reading addr0=00110011 and addr1=00110011 simultaneously!
+            10230780 WARNING: Writing and reading addr0=00110100 and addr1=00110100 simultaneously!
+            10231340 WARNING: Writing and reading addr0=00110000 and addr1=00110000 simultaneously!
+            10231420 WARNING: Writing and reading addr0=00110001 and addr1=00110001 simultaneously!
+            10231500 WARNING: Writing and reading addr0=00110010 and addr1=00110010 simultaneously!
+            10231580 WARNING: Writing and reading addr0=00110011 and addr1=00110011 simultaneously!
+            10231660 WARNING: Writing and reading addr0=00110100 and addr1=00110100 simultaneously!
+            10231980 WARNING: Writing and reading addr0=00110000 and addr1=00110000 simultaneously!
+            10232060 WARNING: Writing and reading addr0=00110001 and addr1=00110001 simultaneously!
+            10232140 WARNING: Writing and reading addr0=00110010 and addr1=00110010 simultaneously!
+            10232220 WARNING: Writing and reading addr0=00110011 and addr1=00110011 simultaneously!
+            10232300 WARNING: Writing and reading addr0=00110100 and addr1=00110100 simultaneously!
+frames 25  mismatches 0  overflow 0  correct 25 / 25  avg cycles after last event 1236
+PASS
+tb/tb_pico.v:80: $finish called at 10299360000 (1ps)

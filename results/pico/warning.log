@@ -58,11 +58,8 @@ Cell 'sky130_sram_1kbyte_1rw1r_32x256_8' has (64) output pin(s) without antenna 
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
 'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.
-5662118 Magic DRC errors found.
-Setup violations found in the following corners:
-* max_ss_100C_1v60
-* min_ss_100C_1v60
-* nom_ss_100C_1v60
+3652 XOR differences found.
+481 Magic DRC errors found.
 Max Slew violations found in the following corners:
 * max_ff_n40C_1v95
 * max_ss_100C_1v60
