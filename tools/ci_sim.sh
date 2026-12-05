@@ -37,6 +37,12 @@ verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1500 -M
 build/vl_1500/Vtb_1500 | tee build/sim_1500.log
 grep -q '^PASS' build/sim_1500.log
 
+echo "== two 1500 chips chained through the parallel event ports"
+verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_chain -Mdir build/vl_chain \
+    tb/tb_chain.v rtl/*.v build/picorv32.v > build/vl_chain.log 2>&1 || (tail -40 build/vl_chain.log; exit 1)
+build/vl_chain/Vtb_chain +nimg=50 | tee build/sim_chain.log
+grep -q '^PASS' build/sim_chain.log
+
 echo "== 1500: temporal network (row-by-row MNIST)"
 (cd model && python3 train_seq.py ../build/seq 10 100) | grep -v "^ *\"\|^ *[\]\[{}]" | tail -30
 iverilog -g2012 -I build -o build/tb_seq -s tb_seq tb/tb_seq.v rtl/*.v build/picorv32.v
