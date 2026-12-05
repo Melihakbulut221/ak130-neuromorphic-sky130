@@ -19,8 +19,15 @@ Sıfır değerli piksel ya da nöron olay üretmez; hesap yükü olay sayısıyl
 
 **Toplayıcı (`ak_acc.v`).** Gelen her olay (x, y, c, v) için çekirdeğin kapsadığı her nöronun potansiyeline `v × w` ekler.
 Evrişimde hedef nöron `((y+pad−ky)/s, (x+pad−kx)/s)`, ağırlık dizini `f·(C·K²) + c·K² + ky·K + kx` olur.
-Tam bağlı katmanda ağırlık dizini `f·N + (y·W + x)·C + c`. Ağırlıklar 1, 2 ya da 4 bittir (sözcük başına 32/16/8 ağırlık);
-çarpıcı 4×4 bittir. Her güncelleme iki saat çevrimidir (oku, yaz); potansiyel 16 bitte doyurulur.
+Tam bağlı katmanda ağırlık dizini `f·N + (y·W + x)·C + c`. Ağırlıklar 1, 2, 4 ya da 8 bittir (sözcük başına 32/16/8/4 ağırlık);
+çarpıcı 4×8 bittir. Güncelleme boru hattıdır: saat çevrimi başına bir çekirdek hücresi (n. hücrenin okuması,
+n−1. hücrenin yazmasıyla aynı çevrimdedir); potansiyel 16 bitte doyurulur.
+
+**Zamansal katman.** Bir katmanın T = 2, 4 ya da 8 zaman adımı olabilir. Her (süzgeç, giriş) çifti için T çekirdek vardır.
+Potansiyeller T düzlemde halka olarak tutulur: t anındaki bir olayın kt gecikmeli katkısı, t + kt anında taranacak
+düzleme yazılır. Geçmiş çerçeveler saklanmaz; bu, Akida 2'deki tamponlu zamansal evrişimin nedensel karşılığıdır.
+`k1d` seçeneğiyle çekirdek K × 1 olur (satırlar bir boyutlu işaretin zaman adımlarıdır). `keep` seçeneğiyle
+son katman potansiyeli çerçeveler boyunca biriktirir (dizi sonunda tek karar).
 
 **Tarayıcı (`ak_scan.v`).** Çerçeve sonu geldiğinde her nöronu bir kez dolaşır:
 `a = clamp((potansiyel + bias[f]) >> shift, 0, amax)`. `a ≠ 0` ise (x, y, f, a) olayı gönderir, potansiyeli sıfırlar.
@@ -57,6 +64,7 @@ SPI kapısı önyükleme içindir: program belleğini ve sinir belleklerini dold
 
 - Ölçek: 80 (AKD1000) ya da 32 (AKD1500) yerine 4 işlemci; işlemci başına 100 kB yerine 4 kB bellek.
 - Giriş 4 bit piksel (Akida 8 bit). İşlemci başına 8 paralel motor yerine tek seri motor.
-- Havuzlama yok (adım 2 evrişim kullanılır). Akida 2'nin 8 bit ağırlıkları, zamansal katmanları ve ViT bloğu yok.
+- Havuzlama yok (adım 2 evrişim kullanılır). Akida 2'den 8 bit ağırlık ve zamansal katman alındı;
+  atlama bağlantıları, ViT bloğu ve çok terimli (polinom) zamansal çekirdekler yok.
 - Cortex-M4 yerine açık kaynak PicoRV32. PCIe/USB yok; SPI, UART ve paralel olay kapıları var.
 - Öğrenme kuralının rastgele seçimi basitleştirildi: başlangıç sözcüğü 16 bit LFSR ile seçilir, sözcük içinde sıra sabittir.
