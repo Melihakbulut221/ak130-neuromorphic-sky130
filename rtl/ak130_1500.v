@@ -108,7 +108,8 @@ module ak130_1500 (
                 .p_re(p_re), .p_raddr(p_raddr), .p_rdata(p_rdata),
                 .p_we(p_we), .p_waddr(p_waddr), .p_wdata(p_wdata),
                 .frame_done(fdone[i]), .res_idx(res_idx[9*i +: 9]), .res_val(res_val[17*i +: 17]),
-                .busy(nbusy[i])
+                .busy(nbusy[i]),
+                .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(), .lw_wdata(), .learn_swapped()
             );
             assign src_data[23*(i+1) +: 23] = oeof ? {1'b1, 22'd0} : {1'b0, oc, oy, ox, ov};
             ak_wmem u_wmem (.clk(clk), .we(wsel), .waddr(mem_addr[8:0]), .wdata(mem_wdata),

@@ -56,7 +56,8 @@ def compile_net(layers, in_shape, wa_words, pa_words):
             words[n // per] |= (v & mask) << ((n % per) * wb)
         mem += words
         bbase = len(mem)
-        mem += [int(b) & 0xFFFF for b in L['b']]
+        ns = L['learn']['nswap'] if L.get('learn') else 0
+        mem += [(int(b) & 0xFFFF) | (ns << 16) for b in L['b']]
         assert all(-32768 <= int(b) <= 32767 for b in L['b'])
         w0 = (int(fc) | (k << 1) | (pad << 4) | (s2 << 6) | (WMODE[wb] << 7)
               | (L['shift'] << 9) | (L['amax'] << 13) | (win << 18) | (hin << 24))
@@ -65,7 +66,9 @@ def compile_net(layers, in_shape, wa_words, pa_words):
         w3 = wbase | (bbase << 16)
         w4 = pbase | (L.get('coff', 0) << 16)
         assert fstride < 65536 and pstride < 4096
-        mem[8 * i:8 * i + 5] = [w0, w1, w2, w3, w4]
+        lr = L.get('learn')
+        w5 = (lr['npc'] | (lr['nmin'] << 8) | (lr['decay'] << 16) | ((fstride // 32) << 24) | (lr.get('comp', 0) << 28)) if lr else 0
+        mem[8 * i:8 * i + 6] = [w0, w1, w2, w3, w4, w5]
         pbase += f * pstride
     assert len(mem) <= wa_words, f'weight memory {len(mem)} > {wa_words} words'
     assert pbase <= pa_words, f'potential memory {pbase} > {pa_words}'
@@ -169,3 +172,60 @@ def export(prefix, layers, in_shape, images, labels, wa_words, pa_words):
             'accuracy': correct / n, 'avg_events_per_layer': [e / n for e in layer_ev],
             'avg_updates': tot_upd / n}
     return info
+
+
+# ---------------------------------------------------------------- learning
+class Learner:
+    """Bit-exact model of ak_learn + the learning-related part of ak_scan.
+    W: [N, NIN] 0/1 weights of the learning layer."""
+
+    def __init__(self, W, npc, nswap, nmin, decay, comp):
+        self.W = W.copy().astype(np.int64)
+        n = len(W)
+        self.npc, self.nmin, self.decay, self.comp = npc, nmin, decay, comp
+        self.nswap = np.full(n, nswap, dtype=np.int64)
+        self.cnt = np.zeros(n, dtype=np.int64)
+        self.lfsr = 0xACE1
+        self.nw = W.shape[1] // 32
+
+    def infer(self, act):
+        """act: 0/1 vector [NIN]. Returns (idx, val) like the hardware result."""
+        pot = self.W @ act
+        idx, val, first = 0, 0, True
+        for j in range(len(pot)):
+            if self.cnt[j] != 0 and (first or pot[j] > val):
+                idx, val, first = j, int(pot[j]), False
+        return idx, val
+
+    def learn(self, act, label):
+        res = self.infer(act)
+        pot = self.W @ act
+        lo = label * self.npc
+        g, gv, first = 0, 0, True
+        for j in range(lo, lo + self.npc):
+            gs = int(pot[j]) - self.comp * int(self.cnt[j])
+            if first or gs > gv:
+                g, gv, first = j, gs, False
+        off = self.lfsr & 15
+        self.lfsr = (self.lfsr >> 1) ^ (0xB400 if self.lfsr & 1 else 0)
+        row = self.W[g]
+        cadd = int(np.sum((row == 0) & (act == 1)))
+        crem = int(np.sum((row == 1) & (act == 0)))
+        k = min(cadd, crem, int(self.nswap[g]))
+        radd = rrem = k
+        for wi in range(self.nw):
+            w = (wi + off) & (self.nw - 1)
+            for b in range(32):
+                i = w * 32 + b
+                if row[i] == 0 and act[i] == 1 and radd:
+                    row[i] = 1; radd -= 1
+                elif row[i] == 1 and act[i] == 0 and rrem:
+                    row[i] = 0; rrem -= 1
+        ns = int(self.nswap[g])
+        if ns > self.nmin + self.decay:
+            ns -= self.decay
+        elif ns > self.nmin:
+            ns = self.nmin
+        self.nswap[g] = ns
+        self.cnt[g] = min(255, self.cnt[g] + 1)
+        return res, g, k

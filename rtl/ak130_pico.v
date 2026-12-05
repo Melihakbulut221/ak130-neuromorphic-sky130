@@ -64,7 +64,8 @@ module ak130_pico #(parameter WA = 8, parameter PA = 7) (
         .w_re(w_re), .w_addr(w_addr), .w_rdata(w_rdata),
         .p_re(p_re), .p_raddr(p_raddr), .p_rdata(p_rdata),
         .p_we(p_we), .p_waddr(p_waddr), .p_wdata(p_wdata),
-        .frame_done(frame_done), .res_idx(res_idx), .res_val(res_val), .busy(core_busy)
+        .frame_done(frame_done), .res_idx(res_idx), .res_val(res_val), .busy(core_busy),
+        .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(), .lw_wdata(), .learn_swapped()
     );
 
     ak_ram #(.AW(WA), .DW(32)) u_wram (

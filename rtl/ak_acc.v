@@ -44,7 +44,10 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
     output              p_we,
     output [PA-1:0]     p_waddr,
     output [15:0]       p_wdata,
-    output              busy
+    output              busy,
+    // fc input index of the event being processed (for the learning bitmap)
+    output              ib_valid,
+    output [15:0]       ib
 );
     localparam S_IDLE = 3'd0, S_PRE1 = 3'd1, S_PRE2 = 3'd2, S_RD = 3'd3, S_WR = 3'd4;
     reg [2:0]  st;
@@ -59,6 +62,9 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
     reg [PA-1:0] paddr_q;
 
     assign busy     = (st != S_IDLE);
+    wire [15:0] inbase_fc = t1[10:0] * cfg_cin + {8'b0, c};
+    assign ib_valid = (st == S_PRE2) & cfg_fc;
+    assign ib       = inbase_fc;
     assign ev_ready = (st == S_IDLE);
 
     wire [5:0] kk = cfg_k * cfg_k;
@@ -120,7 +126,7 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
                     st <= S_PRE2;
                 end
                 S_PRE2: begin
-                    wacc <= cfg_fc ? (t1[10:0] * cfg_cin + {8'b0, c}) : (c * kk);
+                    wacc <= cfg_fc ? inbase_fc : (c * kk);
                     pacc <= cfg_pbase;
                     f <= 0; kx <= 0; ky <= 0; kcnt <= 0;
                     st <= S_RD;

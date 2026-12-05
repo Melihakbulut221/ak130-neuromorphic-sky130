@@ -15,6 +15,10 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     input  [3:0]        cfg_shift,
     input  [3:0]        cfg_amax,
     input  [7:0]        cfg_coff,      // added to the output channel (layer split over several processors)
+    input  [8:0]        grp_lo,        // learning: neurons of the labelled class
+    input  [8:0]        grp_hi,
+    input               cfg_lmask,     // learning layer: neurons that never learned cannot win
+    input  [3:0]        cfg_comp,      // learning competition: penalty per earlier learning step
     input               start,
     output reg          done,
     input               hold,          // memories are busy (accumulator running)
@@ -39,6 +43,7 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     // winner
     output reg [8:0]    win_idx,
     output reg signed [16:0] win_val,
+    output reg [8:0]    gwin_idx,      // strongest neuron inside [grp_lo, grp_hi)
     output              busy
 );
     localparam S_IDLE = 3'd0, S_BRD = 3'd1, S_BLT = 3'd2, S_PRD = 3'd3,
@@ -48,7 +53,9 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     reg [5:0]  x, y;
     reg [15:0] paddr, bias;
     reg [3:0]  act_q;
-    reg        first;
+    reg        first, gfirst;
+    reg [7:0]  lcnt;          // how often this neuron has learned (bias word [31:24])
+    reg signed [16:0] gwin_val;
 
     assign busy = (st != S_IDLE);
 
@@ -62,6 +69,7 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     assign p_wdata = 16'd0;
 
     wire signed [16:0] sum = $signed({p_rdata[15], p_rdata}) + $signed({bias[15], bias});
+    wire signed [16:0] gsum = sum - $signed({5'b0, lcnt * cfg_comp});
     wire [15:0] shifted = sum[15:0] >> cfg_shift;
     wire [3:0]  act = sum[16] ? 4'd0 :
                       (shifted > {12'b0, cfg_amax}) ? cfg_amax : shifted[3:0];
@@ -79,22 +87,25 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     always @(posedge clk) begin
         if (rst) begin
             st <= S_IDLE; done <= 1'b0;
-            f <= 0; x <= 0; y <= 0; paddr <= 0; bias <= 0; act_q <= 0; first <= 1'b0;
-            win_idx <= 0; win_val <= 0;
+            f <= 0; x <= 0; y <= 0; paddr <= 0; bias <= 0; lcnt <= 0; act_q <= 0; first <= 1'b0;
+            win_idx <= 0; win_val <= 0; gwin_idx <= 0; gwin_val <= 0; gfirst <= 1'b0;
         end else begin
             done <= 1'b0;
             case (st)
                 S_IDLE: if (start) begin
-                    f <= 0; x <= 0; y <= 0; paddr <= cfg_pbase; first <= 1'b1;
+                    f <= 0; x <= 0; y <= 0; paddr <= cfg_pbase; first <= 1'b1; gfirst <= 1'b1;
                     st <= S_BRD;
                 end
                 S_BRD: if (!hold) st <= S_BLT;
-                S_BLT: begin bias <= w_rdata[15:0]; st <= S_PRD; end
+                S_BLT: begin bias <= w_rdata[15:0]; lcnt <= w_rdata[31:24]; st <= S_PRD; end
                 S_PRD: if (!hold) st <= S_PEV;
                 S_PEV: begin
                     act_q <= act;
-                    if (first || sum > win_val) begin
+                    if ((!cfg_lmask || lcnt != 8'd0) && (first || sum > win_val)) begin
                         win_val <= sum; win_idx <= f; first <= 1'b0;
+                    end
+                    if (f >= grp_lo && f < grp_hi && (gfirst || gsum > gwin_val)) begin
+                        gwin_val <= gsum; gwin_idx <= f; gfirst <= 1'b0;
                     end
                     st <= (act != 4'd0) ? S_EMIT : S_NEXT;
                 end
