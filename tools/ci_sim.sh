@@ -26,6 +26,16 @@ verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1500 -M
 build/vl_1500/Vtb_1500 | tee build/sim_1500.log
 grep -q '^PASS' build/sim_1500.log
 
+echo "== 1500: temporal network (row-by-row MNIST)"
+(cd model && python3 train_seq.py ../build/seq 10 100) | grep -v "^ *\"\|^ *[\]\[{}]" | tail -30
+iverilog -g2012 -I build -o build/tb_seq -s tb_seq tb/tb_seq.v rtl/*.v build/picorv32.v
+vvp build/tb_seq +nimg=1 | tee build/sim_seq_iv.log
+grep -q '^PASS' build/sim_seq_iv.log
+verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_seq -Mdir build/vl_seq \
+    tb/tb_seq.v rtl/*.v build/picorv32.v > build/vl_seq.log 2>&1 || (tail -40 build/vl_seq.log; exit 1)
+build/vl_seq/Vtb_seq | tee build/sim_seq.log
+grep -q '^PASS' build/sim_seq.log
+
 echo "== 1000: firmware + on-chip learning"
 [ -f nets/mnist_learn.json ] || (cd model && python3 train_mnist.py ../nets/mnist_learn.json 12 learn)
 fw/build.sh ../build/m1000_fw.hex

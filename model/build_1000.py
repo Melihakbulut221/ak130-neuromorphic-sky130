@@ -64,7 +64,7 @@ def trial(shots, nw, comp, decay_frac=0.25, nmin_frac=0.1):
 
 
 sweep = {}
-for nw in sorted({max(8, med // 2), med, int(1.2 * med)}):
+for nw in sorted({min(200, max(8, v)) for v in (med // 2, med, int(1.2 * med), int(1.6 * med))}):
     for comp in (0, 2, 6):
         for shots in (1, 5, 10, 20):
             acc, _ = trial(shots, nw, comp)

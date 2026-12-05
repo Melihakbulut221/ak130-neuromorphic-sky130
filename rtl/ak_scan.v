@@ -14,6 +14,10 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     input  [15:0]       cfg_bbase,
     input  [3:0]        cfg_shift,
     input  [3:0]        cfg_amax,
+    input  [1:0]        cfg_tlog,      // temporal layers: scan the plane of the current frame
+    input  [15:0]       cfg_tstride,
+    input  [2:0]        tcount,
+    input               cfg_keep,      // do not clear after the scan: the layer integrates over frames
     input  [7:0]        cfg_coff,      // added to the output channel (layer split over several processors)
     input  [8:0]        grp_lo,        // learning: neurons of the labelled class
     input  [8:0]        grp_hi,
@@ -58,13 +62,14 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
     reg signed [16:0] gwin_val;
 
     assign busy = (st != S_IDLE);
+    wire [2:0] plane0 = tcount & ((3'd1 << cfg_tlog) - 3'd1);
 
     wire [15:0] baddr = cfg_bbase + {7'b0, f};
     assign w_re    = (st == S_BRD) & ~hold;
     assign w_addr  = baddr[WA-1:0];
     assign p_re    = (st == S_PRD) & ~hold;
     assign p_raddr = paddr[PA-1:0];
-    assign p_we    = (st == S_PEV);
+    assign p_we    = (st == S_PEV) & ~cfg_keep;
     assign p_waddr = paddr[PA-1:0];
     assign p_wdata = 16'd0;
 
@@ -93,7 +98,7 @@ module ak_scan #(parameter PA = 10, parameter WA = 10) (
             done <= 1'b0;
             case (st)
                 S_IDLE: if (start) begin
-                    f <= 0; x <= 0; y <= 0; paddr <= cfg_pbase; first <= 1'b1; gfirst <= 1'b1;
+                    f <= 0; x <= 0; y <= 0; paddr <= cfg_pbase + plane0 * cfg_tstride; first <= 1'b1; gfirst <= 1'b1;
                     win_idx <= 0; win_val <= 0; gwin_idx <= 0; gwin_val <= 0;
                     st <= S_BRD;
                 end

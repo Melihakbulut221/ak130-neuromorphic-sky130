@@ -31,6 +31,7 @@ class Net(nn.Module):
         a = self.c1.act(self.c1.pot(x))
         a = self.c2.act(self.c2.pot(a))
         a = self.c3.act(self.c3.pot(a))
+        self.a3 = a
         return self.f1.pot(flat_hwc(a))
 
 
@@ -58,9 +59,13 @@ for ep in range(EPOCHS):
         dx, dy = np.random.randint(-2, 3, 2)
         x = torch.roll(x, (int(dy), int(dx)), (2, 3))
         loss = F.cross_entropy(net(x) / net.T, ytr[b])
+        if LEARN:   # on-chip learning needs sparse binary features: about 20 % active, every channel used
+            loss = loss + 20.0 * ((net.a3.mean((0, 2, 3)) - 0.2) ** 2).mean()
         opt.zero_grad(); loss.backward(); opt.step(); sched.step()
     with torch.no_grad():
         acc = (net(Xte).argmax(1) == yte).float().mean().item()
+    if LEARN:
+        print('active fraction %.3f' % net.a3.mean().item())
     print(f'epoch {ep + 1} loss {loss.item():.3f} test acc {acc:.4f}', flush=True)
 
 layers = [net.c1.export(), net.c2.export(), net.c3.export(), net.f1.export(hwc=(4, 4, 16))]
