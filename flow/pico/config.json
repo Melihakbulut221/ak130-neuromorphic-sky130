@@ -69,14 +69,14 @@
     "MAGIC_DRC_USE_GDS": false,
     "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
     "ERROR_ON_XOR_ERROR": false,
-    "DESIGN_REPAIR_MAX_SLEW_PCT": 65,
-    "DESIGN_REPAIR_MAX_CAP_PCT": 30,
     "EXTRA_EXCLUDED_CELLS": [
         "sky130_fd_sc_hd__clkdlybuf4s*",
         "sky130_fd_sc_hd__dlygate4sd*",
         "sky130_fd_sc_hd__dlymetal6s*"
     ],
     "RUN_POST_GRT_DESIGN_REPAIR": true,
-    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 65,
-    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+    "DESIGN_REPAIR_MAX_SLEW_PCT": 50,
+    "DESIGN_REPAIR_MAX_CAP_PCT": 30
 }
