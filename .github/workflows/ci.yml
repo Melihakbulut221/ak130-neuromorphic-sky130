@@ -21,6 +21,10 @@ jobs:
           sudo apt-get install -y -qq iverilog verilator gcc-riscv64-unknown-elf > /dev/null
           pip install -q numpy scikit-learn
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - uses: actions/cache@v4
+        with:
+          path: /tmp/kws_feats.npz
+          key: kws-feats-v1
       - name: simulate
         run: tools/ci_sim.sh
       - name: keep trained networks

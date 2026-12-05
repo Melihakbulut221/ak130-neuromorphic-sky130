@@ -45,6 +45,16 @@ verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1000 -M
 build/vl_1000/Vtb_1000 | tee build/sim_1000.log
 grep -q '^PASS' build/sim_1000.log
 
+echo "== pico: keyword spotting (temporal network)"
+(cd model && python3 train_kws.py ../build/kws 30 100) | grep -v "^ *[0-9-]*,\?$\|^ *[\]\[]" | tail -40
+iverilog -g2012 -I build -o build/tb_kws -s tb_kws tb/tb_kws.v rtl/*.v build/picorv32.v
+vvp build/tb_kws +nimg=2 | tee build/sim_kws_iv.log
+grep -q '^PASS' build/sim_kws_iv.log
+verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_kws -Mdir build/vl_kws \
+    tb/tb_kws.v rtl/*.v build/picorv32.v > build/vl_kws.log 2>&1 || (tail -40 build/vl_kws.log; exit 1)
+build/vl_kws/Vtb_kws | tee build/sim_kws.log
+grep -q '^PASS' build/sim_kws.log
+
 echo "== random-network regression"
 (cd model && python3 random_nets.py ../build/rand 300 1)
 verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_rand -Mdir build/vl_rand \
