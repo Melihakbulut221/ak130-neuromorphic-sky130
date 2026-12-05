@@ -1,121 +1,300 @@
-Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
-3.0.17: Pulling from librelane/librelane
-69899dceef2a: Pulling fs layer
-1da1f92cc7c0: Pulling fs layer
-1da1f92cc7c0: Verifying Checksum
-1da1f92cc7c0: Download complete
-69899dceef2a: Verifying Checksum
-69899dceef2a: Download complete
-69899dceef2a: Pull complete
-1da1f92cc7c0: Pull complete
-Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
-Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
-[21:10:33] INFO     Starting a new run of the 'Classic' flow with    flow.py:654
-                    the tag 'ci'.                                               
-[21:10:33] INFO     Starting…                                  sequential.py:339
-──────────────────────────────── Verilator Lint ────────────────────────────────
-[21:10:33] VERBOSE  Running 'Verilator.Lint' at                     step.py:1138
-                    'runs/ci/01-verilator-lint'…                                
-[21:10:33] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/01-verilator-lint/verilator-lint.log'…             
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:10: Instance pin connected  
-by name with empty reference: 'out_valid'                                       
-   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
-.out_c(), .out_v(),                                                             
-      |          ^~~~~~~~~                                                      
-                          ... For warning description see                       
-https://verilator.org/warn/PINCONNECTEMPTY?v=5.044                              
-                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and
-lint_on around source to disable this message.                                  
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:42: Instance pin connected  
-by name with empty reference: 'out_eof'                                         
-   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
-.out_c(), .out_v(),                                                             
-      |                                          ^~~~~~~                        
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:54: Instance pin connected  
-by name with empty reference: 'out_x'                                           
-   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
-.out_c(), .out_v(),                                                             
-      |                                                      ^~~~~              
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:64: Instance pin connected  
-by name with empty reference: 'out_y'                                           
-   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
-.out_c(), .out_v(),                                                             
-      |                                                                ^~~~~    
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:74: Instance pin connected  
-by name with empty reference: 'out_c'                                           
-   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
-.out_c(), .out_v(),                                                             
-      |                                                                         
-^~~~~                                                                           
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:84: Instance pin connected  
-by name with empty reference: 'out_v'                                           
-   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
-.out_c(), .out_v(),                                                             
-      |                                                                         
-^~~~~                                                                           
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:47: Instance pin connected  
-by name with empty reference: 'lw_we'                                           
-   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
-.lw_wdata(), .learn_swapped()                                                   
-      |                                               ^~~~~                     
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:57: Instance pin connected  
-by name with empty reference: 'lw_addr'                                         
-   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
-.lw_wdata(), .learn_swapped()                                                   
-      |                                                         ^~~~~~~         
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:69: Instance pin connected  
-by name with empty reference: 'lw_wdata'                                        
-   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
-.lw_wdata(), .learn_swapped()                                                   
-      |                                                                         
-^~~~~~~~                                                                        
-%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:82: Instance pin connected  
-by name with empty reference: 'learn_swapped'                                   
-   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
-.lw_wdata(), .learn_swapped()                                                   
-      |                                                                         
-^~~~~~~~~~~~~                                                                   
-%Warning-WIDTHEXPAND: /work/rtl/ak_scan.v:72:35: Operator SUB expects 17 bits on
-the RHS, but RHS's SIGNED generates 13 bits.                                    
-                                               : ... note: In instance          
-'ak130_pico.u_core.u_scan'                                                      
-   72 |     wire signed [16:0] gsum = sum - $signed({5'b0, lcnt * cfg_comp});   
-      |                                   ^                                     
-                      ... For warning description see                           
-https://verilator.org/warn/WIDTHEXPAND?v=5.044                                  
-                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on
-around source to disable this message.                                          
-%Error-MODMISSING: /work/rtl/ak_mem.v:57:13: Cannot find file containing module:
-'sky130_sram_1kbyte_1rw1r_32x256_8'                                             
-   57 |             sky130_sram_1kbyte_1rw1r_32x256_8 u_sram (                  
-      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                           
-                   ... For error description see                                
-https://verilator.org/warn/MODMISSING?v=5.044                                   
-                   ... This may be because there's no search path specified with
--I<dir>.                                                                        
-                   ... Looked in:                                               
-                        sky130_sram_1kbyte_1rw1r_32x256_8                       
-                        sky130_sram_1kbyte_1rw1r_32x256_8.v                     
-                        sky130_sram_1kbyte_1rw1r_32x256_8.sv                    
-                        obj_dir/sky130_sram_1kbyte_1rw1r_32x256_8               
-                        obj_dir/sky130_sram_1kbyte_1rw1r_32x256_8.v             
-                        obj_dir/sky130_sram_1kbyte_1rw1r_32x256_8.sv            
-%Error-MODMISSING: /work/rtl/ak_mem.v:24:13: Cannot find file containing module:
-'sky130_sram_1kbyte_1rw1r_32x256_8'                                             
-   24 |             sky130_sram_1kbyte_1rw1r_32x256_8 u_sram (                  
-      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                           
-%Error: Exiting due to 2 error(s)                                               
-────────────────────────── Lint Timing Errors Checker ──────────────────────────
-[21:10:34] VERBOSE  Running 'Checker.LintTimingConstructs' at       step.py:1138
-                    'runs/ci/02-checker-linttimingconstructs'…                  
-[21:10:34] INFO     Check for Lint Timing Errors clear.           checker.py:412
-───────────────────────────── Lint Errors Checker ──────────────────────────────
-[21:10:34] VERBOSE  Running 'Checker.LintErrors' at                 step.py:1138
-                    'runs/ci/03-checker-linterrors'…                            
-[21:10:34] ERROR    2 Lint errors found.                          checker.py:127
-Classic - Stage 3 - Lint Errors Checker ╸                           2/80 0:00:00
-[21:10:34] ERROR    The following error was encountered while    __main__.py:189
+     2010 |   0.1447 |  1.579820e+05 |   -0.06% |  1.52e-07 |                   
+     2020 |   0.1260 |  1.579215e+05 |   -0.04% |  2.24e-07 |                   
+     2030 |   0.1098 |  1.578527e+05 |   -0.04% |  3.29e-07 |                   
+     2036 |   0.0986 |  1.580644e+05 |          |  4.32e-07 |                   
+---------------------------------------------------------------                 
+[INFO GPL-1001] Global placement finished at iteration 2036                     
+[INFO GPL-1003] Routability mode iteration count: 1680                          
+[INFO GPL-1005] Routability final weighted congestion: 1.0470                   
+[INFO GPL-1002] Placed Cell Area            60424.9621                          
+[INFO GPL-1003] Available Free Area         364787.3600                         
+[INFO GPL-1004] Minimum Feasible Density        0.1600 (cell_area / free_area)  
+[INFO GPL-1006]   Suggested Target Densities:                                   
+[INFO GPL-1007]     - For 90% usage of free space: 0.1840                       
+[INFO GPL-1008]     - For 80% usage of free space: 0.2071                       
+[INFO GPL-1009]     - For 50% usage of free space: 0.3313                       
+[INFO GPL-1011] Original area (um^2): 56363.74                                  
+[INFO GPL-1012] Total routability artificial inflation: 3784.33 (+6.71%)        
+[INFO GPL-1014] Final placement area: 60424.96 (+7.21%)                         
+Setting global connections for newly added cells…                               
+[INFO] Setting global connections...                                            
+.*u_sram matched with u_pmem.g256.u_sram                                        
+.*u_sram matched with u_wmem.g256.u_sram                                        
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                     2  381425.10                        
+  Fill cell                              1058    3971.31                        
+  Tap cell                               5441    6807.78                        
+  Inverter                                108     405.39                        
+  Sequential cell                         721   15345.97                        
+  Multi-Input combinational cell         3589   32990.39                        
+  Total                                 10919  440945.94                        
+Writing OpenROAD database to                                                    
+'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
+Writing netlist to                                                              
+'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.nl.v'…          
+Writing powered netlist to                                                      
+'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.pnl.v'…         
+Writing layout to                                                               
+'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.def'…           
+Writing timing constraints to                                                   
+'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.sdc'…           
+───────────────────────────── Write Verilog Header ─────────────────────────────
+[21:14:36] VERBOSE  Running 'Odb.WriteVerilogHeader' at             step.py:1138
+                    'runs/ci/29-odb-writeverilogheader'…                        
+[21:14:36] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/29-odb-writeverilogheader/odb-writever             
+                    ilogheader.log'…                                            
+───────────────────────── Power Grid Violation Checker ─────────────────────────
+[21:14:37] VERBOSE  Running 'Checker.PowerGridViolations' at        step.py:1138
+                    'runs/ci/30-checker-powergridviolations'…                   
+[21:14:37] INFO     Check for power grid violations (as reported  checker.py:131
+                    by OpenROAD PSM- you may ignore these if LVS                
+                    passes) clear.                                              
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[21:14:37] VERBOSE  Running 'OpenROAD.STAMidPNR' at                 step.py:1138
+                    'runs/ci/31-openroad-stamidpnr'…                            
+[21:14:37] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/31-openroad-stamidpnr/openroad-stamidp             
+                    nr.log'…                                                    
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+Reading OpenROAD database at                                                    
+'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 8.0                                             
+[INFO] Setting input delay to: 8.0                                              
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+──────────────────── Repair Design (Post-Global Placement) ─────────────────────
+[21:14:39] VERBOSE  Running 'OpenROAD.RepairDesignPostGPL' at       step.py:1138
+                    'runs/ci/32-openroad-repairdesignpostgpl'…                  
+[21:14:39] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/32-openroad-repairdesignpostgpl/openro             
+                    ad-repairdesignpostgpl.log'…                                
+Reading timing models for corner max_tt_025C_1v80…                              
+Reading timing library for the 'max_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'max_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+Reading timing models for corner min_ss_100C_1v60…                              
+Reading timing library for the 'min_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
+Reading timing library for the 'min_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:39] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+[21:14:39] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
+                    0.lib line 1, library                                       
+                    sky130_fd_sc_hd__tt_025C_1v80 already                       
+                    exists.                                                     
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:39] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner max_ff_n40C_1v95…                              
+Reading timing library for the 'max_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+Reading timing library for the 'max_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:39] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner nom_ff_n40C_1v95…                              
+Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[21:14:39] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner max_ss_100C_1v60…                              
+Reading timing library for the 'max_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
+                    0.lib line 1, library                                       
+                    sky130_fd_sc_hd__ss_100C_1v60 already                       
+                    exists.                                                     
+Reading timing library for the 'max_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner min_tt_025C_1v80…                              
+Reading timing library for the 'min_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
+                    0.lib line 1, library                                       
+                    sky130_fd_sc_hd__tt_025C_1v80 already                       
+                    exists.                                                     
+Reading timing library for the 'min_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner nom_ss_100C_1v60…                              
+Reading timing library for the 'nom_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
+                    0.lib line 1, library                                       
+                    sky130_fd_sc_hd__ss_100C_1v60 already                       
+                    exists.                                                     
+Reading timing library for the 'nom_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner min_ff_n40C_1v95…                              
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[21:14:40] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'… 
+[21:14:41] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_sram_macros/lib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading OpenROAD database at                                                    
+'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 8.0                                             
+[INFO] Setting input delay to: 8.0                                              
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 4 sky130_fd_sc_hd__clkdlybuf4s25_1 input buffers.      
+[INFO RSZ-0028] Inserted 3 sky130_fd_sc_hd__clkdlybuf4s25_1 output buffers.     
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |      4565           
+[21:14:44] ERROR    [RSZ-0090] Max transition time from SDC is   openroad.py:312
+                    0.040ns. Best achievable transition time is                 
+                    0.043ns with a load of 0.01pF                               
+Error: repair_design.tcl, 56 RSZ-0090                                           
+Classic - Stage 32 - Repair Design (Post-Global Placement) ━━╸     31/80 0:00:34
+[21:14:44] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[21:14:44] WARNING  [Checker.LintWarnings] 43 Lint warnings found.   flow.py:701
+[21:14:44] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+                    defined. Using generic fallback SDC for OpenROAD            
+                    PnR steps.                                                  
+[21:14:44] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+                    not defined. Using generic fallback SDC for                 
+                    OpenROAD PnR steps.                                         
+[21:14:44] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+                    'sky130_sram_1kbyte_1rw1r_32x256_8' has (57)                
+                    input pin(s) without antenna gate information.              
+                    They might not be connected to a gate. (and 1               
+                    similar warnings)                                           
+[21:14:44] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba            
+                    5a6056ea8b43078e71/sky130A/libs.ref/sky130_sram_            
+                    macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_            
+                    1p8V_25C.lib line 1, library                                
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C_li            
+                    b already exists. (and 13 similar warnings)                 
+[21:14:44] ERROR    The following error was encountered while    __main__.py:189
                     running the flow:                                           
-                    2 Lint errors found.                                        
-[21:10:34] ERROR    LibreLane will now quit.                     __main__.py:190
+                    OpenROAD.RepairDesignPostGPL failed with the                
+                    following errors:                                           
+                    [RSZ-0090] Max transition time from SDC is                  
+                    0.040ns. Best achievable transition time is                 
+                    0.043ns with a load of 0.01pF                               
+[21:14:44] ERROR    LibreLane will now quit.                     __main__.py:190
