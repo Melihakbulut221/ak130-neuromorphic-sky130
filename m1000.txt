@@ -1,46 +1,46 @@
-Sat Dec  5 23:32:38 UTC 2026
+Sat Dec  5 23:54:38 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_replica_bitcell_array".              
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_33".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_32".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_39".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_38".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_cr_5".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_cr_4".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_cr_3".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_data_dff".                           
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_wmask_dff".                          
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_addr_dff".                       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_row_addr_dff".                       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_control_logic_r".                    
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_control_logic_rw".                   
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_bank".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8".                                    
-    5000 uses                                                                   
-Cell (REFRESHLAYOUT?) couldn't be read                                          
-No such file or directory                                                       
-Creating new cell                                                               
-> def read /work/flow/m1000/runs/ci/53-odb-cellfrequencytables/ak130_1000.def   
--noblockage                                                                     
-Reading DEF data from file                                                      
-/work/flow/m1000/runs/ci/53-odb-cellfrequencytables/ak130_1000.def.             
-This action cannot be undone.                                                   
-  Processed 5 vias total.                                                       
-  Processed 2 non-default rules total.                                          
-  Processed 867930 subcell instances total.                                     
-  Processed 78 pins total.                                                      
-  Processed 2 special nets total.                                               
-  Processed 40892 nets total.                                                   
-DEF read: Processed 1567394 lines.                                              
-[INFO] Ignoring 'VPWR VGND'                                                     
-[INFO] Writing abstract LEF…                                                    
-[INFO] Not specifiying -pinonly (nets connected to pins on the same layer are   
-declared as part of the pin)…                                                   
-Generating LEF output /work/flow/m1000/runs/ci/60-magic-writelef/ak130_1000.lef 
-for cell ak130_1000:                                                            
-Diagnostic:  Write LEF header for cell ak130_1000                               
-Diagnostic:  Writing LEF output for cell ak130_1000                             
+      150 |   0.8029 |  1.499739e+06 |   +0.19% |  2.05e-12 |                   
+      160 |   0.8021 |  1.504873e+06 |   +0.34% |  3.33e-12 |                   
+      170 |   0.8013 |  1.514920e+06 |   +0.67% |  5.42e-12 |                   
+      180 |   0.7988 |  1.531083e+06 |   +1.07% |  8.82e-12 |                   
+      190 |   0.7936 |  1.556289e+06 |   +1.65% |  1.43e-11 |                   
+      200 |   0.7830 |  1.592415e+06 |   +2.32% |  2.32e-11 |                   
+      210 |   0.7653 |  1.636793e+06 |   +2.79% |  3.77e-11 |                   
+      220 |   0.7411 |  1.678517e+06 |   +2.55% |  6.11e-11 |                   
+      230 |   0.7142 |  1.710777e+06 |   +1.92% |  9.92e-11 |                   
+      240 |   0.6880 |  1.738794e+06 |   +1.64% |  1.61e-10 |                   
+      250 |   0.6573 |  1.737697e+06 |   -0.06% |  2.62e-10 |                   
+      260 |   0.6251 |  1.778183e+06 |   +2.33% |  4.25e-10 |                   
+      270 |   0.5923 |  1.821912e+06 |   +2.46% |  6.89e-10 |                   
+      280 |   0.5592 |  1.813304e+06 |   -0.47% |  1.12e-09 |                   
+      290 |   0.5218 |  1.816322e+06 |   +0.17% |  1.83e-09 |                   
+      300 |   0.4776 |  1.814345e+06 |   -0.11% |  2.97e-09 |                   
+      310 |   0.4376 |  1.815136e+06 |   +0.04% |  4.84e-09 |                   
+      320 |   0.3908 |  1.811597e+06 |   -0.19% |  7.88e-09 |                   
+      330 |   0.3518 |  1.802822e+06 |   -0.48% |  1.28e-08 |                   
+      340 |   0.3200 |  1.786116e+06 |   -0.93% |  1.93e-08 |                   
+      350 |   0.2886 |  1.771890e+06 |   -0.80% |  2.84e-08 |                   
+      360 |   0.2593 |  1.762358e+06 |   -0.54% |  4.19e-08 |                   
+      370 |   0.2321 |  1.754630e+06 |   -0.44% |  6.17e-08 |                   
+      380 |   0.2058 |  1.750748e+06 |   -0.22% |  9.09e-08 |                   
+      390 |   0.1813 |  1.748097e+06 |   -0.15% |  1.34e-07 |                   
+      400 |   0.1580 |  1.746678e+06 |   -0.08% |  1.97e-07 |                   
+      410 |   0.1377 |  1.746461e+06 |   -0.01% |  2.90e-07 |                   
+      420 |   0.1194 |  1.747326e+06 |   +0.05% |  4.28e-07 |                   
+      430 |   0.1016 |  1.745123e+06 |   -0.13% |  6.30e-07 |                   
+      432 |   0.0991 |  1.742720e+06 |          |  7.08e-07 |                   
+---------------------------------------------------------------                 
+[INFO GPL-1001] Global placement finished at iteration 432                      
+[INFO GPL-1002] Placed Cell Area            396480.9308                         
+[INFO GPL-1003] Available Free Area         3227066.2624                        
+[INFO GPL-1004] Minimum Feasible Density        0.1300 (cell_area / free_area)  
+[INFO GPL-1006]   Suggested Target Densities:                                   
+[INFO GPL-1007]     - For 90% usage of free space: 0.1365                       
+[INFO GPL-1008]     - For 80% usage of free space: 0.1536                       
+[INFO GPL-1009]     - For 50% usage of free space: 0.2457                       
+[INFO GPL-1014] Final placement area: 396480.93 (+0.00%)                        
