@@ -1,0 +1,17 @@
+name: shell
+on:
+  workflow_dispatch:
+    inputs:
+      cmd:
+        description: "shell command"
+        default: "ls"
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/pdk
+          key: pdk-sky130A-librelane-3.0.17
+      - run: ${{ github.event.inputs.cmd }}
