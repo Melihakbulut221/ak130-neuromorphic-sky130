@@ -42,8 +42,9 @@ module ak_mesh (
                 // merge inputs never subscribe to merge outputs
                 assign sub[9*i + j] = (route[3*j +: 3] == i) && !(i >= 5 && j >= 5);
             end
-            // ready when every subscriber is ready (and there is at least one)
-            assign sr[i] = (|sub[9*i +: 9]) & (&(kr | ~sub[9*i +: 9]));
+            // ready when every subscriber is ready; the events of a source
+            // nobody listens to are dropped (it must not stall its processor)
+            assign sr[i] = &(kr | ~sub[9*i +: 9]);
         end
         for (j = 0; j < 9; j = j + 1) begin : g_snk
             wire [2:0] s     = route[3*j +: 3];
