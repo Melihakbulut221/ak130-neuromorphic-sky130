@@ -1,46 +1,46 @@
-Sat Dec  5 22:35:34 UTC 2026
+Sat Dec  5 22:38:56 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    default via: M4M5_PR                                                        
-[INFO DRT-0162] Library cell analysis.                                          
-[INFO DRT-0163] Instance analysis.                                              
-[INFO DRT-0164] Number of unique instances = 240.                               
-[INFO DRT-0168] Init region query.                                              
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 1480631.                          
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 255669.                          
-[INFO DRT-0033] via shape region query size = 46805.                            
-[INFO DRT-0033] met2 shape region query size = 28110.                           
-[INFO DRT-0033] via2 shape region query size = 37444.                           
-[INFO DRT-0033] met3 shape region query size = 28692.                           
-[INFO DRT-0033] via3 shape region query size = 37444.                           
-[INFO DRT-0033] met4 shape region query size = 12489.                           
-[INFO DRT-0033] via4 shape region query size = 504.                             
-[INFO DRT-0033] met5 shape region query size = 592.                             
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0078]   Complete 3096 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 230 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
+[INFO DRT-0035]   Complete met3 (guide).                                        
+[INFO DRT-0035]   Complete via3 (guide).                                        
+[INFO DRT-0035]   Complete met4 (guide).                                        
+[INFO DRT-0035]   Complete via4 (guide).                                        
+[INFO DRT-0035]   Complete met5 (guide).                                        
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
+[INFO DRT-0036] licon guide region query size = 0.                              
+[INFO DRT-0036] li1 guide region query size = 114562.                           
+[INFO DRT-0036] mcon guide region query size = 0.                               
+[INFO DRT-0036] met1 guide region query size = 105335.                          
+[INFO DRT-0036] via guide region query size = 0.                                
+[INFO DRT-0036] met2 guide region query size = 56288.                           
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 3950.                            
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 1782.                            
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 255.                             
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 615.20   
+(MB), peak = 614.88 (MB)                                                        
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 172632 vertical wires in 7 frboxes and 109540         
+horizontal wires in 8 frboxes.                                                  
+[INFO DRT-0186] Done with 14917 vertical wires in 7 frboxes and 29801 horizontal
+wires in 8 frboxes.                                                             
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:00:25, elapsed time = 00:00:13, memory = 1115.90  
+(MB), peak = 1115.65 (MB)                                                       
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 1115.96  
+(MB), peak = 1115.78 (MB)                                                       
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 0 violations.                                           
+    elapsed time = 00:00:17, memory = 1216.93 (MB).                             
+    Completing 20% with 0 violations.                                           
+    elapsed time = 00:00:37, memory = 1475.16 (MB).                             
