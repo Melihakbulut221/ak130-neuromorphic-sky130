@@ -1,0 +1,89 @@
+Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
+3.0.17: Pulling from librelane/librelane
+69899dceef2a: Pulling fs layer
+1da1f92cc7c0: Pulling fs layer
+1da1f92cc7c0: Verifying Checksum
+1da1f92cc7c0: Download complete
+69899dceef2a: Verifying Checksum
+69899dceef2a: Download complete
+69899dceef2a: Pull complete
+1da1f92cc7c0: Pull complete
+Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
+Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
+[21:09:03] INFO     Starting a new run of the 'Classic' flow with    flow.py:654
+                    the tag 'ci'.                                               
+[21:09:03] INFO     Starting…                                  sequential.py:339
+──────────────────────────────── Verilator Lint ────────────────────────────────
+[21:09:03] VERBOSE  Running 'Verilator.Lint' at                     step.py:1138
+                    'runs/ci/01-verilator-lint'…                                
+[21:09:03] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/01-verilator-lint/verilator-lint.log'…             
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_1500.v:112:55: Instance pin connected 
+by name with empty reference: 'lw_we'                                           
+  112 |                 .learn_en(1'b0), .learn_label(8'd0), .lw_we(),          
+.lw_addr(), .lw_wdata(), .learn_swapped()                                       
+      |                                                       ^~~~~             
+                          ... For warning description see                       
+https://verilator.org/warn/PINCONNECTEMPTY?v=5.044                              
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and
+lint_on around source to disable this message.                                  
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_1500.v:112:65: Instance pin connected 
+by name with empty reference: 'lw_addr'                                         
+  112 |                 .learn_en(1'b0), .learn_label(8'd0), .lw_we(),          
+.lw_addr(), .lw_wdata(), .learn_swapped()                                       
+      |                                                                 ^~~~~~~ 
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_1500.v:112:77: Instance pin connected 
+by name with empty reference: 'lw_wdata'                                        
+  112 |                 .learn_en(1'b0), .learn_label(8'd0), .lw_we(),          
+.lw_addr(), .lw_wdata(), .learn_swapped()                                       
+      |                                                                         
+^~~~~~~~                                                                        
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_1500.v:112:90: Instance pin connected 
+by name with empty reference: 'learn_swapped'                                   
+  112 |                 .learn_en(1'b0), .learn_label(8'd0), .lw_we(),          
+.lw_addr(), .lw_wdata(), .learn_swapped()                                       
+      |                                                                         
+^~~~~~~~~~~~~                                                                   
+%Warning-WIDTHEXPAND: /work/rtl/ak_scan.v:72:35: Operator SUB expects 17 bits on
+the RHS, but RHS's SIGNED generates 13 bits.                                    
+                                               : ... note: In instance          
+'ak130_1500.g_npu[3].u_core.u_scan'                                             
+   72 |     wire signed [16:0] gsum = sum - $signed({5'b0, lcnt * cfg_comp});   
+      |                                   ^                                     
+                      ... For warning description see                           
+https://verilator.org/warn/WIDTHEXPAND?v=5.044                                  
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on
+around source to disable this message.                                          
+%Error-MODMISSING: /work/rtl/ak_mem.v:41:5: Cannot find file containing module: 
+'sky130_sram_2kbyte_1rw1r_32x512_8'                                             
+   41 |     sky130_sram_2kbyte_1rw1r_32x512_8 u_sram (                          
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                                   
+                   ... For error description see                                
+https://verilator.org/warn/MODMISSING?v=5.044                                   
+                   ... This may be because there's no search path specified with
+-I<dir>.                                                                        
+                   ... Looked in:                                               
+                        sky130_sram_2kbyte_1rw1r_32x512_8                       
+                        sky130_sram_2kbyte_1rw1r_32x512_8.v                     
+                        sky130_sram_2kbyte_1rw1r_32x512_8.sv                    
+                        obj_dir/sky130_sram_2kbyte_1rw1r_32x512_8               
+                        obj_dir/sky130_sram_2kbyte_1rw1r_32x512_8.v             
+                        obj_dir/sky130_sram_2kbyte_1rw1r_32x512_8.sv            
+%Error-MODMISSING: /work/rtl/ak_mem.v:17:5: Cannot find file containing module: 
+'sky130_sram_2kbyte_1rw1r_32x512_8'                                             
+   17 |     sky130_sram_2kbyte_1rw1r_32x512_8 u_sram (                          
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                                   
+%Error: Exiting due to 2 error(s)                                               
+────────────────────────── Lint Timing Errors Checker ──────────────────────────
+[21:09:04] VERBOSE  Running 'Checker.LintTimingConstructs' at       step.py:1138
+                    'runs/ci/02-checker-linttimingconstructs'…                  
+[21:09:04] INFO     Check for Lint Timing Errors clear.           checker.py:412
+───────────────────────────── Lint Errors Checker ──────────────────────────────
+[21:09:04] VERBOSE  Running 'Checker.LintErrors' at                 step.py:1138
+                    'runs/ci/03-checker-linterrors'…                            
+[21:09:04] ERROR    2 Lint errors found.                          checker.py:127
+Classic - Stage 3 - Lint Errors Checker ╸                           2/80 0:00:00
+[21:09:04] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    2 Lint errors found.                                        
+[21:09:04] ERROR    LibreLane will now quit.                     __main__.py:190
