@@ -1,300 +1,121 @@
-      110 |   0.9942 |  8.907773e+04 |   +1.17% |  1.26e-14 |                   
-      120 |   0.9940 |  9.005127e+04 |   +1.09% |  2.06e-14 |                   
-      130 |   0.9938 |  9.146622e+04 |   +1.57% |  3.35e-14 |                   
-      140 |   0.9936 |  9.407605e+04 |   +2.85% |  5.45e-14 |                   
-      150 |   0.9933 |  9.838312e+04 |   +4.58% |  8.88e-14 |                   
-      160 |   0.9924 |  1.056143e+05 |   +7.35% |  1.44e-13 |                   
-      170 |   0.9910 |  1.162516e+05 |  +10.07% |  2.35e-13 |                   
-      180 |   0.9887 |  1.303553e+05 |  +12.13% |  3.82e-13 |                   
-      190 |   0.9851 |  1.494093e+05 |  +14.62% |  6.22e-13 |                   
-      200 |   0.9796 |  1.729044e+05 |  +15.73% |  1.01e-12 |                   
-      210 |   0.9731 |  2.008785e+05 |  +16.18% |  1.64e-12 |                   
-      220 |   0.9646 |  2.347777e+05 |  +16.88% |  2.66e-12 |                   
-      230 |   0.9525 |  2.790443e+05 |  +18.85% |  4.32e-12 |                   
-      240 |   0.9377 |  3.317001e+05 |  +18.87% |  6.99e-12 |                   
-      250 |   0.9165 |  3.893746e+05 |  +17.39% |  1.13e-11 |                   
-      260 |   0.8879 |  4.474794e+05 |  +14.92% |  1.83e-11 |                   
-      270 |   0.8557 |  5.027977e+05 |  +12.36% |  2.96e-11 |                   
-      280 |   0.8175 |  5.524193e+05 |   +9.87% |  4.80e-11 |                   
-      290 |   0.7797 |  5.953972e+05 |   +7.78% |  7.79e-11 |                   
-      300 |   0.7396 |  6.273309e+05 |   +5.36% |  1.26e-10 |                   
-      310 |   0.6930 |  6.446352e+05 |   +2.76% |  2.05e-10 |                   
-      320 |   0.6478 |  6.655277e+05 |   +3.24% |  3.34e-10 |                   
-      330 |   0.5962 |  6.805852e+05 |   +2.26% |  5.43e-10 |                   
-[INFO GPL-0038] Routability snapshot saved at iter = 331                        
-      330 |   0.5962 |  6.805852e+05 |          |           |                   
-      340 |   0.5441 |  6.945887e+05 |   +2.06% |  8.83e-10 |                   
-      350 |   0.4989 |  6.939452e+05 |   -0.09% |  1.44e-09 |                   
-      360 |   0.4539 |  6.875984e+05 |   -0.91% |  2.34e-09 |                   
-      370 |   0.4106 |  6.862130e+05 |   -0.20% |  3.81e-09 |                   
-      380 |   0.3692 |  6.829773e+05 |   -0.47% |  6.21e-09 |                   
-      390 |   0.3338 |  6.738321e+05 |   -1.34% |  9.91e-09 |                   
-      400 |   0.3030 |  6.669568e+05 |   -1.02% |  1.46e-08 |                   
-[INFO GPL-0040] Routability iteration: 1                                        
-[20:59:35] WARNING  [GRT-0281] Net _13587_ has a large fanout of openroad.py:314
-                    4097 terminals.                                             
-[20:59:35] WARNING  [GRT-0281] Net _13605_ has a large fanout of openroad.py:314
-                    1785 terminals.                                             
-[20:59:35] WARNING  [GRT-0281] Net _13606_ has a large fanout of openroad.py:314
-                    1510 terminals.                                             
-[20:59:35] WARNING  [GRT-0281] Net _13622_ has a large fanout of openroad.py:314
-                    1025 terminals.                                             
-[20:59:35] WARNING  [GRT-0281] Net clk has a large fanout of     openroad.py:314
-                    10947 terminals.                                            
-[INFO GPL-0041] Total routing overflow: 2.3787                                  
-[INFO GPL-0042] Number of overflowed tiles: 47 (0.18%)                          
-[INFO GPL-0043] Average top 0.5% routing congestion: 0.9897                     
-[INFO GPL-0044] Average top 1.0% routing congestion: 0.9403                     
-[INFO GPL-0045] Average top 2.0% routing congestion: 0.8868                     
-[INFO GPL-0046] Average top 5.0% routing congestion: 0.8134                     
-[INFO GPL-0047] Routability iteration weighted routing congestion: 0.9650       
-[INFO GPL-0050] Weighted routing congestion is lower than target routing        
-congestion(1.0100), end routability optimization.                               
-[INFO GPL-0090] Routability finished. Target routing congestion achieved        
-succesfully.                                                                    
-Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
----------------------------------------------------------------                 
-      410 |   0.2768 |  6.610562e+05 |   -0.88% |  2.15e-08 |                   
-      420 |   0.2491 |  6.564848e+05 |   -0.69% |  3.17e-08 |                   
-      430 |   0.2223 |  6.531386e+05 |   -0.51% |  4.67e-08 |                   
-      440 |   0.1947 |  6.507614e+05 |   -0.36% |  6.88e-08 |                   
-      450 |   0.1700 |  6.496813e+05 |   -0.17% |  1.01e-07 |                   
-      460 |   0.1483 |  6.486787e+05 |   -0.15% |  1.49e-07 |                   
-      470 |   0.1290 |  6.492539e+05 |   +0.09% |  2.20e-07 |                   
-      480 |   0.1109 |  6.493597e+05 |   +0.02% |  3.24e-07 |                   
-      487 |   0.0994 |  6.501459e+05 |          |  4.42e-07 |                   
----------------------------------------------------------------                 
-[INFO GPL-1001] Global placement finished at iteration 487                      
-[INFO GPL-1003] Routability mode iteration count: 70                            
-[INFO GPL-1005] Routability final weighted congestion: 0.8683                   
-[INFO GPL-1002] Placed Cell Area            556468.3721                         
-[INFO GPL-1003] Available Free Area         1202969.9936                        
-[INFO GPL-1004] Minimum Feasible Density        0.4700 (cell_area / free_area)  
-[INFO GPL-1006]   Suggested Target Densities:                                   
-[INFO GPL-1007]     - For 90% usage of free space: 0.5140                       
-[INFO GPL-1008]     - For 80% usage of free space: 0.5782                       
-[INFO GPL-1009]     - For 50% usage of free space: 0.9252                       
-[INFO GPL-1011] Original area (um^2): 556468.37                                 
-[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)           
-[INFO GPL-1014] Final placement area: 556468.37 (+0.00%)                        
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Fill cell                               814    3055.43                        
-  Tap cell                              17382   21748.36                        
-  Inverter                                 89     334.07                        
-  Sequential cell                       10946  232835.81                        
-  Multi-Input combinational cell        24287  259042.19                        
-  Total                                 53518  517015.86                        
-Writing OpenROAD database to                                                    
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
-Writing netlist to                                                              
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.nl.v'…          
-Writing powered netlist to                                                      
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.pnl.v'…         
-Writing layout to                                                               
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.def'…           
-Writing timing constraints to                                                   
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.sdc'…           
-───────────────────────────── Write Verilog Header ─────────────────────────────
-[20:59:40] VERBOSE  Running 'Odb.WriteVerilogHeader' at             step.py:1138
-                    'runs/ci/29-odb-writeverilogheader'…                        
-[20:59:40] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/29-odb-writeverilogheader/odb-writever             
-                    ilogheader.log'…                                            
-───────────────────────── Power Grid Violation Checker ─────────────────────────
-[20:59:41] VERBOSE  Running 'Checker.PowerGridViolations' at        step.py:1138
-                    'runs/ci/30-checker-powergridviolations'…                   
-[20:59:41] INFO     Check for power grid violations (as reported  checker.py:131
-                    by OpenROAD PSM- you may ignore these if LVS                
-                    passes) clear.                                              
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[20:59:41] VERBOSE  Running 'OpenROAD.STAMidPNR' at                 step.py:1138
-                    'runs/ci/31-openroad-stamidpnr'…                            
-[20:59:41] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/31-openroad-stamidpnr/openroad-stamidp             
-                    nr.log'…                                                    
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading OpenROAD database at                                                    
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 8.0                                             
-[INFO] Setting input delay to: 8.0                                              
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-──────────────────── Repair Design (Post-Global Placement) ─────────────────────
-[21:00:23] VERBOSE  Running 'OpenROAD.RepairDesignPostGPL' at       step.py:1138
-                    'runs/ci/32-openroad-repairdesignpostgpl'…                  
-[21:00:23] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/32-openroad-repairdesignpostgpl/openro             
-                    ad-repairdesignpostgpl.log'…                                
-Reading timing models for corner max_tt_025C_1v80…                              
-Reading timing library for the 'max_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing models for corner min_ss_100C_1v60…                              
-Reading timing library for the 'min_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[21:00:24] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
-Reading timing models for corner max_ff_n40C_1v95…                              
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-Reading timing models for corner nom_ff_n40C_1v95…                              
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[21:00:24] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing models for corner max_ss_100C_1v60…                              
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[21:00:24] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing models for corner min_tt_025C_1v80…                              
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[21:00:24] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
-Reading timing models for corner nom_ss_100C_1v60…                              
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[21:00:25] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[21:00:25] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 8.0                                             
-[INFO] Setting input delay to: 8.0                                              
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 4 sky130_fd_sc_hd__clkdlybuf4s25_1 input buffers.      
-[INFO RSZ-0028] Inserted 3 sky130_fd_sc_hd__clkdlybuf4s25_1 output buffers.     
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 50.0 -cap_margin 40.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     35335           
-     1000 |     +0.0% |       0 |       0 |             0 |     34335           
-     2000 |     +0.0% |       0 |       0 |             0 |     33335           
-     3000 |     +1.0% |       8 |     670 |            38 |     32335           
-     4000 |     +1.2% |       9 |     775 |            41 |     31335           
-     5000 |     +1.5% |      11 |     960 |            44 |     30335           
-     6000 |     +1.5% |      13 |     972 |            47 |     29335           
-     7000 |     +1.7% |      13 |    1128 |            49 |     28335           
-     8000 |     +1.7% |      13 |    1128 |            49 |     27335           
-     9000 |     +2.4% |      16 |    1638 |            58 |     26335           
-    10000 |     +2.4% |      16 |    1638 |            58 |     25335           
-    11000 |     +2.4% |      16 |    1638 |            58 |     24335           
-    12000 |     +2.4% |      16 |    1638 |            58 |     23335           
-    13000 |     +7.1% |      23 |    4823 |            89 |     22335           
-Classic - Stage 32 - Repair Design (Post-Global Placement) ━━╸     31/80 0:08:19
-[21:05:46] WARNING  The following warnings were generated by the     flow.py:699
-                    flow:                                                       
-[21:05:46] WARNING  [Checker.LintWarnings] 20 Lint warnings found.   flow.py:701
-[21:05:46] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
-                    defined. Using generic fallback SDC for OpenROAD            
-                    PnR steps.                                                  
-[21:05:46] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
-                    not defined. Using generic fallback SDC for                 
-                    OpenROAD PnR steps.                                         
-[21:05:46] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net        flow.py:701
-                    _13587_ has a large fanout of 4097 terminals.               
-                    (and 4 similar warnings)                                    
-[21:05:46] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba            
-                    5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc            
-                    _hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line              
-                    1, library sky130_fd_sc_hd__tt_025C_1v80 already            
-                    exists. (and 5 similar warnings)                            
-[21:05:46] ERROR    The flow has encountered an unexpected       __main__.py:185
-                    error:                                                      
-                    OpenROAD.RepairDesignPostGPL failed with an                 
-                    unexpected error. Please check                              
-                    'runs/ci/32-openroad-repairdesignpostgpl/ope                
-                    nroad-repairdesignpostgpl.log' and unless                   
-                    you wrote the step yourself, file an issue.                 
-                    Last 10 lines:                                              
-                                 4000 |     +1.2% |       9 |                   
-                    775 |            41 |     31335                             
-                                 5000 |     +1.5% |      11 |                   
-                    960 |            44 |     30335                             
-                                 6000 |     +1.5% |      13 |                   
-                    972 |            47 |     29335                             
-                                 7000 |     +1.7% |      13 |                   
-                    1128 |            49 |     28335                            
-                                 8000 |     +1.7% |      13 |                   
-                    1128 |            49 |     27335                            
-                                 9000 |     +2.4% |      16 |                   
-                    1638 |            58 |     26335                            
-                                10000 |     +2.4% |      16 |                   
-                    1638 |            58 |     25335                            
-                                11000 |     +2.4% |      16 |                   
-                    1638 |            58 |     24335                            
-                                12000 |     +2.4% |      16 |                   
-                    1638 |            58 |     23335                            
-                                13000 |     +7.1% |      23 |                   
-                    4823 |            89 |     22335                            
-                                                                                
-[21:05:46] ERROR    LibreLane will now quit.                     __main__.py:186
+Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
+3.0.17: Pulling from librelane/librelane
+69899dceef2a: Pulling fs layer
+1da1f92cc7c0: Pulling fs layer
+1da1f92cc7c0: Verifying Checksum
+1da1f92cc7c0: Download complete
+69899dceef2a: Verifying Checksum
+69899dceef2a: Download complete
+69899dceef2a: Pull complete
+1da1f92cc7c0: Pull complete
+Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
+Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
+[21:10:33] INFO     Starting a new run of the 'Classic' flow with    flow.py:654
+                    the tag 'ci'.                                               
+[21:10:33] INFO     Starting…                                  sequential.py:339
+──────────────────────────────── Verilator Lint ────────────────────────────────
+[21:10:33] VERBOSE  Running 'Verilator.Lint' at                     step.py:1138
+                    'runs/ci/01-verilator-lint'…                                
+[21:10:33] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/01-verilator-lint/verilator-lint.log'…             
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:10: Instance pin connected  
+by name with empty reference: 'out_valid'                                       
+   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
+.out_c(), .out_v(),                                                             
+      |          ^~~~~~~~~                                                      
+                          ... For warning description see                       
+https://verilator.org/warn/PINCONNECTEMPTY?v=5.044                              
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and
+lint_on around source to disable this message.                                  
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:42: Instance pin connected  
+by name with empty reference: 'out_eof'                                         
+   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
+.out_c(), .out_v(),                                                             
+      |                                          ^~~~~~~                        
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:54: Instance pin connected  
+by name with empty reference: 'out_x'                                           
+   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
+.out_c(), .out_v(),                                                             
+      |                                                      ^~~~~              
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:64: Instance pin connected  
+by name with empty reference: 'out_y'                                           
+   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
+.out_c(), .out_v(),                                                             
+      |                                                                ^~~~~    
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:74: Instance pin connected  
+by name with empty reference: 'out_c'                                           
+   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
+.out_c(), .out_v(),                                                             
+      |                                                                         
+^~~~~                                                                           
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:63:84: Instance pin connected  
+by name with empty reference: 'out_v'                                           
+   63 |         .out_valid(), .out_ready(1'b1), .out_eof(), .out_x(), .out_y(), 
+.out_c(), .out_v(),                                                             
+      |                                                                         
+^~~~~                                                                           
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:47: Instance pin connected  
+by name with empty reference: 'lw_we'                                           
+   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
+.lw_wdata(), .learn_swapped()                                                   
+      |                                               ^~~~~                     
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:57: Instance pin connected  
+by name with empty reference: 'lw_addr'                                         
+   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
+.lw_wdata(), .learn_swapped()                                                   
+      |                                                         ^~~~~~~         
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:69: Instance pin connected  
+by name with empty reference: 'lw_wdata'                                        
+   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
+.lw_wdata(), .learn_swapped()                                                   
+      |                                                                         
+^~~~~~~~                                                                        
+%Warning-PINCONNECTEMPTY: /work/rtl/ak130_pico.v:68:82: Instance pin connected  
+by name with empty reference: 'learn_swapped'                                   
+   68 |         .learn_en(1'b0), .learn_label(8'd0), .lw_we(), .lw_addr(),      
+.lw_wdata(), .learn_swapped()                                                   
+      |                                                                         
+^~~~~~~~~~~~~                                                                   
+%Warning-WIDTHEXPAND: /work/rtl/ak_scan.v:72:35: Operator SUB expects 17 bits on
+the RHS, but RHS's SIGNED generates 13 bits.                                    
+                                               : ... note: In instance          
+'ak130_pico.u_core.u_scan'                                                      
+   72 |     wire signed [16:0] gsum = sum - $signed({5'b0, lcnt * cfg_comp});   
+      |                                   ^                                     
+                      ... For warning description see                           
+https://verilator.org/warn/WIDTHEXPAND?v=5.044                                  
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on
+around source to disable this message.                                          
+%Error-MODMISSING: /work/rtl/ak_mem.v:57:13: Cannot find file containing module:
+'sky130_sram_1kbyte_1rw1r_32x256_8'                                             
+   57 |             sky130_sram_1kbyte_1rw1r_32x256_8 u_sram (                  
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                           
+                   ... For error description see                                
+https://verilator.org/warn/MODMISSING?v=5.044                                   
+                   ... This may be because there's no search path specified with
+-I<dir>.                                                                        
+                   ... Looked in:                                               
+                        sky130_sram_1kbyte_1rw1r_32x256_8                       
+                        sky130_sram_1kbyte_1rw1r_32x256_8.v                     
+                        sky130_sram_1kbyte_1rw1r_32x256_8.sv                    
+                        obj_dir/sky130_sram_1kbyte_1rw1r_32x256_8               
+                        obj_dir/sky130_sram_1kbyte_1rw1r_32x256_8.v             
+                        obj_dir/sky130_sram_1kbyte_1rw1r_32x256_8.sv            
+%Error-MODMISSING: /work/rtl/ak_mem.v:24:13: Cannot find file containing module:
+'sky130_sram_1kbyte_1rw1r_32x256_8'                                             
+   24 |             sky130_sram_1kbyte_1rw1r_32x256_8 u_sram (                  
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                           
+%Error: Exiting due to 2 error(s)                                               
+────────────────────────── Lint Timing Errors Checker ──────────────────────────
+[21:10:34] VERBOSE  Running 'Checker.LintTimingConstructs' at       step.py:1138
+                    'runs/ci/02-checker-linttimingconstructs'…                  
+[21:10:34] INFO     Check for Lint Timing Errors clear.           checker.py:412
+───────────────────────────── Lint Errors Checker ──────────────────────────────
+[21:10:34] VERBOSE  Running 'Checker.LintErrors' at                 step.py:1138
+                    'runs/ci/03-checker-linterrors'…                            
+[21:10:34] ERROR    2 Lint errors found.                          checker.py:127
+Classic - Stage 3 - Lint Errors Checker ╸                           2/80 0:00:00
+[21:10:34] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    2 Lint errors found.                                        
+[21:10:34] ERROR    LibreLane will now quit.                     __main__.py:190
