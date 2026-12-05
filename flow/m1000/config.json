@@ -21,8 +21,8 @@
     "DIE_AREA": [
         0,
         0,
-        2100,
-        2450
+        2400,
+        2700
     ],
     "PL_TARGET_DENSITY_PCT": 25,
     "MACROS": {
@@ -44,71 +44,71 @@
             "instances": {
                 "g_npu[0].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
-                        70
+                        80,
+                        80
                     ],
                     "orientation": "N"
                 },
                 "g_npu[0].u_pmem.g512.u_sram": {
                     "location": [
-                        1345,
-                        70
+                        1640,
+                        80
                     ],
                     "orientation": "N"
                 },
                 "g_npu[1].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
-                        540
+                        80,
+                        610
                     ],
                     "orientation": "N"
                 },
                 "g_npu[1].u_pmem.g512.u_sram": {
                     "location": [
-                        1345,
-                        540
+                        1640,
+                        610
                     ],
                     "orientation": "N"
                 },
                 "g_npu[2].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
-                        1010
+                        80,
+                        1140
                     ],
                     "orientation": "N"
                 },
                 "g_npu[2].u_pmem.g512.u_sram": {
                     "location": [
-                        1345,
-                        1010
+                        1640,
+                        1140
                     ],
                     "orientation": "N"
                 },
                 "g_npu[3].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
-                        1480
+                        80,
+                        1670
                     ],
                     "orientation": "N"
                 },
                 "g_npu[3].u_pmem.g512.u_sram": {
                     "location": [
-                        1345,
-                        1480
+                        1640,
+                        1670
                     ],
                     "orientation": "N"
                 },
                 "u_ram.u_sram0": {
                     "location": [
-                        70,
-                        1950
+                        80,
+                        2200
                     ],
                     "orientation": "N"
                 },
                 "u_ram.u_sram1": {
                     "location": [
-                        1345,
-                        1950
+                        1640,
+                        2200
                     ],
                     "orientation": "N"
                 }
