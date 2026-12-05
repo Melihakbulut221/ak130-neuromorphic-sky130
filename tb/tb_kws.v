@@ -46,7 +46,6 @@ module tb_kws;
         $readmemh("build/kws_exp.hex", exp);
 `ifndef VERILATOR
         vcd_on = $value$plusargs("vcd=%s", vcd_file);
-        if (vcd_on) begin $dumpfile(vcd_file); $dumpvars(0, dut); $dumpoff; end
 `else
         vcd_on = 0;
 `endif
@@ -64,8 +63,9 @@ module tb_kws;
             #2000; t = 0;
             while (busy && t < 100000) begin #400; t = t + 1; end
 `ifndef VERILATOR
-            if (vcd_on && seq == 1) $dumpon;
-            if (vcd_on && seq == 2) $dumpoff;
+            // activity window for the power estimate: one whole clip, then stop
+            if (vcd_on && seq == 1) begin $dumpfile(vcd_file); $dumpvars(0, dut); end
+            if (vcd_on && seq == 2) begin $display("activity window written"); $finish; end
 `endif
             for (fr = 0; fr < NFRM; fr = fr + 1) begin
                 csn = 0; #160; spi_bits(8'h04, 8);

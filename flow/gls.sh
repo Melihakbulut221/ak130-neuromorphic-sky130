@@ -22,7 +22,8 @@ for t in $tests; do
   iverilog -g2012 -DFUNCTIONAL -DUNIT_DELAY=#1 -I build -s $top -o build/gls/$top.vvp \
       tb/$top.v "$NL" build/gls/sky130_sram_*.v \
       $PDK/libs.ref/sky130_fd_sc_hd/verilog/primitives.v $PDK/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v 2>&1 | grep -v "warning" | head -20
-  timeout 3000 vvp build/gls/$top.vvp $args +vcd=build/gls/$top.vcd > build/gls/$top.log 2>&1
+  timeout 3000 vvp build/gls/$top.vvp $args > build/gls/$top.log 2>&1
+  timeout 3000 vvp build/gls/$top.vvp $args +vcd=build/gls/$top.vcd 2>&1 | grep "activity window"
   echo "same-word read/write warnings of the SRAM models: $(grep -c simultaneously build/gls/$top.log)"
   grep -v "WARNING\|readmemh\|^VCD" build/gls/$top.log | tail -8
   ls -la build/gls/$top.vcd 2>/dev/null

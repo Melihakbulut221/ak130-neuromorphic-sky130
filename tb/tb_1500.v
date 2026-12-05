@@ -67,7 +67,6 @@ module tb_1500;
         $readmemh("build/m1500_exp.hex", exp);
 `ifndef VERILATOR
         vcd_on = $value$plusargs("vcd=%s", vcd_file);
-        if (vcd_on) begin $dumpfile(vcd_file); $dumpvars(0, dut); $dumpoff; end
 `else
         vcd_on = 0;
 `endif
@@ -94,7 +93,10 @@ module tb_1500;
             #160 csn = 1;
 `ifndef VERILATOR
             // activity window for the power estimate: 20000 clock cycles of frame 1, from its last event
-            if (vcd_on && img == 1) begin $dumpon; #800000 $dumpoff; end
+            if (vcd_on && img == 1) begin
+                $dumpfile(vcd_file); $dumpvars(0, dut); #800000;
+                $display("activity window written"); $finish;
+            end
 `endif
             #2000;
             t = 0;
