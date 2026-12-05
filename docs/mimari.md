@@ -1,0 +1,62 @@
+# AK130 mimarisi
+
+Üç çip aynı sinirsel işlemci çekirdeğini (`rtl/ak_core.v`) kullanır. Fark, çekirdek sayısı, bellek boyu ve çevresindeki sistemdir.
+
+| Çip | Karşılığı | İçerik |
+|---|---|---|
+| AK130-Pico | Akida Pico | 1 işlemci (tüm katmanlar sırayla aynı donanımda), 2 × 1 kB SRAM, SPI |
+| AK130-1500 | AKD1500 | 4 işlemci, olay ağı, 8 × 2 kB SRAM, SPI + paralel olay giriş/çıkışı, CPU yok |
+| AK130-1000 | AKD1000 | AK130-1500 + RISC-V CPU (PicoRV32), 4 kB program belleği, UART/GPIO, çip üstü öğrenme |
+
+## Olay
+
+23 bitlik sözcük: `{eof, c[7:0], y[4:0], x[4:0], v[3:0]}`. `v` 1–4 bitlik aktivasyon, `eof` çerçeve sonu işaretidir.
+Sıfır değerli piksel ya da nöron olay üretmez; hesap yükü olay sayısıyla orantılıdır.
+
+## Sinirsel işlemci
+
+İki yarım vardır ve aynı iki belleği paylaşırlar (ağırlık belleği 32 bit sözcük, potansiyel belleği 16 bit).
+
+**Toplayıcı (`ak_acc.v`).** Gelen her olay (x, y, c, v) için çekirdeğin kapsadığı her nöronun potansiyeline `v × w` ekler.
+Evrişimde hedef nöron `((y+pad−ky)/s, (x+pad−kx)/s)`, ağırlık dizini `f·(C·K²) + c·K² + ky·K + kx` olur.
+Tam bağlı katmanda ağırlık dizini `f·N + (y·W + x)·C + c`. Ağırlıklar 1, 2 ya da 4 bittir (sözcük başına 32/16/8 ağırlık);
+çarpıcı 4×4 bittir. Her güncelleme iki saat çevrimidir (oku, yaz); potansiyel 16 bitte doyurulur.
+
+**Tarayıcı (`ak_scan.v`).** Çerçeve sonu geldiğinde her nöronu bir kez dolaşır:
+`a = clamp((potansiyel + bias[f]) >> shift, 0, amax)`. `a ≠ 0` ise (x, y, f, a) olayı gönderir, potansiyeli sıfırlar.
+En güçlü nöronu (sınıflandırma sonucu) da tutar.
+
+**Sıralayıcı (`ak_core.v`).** Katman tanımlayıcıları ağırlık belleğinin başında durur (katman başına 8 sözcük).
+Bir işlemci birden çok katman yürütüyorsa, L katmanı taranırken çıkan her olay doğrudan L+1 katmanının
+potansiyellerine dağıtılır; katmanlar arasında olay tamponu gerekmez. Açılışta tüm potansiyeller sıfırlanır.
+
+## Olay ağı (`ak_mesh.v`)
+
+Her alıcı bir kaynak seçer (alıcı başına 3 bit). Bir kaynağı birden çok alıcı dinleyebilir (yayın).
+İki birleştirici, iki kaynağın çerçevelerini tek çerçevede toplar. Böylece bir katman iki işlemciye bölünebilir:
+ikisi de aynı girişi alır, her biri süzgeçlerin yarısını hesaplar, çıkış kanalına bir kayma eklenir.
+
+## Çip üstü öğrenme (`ak_learn.v`, yalnız AK130-1000)
+
+Son tam bağlı katman 1 bit ağırlık ve 1 bit girişle çalışır. Etiketli bir çerçevede:
+
+1. Etiketin sınıfına ait nöronlardan en güçlüsü seçilir (daha önce çok öğrenmiş nöronlar ceza alır: rekabet).
+2. Bu nöronun en çok `n_swap` ağırlığı, bu çerçevede susmuş girişlerden ateşlemiş girişlere taşınır.
+   Nöron başına ağırlık sayısı değişmez.
+3. `n_swap` (plastisite) her öğrenmede bir tabana doğru azalır; öğrenme sayacı bir artar.
+
+Hiç öğrenmemiş nöronlar sınıflandırmada kazanamaz. Devre bit-seridir: ağırlık satırı üzerinde iki geçiş (say, taşı).
+
+## AK130-1000 sistemi
+
+CPU ham 8 bit pikselleri posta kutusu yazmacından alır, olaya çevirir (`piksel >> 4`, sıfırlar atlanır),
+çerçeveyi işlemcilere gönderir, gerekirse öğrenmeyi açar, sonucu ana bilgisayara, UART'a ve GPIO'ya yazar.
+SPI kapısı önyükleme içindir: program belleğini ve sinir belleklerini doldurur, CPU'yu serbest bırakır.
+
+## Akida'dan farklar
+
+- Ölçek: 80 (AKD1000) ya da 32 (AKD1500) yerine 4 işlemci; işlemci başına 100 kB yerine 4 kB bellek.
+- Giriş 4 bit piksel (Akida 8 bit). İşlemci başına 8 paralel motor yerine tek seri motor.
+- Havuzlama yok (adım 2 evrişim kullanılır). Akida 2'nin 8 bit ağırlıkları, zamansal katmanları ve ViT bloğu yok.
+- Cortex-M4 yerine açık kaynak PicoRV32. PCIe/USB yok; SPI, UART ve paralel olay kapıları var.
+- Öğrenme kuralının rastgele seçimi basitleştirildi: başlangıç sözcüğü 16 bit LFSR ile seçilir, sözcük içinde sıra sabittir.
