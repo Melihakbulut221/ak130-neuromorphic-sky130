@@ -15,7 +15,7 @@
         "AK_SRAM_MACRO"
     ],
     "CLOCK_PORT": "clk",
-    "CLOCK_PERIOD": 40,
+    "CLOCK_PERIOD": 50,
     "FP_SIZING": "absolute",
     "DIE_AREA": [
         0,
@@ -108,5 +108,8 @@
     ],
     "ERROR_ON_MAGIC_DRC": false,
     "ERROR_ON_KLAYOUT_DRC": false,
-    "ERROR_ON_LVS_ERROR": false
+    "ERROR_ON_LVS_ERROR": false,
+    "MAGIC_DRC_USE_GDS": false,
+    "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
+    "ERROR_ON_XOR_ERROR": false
 }

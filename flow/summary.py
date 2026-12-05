@@ -44,3 +44,16 @@ if not os.path.exists(mfile):
         for lg in sorted(glob.glob(os.path.join(last[-1], '*.log')) + glob.glob(os.path.join(last[-1], '*.rpt'))):
             print('=====', lg)
             print(''.join(l for l in open(lg, errors='replace').readlines() if 'STA-1140' not in l and 'Reading timing' not in l)[-5000:])
+
+# details of the slow-corner electrical violations and the worst timing path
+sta = sorted(glob.glob(os.path.join(run, '*-openroad-stapostpnr')))
+if sta:
+    d = os.path.join(sta[-1], 'nom_ss_100C_1v60')
+    print('STA files:', sorted(os.listdir(d))[:30] if os.path.isdir(d) else os.listdir(sta[-1])[:30])
+    for name in ('checks.rpt', 'violator_list.rpt', 'max.rpt'):
+        f = os.path.join(d, name)
+        if os.path.exists(f):
+            lines = open(f, errors='replace').readlines()
+            print('=====', name, len(lines), 'lines')
+            print(''.join(lines[:70])[:6000])
+            shutil.copy(f, os.path.join(out, 'ss_' + name))
