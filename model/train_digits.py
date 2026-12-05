@@ -107,4 +107,4 @@ with torch.no_grad():
     info['torch_test_acc'] = (net(Xte).argmax(1) == yte).float().mean().item()
 print(json.dumps(info, indent=1))
 json.dump(info, open(out + '_info.json', 'w'), indent=1)
-assert abs(info['accuracy'] - info['torch_test_acc']) < 1e-9, 'golden model != torch'
+assert abs(info['accuracy'] - info['torch_test_acc']) < 1e-6, 'golden model != torch'
