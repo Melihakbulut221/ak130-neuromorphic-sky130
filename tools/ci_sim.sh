@@ -44,3 +44,10 @@ verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1000 -M
     tb/tb_1000.v rtl/*.v build/picorv32.v > build/vl_1000.log 2>&1 || (tail -40 build/vl_1000.log; exit 1)
 build/vl_1000/Vtb_1000 | tee build/sim_1000.log
 grep -q '^PASS' build/sim_1000.log
+
+echo "== random-network regression"
+(cd model && python3 random_nets.py ../build/rand 300 1)
+verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_rand -Mdir build/vl_rand \
+    tb/tb_rand.v rtl/*.v > build/vl_rand.log 2>&1 || (tail -40 build/vl_rand.log; exit 1)
+build/vl_rand/Vtb_rand | tee build/sim_rand.log
+grep -q '^PASS' build/sim_rand.log
