@@ -3,7 +3,7 @@
 # OpenRAM behavioural SRAM models.  usage: flow/gls.sh <chip>
 chip=$1
 case $chip in
-  pico|pico_b)  top=tb_pico;  tb=tb/tb_pico.v;  args="+nimg=25 +vcd=build/gls/pico.vcd";;
+  pico|pico_b)  top=tb_pico;  tb=tb/tb_pico.v;  args="+nimg=25 +vcd=build/gls/$chip.vcd";;
   m1500) top=tb_1500;  tb=tb/tb_1500.v;  args="+nimg=2 +vcd=build/gls/m1500.vcd";;
   m1000) top=tb_1000;  tb=tb/tb_1000.v;  args="+nfr=3";;
 esac
@@ -24,5 +24,5 @@ grep -v "WARNING\|readmemh" build/gls/$chip.log | tail -15
 ls -la build/gls/*.vcd 2>/dev/null
 echo "== power"
 docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work -e PDK=/pdk/${PDK#$HOME/pdk/} -e DESIGN=$design -e CHIP=$chip -e SCOPE=$top/dut \
-    ghcr.io/librelane/librelane:3.0.17 openroad -exit flow/power.tcl 2>&1 | grep -v "STA-1140\|^\[WARNING" | tail -40
+    ghcr.io/librelane/librelane:3.0.17 sta -exit flow/power.tcl 2>&1 | grep -v "STA-1140\|^\[WARNING" | tail -40
 rm -f build/gls/*.vcd
