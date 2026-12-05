@@ -1,15 +1,13 @@
-            10230700 WARNING: Writing and reading addr0=00110011 and addr1=00110011 simultaneously!
-            10230780 WARNING: Writing and reading addr0=00110100 and addr1=00110100 simultaneously!
-            10231340 WARNING: Writing and reading addr0=00110000 and addr1=00110000 simultaneously!
-            10231420 WARNING: Writing and reading addr0=00110001 and addr1=00110001 simultaneously!
-            10231500 WARNING: Writing and reading addr0=00110010 and addr1=00110010 simultaneously!
-            10231580 WARNING: Writing and reading addr0=00110011 and addr1=00110011 simultaneously!
-            10231660 WARNING: Writing and reading addr0=00110100 and addr1=00110100 simultaneously!
-            10231980 WARNING: Writing and reading addr0=00110000 and addr1=00110000 simultaneously!
-            10232060 WARNING: Writing and reading addr0=00110001 and addr1=00110001 simultaneously!
-            10232140 WARNING: Writing and reading addr0=00110010 and addr1=00110010 simultaneously!
-            10232220 WARNING: Writing and reading addr0=00110011 and addr1=00110011 simultaneously!
-            10232300 WARNING: Writing and reading addr0=00110100 and addr1=00110100 simultaneously!
+same-word read/write warnings of the SRAM models: 0
+VCD info: dumpfile build/gls/pico.vcd opened for output.
 frames 25  mismatches 0  overflow 0  correct 25 / 25  avg cycles after last event 1236
 PASS
-tb/tb_pico.v:80: $finish called at 10299360000 (1ps)
+tb/tb_pico.v:91: $finish called at 10299360000 (1ps)
+-rw-r--r-- 1 runner runner 58302919 Dec  5 22:45 build/gls/pico.vcd
+== power
+OpenROAD dcf36133a369abc8f3c5e5738cd4d82e4903c0e0 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[ERROR ORD-2010] no technology has been read.
+Error: power.tcl, 11 ORD-2010
