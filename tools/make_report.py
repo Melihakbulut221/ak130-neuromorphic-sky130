@@ -105,7 +105,15 @@ VERIF = [
 ]
 
 chip_done = M['pico_chip'].get('route__drc_errors') is not None
-done = [n for c, n in CHIPS[:3] if M[c].get('klayout__drc_error__count') is not None]
+def clean(c):
+    m = M[c]
+    need = ['klayout__drc_error__count', 'design__lvs_error__count', 'antenna__violating__nets', 'route__drc_errors']
+    if any(m.get(k) is None for k in need):
+        return False
+    return (all(m[k] == 0 for k in need) and m.get('timing__setup__ws', -1) >= 0 and m.get('timing__hold__ws', -1) >= 0)
+
+
+done = [n for c, n in CHIPS if clean(c)]
 
 CSS = open('tools/report.css').read()
 BODY = open('tools/report_body.html').read()
