@@ -1,46 +1,46 @@
-Sun Dec  6 17:59:31 UTC 2026
+Sun Dec  6 18:02:53 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-           met3     43485                                                       
-           met4      5651                                                       
--------------------------                                                       
-               462846                                                           
-                                                                                
-                                                                                
-[INFO DRT-0198] Complete detail routing.                                        
-Total wire length = 26848294 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 8784106 um.                                   
-Total wire length on LAYER met2 = 8612835 um.                                   
-Total wire length on LAYER met3 = 5914706 um.                                   
-Total wire length on LAYER met4 = 3202341 um.                                   
-Total wire length on LAYER met5 = 334305 um.                                    
-Total number of vias = 462846.                                                  
-Up-via summary (total 462846):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    146101                                                       
-           met1    215296                                                       
-           met2     52313                                                       
-           met3     43485                                                       
-           met4      5651                                                       
--------------------------                                                       
-               462846                                                           
-                                                                                
-                                                                                
-[INFO DRT-0267] cpu time = 01:43:55, elapsed time = 00:35:41, memory = 5721.79  
-(MB), peak = 5721.47 (MB)                                                       
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 883 net violations.                                       
-[INFO ANT-0001] Found 944 pin violations.                                       
-[INFO] Running antenna repair iteration 1…                                      
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
-[INFO GRT-0012] Found 1361 antenna violations.                                  
-[17:59:28] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
+[INFO DRT-0028]   Complete met2.                                                
+[INFO DRT-0028]   Complete via2.                                                
+[INFO DRT-0028]   Complete met3.                                                
+[INFO DRT-0028]   Complete via3.                                                
+[INFO DRT-0028]   Complete met4.                                                
+[INFO DRT-0028]   Complete via4.                                                
+[INFO DRT-0028]   Complete met5.                                                
+[INFO DRT-0178] Init guide query.                                               
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).                              
+[INFO DRT-0035]   Complete licon (guide).                                       
+[INFO DRT-0035]   Complete li1 (guide).                                         
+[INFO DRT-0035]   Complete mcon (guide).                                        
+[INFO DRT-0035]   Complete met1 (guide).                                        
+[INFO DRT-0035]   Complete via (guide).                                         
+[INFO DRT-0035]   Complete met2 (guide).                                        
+[INFO DRT-0035]   Complete via2 (guide).                                        
+[INFO DRT-0035]   Complete met3 (guide).                                        
+[INFO DRT-0035]   Complete via3 (guide).                                        
+[INFO DRT-0035]   Complete met4 (guide).                                        
+[INFO DRT-0035]   Complete via4 (guide).                                        
+[INFO DRT-0035]   Complete met5 (guide).                                        
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
+[INFO DRT-0036] licon guide region query size = 0.                              
+[INFO DRT-0036] li1 guide region query size = 129573.                           
+[INFO DRT-0036] mcon guide region query size = 0.                               
+[INFO DRT-0036] met1 guide region query size = 137975.                          
+[INFO DRT-0036] via guide region query size = 0.                                
+[INFO DRT-0036] met2 guide region query size = 98488.                           
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 47786.                           
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 29437.                           
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 2808.                            
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:00, memory = 11764.00 
+(MB), peak = 11971.16 (MB)                                                      
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
