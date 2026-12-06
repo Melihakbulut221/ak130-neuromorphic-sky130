@@ -1,46 +1,46 @@
-Sun Dec  6 13:48:11 UTC 2026
+Sun Dec  6 13:51:32 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 4979 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -3.898 | -2448.174 | 
-g_node[2].u_node/reg_wd[12]                                                     
-       10 |      16 |      38 |            0 |    +0.0% |  -3.674 | -2350.086 | 
-g_node[2].u_node/reg_wd[14]                                                     
-       20 |      37 |      96 |            0 |    +0.0% |  -3.533 | -2243.036 | 
-g_node[2].u_node/reg_wd[26]                                                     
-       30 |      55 |     152 |            0 |    +0.0% |  -3.506 | -2133.252 | 
-g_node[2].u_node/reg_wd[16]                                                     
-       40 |      80 |     228 |            0 |    +0.0% |  -3.346 | -2007.326 | 
-g_node[1].u_node/reg_wd[25]                                                     
-       50 |     104 |     336 |            0 |    +0.0% |  -3.288 | -1890.777 | 
-g_node[2].u_node/reg_wd[19]                                                     
-       60 |     115 |     466 |            0 |    +0.0% |  -3.227 | -1841.953 | 
-g_node[2].u_node/reg_wd[26]                                                     
-       70 |     131 |     553 |            0 |    +0.0% |  -3.227 | -1771.988 | 
-g_node[2].u_node/reg_wd[26]                                                     
-       80 |     145 |     694 |            0 |    +0.0% |  -3.227 | -1725.071 | 
-g_node[2].u_node/reg_wd[26]                                                     
-       90 |     148 |     764 |            0 |    +0.0% |  -2.979 | -1712.000 | 
-g_node[0].u_node/p3_rdata[0]                                                    
-      100 |     160 |     838 |            0 |    +0.0% |  -2.720 | -1672.690 | 
-g_node[0].u_node/reg_wd[1]                                                      
-      110 |     163 |     932 |            0 |    +0.0% |  -2.720 | -1663.874 | 
-g_node[0].u_node/reg_wd[1]                                                      
+      180 |     211 |    1191 |            0 |    +0.0% |  -2.331 | -1437.328 | 
+g_node[11].u_node/p0_rdata[3]                                                   
+      190 |     216 |    1225 |            0 |    +0.0% |  -2.305 | -1394.179 | 
+u_ram.u_sram1/addr1[8]                                                          
+      200 |     222 |    1247 |            0 |    +0.0% |  -2.280 | -1370.125 | 
+u_ram.u_sram1/addr1[6]                                                          
+      210 |     223 |    1284 |            0 |    +0.0% |  -2.253 | -1344.247 | 
+g_node[11].u_node/p1_rdata[0]                                                   
+      220 |     226 |    1320 |            0 |    +0.0% |  -2.186 | -1321.828 | 
+g_node[7].u_node/eo_ready                                                       
+      230 |     231 |    1358 |            0 |    +0.0% |  -2.162 | -1300.392 | 
+g_node[1].u_node/reg_wd[5]                                                      
+      240 |     238 |    1394 |            0 |    +0.0% |  -2.144 | -1276.453 | 
+g_node[7].u_node/reg_we                                                         
+      250 |     243 |    1436 |            0 |    +0.0% |  -2.133 | -1237.882 | 
+u_ram.u_sram1/addr1[3]                                                          
+      260 |     243 |    1483 |            0 |    +0.0% |  -2.133 | -1214.146 | 
+u_ram.u_sram1/addr1[3]                                                          
+      270 |     246 |    1501 |            0 |    +0.0% |  -2.133 | -1207.012 | 
+u_ram.u_sram1/addr1[3]                                                          
+      280 |     247 |    1545 |            0 |    +0.0% |  -2.133 | -1187.719 | 
+u_ram.u_sram1/addr1[3]                                                          
+      290 |     247 |    1571 |            0 |    +0.0% |  -2.133 | -1173.168 | 
+u_ram.u_sram1/addr1[3]                                                          
+      300 |     248 |    1596 |            0 |    +0.0% |  -2.133 | -1161.786 | 
+u_ram.u_sram1/addr1[3]                                                          
+      310 |     250 |    1642 |            0 |    +0.0% |  -2.133 | -1140.237 | 
+u_ram.u_sram1/addr1[3]                                                          
+      320 |     250 |    1677 |            0 |    +0.0% |  -2.133 | -1121.652 | 
+u_ram.u_sram1/addr1[3]                                                          
+      330 |     250 |    1721 |            0 |    +0.0% |  -2.133 | -1114.140 | 
+u_ram.u_sram1/addr1[3]                                                          
+      340 |     250 |    1757 |            0 |    +0.0% |  -2.133 | -1103.039 | 
+u_ram.u_sram1/addr1[3]                                                          
+      350 |     250 |    1785 |            0 |    +0.0% |  -2.133 | -1078.096 | 
+u_ram.u_sram1/addr1[3]                                                          
+      360 |     250 |    1803 |            0 |    +0.0% |  -2.133 | -1065.561 | 
+u_ram.u_sram1/addr1[3]                                                          
+      370 |     253 |    1822 |            0 |    +0.0% |  -2.133 | -1040.326 | 
+u_ram.u_sram1/addr1[3]                                                          
