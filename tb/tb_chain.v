@@ -103,6 +103,8 @@ module tb_chain;
             cs(0); #160; spi_bits(8'h04, 8);
             while (vec[vi][22] !== 1'b1) begin ev24(vec[vi]); vi = vi + 1; end
             ev24(vec[vi]); vi = vi + 1;
+            // wait until the eof word is taken: STATUS.done still holds the previous frame's result
+            while (!in_rdy) #40;
             #160 cs(1);
             #2000;
             t = 0;

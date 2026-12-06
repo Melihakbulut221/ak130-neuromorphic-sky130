@@ -87,6 +87,8 @@ module tb_seq;
                 csn = 0; #160; spi_bits(8'h04, 8);
                 while (vec[vi][22] !== 1'b1) begin ev24(vec[vi]); vi = vi + 1; end
                 ev24(vec[vi]); vi = vi + 1;
+                // wait until the eof word is taken: STATUS.done still holds the previous frame's result
+                while (!in_rdy) #40;
                 #160 csn = 1;
                 #2000; t = 0;
                 while (!irq && t < 100000) begin #400; t = t + 1; end

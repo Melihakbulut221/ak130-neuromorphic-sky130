@@ -72,7 +72,12 @@ module tb_pico;
             if (vcd_on && img == 2) begin $display("activity window written"); $finish; end
 `endif
             csn = 0; #160; spi_bits(8'h04, 8);
-            while (vec[vi][22] !== 1'b1) begin spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1; end
+            // the host waits for the chip: it has a one-event input register and no FIFO
+            while (vec[vi][22] !== 1'b1) begin
+                while (busy) #40;
+                spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1;
+            end
+            while (busy) #40;
             spi_bits({8'd0, vec[vi]}, 24); vi = vi + 1;
             #160 csn = 1;
             #2000;
