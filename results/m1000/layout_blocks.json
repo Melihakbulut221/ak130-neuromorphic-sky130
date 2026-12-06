@@ -1,0 +1,58 @@
+{
+ "die_um": [
+  2400.0,
+  2700.0
+ ],
+ "blocks": {
+  "Clock tree / buffers": {
+   "cells": 37245,
+   "area_um2": 264746.4,
+   "color": "#bcbd22"
+  },
+  "Processor 3": {
+   "cells": 4038,
+   "area_um2": 41365.9,
+   "color": "#9467bd"
+  },
+  "RISC-V CPU": {
+   "cells": 4966,
+   "area_um2": 63275.7,
+   "color": "#d62728"
+  },
+  "Learning": {
+   "cells": 1776,
+   "area_um2": 20325.7,
+   "color": "#e377c2"
+  },
+  "Processor 0": {
+   "cells": 3856,
+   "area_um2": 40821.7,
+   "color": "#1f77b4"
+  },
+  "Processor 2": {
+   "cells": 3677,
+   "area_um2": 37364.6,
+   "color": "#ff7f0e"
+  },
+  "Processor 1": {
+   "cells": 3066,
+   "area_um2": 31764.2,
+   "color": "#2ca02c"
+  },
+  "SPI port": {
+   "cells": 212,
+   "area_um2": 2860.2,
+   "color": "#8c564b"
+  },
+  "Event mesh": {
+   "cells": 4,
+   "area_um2": 52.6,
+   "color": "#17becf"
+  },
+  "SRAM macro": {
+   "cells": 10,
+   "area_um2": 2845384.7,
+   "color": "#f2e6c8"
+  }
+ }
+}

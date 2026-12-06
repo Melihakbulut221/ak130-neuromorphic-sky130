@@ -1,1 +1,42 @@
-no final netlist
+== gate-level simulation: tb_1000 +nfr=3
+activity window written
+same-word read/write warnings of the SRAM models: 0
+grep: build/gls/tb_1000.log: binary file matches
+0
+0
+
+frames 3  mismatches 0  overflow 0  gpio errors 0  uart bytes 11  test correct 0 / 0
+PASS
+tb/tb_1000.v:137: $finish called at 33466080000 (1ps)
+-rw-r--r-- 1 runner runner 800839158 Dec  6 02:43 build/gls/tb_1000.vcd
+== power: tb_1000
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+== default activity
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.68e-03   8.65e-06   3.84e-08   3.69e-03  19.3%
+Combinational          3.63e-05   8.16e-05   2.21e-07   1.18e-04   0.6%
+Clock                  1.93e-03   2.13e-03   2.26e-06   4.06e-03  21.3%
+Macro                  1.10e-02   0.00e+00   1.77e-04   1.12e-02  58.8%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.67e-02   2.22e-03   1.80e-04   1.91e-02 100.0%
+                          87.4%      11.6%       0.9%
+Annotated 175103 pin activities.
+== activity from gate-level simulation (TT 25C 1.8V)
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.69e-03   2.46e-05   3.81e-08   3.72e-03  18.7%
+Combinational          3.12e-04   5.99e-04   2.17e-07   9.11e-04   4.6%
+Clock                  1.93e-03   2.13e-03   2.26e-06   4.06e-03  20.4%
+Macro                  1.10e-02   0.00e+00   1.77e-04   1.12e-02  56.4%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.70e-02   2.75e-03   1.80e-04   1.99e-02 100.0%
+                          85.3%      13.8%       0.9%
