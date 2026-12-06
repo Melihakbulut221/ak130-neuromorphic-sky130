@@ -1,0 +1,111 @@
+1
+00:00:02,500 --> 00:00:05,592
+BrainChip's Akida chips run neural networks on events
+
+2
+00:00:05,592 --> 00:00:06,825
+instead of frames.
+
+3
+00:00:06,885 --> 00:00:11,167
+Can that idea be built on an open 130 nm process?
+
+4
+00:00:11,227 --> 00:00:15,029
+I designed three chips on SkyWater SKY130 to find out.
+
+5
+00:00:15,089 --> 00:00:16,970
+Only public information went in.
+
+6
+00:00:17,630 --> 00:00:20,545
+AK130-Pico has one neural processor.
+
+7
+00:00:20,605 --> 00:00:24,806
+AK130-1500 has four processors on an event mesh.
+
+8
+00:00:24,866 --> 00:00:29,855
+AK130-1000 adds a RISC-V CPU and on-chip learning.
+
+9
+00:00:30,515 --> 00:00:31,688
+They share one core.
+
+10
+00:00:31,748 --> 00:00:33,699
+A pixel that is zero sends nothing.
+
+11
+00:00:33,759 --> 00:00:36,716
+For every event the core reads low-precision weights
+
+12
+00:00:36,716 --> 00:00:40,483
+from an SRAM and updates neuron potentials in a second SRAM.
+
+13
+00:00:41,143 --> 00:00:44,485
+Every chip is checked against a bit-exact Python model:
+
+14
+00:00:44,485 --> 00:00:47,160
+random networks, MNIST, keyword spotting,
+
+15
+00:00:47,160 --> 00:00:48,570
+two chips in a chain.
+
+16
+00:00:48,630 --> 00:00:50,577
+The hardware gives the same answer,
+
+17
+00:00:50,577 --> 00:00:51,694
+neuron for neuron.
+
+18
+00:00:52,354 --> 00:00:57,825
+The layouts: 12,500 cells on 0.84 mm²,
+
+19
+00:00:57,825 --> 00:01:05,935
+67,000 cells on 4.8 mm², and 143,000 cells on 6.5 mm².
+
+20
+00:01:05,995 --> 00:01:10,246
+All three are clean, and timing is met at 20 MHz in every corner.
+
+21
+00:01:10,906 --> 00:01:14,144
+The smallest one also got a pad ring:
+
+22
+00:01:14,144 --> 00:01:17,006
+16 pads on 1.9 by 1.2 mm.
+
+23
+00:01:17,066 --> 00:01:18,997
+The test bench passes through the pads.
+
+24
+00:01:19,657 --> 00:01:21,115
+Nothing was fabricated.
+
+25
+00:01:21,175 --> 00:01:24,182
+Every number comes from simulation and layout tools.
+
+26
+00:01:24,242 --> 00:01:27,562
+And without clock gating, power barely depends on activity.
+
+27
+00:01:28,222 --> 00:01:32,263
+Still: event-based neural processors fit on an open 130
+
+28
+00:01:32,263 --> 00:01:36,324
+nm process, with open tools, from Verilog to layout.

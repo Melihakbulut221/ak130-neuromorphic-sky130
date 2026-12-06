@@ -1,0 +1,435 @@
+1
+00:00:02,500 --> 00:00:05,592
+BrainChip's Akida chips run neural networks on events
+
+2
+00:00:05,592 --> 00:00:06,825
+instead of frames.
+
+3
+00:00:06,885 --> 00:00:11,167
+Can that idea be built on an open 130 nm process?
+
+4
+00:00:11,227 --> 00:00:15,070
+I designed three chips on SkyWater SKY130 to find out,
+
+5
+00:00:15,070 --> 00:00:17,317
+from Verilog all the way to layout.
+
+6
+00:00:17,377 --> 00:00:18,582
+They are not copies.
+
+7
+00:00:18,642 --> 00:00:20,534
+Only public information went in,
+
+8
+00:00:20,534 --> 00:00:22,682
+and everything that is not published,
+
+9
+00:00:22,682 --> 00:00:24,150
+I designed from scratch.
+
+10
+00:00:24,810 --> 00:00:26,373
+The Akida idea is simple.
+
+11
+00:00:26,433 --> 00:00:28,383
+A pixel that is zero sends nothing.
+
+12
+00:00:28,443 --> 00:00:31,583
+Only non-zero activations travel through the chip,
+
+13
+00:00:31,583 --> 00:00:33,022
+as small event words.
+
+14
+00:00:33,082 --> 00:00:35,209
+Each neural processor receives events,
+
+15
+00:00:35,209 --> 00:00:37,288
+looks up a few low-precision weights,
+
+16
+00:00:37,288 --> 00:00:39,260
+and adds them to neuron potentials.
+
+17
+00:00:39,320 --> 00:00:40,827
+The family has three members.
+
+18
+00:00:40,887 --> 00:00:44,957
+The AKD1000 is a full system with a processor core and
+
+19
+00:00:44,957 --> 00:00:46,512
+80 neural processors.
+
+20
+00:00:46,572 --> 00:00:50,589
+The AKD1500 is a co-processor without a CPU.
+
+21
+00:00:50,649 --> 00:00:54,653
+And Akida Pico is a single engine that runs under one milliwatt.
+
+22
+00:00:55,313 --> 00:00:57,988
+My versions are much smaller, but each one keeps the
+
+23
+00:00:57,988 --> 00:00:59,719
+character of its counterpart.
+
+24
+00:00:59,779 --> 00:01:03,488
+AK130-Pico has one neural processor that runs every
+
+25
+00:01:03,488 --> 00:01:04,594
+layer in turn.
+
+26
+00:01:04,654 --> 00:01:09,219
+AK130-1500 has four processors on an event mesh,
+
+27
+00:01:09,219 --> 00:01:10,570
+driven over SPI.
+
+28
+00:01:10,630 --> 00:01:15,856
+AK130-1000 adds a RISC-V CPU that runs the application,
+
+29
+00:01:15,856 --> 00:01:17,419
+and on-chip learning.
+
+30
+00:01:18,079 --> 00:01:19,992
+All three share one processor core.
+
+31
+00:01:20,052 --> 00:01:22,570
+An event is a 23 bit word: position,
+
+32
+00:01:22,570 --> 00:01:25,818
+channel, a 4 bit value, and an end of frame flag.
+
+33
+00:01:25,878 --> 00:01:28,581
+For every event the core walks through the affected
+
+34
+00:01:28,581 --> 00:01:31,020
+neurons, reads the weights from an SRAM,
+
+35
+00:01:31,020 --> 00:01:33,645
+and updates the potentials in a second SRAM.
+
+36
+00:01:33,705 --> 00:01:35,591
+Weights are 1, 2, 4 or 8 bits.
+
+37
+00:01:35,651 --> 00:01:37,760
+Potentials saturate at 16 bits.
+
+38
+00:01:37,820 --> 00:01:40,662
+At the end of the frame, neurons above their threshold
+
+39
+00:01:40,662 --> 00:01:43,218
+fire, and their events go to the next layer.
+
+40
+00:01:43,878 --> 00:01:46,077
+On the bigger chips, the processors sit on a
+
+41
+00:01:46,077 --> 00:01:47,516
+configurable event mesh.
+
+42
+00:01:47,576 --> 00:01:49,174
+Every sink picks one source.
+
+43
+00:01:49,234 --> 00:01:52,361
+Two merge units join the outputs of two processors,
+
+44
+00:01:52,361 --> 00:01:55,058
+so one large layer can be split across them.
+
+45
+00:01:55,118 --> 00:01:57,985
+Events can also leave the chip on a parallel port and
+
+46
+00:01:57,985 --> 00:01:59,253
+enter the next one.
+
+47
+00:01:59,313 --> 00:02:01,803
+Two chips in a chain run one network together.
+
+48
+00:02:02,463 --> 00:02:04,187
+The last layer can learn on the chip.
+
+49
+00:02:04,247 --> 00:02:05,747
+Its weights are single bits.
+
+50
+00:02:05,807 --> 00:02:07,456
+When a labelled frame arrives,
+
+51
+00:02:07,456 --> 00:02:10,048
+the winning neuron moves a few weights from inputs that
+
+52
+00:02:10,048 --> 00:02:12,126
+were silent to inputs that were active.
+
+53
+00:02:12,186 --> 00:02:14,062
+The number of weights never changes.
+
+54
+00:02:14,122 --> 00:02:19,355
+With 20 labelled examples, the chip classifies 76 of 100 test images.
+
+55
+00:02:19,415 --> 00:02:21,846
+Modest, but it happens entirely in hardware.
+
+56
+00:02:22,506 --> 00:02:25,622
+Every chip is checked against a bit-exact Python model.
+
+57
+00:02:25,682 --> 00:02:28,303
+300 random networks on the small chip.
+
+58
+00:02:28,363 --> 00:02:29,626
+Handwritten digits.
+
+59
+00:02:29,686 --> 00:02:31,392
+MNIST on four processors.
+
+60
+00:02:31,452 --> 00:02:33,471
+Keyword spotting on audio features.
+
+61
+00:02:33,531 --> 00:02:35,622
+A network with memory across frames.
+
+62
+00:02:35,682 --> 00:02:37,016
+Two chips in a chain.
+
+63
+00:02:37,076 --> 00:02:40,003
+In all of them, the hardware gives the same answer as
+
+64
+00:02:40,003 --> 00:02:41,845
+the model, neuron for neuron.
+
+65
+00:02:42,505 --> 00:02:43,830
+Then, physical design.
+
+66
+00:02:43,890 --> 00:02:46,497
+All of it ran in the cloud, with open tools only.
+
+67
+00:02:46,557 --> 00:02:49,182
+The first attempt built the memories from flip-flops.
+
+68
+00:02:49,242 --> 00:02:52,755
+That became 52,000 cells and crashed the optimizer.
+
+69
+00:02:52,815 --> 00:02:55,544
+Real SRAM macros from OpenRAM fixed that.
+
+70
+00:02:55,604 --> 00:02:57,899
+The biggest chip had a second problem:
+
+71
+00:02:57,899 --> 00:03:00,007
+hold violations at the fast corner.
+
+72
+00:03:00,067 --> 00:03:03,595
+Closing them took 19,022 delay buffers.
+
+73
+00:03:04,255 --> 00:03:05,386
+Here are the results.
+
+74
+00:03:05,446 --> 00:03:12,718
+AK130-Pico: 12,500 cells and 2 memories on 0.84 mm².
+
+75
+00:03:12,778 --> 00:03:19,949
+AK130-1500: 67,000 cells and 8 memories on 4.8 mm².
+
+76
+00:03:20,009 --> 00:03:27,554
+AK130-1000: 143,000 cells and 10 memories on 6.5 mm².
+
+77
+00:03:27,614 --> 00:03:31,011
+All three are clean: no routing or design rule errors in
+
+78
+00:03:31,011 --> 00:03:33,437
+KLayout, layout matches schematic,
+
+79
+00:03:33,437 --> 00:03:38,104
+no antenna violations, and timing is met at 20 MHz in every corner.
+
+80
+00:03:38,764 --> 00:03:40,064
+A core is not a chip.
+
+81
+00:03:40,124 --> 00:03:42,774
+So the smallest one also got a pad ring:
+
+82
+00:03:42,774 --> 00:03:46,489
+8 signal pads, 8 power pads, corners and a core power ring.
+
+83
+00:03:46,549 --> 00:03:49,585
+The open flow did not place these pads out of the box,
+
+84
+00:03:49,585 --> 00:03:51,884
+so a script puts every cell in position.
+
+85
+00:03:51,944 --> 00:03:56,180
+The result is 1.9 by 1.2 mm, and the test bench passes
+
+86
+00:03:56,180 --> 00:03:59,513
+on the final netlist, driven through the pads.
+
+87
+00:04:00,173 --> 00:04:01,248
+How fast is it?
+
+88
+00:04:01,308 --> 00:04:04,488
+On the small chip, a handwritten digit takes 62
+
+89
+00:04:04,488 --> 00:04:07,127
+microseconds after the last event,
+
+90
+00:04:07,127 --> 00:04:09,193
+and about 0.18 microjoules.
+
+91
+00:04:09,253 --> 00:04:12,824
+MNIST on four processors takes 4.4 milliseconds.
+
+92
+00:04:12,884 --> 00:04:15,057
+But the power barely depends on activity.
+
+93
+00:04:15,117 --> 00:04:17,576
+More than half of it goes to the SRAM macros,
+
+94
+00:04:17,576 --> 00:04:19,263
+which are clocked every cycle.
+
+95
+00:04:19,323 --> 00:04:22,203
+Without clock gating, the event-based saving that makes
+
+96
+00:04:22,203 --> 00:04:24,171
+Akida special is not there yet.
+
+97
+00:04:24,831 --> 00:04:26,643
+So what is this, and what is it not?
+
+98
+00:04:26,703 --> 00:04:28,161
+Nothing was fabricated.
+
+99
+00:04:28,221 --> 00:04:31,228
+Every number comes from simulation and layout tools.
+
+100
+00:04:31,288 --> 00:04:33,368
+Only the smallest chip has a pad ring.
+
+101
+00:04:33,428 --> 00:04:36,954
+The memory and pad models exist for the typical corner only.
+
+102
+00:04:37,014 --> 00:04:39,465
+And these chips have four processors, not 80.
+
+103
+00:04:39,525 --> 00:04:41,943
+They are a scaled-down functional counterpart,
+
+104
+00:04:41,943 --> 00:04:42,989
+not a competitor.
+
+105
+00:04:43,649 --> 00:04:45,022
+Still, the answer is yes.
+
+106
+00:04:45,082 --> 00:04:47,292
+Event-based neural processors,
+
+107
+00:04:47,292 --> 00:04:50,953
+an event mesh, on-chip learning and a RISC-V system all
+
+108
+00:04:50,953 --> 00:04:53,604
+fit on an open 130 nm process,
+
+109
+00:04:53,604 --> 00:04:56,369
+with open tools, from Verilog to layout.
