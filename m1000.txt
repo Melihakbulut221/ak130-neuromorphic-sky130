@@ -1,46 +1,46 @@
-Sun Dec  6 03:36:27 UTC 2026
+Sun Dec  6 03:39:48 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO ORD-0030] Using 2 thread(s).                                              
-+ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/m1000/runs/ci/45-openroad-detailedrouting/drt-run-0/ak130_1000.drc   
-[INFO DRT-0149] Reading tech and libs.                                          
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer mcon                   
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer mcon                   
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via                    
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via                    
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via2                   
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via2                   
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via3                   
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via3                   
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via4                   
-[03:36:26] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via4                   
-                                                                                
-Units:                1000                                                      
-Number of layers:     13                                                        
-Number of macros:     446                                                       
-Number of vias:       30                                                        
-Number of viarulegen: 25                                                        
-                                                                                
-[INFO DRT-0150] Reading design.                                                 
+[INFO DRT-0163] Instance analysis.                                              
+  Complete 100000 instances.                                                    
+[INFO DRT-0164] Number of unique instances = 237.                               
+[INFO DRT-0168] Init region query.                                              
+[INFO DRT-0018]   Complete 100000 insts.                                        
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
+[INFO DRT-0033] licon shape region query size = 0.                              
+[INFO DRT-0033] li1 shape region query size = 2349674.                          
+[INFO DRT-0033] mcon shape region query size = 0.                               
+[INFO DRT-0033] met1 shape region query size = 364702.                          
+[INFO DRT-0033] via shape region query size = 46805.                            
+[INFO DRT-0033] met2 shape region query size = 28105.                           
+[INFO DRT-0033] via2 shape region query size = 37444.                           
+[INFO DRT-0033] met3 shape region query size = 28697.                           
+[INFO DRT-0033] via3 shape region query size = 37444.                           
+[INFO DRT-0033] met4 shape region query size = 12489.                           
+[INFO DRT-0033] via4 shape region query size = 504.                             
+[INFO DRT-0033] met5 shape region query size = 592.                             
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0078]   Complete 3069 pins.                                           
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0081]   Complete 227 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
