@@ -1,46 +1,46 @@
-Sun Dec  6 20:43:14 UTC 2026
+Sun Dec  6 20:46:35 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     33385           
-     1000 |     +0.0% |      55 |     108 |            71 |     32385           
-     2000 |     +0.0% |     189 |    1226 |           616 |     31385           
-     3000 |     +0.1% |     240 |    2013 |           822 |     30385           
-     4000 |     +0.1% |     278 |    2344 |           884 |     29385           
-     5000 |     +0.1% |     376 |    3107 |          1035 |     28385           
-     6000 |     +0.1% |     614 |    4840 |          1290 |     27385           
-     7000 |     +0.1% |     857 |    5716 |          1563 |     26385           
-     8000 |     +0.2% |     901 |    5829 |          1617 |     25385           
-     9000 |     +0.2% |     910 |    6068 |          1820 |     24385           
-    10000 |     +0.2% |     910 |    6068 |          2091 |     23385           
-    11000 |     +0.2% |     910 |    6068 |          2328 |     22385           
-    12000 |     +0.2% |     910 |    6068 |          2590 |     21385           
-    13000 |     +0.2% |     917 |    6175 |          2805 |     20385           
-    14000 |     +0.2% |     972 |    7278 |          2983 |     19385           
-    15000 |     +0.2% |    1107 |    7663 |          3337 |     18385           
-    16000 |     +0.2% |    1416 |    8402 |          4161 |     17385           
-    17000 |     +0.2% |    1552 |   10816 |          4429 |     16385           
-    18000 |     +0.2% |    1552 |   11445 |          4652 |     15385           
-    19000 |     +0.3% |    1552 |   12096 |          4895 |     14385           
-    20000 |     +0.3% |    1552 |   12777 |          5118 |     13385           
-    21000 |     +0.3% |    1552 |   13577 |          5372 |     12385           
-    22000 |     +0.3% |    1552 |   14197 |          5593 |     11385           
-    23000 |     +0.3% |    1552 |   14995 |          5846 |     10385           
-    24000 |     +0.3% |    1552 |   15651 |          6068 |      9385           
-    25000 |     +0.3% |    1552 |   16351 |          6321 |      8385           
-    26000 |     +0.3% |    1552 |   17061 |          6544 |      7385           
-    27000 |     +0.3% |    1552 |   17876 |          6798 |      6385           
-    28000 |     +0.3% |    1552 |   18494 |          7020 |      5385           
-    29000 |     +0.3% |    1552 |   19300 |          7274 |      4385           
-    30000 |     +0.4% |    1552 |   19984 |          7497 |      3385           
+    Sinks per sub-region: 26                                                    
+    Sub-region size: 198.7125 X 166.1619                                        
+[INFO CTS-0034]     Segment length (rounded): 84.                               
+ Level 5                                                                        
+    Direction: Horizontal                                                       
+    Sinks per sub-region: 13                                                    
+    Sub-region size: 99.3563 X 166.1619                                         
+[INFO CTS-0034]     Segment length (rounded): 50.                               
+ Level 6                                                                        
+    Direction: Vertical                                                         
+    Sinks per sub-region: 7                                                     
+    Sub-region size: 99.3563 X 83.0810                                          
+[INFO CTS-0034]     Segment length (rounded): 42.                               
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 10.               
+[INFO CTS-0035]  Number of sinks covered: 411.                                  
+[INFO CTS-0018]     Created 185 clock buffers.                                  
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 20.            
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 20.            
+[INFO CTS-0015]     Created 185 clock nets.                                     
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:87, 5:8, 6:7..
+[INFO CTS-0017]     Max level of the clock tree: 4.                             
+[INFO CTS-0018]     Created 563 clock buffers.                                  
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 22.            
+[INFO CTS-0015]     Created 563 clock nets.                                     
+[INFO CTS-0016]     Fanout distribution for the current clock = 1:1, 2:6, 3:8,  
+4:26, 5:54, 6:94, 7:109, 8:71, 9:24, 10:1..                                     
+[INFO CTS-0017]     Max level of the clock tree: 6.                             
+[INFO CTS-0098] Clock net "clk"                                                 
+[INFO CTS-0099]  Sinks 344                                                      
+[INFO CTS-0100]  Leaf buffers 86                                                
+[INFO CTS-0101]  Average sink wire length 21880.14 um                           
+[INFO CTS-0102]  Path depth 20 - 20                                             
+[INFO CTS-0207]  Dummy loads inserted 62                                        
+[INFO CTS-0098] Clock net "clk_regs"                                            
+[INFO CTS-0099]  Sinks 2468                                                     
+[INFO CTS-0100]  Leaf buffers 330                                               
+[INFO CTS-0101]  Average sink wire length 9170.31 um                            
+[INFO CTS-0102]  Path depth 21 - 22                                             
+[INFO CTS-0207]  Dummy loads inserted 266                                       
