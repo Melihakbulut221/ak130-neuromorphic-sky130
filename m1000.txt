@@ -1,46 +1,46 @@
-Sun Dec  6 01:22:02 UTC 2026
+Sun Dec  6 03:06:12 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Writing OpenROAD database to                                                    
-'/work/flow/m1000/runs/ci/45-openroad-detailedrouting/ak130_1000.odb'…          
-Writing netlist to                                                              
-'/work/flow/m1000/runs/ci/45-openroad-detailedrouting/ak130_1000.nl.v'…         
-Writing powered netlist to                                                      
-'/work/flow/m1000/runs/ci/45-openroad-detailedrouting/ak130_1000.pnl.v'…        
-Writing layout to                                                               
-'/work/flow/m1000/runs/ci/45-openroad-detailedrouting/ak130_1000.def'…          
-Writing timing constraints to                                                   
-'/work/flow/m1000/runs/ci/45-openroad-detailedrouting/ak130_1000.sdc'…          
-───────────────────────────── Remove Obstructions ──────────────────────────────
-[01:21:46] VERBOSE  Running 'Odb.RemoveRoutingObstructions' at      step.py:1138
-                    'runs/ci/46-odb-removeroutingobstructions'…                 
-[01:21:46] INFO     'ROUTING_OBSTRUCTIONS' is not defined. Skipping   odb.py:589
-                    'Odb.RemoveRoutingObstructions'…                            
-──────────────────────────────── Check Antennas ────────────────────────────────
-[01:21:46] VERBOSE  Running 'OpenROAD.CheckAntennas-1' at           step.py:1138
-                    'runs/ci/47-openroad-checkantennas-1'…                      
-[01:21:46] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/47-openroad-checkantennas-1/openroad-c             
-                    heckantennas-1.log'…                                        
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading OpenROAD database at                                                    
-'/work/flow/m1000/runs/ci/45-openroad-detailedrouting/ak130_1000.odb'…          
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
+[INFO GPL-0023] Placement target density:       0.2500                          
+[INFO GPL-0024] Movable insts average area:     12.819 um^2                     
+[INFO GPL-0025] Ideal bin area:                 51.276 um^2                     
+[INFO GPL-0026] Ideal bin count:                124687                          
+[INFO GPL-0027] Total bin area:             6393521.894 um^2                    
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256                          
+[INFO GPL-0029] Bin size (W * H):       9.331 * 10.455 um                       
+[INFO GPL-0030] Number of bins:                  65536                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.9869 |  1.169413e+06 |   +0.00% |  1.43e-15 |                   
+       10 |   0.9025 |  1.496773e+06 |  +27.99% |  2.24e-15 |                   
+       20 |   0.8550 |  1.584603e+06 |   +5.87% |  3.61e-15 |                   
+       30 |   0.8293 |  1.593878e+06 |   +0.59% |  5.87e-15 |                   
+       40 |   0.8116 |  1.580392e+06 |   -0.85% |  9.56e-15 |                   
+       50 |   0.8065 |  1.561831e+06 |   -1.17% |  1.56e-14 |                   
+       60 |   0.8008 |  1.549089e+06 |   -0.82% |  2.54e-14 |                   
+       70 |   0.7996 |  1.539407e+06 |   -0.62% |  4.13e-14 |                   
+       80 |   0.7987 |  1.529906e+06 |   -0.62% |  6.73e-14 |                   
+       90 |   0.7993 |  1.520471e+06 |   -0.62% |  1.10e-13 |                   
+      100 |   0.7995 |  1.512438e+06 |   -0.53% |  1.79e-13 |                   
+      110 |   0.8004 |  1.506227e+06 |   -0.41% |  2.91e-13 |                   
+      120 |   0.8016 |  1.501461e+06 |   -0.32% |  4.74e-13 |                   
+      130 |   0.8018 |  1.497764e+06 |   -0.25% |  7.72e-13 |                   
+      140 |   0.8028 |  1.496915e+06 |   -0.06% |  1.26e-12 |                   
+      150 |   0.8029 |  1.499739e+06 |   +0.19% |  2.05e-12 |                   
+      160 |   0.8021 |  1.504873e+06 |   +0.34% |  3.33e-12 |                   
+      170 |   0.8013 |  1.514920e+06 |   +0.67% |  5.42e-12 |                   
+      180 |   0.7988 |  1.531083e+06 |   +1.07% |  8.82e-12 |                   
+      190 |   0.7936 |  1.556289e+06 |   +1.65% |  1.43e-11 |                   
+      200 |   0.7830 |  1.592415e+06 |   +2.32% |  2.32e-11 |                   
+      210 |   0.7653 |  1.636793e+06 |   +2.79% |  3.77e-11 |                   
+      220 |   0.7411 |  1.678517e+06 |   +2.55% |  6.11e-11 |                   
+      230 |   0.7142 |  1.710777e+06 |   +1.92% |  9.92e-11 |                   
+      240 |   0.6880 |  1.738794e+06 |   +1.64% |  1.61e-10 |                   
+      250 |   0.6573 |  1.737697e+06 |   -0.06% |  2.62e-10 |                   
+      260 |   0.6251 |  1.778183e+06 |   +2.33% |  4.25e-10 |                   
+      270 |   0.5923 |  1.821912e+06 |   +2.46% |  6.89e-10 |                   
