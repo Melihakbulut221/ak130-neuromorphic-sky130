@@ -1,46 +1,46 @@
-Sun Dec  6 02:07:37 UTC 2026
+Sun Dec  6 02:10:59 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-      150 |       0 |     286 |            0 |    +0.3% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      160 |       0 |     305 |            0 |    +0.3% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      170 |       0 |     325 |            0 |    +0.4% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      180 |       0 |     342 |            0 |    +0.4% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      190 |       0 |     361 |            0 |    +0.4% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      200 |       0 |     375 |            0 |    +0.4% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      210 |       0 |     390 |            0 |    +0.4% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      220 |       0 |     400 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      230 |       0 |     412 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      240 |       0 |     423 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      250 |       0 |     434 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      260 |       0 |     448 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      270 |       0 |     458 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      280 |       0 |     468 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      290 |       0 |     479 |            0 |    +0.5% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      300 |       0 |     492 |            0 |    +0.6% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      310 |       0 |     499 |            0 |    +0.6% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      320 |       0 |     508 |            0 |    +0.6% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      330 |       0 |     514 |            0 |    +0.6% |   0.008 |   0.000 |   
-_9640_/D                                                                        
-      340 |       0 |     521 |            0 |    +0.6% |   0.008 |   0.000 |   
-_9640_/D                                                                        
+    elapsed time = 00:00:22, memory = 738.95 (MB).                              
+    Completing 70% with 1532 violations.                                        
+    elapsed time = 00:00:26, memory = 738.95 (MB).                              
+    Completing 80% with 1191 violations.                                        
+    elapsed time = 00:00:33, memory = 738.95 (MB).                              
+    Completing 90% with 1191 violations.                                        
+    elapsed time = 00:00:36, memory = 738.95 (MB).                              
+    Completing 100% with 859 violations.                                        
+    elapsed time = 00:00:43, memory = 739.02 (MB).                              
+[INFO DRT-0199]   Number of violations = 859.                                   
+Viol/Layer        mcon   met1   met2   met3                                     
+Cut Spacing          1      0      0      0                                     
+Metal Spacing        0    172     18      0                                     
+Short                0    618     48      2                                     
+[INFO DRT-0267] cpu time = 00:01:25, elapsed time = 00:00:44, memory = 740.06   
+(MB), peak = 762.96 (MB)                                                        
+Total wire length = 279978 um.                                                  
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 123816 um.                                    
+Total wire length on LAYER met2 = 128378 um.                                    
+Total wire length on LAYER met3 = 18321 um.                                     
+Total wire length on LAYER met4 = 8138 um.                                      
+Total wire length on LAYER met5 = 1323 um.                                      
+Total number of vias = 47016.                                                   
+Up-via summary (total 47016):                                                   
+                                                                                
+------------------------                                                        
+ FR_MASTERSLICE        0                                                        
+            li1    22260                                                        
+           met1    23691                                                        
+           met2      647                                                        
+           met3      341                                                        
+           met4       77                                                        
+------------------------                                                        
+               47016                                                            
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 2nd optimization iteration.                               
+    Completing 10% with 859 violations.                                         
+    elapsed time = 00:00:00, memory = 740.06 (MB).                              
