@@ -1,46 +1,46 @@
-Sun Dec  6 02:06:17 UTC 2026
-final
+Sun Dec  6 02:07:37 UTC 2026
+error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    unset. KLayout.SealRing may not be supported for            
-                    the sky130A PDK. This step will be skipped.                 
-[02:01:14] WARNING  [KLayout.Filler] KLAYOUT_FILLER_SCRIPT is unset. flow.py:701
-                    KLayout.Filler may not be supported for the                 
-                    sky130A PDK. This step will be skipped.                     
-[02:01:14] WARNING  [KLayout.Density] KLAYOUT_DENSITY_RUNSET is      flow.py:701
-                    unset. KLayout.Density may not be supported for             
-                    the sky130A PDK. This step will be skipped.                 
-[02:01:14] WARNING  [Checker.KLayoutDensity] The KLayout density     flow.py:701
-                    errors metric was not found. Are you sure the               
-                    relevant step was run?                                      
-[02:01:14] WARNING  [Checker.MagicDRC] 473 Magic DRC errors found.   flow.py:701
-[02:01:14] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
-                    found in the following corners:                             
-                    * max_ff_n40C_1v95                                          
-                    * max_ss_100C_1v60                                          
-                    * max_tt_025C_1v80                                          
-                    * min_ff_n40C_1v95                                          
-                    * min_ss_100C_1v60                                          
-                    * min_tt_025C_1v80                                          
-                    * nom_ff_n40C_1v95                                          
-                    * nom_ss_100C_1v60                                          
-                    * nom_tt_025C_1v80                                          
-[02:01:14] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
-                    found in the following corners:                             
-                    * max_ff_n40C_1v95                                          
-                    * max_ss_100C_1v60                                          
-                    * max_tt_025C_1v80                                          
-                    * min_ff_n40C_1v95                                          
-                    * min_ss_100C_1v60                                          
-                    * min_tt_025C_1v80                                          
-                    * nom_ff_n40C_1v95                                          
-                    * nom_ss_100C_1v60                                          
-                    * nom_tt_025C_1v80                                          
-[02:01:14] ERROR    The following error was encountered while    __main__.py:189
-                    running the flow:                                           
-                    One or more deferred errors were                            
-                    encountered:                                                
-                    1067 Magic Illegal Overlap errors found.                    
-[02:01:14] ERROR    LibreLane will now quit.                     __main__.py:190
+      150 |       0 |     286 |            0 |    +0.3% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      160 |       0 |     305 |            0 |    +0.3% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      170 |       0 |     325 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      180 |       0 |     342 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      190 |       0 |     361 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      200 |       0 |     375 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      210 |       0 |     390 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      220 |       0 |     400 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      230 |       0 |     412 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      240 |       0 |     423 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      250 |       0 |     434 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      260 |       0 |     448 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      270 |       0 |     458 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      280 |       0 |     468 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      290 |       0 |     479 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      300 |       0 |     492 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      310 |       0 |     499 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      320 |       0 |     508 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      330 |       0 |     514 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      340 |       0 |     521 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
