@@ -1,46 +1,46 @@
-Sun Dec  6 03:23:01 UTC 2026
+Sun Dec  6 03:26:22 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    11110 |     110 |   10558 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11120 |     110 |   10632 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11130 |     110 |   10703 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11140 |     110 |   10766 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11150 |     110 |   10835 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11160 |     110 |   10909 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11170 |     110 |   10980 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11180 |     110 |   11055 |            0 |    +7.5% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11190 |     110 |   11125 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11200 |     110 |   11193 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11210 |     110 |   11263 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11220 |     110 |   11330 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11230 |     110 |   11402 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11240 |     110 |   11475 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11250 |     110 |   11541 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11260 |     110 |   11608 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11270 |     110 |   11678 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11280 |     110 |   11746 |            0 |    +7.6% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11290 |     110 |   11814 |            0 |    +7.7% |   0.329 |   0.000 |   
-_56918_/D                                                                       
-    11300 |     110 |   11881 |            0 |    +7.7% |   0.329 |   0.000 |   
-_56918_/D                                                                       
+  Inverter                                583    2188.35                        
+  Clock inverter                          131    1610.29                        
+  Sequential cell                        4510   95963.29                        
+  Multi-Input combinational cell        25804  249390.44                        
+  Total                                147143 3605678.92                        
+Writing OpenROAD database to                                                    
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.odb'…     
+Writing netlist to                                                              
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.nl.v'…    
+Writing powered netlist to                                                      
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.pnl.v'…   
+Writing layout to                                                               
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.def'…     
+Writing timing constraints to                                                   
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.sdc'…     
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[03:26:15] VERBOSE  Running 'OpenROAD.STAMidPNR-2' at               step.py:1138
+                    'runs/ci/38-openroad-stamidpnr-2'…                          
+[03:26:15] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/38-openroad-stamidpnr-2/openroad-stami             
+                    dpnr-2.log'…                                                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading OpenROAD database at                                                    
+'/work/flow/m1000/runs/ci/37-openroad-resizertimingpostcts/ak130_1000.odb'…     
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
