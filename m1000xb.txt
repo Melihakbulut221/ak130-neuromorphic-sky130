@@ -1,29 +1,9 @@
-Sun Dec  6 17:22:31 UTC 2026
+Sun Dec  6 17:25:53 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0028]   Complete met3.                                                
-[INFO DRT-0028]   Complete via3.                                                
-[INFO DRT-0028]   Complete met4.                                                
-[INFO DRT-0028]   Complete via4.                                                
-[INFO DRT-0028]   Complete met5.                                                
-[INFO DRT-0178] Init guide query.                                               
-[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).                              
-[INFO DRT-0035]   Complete licon (guide).                                       
-[INFO DRT-0035]   Complete li1 (guide).                                         
-[INFO DRT-0035]   Complete mcon (guide).                                        
-[INFO DRT-0035]   Complete met1 (guide).                                        
-[INFO DRT-0035]   Complete via (guide).                                         
-[INFO DRT-0035]   Complete met2 (guide).                                        
-[INFO DRT-0035]   Complete via2 (guide).                                        
-[INFO DRT-0035]   Complete met3 (guide).                                        
-[INFO DRT-0035]   Complete via3 (guide).                                        
-[INFO DRT-0035]   Complete met4 (guide).                                        
-[INFO DRT-0035]   Complete via4 (guide).                                        
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
 [INFO DRT-0036] licon guide region query size = 0.                              
 [INFO DRT-0036] li1 guide region query size = 128681.                           
 [INFO DRT-0036] mcon guide region query size = 0.                               
@@ -44,3 +24,23 @@ warning.log
 [INFO DRT-0181] Start track assignment.                                         
 [INFO DRT-0184] Done with 258071 vertical wires in 39 frboxes and 189523        
 horizontal wires in 29 frboxes.                                                 
+[INFO DRT-0186] Done with 19744 vertical wires in 39 frboxes and 43581          
+horizontal wires in 29 frboxes.                                                 
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:04:09, elapsed time = 00:01:24, memory = 4883.46  
+(MB), peak = 4956.82 (MB)                                                       
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 5247.73  
+(MB), peak = 5247.22 (MB)                                                       
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 1334 violations.                                        
+    elapsed time = 00:00:25, memory = 5207.16 (MB).                             
+    Completing 20% with 9830 violations.                                        
+    elapsed time = 00:01:26, memory = 5279.81 (MB).                             
+    Completing 30% with 10941 violations.                                       
+    elapsed time = 00:01:45, memory = 5279.81 (MB).                             
+    Completing 40% with 18021 violations.                                       
+    elapsed time = 00:02:42, memory = 5289.73 (MB).                             
+    Completing 50% with 20023 violations.                                       
+    elapsed time = 00:03:07, memory = 5289.73 (MB).                             
