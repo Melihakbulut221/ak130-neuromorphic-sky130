@@ -2,10 +2,10 @@
 == gate-level simulation: tb_pico +nimg=25
 activity window written
 same-word read/write warnings of the SRAM models: 0
-frames 25  mismatches 0  overflow 0  correct 25 / 25  avg cycles after last event 1234
+frames 25  mismatches 0  overflow 0  correct 25 / 25  avg cycles after last event 1236
 PASS
-tb/tb_pico.v:96: $finish called at 10297360000 (1ps)
--rw-r--r-- 1 runner runner 59096248 Dec  6 02:02 build/gls/tb_pico.vcd
+tb/tb_pico.v:96: $finish called at 10299360000 (1ps)
+-rw-r--r-- 1 runner runner 59348355 Dec  6 02:21 build/gls/tb_pico.vcd
 == power: tb_pico
 License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
 
@@ -29,13 +29,13 @@ Annotated 23139 pin activities.
 Group                  Internal  Switching    Leakage      Total
                           Power      Power      Power      Power (Watts)
 ----------------------------------------------------------------
-Sequential             7.54e-04   4.89e-06   6.41e-09   7.59e-04  21.2%
-Combinational          4.37e-04   4.51e-04   2.35e-08   8.88e-04  24.8%
-Clock                  1.21e-11   0.00e+00   3.72e-07   3.72e-07   0.0%
+Sequential             7.54e-04   4.90e-06   6.41e-09   7.59e-04  21.2%
+Combinational          4.37e-04   4.52e-04   2.35e-08   8.89e-04  24.8%
+Clock                  1.20e-11   0.00e+00   3.72e-07   3.72e-07   0.0%
 Macro                  1.92e-03   0.00e+00   1.90e-05   1.94e-03  54.0%
 Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
 ----------------------------------------------------------------
-Total                  3.11e-03   4.56e-04   1.94e-05   3.58e-03 100.0%
+Total                  3.11e-03   4.57e-04   1.94e-05   3.59e-03 100.0%
                           86.7%      12.7%       0.5%
 == gate-level simulation: tb_kws +nimg=3
 activity window written
@@ -43,7 +43,7 @@ same-word read/write warnings of the SRAM models: 0
 clips 3  frames 150  mismatches 0  overflow 0  correct 2 / 3  avg cycles per frame after last event 3605
 PASS
 tb/tb_kws.v:103: $finish called at 46184880000 (1ps)
--rw-r--r-- 1 runner runner 232284546 Dec  6 02:06 build/gls/tb_kws.vcd
+-rw-r--r-- 1 runner runner 232284546 Dec  6 02:24 build/gls/tb_kws.vcd
 == power: tb_kws
 License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
 

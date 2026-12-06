@@ -204,6 +204,7 @@ KLAYOUT_FILLER_SCRIPT is unset. KLayout.Filler may not be supported for the sky1
 KLAYOUT_DENSITY_RUNSET is unset. KLayout.Density may not be supported for the sky130A PDK. This step will be skipped.
 The KLayout density errors metric was not found. Are you sure the relevant step was run?
 473 Magic DRC errors found.
+1067 Magic Illegal Overlap errors found.
 Max Slew violations found in the following corners:
 * max_ff_n40C_1v95
 * max_ss_100C_1v60
