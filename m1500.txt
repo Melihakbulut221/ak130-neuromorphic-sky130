@@ -1,34 +1,9 @@
-Sun Dec  6 01:15:17 UTC 2026
+Sun Dec  6 01:18:39 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-            li1    103445                                                       
-           met1    110685                                                       
-           met2      5853                                                       
-           met3      1650                                                       
-           met4       304                                                       
--------------------------                                                       
-               221937                                                           
-                                                                                
-                                                                                
-[INFO DRT-0198] Complete detail routing.                                        
-Total wire length = 1730940 um.                                                 
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 809245 um.                                    
-Total wire length on LAYER met2 = 688503 um.                                    
-Total wire length on LAYER met3 = 181134 um.                                    
-Total wire length on LAYER met4 = 45067 um.                                     
-Total wire length on LAYER met5 = 6988 um.                                      
-Total number of vias = 221937.                                                  
-Up-via summary (total 221937):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    103445                                                       
-           met1    110685                                                       
-           met2      5853                                                       
            met3      1650                                                       
            met4       304                                                       
 -------------------------                                                       
@@ -44,3 +19,28 @@ Up-via summary (total 221937):
 [INFO ANT-0001] Found 6 pin violations.                                         
 [INFO] Running antenna repair iteration 2…                                      
 + repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 10                     
+[INFO GRT-0012] Found 9 antenna violations.                                     
+[INFO GRT-0015] Inserted 9 diodes.                                              
++ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
+/work/flow/m1500/runs/ci/45-openroad-detailedrouting/drt-run-2/ak130_1500.drc   
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0078]   Complete 2666 pins.                                           
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0081]   Complete 207 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
