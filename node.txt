@@ -1,46 +1,46 @@
-Sun Dec  6 10:30:03 UTC 2026
+Sun Dec  6 10:33:25 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
--------------------------                                                       
-               248672                                                           
-                                                                                
-                                                                                
-[INFO DRT-0267] cpu time = 00:07:16, elapsed time = 00:01:58, memory = 2087.38  
-(MB), peak = 2241.68 (MB)                                                       
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 4 net violations.                                         
-[INFO ANT-0001] Found 4 pin violations.                                         
-[INFO] Running antenna repair iteration 2…                                      
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 10                     
-[INFO GRT-0012] Found 6 antenna violations.                                     
-[10:26:09] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 7 diodes.                                              
-+ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/node/runs/ci/45-openroad-detailedrouting/drt-run-2/ak_node.drc       
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0078]   Complete 1618 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 201 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
+[10:33:17] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
+                    corner.                                                     
+[10:33:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/filter_unannotated.log'…                                  
+[10:33:17] INFO     Finished STA for the nom_ss_100C_1v60 timing openroad.py:764
+                    corner.                                                     
+[10:33:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
+                    0/filter_unannotated.log'…                                  
+[10:33:18] INFO     Finished STA for the nom_ff_n40C_1v95 timing openroad.py:764
+                    corner.                                                     
+[10:33:18] INFO     Finished STA for the min_tt_025C_1v80 timing openroad.py:764
+                    corner.                                                     
+[10:33:18] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
+                    5/filter_unannotated.log'…                                  
+[10:33:18] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
+                    0/filter_unannotated.log'…                                  
+[10:33:19] INFO     Starting STA for the min_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[10:33:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/min_ss_100C_1v6             
+                    0/sta.log'…                                                 
+[10:33:20] INFO     Starting STA for the min_ff_n40C_1v95 timing openroad.py:749
+                    corner…                                                     
+[10:33:20] INFO     Starting STA for the max_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[10:33:20] INFO     Starting STA for the max_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[10:33:20] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/min_ff_n40C_1v9             
+                    5/sta.log'…                                                 
+[10:33:20] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/max_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[10:33:20] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/max_ss_100C_1v6             
+                    0/sta.log'…                                                 
