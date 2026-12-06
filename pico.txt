@@ -1,46 +1,46 @@
-Sun Dec  6 00:01:17 UTC 2026
+Sun Dec  6 00:04:40 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-XOR differences: 0                                                              
-"output" in: xor.drc:86                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.000s  Memory: 673.00M                                            
---- Running XOR for layer 64/20 ---                                             
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 128222 (flat)  180 (hierarchical)                           
-    Elapsed: 0.000s  Memory: 673.00M                                            
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 128222 (flat)  180 (hierarchical)                           
-    Elapsed: 0.000s  Memory: 673.00M                                            
-"^" in: xor.drc:109                                                             
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 1.480s  Memory: 673.00M                                            
-XOR differences: 0                                                              
-"output" in: xor.drc:86                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.020s  Memory: 673.00M                                            
---- Running XOR for layer 64/5 ---                                              
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.000s  Memory: 673.00M                                            
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.000s  Memory: 673.00M                                            
-"^" in: xor.drc:109                                                             
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.230s  Memory: 673.00M                                            
-XOR differences: 0                                                              
-"output" in: xor.drc:86                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.000s  Memory: 673.00M                                            
---- Running XOR for layer 64/59 ---                                             
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.000s  Memory: 673.00M                                            
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.000s  Memory: 673.00M                                            
-"^" in: xor.drc:109                                                             
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a32o_2'                      
+Circuit sky130_fd_sc_hd__a32o_2 contains 14 device instances.                   
+  Class: sky130_fd_pr__nfet_01v8 instances:   7                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7                             
+Circuit contains 15 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__a32o_2 contains no devices.                            
+                                                                                
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or3b_2'                      
+Circuit sky130_fd_sc_hd__or3b_2 contains 0 device instances.                    
+Circuit contains 0 nets, and 8 disconnected pins.                               
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or3b_2'                      
+Circuit sky130_fd_sc_hd__or3b_2 contains 12 device instances.                   
+  Class: sky130_fd_pr__nfet_01v8 instances:   6                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6                             
+Circuit contains 12 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__or3b_2 contains no devices.                            
+                                                                                
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o22ai_4'                     
+Circuit sky130_fd_sc_hd__o22ai_4 contains 0 device instances.                   
+Circuit contains 0 nets, and 9 disconnected pins.                               
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o22ai_4'                     
+Circuit sky130_fd_sc_hd__o22ai_4 contains 32 device instances.                  
+  Class: sky130_fd_pr__nfet_01v8 instances:  16                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  16                             
+Circuit contains 12 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__o22ai_4 contains no devices.                           
+                                                                                
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand4b_2'                    
+Circuit sky130_fd_sc_hd__nand4b_2 contains 0 device instances.                  
+Circuit contains 0 nets, and 9 disconnected pins.                               
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand4b_2'                    
+Circuit sky130_fd_sc_hd__nand4b_2 contains 18 device instances.                 
+  Class: sky130_fd_pr__nfet_01v8 instances:   9                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   9                             
+Circuit contains 13 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__nand4b_2 contains no devices.                          
