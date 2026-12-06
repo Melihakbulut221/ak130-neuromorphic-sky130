@@ -1,46 +1,46 @@
-Sun Dec  6 19:53:53 UTC 2026
+Sun Dec  6 19:57:15 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0035]   Complete met3 (guide).                                        
-[INFO DRT-0035]   Complete via3 (guide).                                        
-[INFO DRT-0035]   Complete met4 (guide).                                        
-[INFO DRT-0035]   Complete via4 (guide).                                        
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
-[INFO DRT-0036] licon guide region query size = 0.                              
-[INFO DRT-0036] li1 guide region query size = 129864.                           
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 138149.                          
-[INFO DRT-0036] via guide region query size = 0.                                
-[INFO DRT-0036] met2 guide region query size = 98431.                           
-[INFO DRT-0036] via2 guide region query size = 0.                               
-[INFO DRT-0036] met3 guide region query size = 47639.                           
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 29304.                           
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 2754.                            
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:00, memory = 13216.23 
+    elapsed time = 00:02:33, memory = 13216.23 (MB).                            
+    Completing 80% with 131 violations.                                         
+    elapsed time = 00:02:48, memory = 13216.23 (MB).                            
+    Completing 90% with 140 violations.                                         
+    elapsed time = 00:03:12, memory = 13216.23 (MB).                            
+    Completing 100% with 140 violations.                                        
+    elapsed time = 00:03:30, memory = 13216.23 (MB).                            
+[INFO DRT-0199]   Number of violations = 180.                                   
+Viol/Layer        met1   met2   met3   met4                                     
+Metal Spacing        0      0      0      3                                     
+Recheck              9     16     13      2                                     
+Short               45     34     23     35                                     
+[INFO DRT-0267] cpu time = 00:12:53, elapsed time = 00:03:30, memory = 13216.23 
 (MB), peak = 13876.47 (MB)                                                      
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 257599 vertical wires in 39 frboxes and 188542        
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0186] Done with 19527 vertical wires in 39 frboxes and 43588          
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:04:02, elapsed time = 00:01:21, memory = 13685.34 
-(MB), peak = 13876.47 (MB)                                                      
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 13685.34 
-(MB), peak = 13876.47 (MB)                                                      
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 0 violations.                                           
-    elapsed time = 00:00:19, memory = 13216.23 (MB).                            
-    Completing 20% with 58 violations.                                          
-    elapsed time = 00:00:49, memory = 13216.23 (MB).                            
+Total wire length = 26825525 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 8785561 um.                                   
+Total wire length on LAYER met2 = 8600794 um.                                   
+Total wire length on LAYER met3 = 5892647 um.                                   
+Total wire length on LAYER met4 = 3204337 um.                                   
+Total wire length on LAYER met5 = 342185 um.                                    
+Total number of vias = 475153.                                                  
+Up-via summary (total 475153):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    149462                                                       
+           met1    223589                                                       
+           met2     53395                                                       
+           met3     43662                                                       
+           met4      5045                                                       
+-------------------------                                                       
+               475153                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 180 violations.                                         
+    elapsed time = 00:00:17, memory = 13216.23 (MB).                            
+    Completing 20% with 133 violations.                                         
+    elapsed time = 00:00:47, memory = 13216.23 (MB).                            
