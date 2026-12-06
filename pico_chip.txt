@@ -1,46 +1,46 @@
-Sun Dec  6 01:36:28 UTC 2026
+Sun Dec  6 01:46:06 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:00:30, memory = 738.20 (MB).                              
-    Completing 90% with 1191 violations.                                        
-    elapsed time = 00:00:33, memory = 738.20 (MB).                              
-    Completing 100% with 859 violations.                                        
-    elapsed time = 00:00:40, memory = 738.20 (MB).                              
-[INFO DRT-0199]   Number of violations = 859.                                   
-Viol/Layer        mcon   met1   met2   met3                                     
-Cut Spacing          1      0      0      0                                     
-Metal Spacing        0    172     18      0                                     
-Short                0    618     48      2                                     
-[INFO DRT-0267] cpu time = 00:01:18, elapsed time = 00:00:40, memory = 739.24   
-(MB), peak = 761.95 (MB)                                                        
-Total wire length = 279978 um.                                                  
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 123816 um.                                    
-Total wire length on LAYER met2 = 128378 um.                                    
-Total wire length on LAYER met3 = 18321 um.                                     
-Total wire length on LAYER met4 = 8138 um.                                      
-Total wire length on LAYER met5 = 1323 um.                                      
-Total number of vias = 47016.                                                   
-Up-via summary (total 47016):                                                   
-                                                                                
-------------------------                                                        
- FR_MASTERSLICE        0                                                        
-            li1    22260                                                        
-           met1    23691                                                        
-           met2      647                                                        
-           met3      341                                                        
-           met4       77                                                        
-------------------------                                                        
-               47016                                                            
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 2nd optimization iteration.                               
-    Completing 10% with 859 violations.                                         
-    elapsed time = 00:00:00, memory = 739.24 (MB).                              
-    Completing 20% with 859 violations.                                         
-    elapsed time = 00:00:08, memory = 739.24 (MB).                              
-    Completing 30% with 787 violations.                                         
-    elapsed time = 00:00:08, memory = 739.24 (MB).                              
+       20 |       0 |      37 |            0 |    +0.0% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+       30 |       0 |      57 |            0 |    +0.1% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+       40 |       0 |      77 |            0 |    +0.1% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+       50 |       0 |      97 |            0 |    +0.1% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+       60 |       0 |     117 |            0 |    +0.1% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+       70 |       0 |     137 |            0 |    +0.2% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+       80 |       0 |     157 |            0 |    +0.2% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+       90 |       0 |     177 |            0 |    +0.2% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      100 |       0 |     197 |            0 |    +0.2% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      110 |       0 |     217 |            0 |    +0.2% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      120 |       0 |     235 |            0 |    +0.3% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      130 |       0 |     251 |            0 |    +0.3% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      140 |       0 |     268 |            0 |    +0.3% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      150 |       0 |     286 |            0 |    +0.3% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      160 |       0 |     305 |            0 |    +0.3% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      170 |       0 |     325 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      180 |       0 |     342 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      190 |       0 |     361 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      200 |       0 |     375 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      210 |       0 |     390 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
