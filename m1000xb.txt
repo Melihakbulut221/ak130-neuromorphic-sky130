@@ -1,13 +1,9 @@
-Sun Dec  6 16:25:20 UTC 2026
+Sun Dec  6 16:28:42 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
@@ -44,3 +40,7 @@ met4       Vertical     10149029       6112295          39.77%
 met5       Horizontal    2665254       1382849          48.12%                  
 ---------------------------------------------------------------                 
                                                                                 
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
