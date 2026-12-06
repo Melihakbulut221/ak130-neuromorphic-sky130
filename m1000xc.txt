@@ -1,34 +1,9 @@
-Sun Dec  6 14:11:51 UTC 2026
+Sun Dec  6 14:15:13 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[14:11:07] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[14:11:08] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000xc/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
-[14:11:08] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xc/macro/ak_node__nom_ff_n40                
-                    C_1v95.lib line 1, library ak_node already                  
-                    exists.                                                     
-Reading OpenROAD database at                                                    
 '/work/flow/m1000xc/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
@@ -44,3 +19,28 @@ ite-packages/librelane/scripts/base.sdc'…
 + repair_timing -verbose -setup -setup_margin                                   
 0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
 50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0098] No setup violations found                                       
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 4979 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -3.898 | -2447.770 | 
+g_node[2].u_node/reg_wd[12]                                                     
+       10 |      16 |      38 |            0 |    +0.0% |  -3.674 | -2349.675 | 
+g_node[2].u_node/reg_wd[14]                                                     
+       20 |      37 |      96 |            0 |    +0.0% |  -3.532 | -2242.630 | 
+g_node[2].u_node/reg_wd[26]                                                     
+       30 |      55 |     152 |            0 |    +0.0% |  -3.506 | -2132.850 | 
+g_node[2].u_node/reg_wd[16]                                                     
+       40 |      80 |     228 |            0 |    +0.0% |  -3.345 | -2006.893 | 
+g_node[1].u_node/reg_wd[25]                                                     
+       50 |     104 |     336 |            0 |    +0.0% |  -3.288 | -1890.378 | 
+g_node[2].u_node/reg_wd[19]                                                     
+       60 |     115 |     466 |            0 |    +0.0% |  -3.226 | -1841.564 | 
+g_node[2].u_node/reg_wd[26]                                                     
