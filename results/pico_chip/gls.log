@@ -1,11 +1,11 @@
-/dev/root        72G   68G  4.0G  95% /
+/dev/mapper/cow-root   72G   46G   26G  64% /
 == gate-level simulation: tb_pico +nimg=25
 activity window written
 same-word read/write warnings of the SRAM models: 0
 frames 25  mismatches 0  overflow 0  correct 25 / 25  avg cycles after last event 1236
 PASS
 tb/tb_pico.v:96: $finish called at 10299360000 (1ps)
--rw-r--r-- 1 runner runner 59348355 Dec  6 02:21 build/gls/tb_pico.vcd
+-rw-r--r-- 1 runner runner 59348355 Dec  6 03:19 build/gls/tb_pico.vcd
 == power: tb_pico
 License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
 
@@ -43,7 +43,7 @@ same-word read/write warnings of the SRAM models: 0
 clips 3  frames 150  mismatches 0  overflow 0  correct 2 / 3  avg cycles per frame after last event 3605
 PASS
 tb/tb_kws.v:103: $finish called at 46184880000 (1ps)
--rw-r--r-- 1 runner runner 232284546 Dec  6 02:24 build/gls/tb_kws.vcd
+-rw-r--r-- 1 runner runner 232284546 Dec  6 03:23 build/gls/tb_kws.vcd
 == power: tb_kws
 License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
 
