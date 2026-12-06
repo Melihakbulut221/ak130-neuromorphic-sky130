@@ -50,14 +50,14 @@ LibreLane 3.0.17, sky130A, sky130_fd_sc_hd, OpenRAM SRAM makroları. Saat 20 MHz
 <!-- results:start -->
 | | AK130-Pico | AK130-1500 | AK130-1000 | Pico tam çip (pad halkalı) |
 |---|---|---|---|---|
-| Standart hücre | 12538 | 66504 | 107186 | 14320 |
+| Standart hücre | 12538 | 66504 | 143461 | 14320 |
 | SRAM makrosu | 2 | 8 | 10 | 2 |
 | Kalıp alanı (mm²) | 0.84 | 4.80 | 6.48 | 2.24 |
-| Tel uzunluğu (m) | 0.28 | 1.73 | 2.95 | 0.28 |
-| Kurulum payı, tipik köşe (ns) | 15.10 | 13.76 | 13.61 | 16.13 |
-| Kurulum payı, yavaş köşe (ns) | 5.97 | 3.80 | 3.70 | 6.80 |
-| Tutma payı, hızlı köşe (ns) | 0.10 | 0.17 | -0.10 | 0.09 |
-| Güç, yerleşim sonrası kestirim (mW) | 3.10 | 14.19 | 20.38 | 3.64 |
+| Tel uzunluğu (m) | 0.28 | 1.73 | 3.29 | 0.28 |
+| Kurulum payı, tipik köşe (ns) | 15.10 | 13.76 | 13.59 | 16.13 |
+| Kurulum payı, yavaş köşe (ns) | 5.97 | 3.80 | 3.61 | 6.80 |
+| Tutma payı, hızlı köşe (ns) | 0.10 | 0.17 | 0.31 | 0.09 |
+| Güç, yerleşim sonrası kestirim (mW) | 3.10 | 14.19 | 20.49 | 3.64 |
 | Yönlendirme DRC | 0 | 0 | 0 | 0 |
 | KLayout DRC | 0 | 0 | 0 | 0 |
 | Magic DRC | 481 | 2675 | 3690 | 473 |
@@ -65,8 +65,8 @@ LibreLane 3.0.17, sky130A, sky130_fd_sc_hd, OpenRAM SRAM makroları. Saat 20 MHz
 | Magic–KLayout XOR farkı | 3652 | 14624 | 18284 | – |
 | Güç ızgarası ihlali | 0 | 0 | 0 | 0 |
 | En kötü IR düşümü (mV) | 0.19 | 0.37 | 0.38 | 0.56 |
-| Anten ihlali (ağ) | 0 | 0 | 2 | 0 |
-| Yavaş köşe eğim ihlali | 347 | 4415 | 7685 | 624 |
+| Anten ihlali (ağ) | 0 | 0 | 0 | 0 |
+| Yavaş köşe eğim ihlali | 347 | 4415 | 8470 | 624 |
 <!-- results:end -->
 
 Tablodaki "–", o sayının üretilmediğini gösterir. Yerleşim resimleri (hücreler bloğa göre renkli): `results/<çip>/layout.svg`.
