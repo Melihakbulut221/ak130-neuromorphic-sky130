@@ -1,46 +1,46 @@
-Sat Dec  5 23:58:00 UTC 2026
+Sun Dec  6 00:01:22 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-  Clock buffer                            953   12999.97                        
-  Timing Repair Buffer                   6057   34924.75                        
-  Inverter                                583    2188.35                        
-  Clock inverter                          131    1610.29                        
-  Sequential cell                        4510   95963.29                        
-  Multi-Input combinational cell        25804  249390.44                        
-  Total                                 90617 3321318.70                        
-Writing OpenROAD database to                                                    
-'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.odb'…                      
-Writing netlist to '/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.pnl.v'…                    
-Writing layout to '/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.def'…    
-Writing timing constraints to                                                   
-'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.sdc'…                      
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[23:57:59] VERBOSE  Running 'OpenROAD.STAMidPNR-1' at               step.py:1138
-                    'runs/ci/36-openroad-stamidpnr-1'…                          
-[23:57:59] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/36-openroad-stamidpnr-1/openroad-stami             
-                    dpnr-1.log'…                                                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading OpenROAD database at                                                    
-'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.odb'…                      
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
+     4320 |       6 |   10713 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4330 |       6 |   10731 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4340 |       6 |   10756 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4350 |       6 |   10781 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4360 |       6 |   10806 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4370 |       6 |   10829 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4380 |       6 |   10851 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4390 |       6 |   10872 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4400 |       6 |   10888 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4410 |       6 |   10907 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4420 |       6 |   10923 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4430 |       6 |   10945 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4440 |       6 |   10963 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4450 |       6 |   10977 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4460 |       6 |   10991 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4470 |       6 |   11007 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4480 |       6 |   11026 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4490 |       6 |   11050 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4500 |       8 |   11066 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
+     4510 |      12 |   11085 |            0 |    +1.7% |   0.016 |   0.000 |   
+_56918_/D                                                                       
