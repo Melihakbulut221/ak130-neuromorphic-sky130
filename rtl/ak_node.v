@@ -37,20 +37,78 @@ module ak_node (
     output [22:0]  eo_data,
     output         busy,
     output         fdone,
-    output [3:0]   w_we,
-    output [35:0]  w_waddr,
-    output [127:0] w_wdata,
-    output [3:0]   w_re,
-    output [35:0]  w_raddr,
-    input  [127:0] w_rdata,
-    output [3:0]   p_we,
-    output [39:0]  p_waddr,
-    output [63:0]  p_wdata,
-    output [3:0]   p_re,
-    output [39:0]  p_raddr,
-    input  [63:0]  p_rdata
+    output         w0_we,
+    output [8:0]   w0_waddr,
+    output [31:0]  w0_wdata,
+    output         w0_re,
+    output [8:0]   w0_raddr,
+    input  [31:0]  w0_rdata,
+    output         p0_we,
+    output [9:0]   p0_waddr,
+    output [15:0]  p0_wdata,
+    output         p0_re,
+    output [9:0]   p0_raddr,
+    input  [15:0]  p0_rdata,
+    output         w1_we,
+    output [8:0]   w1_waddr,
+    output [31:0]  w1_wdata,
+    output         w1_re,
+    output [8:0]   w1_raddr,
+    input  [31:0]  w1_rdata,
+    output         p1_we,
+    output [9:0]   p1_waddr,
+    output [15:0]  p1_wdata,
+    output         p1_re,
+    output [9:0]   p1_raddr,
+    input  [15:0]  p1_rdata,
+    output         w2_we,
+    output [8:0]   w2_waddr,
+    output [31:0]  w2_wdata,
+    output         w2_re,
+    output [8:0]   w2_raddr,
+    input  [31:0]  w2_rdata,
+    output         p2_we,
+    output [9:0]   p2_waddr,
+    output [15:0]  p2_wdata,
+    output         p2_re,
+    output [9:0]   p2_raddr,
+    input  [15:0]  p2_rdata,
+    output         w3_we,
+    output [8:0]   w3_waddr,
+    output [31:0]  w3_wdata,
+    output         w3_re,
+    output [8:0]   w3_raddr,
+    input  [31:0]  w3_rdata,
+    output         p3_we,
+    output [9:0]   p3_waddr,
+    output [15:0]  p3_wdata,
+    output         p3_re,
+    output [9:0]   p3_raddr,
+    input  [15:0]  p3_rdata
 );
     localparam N = 4;
+    // memory ports, one group per processor (the pins of a group face that processor's SRAM macros)
+    wire [3:0]   w_we, w_re, p_we, p_re;
+    wire [35:0]  w_waddr, w_raddr;
+    wire [127:0] w_wdata, w_rdata;
+    wire [39:0]  p_waddr, p_raddr;
+    wire [63:0]  p_wdata, p_rdata;
+    assign w0_we = w_we[0];  assign w0_waddr = w_waddr[0 +: 9];  assign w0_wdata = w_wdata[0 +: 32];
+    assign w0_re = w_re[0];  assign w0_raddr = w_raddr[0 +: 9];  assign w_rdata[0 +: 32] = w0_rdata;
+    assign p0_we = p_we[0];  assign p0_waddr = p_waddr[0 +: 10]; assign p0_wdata = p_wdata[0 +: 16];
+    assign p0_re = p_re[0];  assign p0_raddr = p_raddr[0 +: 10]; assign p_rdata[0 +: 16] = p0_rdata;
+    assign w1_we = w_we[1];  assign w1_waddr = w_waddr[9 +: 9];  assign w1_wdata = w_wdata[32 +: 32];
+    assign w1_re = w_re[1];  assign w1_raddr = w_raddr[9 +: 9];  assign w_rdata[32 +: 32] = w1_rdata;
+    assign p1_we = p_we[1];  assign p1_waddr = p_waddr[10 +: 10]; assign p1_wdata = p_wdata[16 +: 16];
+    assign p1_re = p_re[1];  assign p1_raddr = p_raddr[10 +: 10]; assign p_rdata[16 +: 16] = p1_rdata;
+    assign w2_we = w_we[2];  assign w2_waddr = w_waddr[18 +: 9];  assign w2_wdata = w_wdata[64 +: 32];
+    assign w2_re = w_re[2];  assign w2_raddr = w_raddr[18 +: 9];  assign w_rdata[64 +: 32] = w2_rdata;
+    assign p2_we = p_we[2];  assign p2_waddr = p_waddr[20 +: 10]; assign p2_wdata = p_wdata[32 +: 16];
+    assign p2_re = p_re[2];  assign p2_raddr = p_raddr[20 +: 10]; assign p_rdata[32 +: 16] = p2_rdata;
+    assign w3_we = w_we[3];  assign w3_waddr = w_waddr[27 +: 9];  assign w3_wdata = w_wdata[96 +: 32];
+    assign w3_re = w_re[3];  assign w3_raddr = w_raddr[27 +: 9];  assign w_rdata[96 +: 32] = w3_rdata;
+    assign p3_we = p_we[3];  assign p3_waddr = p_waddr[30 +: 10]; assign p3_wdata = p_wdata[48 +: 16];
+    assign p3_re = p_re[3];  assign p3_raddr = p_raddr[30 +: 10]; assign p_rdata[48 +: 16] = p3_rdata;
     reg [N-1:0]   init;
     reg [4*N-1:0] nlay;
     reg [26:0]    route;

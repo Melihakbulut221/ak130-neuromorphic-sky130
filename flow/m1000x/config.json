@@ -1,0 +1,1369 @@
+{
+ "DESIGN_NAME": "ak130_1000x",
+ "VERILOG_FILES": [
+  "dir::../../rtl/ak130_1000x.v",
+  "dir::picorv32.v",
+  "dir::../../rtl/ak_spi.v",
+  "dir::../../rtl/ak_mem.v",
+  "dir::../../rtl/ak_ram.v"
+ ],
+ "VERILOG_DEFINES": [
+  "AK_SRAM_MACRO"
+ ],
+ "CLOCK_PORT": "clk",
+ "CLOCK_PERIOD": 50,
+ "FP_SIZING": "absolute",
+ "DIE_AREA": [
+  0,
+  0,
+  12200,
+  9100
+ ],
+ "PL_TARGET_DENSITY_PCT": 8,
+ "MACROS": {
+  "sky130_sram_2kbyte_1rw1r_32x512_8": {
+   "gds": [
+    "pdk_dir::libs.ref/sky130_sram_macros/gds/sky130_sram_2kbyte_1rw1r_32x512_8.gds"
+   ],
+   "lef": [
+    "pdk_dir::libs.ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef"
+   ],
+   "lib": {
+    "*": [
+     "dir::../sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib"
+    ]
+   },
+   "instances": {
+    "g_node[0].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[0].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[0].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[0].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[0].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[0].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[0].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[0].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      1070
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      1540
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      2010
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      2480
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      3070
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      3540
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      4010
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      4480
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      5070
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      5540
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      6010
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      6480
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      180,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      1740,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      2580,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      4140,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      4980,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      6540,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      7380,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      8940,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[0].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[0].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      7070
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[1].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[1].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      7540
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[2].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[2].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      8010
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[3].u_wmem.g512.u_sram": {
+     "location": [
+      9780,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].g_m[3].u_pmem.g512.u_sram": {
+     "location": [
+      11340,
+      8480
+     ],
+     "orientation": "N"
+    },
+    "u_ram.u_sram0": {
+     "location": [
+      5200,
+      300
+     ],
+     "orientation": "N"
+    },
+    "u_ram.u_sram1": {
+     "location": [
+      6300,
+      300
+     ],
+     "orientation": "N"
+    }
+   },
+   "vh": [
+    "dir::../sram_bb.v"
+   ]
+  },
+  "ak_node": {
+   "gds": [
+    "dir::macro/ak_node.gds"
+   ],
+   "lef": [
+    "dir::macro/ak_node.lef"
+   ],
+   "lib": {
+    "*_tt_025C_1v80": [
+     "dir::macro/ak_node__nom_tt_025C_1v80.lib"
+    ],
+    "*_ss_100C_1v60": [
+     "dir::macro/ak_node__nom_ss_100C_1v60.lib"
+    ],
+    "*_ff_n40C_1v95": [
+     "dir::macro/ak_node__nom_ff_n40C_1v95.lib"
+    ]
+   },
+   "instances": {
+    "g_node[0].u_node": {
+     "location": [
+      1000,
+      1250
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].u_node": {
+     "location": [
+      3400,
+      1250
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].u_node": {
+     "location": [
+      5800,
+      1250
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].u_node": {
+     "location": [
+      8200,
+      1250
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].u_node": {
+     "location": [
+      10600,
+      1250
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].u_node": {
+     "location": [
+      1000,
+      3250
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].u_node": {
+     "location": [
+      3400,
+      3250
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].u_node": {
+     "location": [
+      5800,
+      3250
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].u_node": {
+     "location": [
+      8200,
+      3250
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].u_node": {
+     "location": [
+      10600,
+      3250
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].u_node": {
+     "location": [
+      1000,
+      5250
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].u_node": {
+     "location": [
+      3400,
+      5250
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].u_node": {
+     "location": [
+      5800,
+      5250
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].u_node": {
+     "location": [
+      8200,
+      5250
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].u_node": {
+     "location": [
+      10600,
+      5250
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].u_node": {
+     "location": [
+      1000,
+      7250
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].u_node": {
+     "location": [
+      3400,
+      7250
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].u_node": {
+     "location": [
+      5800,
+      7250
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].u_node": {
+     "location": [
+      8200,
+      7250
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].u_node": {
+     "location": [
+      10600,
+      7250
+     ],
+     "orientation": "N"
+    }
+   },
+   "vh": [
+    "dir::node_bb.v"
+   ]
+  }
+ },
+ "PDN_MACRO_CONNECTIONS": [
+  ".*u_sram.* VPWR VGND vccd1 vssd1",
+  ".*u_node VPWR VGND VPWR VGND"
+ ],
+ "MAGIC_EXT_ABSTRACT_CELLS": [
+  "sky130_sram_.*",
+  "ak_node"
+ ],
+ "ERROR_ON_MAGIC_DRC": false,
+ "ERROR_ON_KLAYOUT_DRC": false,
+ "ERROR_ON_LVS_ERROR": false,
+ "MAGIC_DRC_USE_GDS": false,
+ "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
+ "ERROR_ON_XOR_ERROR": false,
+ "PL_RESIZER_HOLD_SLACK_MARGIN": 0.5,
+ "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4,
+ "EXTRA_EXCLUDED_CELLS": [
+  "sky130_fd_sc_hd__clkdlybuf4s*",
+  "sky130_fd_sc_hd__dlygate4sd*",
+  "sky130_fd_sc_hd__dlymetal6s*"
+ ],
+ "RUN_POST_GRT_DESIGN_REPAIR": true,
+ "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40,
+ "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+ "GRT_ANTENNA_REPAIR_ITERS": 10,
+ "GRT_ANTENNA_REPAIR_MARGIN": 20,
+ "DRT_ANTENNA_REPAIR_ITERS": 10,
+ "DRT_ANTENNA_REPAIR_MARGIN": 20
+}
