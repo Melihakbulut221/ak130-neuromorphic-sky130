@@ -47,13 +47,41 @@ Yerleşim sonrası kapı düzeyi benzetim sonuçları: `results/<çip>/gls.log`.
 
 LibreLane 3.0.17, sky130A, sky130_fd_sc_hd, OpenRAM SRAM makroları. Saat 20 MHz (50 ns).
 
-RESULTS_TABLE
+<!-- results:start -->
+| | AK130-Pico | AK130-1500 | AK130-1000 | Pico tam çip (pad halkalı) |
+|---|---|---|---|---|
+| Standart hücre | 12538 | 54776 | 88829 | 14320 |
+| SRAM makrosu | 2 | 8 | 10 | 2 |
+| Kalıp alanı (mm²) | 0.84 | 4.00 | 6.48 | 2.24 |
+| Tel uzunluğu (m) | 0.28 | – | 2.82 | 0.28 |
+| Kurulum payı, tipik köşe (ns) | 15.10 | 14.81 | 10.76 | 16.13 |
+| Kurulum payı, yavaş köşe (ns) | 5.97 | 8.70 | -1.33 | 6.80 |
+| Tutma payı, hızlı köşe (ns) | 0.10 | -0.02 | -0.26 | 0.09 |
+| Güç, yerleşim sonrası kestirim (mW) | 3.10 | 12.74 | 20.50 | 3.64 |
+| Yönlendirme DRC | 0 | – | 0 | 0 |
+| KLayout DRC | 0 | – | – | 0 |
+| Magic DRC | 481 | – | – | 473 |
+| LVS hatası | 0 | – | – | 0 |
+| Anten ihlali (ağ) | 0 | – | 0 | 0 |
+| Yavaş köşe eğim ihlali | 347 | 6140 | 15995 | 624 |
+<!-- results:end -->
 
-Yerleşim resimleri (hücreler bloğa göre renkli): `results/<çip>/layout.svg`.
+Tablodaki "–", o sayının üretilmediğini gösterir. Yerleşim resimleri (hücreler bloğa göre renkli): `results/<çip>/layout.svg`.
+Kapı düzeyi benzetim ve etkinlik tabanlı güç: `results/<çip>/gls.log`. Türkçe rapor sayfası: [docs/rapor.html](docs/rapor.html).
+
+### Pad halkalı tam çip
+
+AK130-Pico ayrıca sky130 G/Ç hücreleriyle çevrilmiş tam çip olarak serildi ([rtl/ak130_pico_chip.v](rtl/ak130_pico_chip.v),
+[flow/pico_chip](flow/pico_chip)): 8 işaret padi, 8 besleme padi, köşeler ve halka dolguları; 1,90 × 1,18 mm.
+Çekirdek halkası vccd/vssd padlerine met3 şeritlerle bağlıdır. Kapı düzeyi benzetim padler üzerinden geçer.
+Pad listesi, SPI komutları ve yazmaçlar: [docs/ak130_pico_cip.md](docs/ak130_pico_cip.md).
 
 ## Sınırlar
 
-- **Pad halkası:** AK130-1500 ve AK130-1000 çekirdek (makro) düzeyinde serilmiştir; uçları metal iğnelerdir. Pad halkalı tam çip denemesi yalnız Pico için yapılmıştır (`flow/pico_chip`, aşağıdaki tabloya bakın).
+- **Pad halkası:** yalnız Pico'da vardır. AK130-1500 ve AK130-1000 çekirdek (makro) düzeyinde serilmiştir; uçları metal iğnelerdir.
+  Tam çipte pad hücrelerinin içi DRC/LVS'de soyut alınır, padlerde açılış sıfırlama (POR) hücresi yoktur, mühür halkası ve yoğunluk dolgusu eklenmemiştir.
+  Magic pad kitaplığının kullanılmayan `sio` hücrelerini okuyamadığı için GDS'yi yalnız KLayout yazar (Magic–KLayout XOR yok);
+  Magic çıkarımı soyut pad hücreleri arasında örtüşme iletileri verir (sayı: `results/pico_chip/magic_overlaps.txt`), LVS yine de temizdir.
 - **SRAM zamanlaması:** OpenRAM makrolarının yalnız tipik köşe (TT, 1,8 V, 25 °C) kitaplığı vardır; yavaş ve hızlı köşe çözümlemelerinde makro gecikmeleri tipik değerdedir.
 - **Magic DRC:** kalan hataların hepsi soyut alınan SRAM makrolarının içindeki `nwell.4` kuralıdır (makro içi kuyu bağlantıları soyut görünümde yok). KLayout DRC tam GDS üzerinde koşar.
 - **Yavaş köşe eğim ihlalleri:** tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşar; zamanlama payları yine de artıdır. Sayılar tabloda.
