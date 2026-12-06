@@ -1,46 +1,46 @@
-Sun Dec  6 05:54:13 UTC 2026
+Sun Dec  6 05:57:35 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1663338): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1663614): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1666024): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1666296): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1666568): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1666840): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1667112): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1667384): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1667656): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
-position 1667792): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
-placed on top of itself.  Ignoring the extra one.                               
-Error limit set:  Remaining errors will not be reported.                        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_cap_array".                      
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_cap_array_0".                    
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_dummy_array".                        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_replica_column_0".                   
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_replica_column".                     
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_bitcell_array".                      
-    5000 uses                                                                   
-    10000 uses                                                                  
-    15000 uses                                                                  
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 1147.00M                                           
+--- Running XOR for layer 235/4 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 575781 (flat)  201 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 1147.00M                                           
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 575781 (flat)  201 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 1147.00M                                           
+"^" in: xor.drc:109                                                             
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 10.460s  Memory: 1147.00M                                          
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 1147.00M                                           
+--- Running XOR for layer 236/0 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 749594 (flat)  124 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 1147.00M                                           
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 749594 (flat)  124 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 1147.00M                                           
+"^" in: xor.drc:109                                                             
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 7.520s  Memory: 1159.00M                                           
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 1119.00M                                           
+--- Running XOR for layer 33/42 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 8112000 (flat)  144 (hierarchical)                          
+    Elapsed: 0.000s  Memory: 1119.00M                                           
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 8140600 (flat)  155 (hierarchical)                          
+    Elapsed: 0.000s  Memory: 1119.00M                                           
+"^" in: xor.drc:109                                                             
