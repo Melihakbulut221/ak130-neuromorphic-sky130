@@ -8,6 +8,9 @@ Cell 'ak_node' has (5) input pin(s) without antenna gate information. They might
 [PDN-0110] No via inserted between met4 and met5 at (9381.0400, 3549.8700) - (9382.6400, 3550.0400) on VPWR
 [PDN-0110] No via inserted between met4 and met5 at (6321.0400, 3549.8700) - (6322.6400, 3550.0400) on VPWR
 [PDN-0110] No via inserted between met4 and met5 at (9381.0400, 3549.8700) - (9382.6400, 3550.0400) on VPWR
+[GPL-0323] Divergence detected between consecutive iterations
+[GPL-0998] Divergence detected, reverting to snapshot with min hpwl.
+[GPL-0999] Revert to iter:  320 overflow: 0.241 HPWL: 37869199927
 [GRT-0281] Net clk has a large fanout of 2547 terminals.
 [STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
 [STA-1140] /work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib line 1, library ak_node already exists.
@@ -32,4 +35,25 @@ Cell 'ak_node' has (5) input pin(s) without antenna gate information. They might
 [STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
 [STA-1140] /work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib line 1, library ak_node already exists.
 [RSZ-0020] found 2 floating nets.
-[DPL-0004] Placed in rows check failed (11).
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib line 1, library ak_node already exists.
+[STA-1140] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib line 1, library ak_node already exists.
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib line 1, library ak_node already exists.
+[STA-1140] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib line 1, library ak_node already exists.
+[STA-1140] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib line 1, library ak_node already exists.
+[STA-1140] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib line 1, library ak_node already exists.
+[STA-1140] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib line 1, library ak_node already exists.
+[STA-1140] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+[STA-1140] /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib line 1, library sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_lib already exists.
+[STA-1140] /work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib line 1, library ak_node already exists.

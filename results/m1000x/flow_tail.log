@@ -1,300 +1,300 @@
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ss_100C_1v60' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib'…                        
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ss_100C                
-                    _1v60.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_tt_025C                
-                    _1v80.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading timing models for corner max_ff_n40C_1v95…                              
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
-                    _1v95.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading timing models for corner nom_ff_n40C_1v95…                              
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
-                    _1v95.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading timing models for corner max_ss_100C_1v60…                              
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib'…                        
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ss_100C                
-                    _1v60.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading timing models for corner min_tt_025C_1v80…                              
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_tt_025C                
-                    _1v80.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading timing models for corner nom_ss_100C_1v60…                              
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib'…                        
-[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ss_100C                
-                    _1v60.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[21:36:42] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:36:42] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[21:36:42] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
-                    _1v95.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000x/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…        
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     33385           
-     1000 |     +0.0% |      66 |     168 |            67 |     32385           
-     2000 |     +0.0% |     184 |    1323 |           639 |     31385           
-     3000 |     +0.1% |     230 |    2086 |           844 |     30385           
-     4000 |     +0.1% |     263 |    2369 |           906 |     29385           
-     5000 |     +0.1% |     346 |    2978 |          1039 |     28385           
-     6000 |     +0.1% |     579 |    4780 |          1281 |     27385           
-     7000 |     +0.1% |     791 |    5583 |          1530 |     26385           
-     8000 |     +0.2% |     834 |    5665 |          1582 |     25385           
-     9000 |     +0.2% |     841 |    5847 |          1789 |     24385           
-    10000 |     +0.2% |     841 |    5847 |          2060 |     23385           
-    11000 |     +0.2% |     841 |    5847 |          2297 |     22385           
-    12000 |     +0.2% |     841 |    5847 |          2559 |     21385           
-    13000 |     +0.2% |     849 |    5926 |          2779 |     20385           
-    14000 |     +0.2% |     888 |    6864 |          2957 |     19385           
-    15000 |     +0.2% |    1015 |    7221 |          3307 |     18385           
-    16000 |     +0.2% |    1309 |    7974 |          4130 |     17385           
-    17000 |     +0.2% |    1439 |   10270 |          4487 |     16385           
-    18000 |     +0.2% |    1439 |   10898 |          4710 |     15385           
-    19000 |     +0.2% |    1439 |   11535 |          4939 |     14385           
-    20000 |     +0.3% |    1439 |   12192 |          5162 |     13385           
-    21000 |     +0.3% |    1439 |   12986 |          5416 |     12385           
-    22000 |     +0.3% |    1439 |   13605 |          5637 |     11385           
-    23000 |     +0.3% |    1439 |   14398 |          5890 |     10385           
-    24000 |     +0.3% |    1439 |   15056 |          6113 |      9385           
-    25000 |     +0.3% |    1439 |   15773 |          6366 |      8385           
-    26000 |     +0.3% |    1439 |   16479 |          6589 |      7385           
-    27000 |     +0.3% |    1439 |   17328 |          6843 |      6385           
-    28000 |     +0.3% |    1439 |   17951 |          7065 |      5385           
-    29000 |     +0.3% |    1439 |   18750 |          7319 |      4385           
-    30000 |     +0.3% |    1439 |   19428 |          7542 |      3385           
-    31000 |     +0.4% |    1480 |   20384 |          7714 |      2385           
-    32000 |     +0.4% |    1480 |   20604 |          7819 |      1385           
-    33000 |     +0.4% |    1528 |   20816 |          7872 |       385           
-    final |     +0.4% |    1528 |   20816 |          7872 |         0           
----------------------------------------------------------------------           
-[INFO RSZ-0034] Found 5186 slew violations.                                     
-[INFO RSZ-0035] Found 525 fanout violations.                                    
-[INFO RSZ-0036] Found 4488 capacitance violations.                              
-[INFO RSZ-0039] Resized 1528 instances.                                         
-[INFO RSZ-0038] Inserted 20816 buffers in 7872 nets.                            
-[INFO RSZ-0042] Inserted 163 tie sky130_fd_sc_hd__conb_1 instances.             
-[INFO RSZ-0042] Inserted 320 tie sky130_fd_sc_hd__conb_1 instances.             
-[21:46:16] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
- VGND                                                                           
- VPWR                                                                           
+.*u_sram.* matched with g_node\[4\].g_m\[3\].u_wmem.g512.u_sram_21471           
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_pmem.g512.u_sram_21472           
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_wmem.g512.u_sram_21473           
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_pmem.g512.u_sram_21474           
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_wmem.g512.u_sram_21475           
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_pmem.g512.u_sram_21476           
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_wmem.g512.u_sram_21477           
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_pmem.g512.u_sram_21478           
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_wmem.g512.u_sram_21479           
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_pmem.g512.u_sram_21480           
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_wmem.g512.u_sram_21481           
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_pmem.g512.u_sram_21482           
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_wmem.g512.u_sram_21483           
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_pmem.g512.u_sram_21484           
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_wmem.g512.u_sram_21485           
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_pmem.g512.u_sram_21486           
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_wmem.g512.u_sram_21487           
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_pmem.g512.u_sram_21488           
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_wmem.g512.u_sram_21489           
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_pmem.g512.u_sram_21490           
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_wmem.g512.u_sram_21491           
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_pmem.g512.u_sram_21492           
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_wmem.g512.u_sram_21493           
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_pmem.g512.u_sram_21494           
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_wmem.g512.u_sram_21495           
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_pmem.g512.u_sram_21496           
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram_21497           
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram_21498           
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram_21499           
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram_21500           
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram_21501           
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram_21502           
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram_21503           
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram_21504           
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram_21505           
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram_21506           
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram_21507           
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram_21508           
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram_21509           
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram_21510           
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram_21511           
+.*u_sram.* matched with u_ram.u_sram0_21512                                     
+.*u_sram.* matched with u_ram.u_sram1_21513                                     
+.*u_sram.* matched with g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_21514           
+.*u_sram.* matched with g_node\[0\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[10\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[1\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with u_ram.u_sram0                                           
+.*u_sram.* matched with u_ram.u_sram1                                           
+.*u_node matched with g_node\[0\].u_node                                        
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 4228 connections made, 0 conflicts skipped.                     
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                   182 64095232.79                       
+  Fill cell                             66074  248015.37                        
+  Tap cell                             201374  251959.15                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            923   12588.32                        
+  Timing Repair Buffer                  21350  227444.39                        
+  Inverter                                542    2054.47                        
+  Clock inverter                          134    2741.38                        
+  Sequential cell                        2202   47011.34                        
+  Multi-Input combinational cell        11264  121567.84                        
+  Total                                304077 65008735.16                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.odb'…                    
+Writing netlist to '/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.nl.v'…
+Writing powered netlist to                                                      
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.pnl.v'…                  
+Writing layout to '/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.def'…  
+Writing timing constraints to                                                   
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.sdc'…                    
+[INFO] Legalizing…                                                              
 + detailed_placement -max_displacement  500 100                                 
-Placement Analysis                                                              
----------------------------------                                               
-total displacement    5001877.5 u                                               
-average displacement       16.5 u                                               
-max displacement          923.8 u                                               
-original HPWL        23353824.2 u                                               
-legalized HPWL       24576329.7 u                                               
-delta HPWL                    5 %                                               
-                                                                                
-[INFO DPL-0020] Mirrored 16050 instances                                        
-[INFO DPL-0021] HPWL before          24576329.7 u                               
-[INFO DPL-0022] HPWL after           24536639.7 u                               
-[INFO DPL-0023] HPWL delta               -0.2 %                                 
-[21:46:55] WARNING  [DPL-0004] Placed in rows check failed (11). openroad.py:314
- PHY_EDGE_ROW_3598_6_Left_62991                                                 
- PHY_EDGE_ROW_3598_6_Right_62123                                                
- TAP_TAPCELL_ROW_3598_6_126277                                                  
- TAP_TAPCELL_ROW_3598_6_126278                                                  
- TAP_TAPCELL_ROW_3598_6_126279                                                  
- TAP_TAPCELL_ROW_3598_6_126280                                                  
- TAP_TAPCELL_ROW_3598_6_126281                                                  
- TAP_TAPCELL_ROW_3598_6_126282                                                  
- TAP_TAPCELL_ROW_3598_6_126283                                                  
- TAP_TAPCELL_ROW_3598_6_126284                                                  
- TAP_TAPCELL_ROW_3598_6_126285                                                  
-[21:46:55] ERROR    [DPL-0033] detailed placement checks failed. openroad.py:312
-Error: repair_design.tcl, 68 DPL-0033                                           
-Classic - Stage 32 - Repair Design (Post-Global Placement) ━━╸     31/80 0:14:31
-[21:46:55] WARNING  The following warnings were generated by the     flow.py:699
+[INFO DPL-0034] Detailed placement failed on the following 4 instances:         
+[INFO DPL-0035]  clkload47                                                      
+[INFO DPL-0035]  clkbuf_leaf_27_clk                                             
+[INFO DPL-0035]  clkbuf_leaf_43_clk                                             
+[INFO DPL-0035]  clkbuf_leaf_23_clk                                             
+[22:30:12] ERROR    [DPL-0036] Detailed placement failed.        openroad.py:312
+Error: cts.tcl, 102 DPL-0036                                                    
+Classic - Stage 35 - Clock Tree Synthesis ━━━━━━━━━━               34/80 0:21:24
+[22:30:13] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[21:46:55] WARNING  [Checker.LintWarnings] 529 Lint warnings found.  flow.py:701
-[21:46:55] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+[22:30:13] WARNING  [Checker.LintWarnings] 529 Lint warnings found.  flow.py:701
+[22:30:13] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
                     defined. Using generic fallback SDC for OpenROAD            
                     PnR steps.                                                  
-[21:46:55] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+[22:30:13] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
                     not defined. Using generic fallback SDC for                 
                     OpenROAD PnR steps.                                         
-[21:46:55] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+[22:30:13] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
                     'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
                     input pin(s) without antenna gate information.              
                     They might not be connected to a gate. (and 2               
                     similar warnings)                                           
-[21:46:55] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+[22:30:13] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
                     inserted between met4 and met5 at (6321.0400,               
                     3549.8700) - (6322.6400, 3550.0400) on VPWR (and            
                     3 similar warnings)                                         
-[21:46:55] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
+[22:30:13] WARNING  [OpenROAD.GlobalPlacementSkipIO] [GPL-0323]      flow.py:701
+                    Divergence detected between consecutive                     
+                    iterations                                                  
+[22:30:13] WARNING  [OpenROAD.GlobalPlacementSkipIO] [GPL-0998]      flow.py:701
+                    Divergence detected, reverting to snapshot with             
+                    min hpwl.                                                   
+[22:30:13] WARNING  [OpenROAD.GlobalPlacementSkipIO] [GPL-0999]      flow.py:701
+                    Revert to iter:  320 overflow: 0.241 HPWL:                  
+                    37869199927                                                 
+[22:30:13] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
                     has a large fanout of 2547 terminals.                       
-[21:46:55] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+[22:30:13] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
                     12_8_TT_1p8V_25C.lib line 1, library                        
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
-                    b already exists. (and 21 similar warnings)                 
-[21:46:55] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    b already exists. (and 43 similar warnings)                 
+[22:30:13] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
                     2 floating nets.                                            
-[21:46:55] WARNING  [OpenROAD.RepairDesignPostGPL] [DPL-0004] Placed flow.py:701
-                    in rows check failed (11).                                  
-[21:46:55] ERROR    The following error was encountered while    __main__.py:189
+[22:30:13] ERROR    The following error was encountered while    __main__.py:189
                     running the flow:                                           
-                    OpenROAD.RepairDesignPostGPL failed with the                
-                    following errors:                                           
-                    [DPL-0033] detailed placement checks failed.                
-[21:46:55] ERROR    LibreLane will now quit.                     __main__.py:190
+                    OpenROAD.CTS failed with the following                      
+                    errors:                                                     
+                    [DPL-0036] Detailed placement failed.                       
+[22:30:13] ERROR    LibreLane will now quit.                     __main__.py:190
