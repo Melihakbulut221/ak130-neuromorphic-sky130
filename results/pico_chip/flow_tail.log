@@ -1,0 +1,300 @@
+…                                                                               
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
+                    1v80_3v30 already exists.                                   
+[23:56:06] WARNING  [STA-1173]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
+                    default_fanout_load is 0.0.                                 
+Reading timing library for the 'max_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner nom_ff_n40C_1v95…                              
+Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib'
+…                                                                               
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
+                    1v80_3v30 already exists.                                   
+[23:56:06] WARNING  [STA-1173]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
+                    default_fanout_load is 0.0.                                 
+Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner max_ss_100C_1v60…                              
+Reading timing library for the 'max_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
+                    0.lib line 1, library                                       
+                    sky130_fd_sc_hd__ss_100C_1v60 already                       
+                    exists.                                                     
+Reading timing library for the 'max_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib'
+…                                                                               
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
+                    1v80_3v30 already exists.                                   
+[23:56:06] WARNING  [STA-1173]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
+                    default_fanout_load is 0.0.                                 
+Reading timing library for the 'max_ss_100C_1v60' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner min_tt_025C_1v80…                              
+Reading timing library for the 'min_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+[23:56:06] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
+                    0.lib line 1, library                                       
+                    sky130_fd_sc_hd__tt_025C_1v80 already                       
+                    exists.                                                     
+Reading timing library for the 'min_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib'
+…                                                                               
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
+                    1v80_3v30 already exists.                                   
+[23:56:07] WARNING  [STA-1173]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
+                    default_fanout_load is 0.0.                                 
+Reading timing library for the 'min_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner nom_ss_100C_1v60…                              
+Reading timing library for the 'nom_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
+                    0.lib line 1, library                                       
+                    sky130_fd_sc_hd__ss_100C_1v60 already                       
+                    exists.                                                     
+Reading timing library for the 'nom_ss_100C_1v60' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib'
+…                                                                               
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
+                    1v80_3v30 already exists.                                   
+[23:56:07] WARNING  [STA-1173]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
+                    default_fanout_load is 0.0.                                 
+Reading timing library for the 'nom_ss_100C_1v60' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner min_ff_n40C_1v95…                              
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib'
+…                                                                               
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
+                    1v80_3v30 already exists.                                   
+[23:56:07] WARNING  [STA-1173]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
+                    default_fanout_load is 0.0.                                 
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
+                    32x256_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading OpenROAD database at                                                    
+'/work/flow/pico_chip/runs/ci/27-openroad-globalplacement/ak130_pico_chip.odb'… 
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[23:56:07] WARNING  [STA-0441] set_output_delay relative to a    openroad.py:314
+                    clock defined on the same port/pin not                      
+                    allowed.                                                    
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 0 sky130_fd_sc_hd__buf_1 input buffers.                
+[INFO RSZ-0028] Inserted 0 sky130_fd_sc_hd__buf_1 output buffers.               
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 50.0 -cap_margin 30.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |      6090           
+     1000 |     +0.1% |      20 |      96 |            61 |      5090           
+Chip - Stage 31 - Repair Design (Post-Global Placement) ━━━╸       30/83 0:04:40
+[00:00:05] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[00:00:06] WARNING  [Checker.LintWarnings] 104 Lint warnings found.  flow.py:701
+[00:00:06] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+                    defined. Using generic fallback SDC for OpenROAD            
+                    PnR steps.                                                  
+[00:00:06] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+                    not defined. Using generic fallback SDC for                 
+                    OpenROAD PnR steps.                                         
+[00:00:06] WARNING  [OpenROAD.Floorplan] [STA-1173]                  flow.py:701
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba            
+                    5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io            
+                    /lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C            
+                    _1v80_3v30.lib line 33, default_fanout_load is              
+                    0.0. (and 17 similar warnings)                              
+[00:00:06] WARNING  [OpenROAD.Floorplan] [STA-0441] set_output_delay flow.py:701
+                    relative to a clock defined on the same port/pin            
+                    not allowed. (and 8 similar warnings)                       
+[00:00:06] WARNING  [OpenROAD.Floorplan] [IFP-0028] Core area lower  flow.py:701
+                    left (251.000, 251.000) snapped to (251.160,                
+                    252.960).                                                   
+[00:00:06] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+                    'sky130_sram_1kbyte_1rw1r_32x256_8' has (57)                
+                    input pin(s) without antenna gate information.              
+                    They might not be connected to a gate. (and 3               
+                    similar warnings)                                           
+[00:00:06] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+                    inserted between met4 and met5 at (380.0000,                
+                    245.3600) - (381.0000, 246.9600) on VPWR (and 19            
+                    similar warnings)                                           
+[00:00:06] WARNING  [OpenROAD.GeneratePDN] [PDN-0200] Removing       flow.py:701
+                    floating shape: VPWR (1170.0000, 198.5650) -                
+                    (1171.0000, 246.9600) on met4 (and 11 similar               
+                    warnings)                                                   
+[00:00:06] WARNING  [OpenROAD.GeneratePDN] [PSM-0038] Unconnected    flow.py:701
+                    shape on net VPWR at (251.160um, 255.440um) -               
+                    (1648.640um, 255.920um), layer: met1. (and 1000             
+                    similar warnings)                                           
+[00:00:06] WARNING  [OpenROAD.GeneratePDN] [PSM-0039] Unconnected    flow.py:701
+                    instance ring_tie_W/VCCD at location (188.790um,            
+                    214.000um). (and 1000 similar warnings)                     
+[00:00:06] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba            
+                    5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io            
+                    /lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C            
+                    _1v80_3v30.lib line 18, library                             
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80            
+                    _3v30 already exists. (and 21 similar warnings)             
+[00:00:06] ERROR    The flow has encountered an unexpected       __main__.py:185
+                    error:                                                      
+                    OpenROAD.RepairDesignPostGPL failed with an                 
+                    unexpected error. Please check                              
+                    'runs/ci/31-openroad-repairdesignpostgpl/ope                
+                    nroad-repairdesignpostgpl.log' and unless                   
+                    you wrote the step yourself, file an issue.                 
+                    Last 10 lines:                                              
+                            [INFO] Setting clock uncertainty to:                
+                    0.25                                                        
+                            [INFO] Setting clock transition to:                 
+                    0.149999999999999994448884876874217297881841                
+                    6595458984375                                               
+                            [INFO] Setting timing derate to:                    
+                    5.0%                                                        
+                            [INFO RSZ-0027] Inserted 0                          
+                    sky130_fd_sc_hd__buf_1 input buffers.                       
+                            [INFO RSZ-0028] Inserted 0                          
+                    sky130_fd_sc_hd__buf_1 output buffers.                      
+                            + repair_design -verbose                            
+                    -max_wire_length 0.0 -slew_margin 50.0                      
+                    -cap_margin 30.0                                            
+                            Iteration |   Area    | Resized |                   
+                    Buffers | Nets repaired | Remaining                         
+                            ------------------------------------                
+                    ---------------------------------                           
+                                    0 |     +0.0% |       0 |                   
+                    0 |             0 |      6090                               
+                                 1000 |     +0.1% |      20 |                   
+                    96 |            61 |      5090                              
+                                                                                
+[00:00:06] ERROR    LibreLane will now quit.                     __main__.py:186
