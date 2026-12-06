@@ -1,46 +1,46 @@
-Sun Dec  6 05:50:52 UTC 2026
+Sun Dec  6 05:54:13 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-│ min_ss_100C_1v60     │ 1… │ 1… │ 0… │ 0  │ 0  │ … │ 4… │ … │ 0  │ 0 │ 2… │ … │
-│ min_ff_n40C_1v95     │ 0… │ 0… │ 0… │ 0  │ 0  │ … │ 1… │ … │ 0  │ 0 │ 2… │ … │
-│ max_tt_025C_1v80     │ 0… │ 0… │ 0… │ 0  │ 0  │ … │ 1… │ … │ 0  │ 0 │ 2… │ … │
-│ max_ss_100C_1v60     │ 1… │ 1… │ 0… │ 0  │ 0  │ … │ 3… │ … │ 0  │ 0 │ 2… │ … │
-│ max_ff_n40C_1v95     │ 0… │ 0… │ 0… │ 0  │ 0  │ … │ 1… │ … │ 0  │ 0 │ 2… │ … │
-└──────────────────────┴────┴────┴────┴────┴────┴───┴────┴───┴────┴───┴────┴───┘
-─────────────────────────── Generate IR Drop Report ────────────────────────────
-[05:50:31] VERBOSE  Running 'OpenROAD.IRDropReport' at              step.py:1138
-                    'runs/ci/57-openroad-irdropreport'…                         
-[05:50:31] WARNING  'VSRC_LOC_FILES' was not given a value,     openroad.py:2249
-                    which may make the results of IR drop                       
-                    analysis inaccurate. If you are not                         
-                    integrating a top-level chip for                            
-                    manufacture, you may ignore this warning,                   
-                    otherwise, see the documentation for                        
-                    'VSRC_LOC_FILES'.                                           
-[05:50:31] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-irdropreport/openroad-irdr             
-                    opreport.log'…                                              
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading OpenROAD database at                                                    
-'/work/flow/m1000/runs/ci/54-odb-cellfrequencytables/ak130_1000.odb'…           
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO] Using voltage extracted from lib (1.8000000000V) for power nets and 0V   
-for ground nets…                                                                
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1663338): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1663614): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1666024): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1666296): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1666568): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1666840): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1667112): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1667384): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1667656): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1667792): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error limit set:  Remaining errors will not be reported.                        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_cap_array".                      
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_cap_array_0".                    
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_dummy_array".                        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_replica_column_0".                   
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_replica_column".                     
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_bitcell_array".                      
+    5000 uses                                                                   
+    10000 uses                                                                  
+    15000 uses                                                                  
