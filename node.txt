@@ -1,38 +1,38 @@
-Sun Dec  6 09:56:26 UTC 2026
+Sun Dec  6 09:59:47 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Fill cell                              1086    4076.41                        
-  Tap cell                              12262   15342.21                        
+  Antenna cell                            690    1726.66                        
   Buffer                                  123     615.59                        
   Clock buffer                            398    5630.40                        
-  Timing Repair Buffer                  14753   75592.50                        
+  Timing Repair Buffer                  14892   77387.97                        
   Inverter                                475    1782.96                        
   Clock inverter                           58     674.40                        
   Sequential cell                        2596   55217.96                        
-  Multi-Input combinational cell        19665  182834.10                        
-  Total                                 51416  341766.53                        
+  Multi-Input combinational cell        19665  182766.54                        
+  Total                                 52245  345221.09                        
 Writing OpenROAD database to                                                    
-'/work/flow/node/runs/ci/39-openroad-globalrouting/ak_node.odb'…                
+'/work/flow/node/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/ak
+_node.odb'…                                                                     
 Writing layout to                                                               
-'/work/flow/node/runs/ci/39-openroad-globalrouting/ak_node.def'…                
+'/work/flow/node/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/ak
+_node.def'…                                                                     
 ──────────────────────────────── Check Antennas ────────────────────────────────
-[09:56:07] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
-                    'runs/ci/40-openroad-checkantennas'…                        
-[09:56:07] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/40-openroad-checkantennas/openroad-che             
-                    ckantennas.log'…                                            
+[09:59:47] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
+                    'runs/ci/43-openroad-repairantennas/2-openroad-             
+                    checkantennas'…                                             
+[09:59:47] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-openroad-repairantennas/2-openroad-             
+                    checkantennas/openroad-checkantennas.log'…                  
 Reading timing models for corner nom_tt_025C_1v80…                              
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
 Reading OpenROAD database at                                                    
-'/work/flow/node/runs/ci/39-openroad-globalrouting/ak_node.odb'…                
+'/work/flow/node/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/ak
+_node.odb'…                                                                     
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
