@@ -105,7 +105,8 @@ dict for {side pads} $rows {
     puts "\[INFO\] $side row: [llength $pads] pads, gap $gap um"
 }
 
-# supply rings: connect every ring pin by name
+# supply rings: connect every ring pin by name (the bond-pad pins *_PAD of the power pads
+# are the same node inside the pad cell and are left out of the netlist)
 proc net {name type} {
     global block
     set n [$block findNet $name]
@@ -117,9 +118,9 @@ proc net {name type} {
 set vpwr [lindex $::env(VDD_NETS) 0]
 set vgnd [lindex $::env(GND_NETS) 0]
 set ringmap [dict create \
-    VCCD $vpwr VCCHIB $vpwr VCCD_PAD $vpwr VSSD $vgnd VSSD_PAD $vgnd \
-    VDDIO VDDIO VSWITCH VDDIO VDDIO_PAD VDDIO VSSIO VSSIO VSSIO_PAD VSSIO \
-    VDDA VDDA VDDA_PAD VDDA VSSA VSSA VSSA_PAD VSSA \
+    VCCD $vpwr VCCHIB $vpwr VSSD $vgnd \
+    VDDIO VDDIO VSWITCH VDDIO VSSIO VSSIO \
+    VDDA VDDA VSSA VSSA \
     VDDIO_Q VDDIO_Q VSSIO_Q VSSIO_Q AMUXBUS_A AMUXBUS_A AMUXBUS_B AMUXBUS_B]
 set types [dict create VDDIO POWER VDDA POWER VDDIO_Q POWER VSSIO GROUND VSSA GROUND VSSIO_Q GROUND \
     AMUXBUS_A SIGNAL AMUXBUS_B SIGNAL]
