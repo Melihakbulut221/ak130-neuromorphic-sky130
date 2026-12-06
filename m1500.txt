@@ -1,46 +1,46 @@
-Sun Dec  6 00:15:07 UTC 2026
+Sun Dec  6 00:24:50 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[00:15:00] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[00:15:00] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[00:15:01] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.odb'…          
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 29 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 29 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+      270 |   0.5606 |  1.081098e+06 |   +1.18% |  8.01e-10 |                   
+      280 |   0.5280 |  1.084335e+06 |   +0.30% |  1.30e-09 |                   
+      290 |   0.4891 |  1.079798e+06 |   -0.42% |  2.12e-09 |                   
+      300 |   0.4505 |  1.077529e+06 |   -0.21% |  3.46e-09 |                   
+      310 |   0.4101 |  1.079769e+06 |   +0.21% |  5.63e-09 |                   
+      320 |   0.3698 |  1.080604e+06 |   +0.08% |  9.17e-09 |                   
+      330 |   0.3310 |  1.078313e+06 |   -0.21% |  1.43e-08 |                   
+      340 |   0.2994 |  1.074202e+06 |   -0.38% |  2.11e-08 |                   
+      350 |   0.2693 |  1.071633e+06 |   -0.24% |  3.11e-08 |                   
+      360 |   0.2431 |  1.069343e+06 |   -0.21% |  4.59e-08 |                   
+      370 |   0.2170 |  1.069520e+06 |   +0.02% |  6.76e-08 |                   
+      380 |   0.1941 |  1.069831e+06 |   +0.03% |  9.95e-08 |                   
+      390 |   0.1711 |  1.070413e+06 |   +0.05% |  1.47e-07 |                   
+      400 |   0.1506 |  1.069670e+06 |   -0.07% |  2.16e-07 |                   
+      410 |   0.1321 |  1.068619e+06 |   -0.10% |  3.18e-07 |                   
+      420 |   0.1146 |  1.070420e+06 |   +0.17% |  4.69e-07 |                   
+      430 |   0.1000 |  1.072914e+06 |   +0.23% |  6.90e-07 |                   
+      430 |   0.1000 |  1.072914e+06 |          |  7.17e-07 |                   
+---------------------------------------------------------------                 
+[INFO GPL-1001] Global placement finished at iteration 430                      
+[INFO GPL-1002] Placed Cell Area            246068.3027                         
+[INFO GPL-1003] Available Free Area         2196367.7408                        
+[INFO GPL-1004] Minimum Feasible Density        0.1200 (cell_area / free_area)  
+[INFO GPL-1006]   Suggested Target Densities:                                   
+[INFO GPL-1007]     - For 90% usage of free space: 0.1245                       
+[INFO GPL-1008]     - For 80% usage of free space: 0.1400                       
+[INFO GPL-1009]     - For 50% usage of free space: 0.2241                       
+[INFO GPL-1014] Final placement area: 246068.30 (+0.00%)                        
+Setting global connections for newly added cells…                               
+[INFO] Setting global connections...                                            
+.*u_sram matched with g_npu\[0\].u_pmem.g512.u_sram                             
+.*u_sram matched with g_npu\[0\].u_wmem.g512.u_sram                             
+.*u_sram matched with g_npu\[1\].u_pmem.g512.u_sram                             
+.*u_sram matched with g_npu\[1\].u_wmem.g512.u_sram                             
+.*u_sram matched with g_npu\[2\].u_pmem.g512.u_sram                             
+.*u_sram matched with g_npu\[2\].u_wmem.g512.u_sram                             
+.*u_sram matched with g_npu\[3\].u_pmem.g512.u_sram                             
+.*u_sram matched with g_npu\[3\].u_wmem.g512.u_sram                             
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
