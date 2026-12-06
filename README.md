@@ -90,8 +90,10 @@ Süre, çerçevenin son olayından sonuca kadardır; olayların SPI üzerinden g
 | Pico, anahtar sözcük | 3 605 | 180 µs | 3,05 mW | ≈0,55 µJ |
 | 1500, MNIST 28×28 (4 işlemci) | 87 937 | 4,4 ms | 13,5 mW | ≈59 µJ |
 
-Güç, işlem yokken de neredeyse aynıdır (Pico'da 2,89 mW'a karşı 2,96 mW): saat kapılama olmadığı için tüketimi saat ağacı ve
-flip-floplar belirler. Akida'nın olay tabanlı güç tasarrufunu yakalamak için saat kapılama gerekir; bu tasarımda yoktur.
+Gücün dağılımı (Pico / 1500): SRAM makroları %52 / %66, saat ağacı %22 / %18, flip-floplar %21 / %14, birleşik mantık %4 / %2.
+Yani tüketimi veriye bağlı mantık değil, her çevrimde saatlenen bellekler ve saat ağacı belirler; etkinlik verisi olmadan yapılan
+kestirim de neredeyse aynı sonucu verir (Pico'da 2,89 mW'a karşı 2,96 mW). Makro gücü OpenRAM kitaplığının iç güç tablosundan gelir.
+Akida'nın olay tabanlı güç tasarrufuna yaklaşmak için saat kapılama ve boşta bellek saatini durdurma gerekir; bu tasarımda yoktur.
 
 ## Sınırlar
 
