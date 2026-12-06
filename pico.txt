@@ -1,46 +1,46 @@
-Sun Dec  6 00:35:05 UTC 2026
-error.log
+Sun Dec  6 00:38:27 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-"separation" in: sky130A_mr.drc:877                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.010s  Memory: 804.00M                                            
-"output" in: sky130A_mr.drc:877                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.010s  Memory: 804.00M                                            
-END: 97/44 (cap2m)                                                              
-BEOL section                                                                    
-START: 67/20 (li)                                                               
-"outside" in: sky130A_mr.drc:890                                                
-    Polygons (raw): 63212 (flat)  26415 (hierarchical)                          
-    Elapsed: 4.030s  Memory: 892.00M                                            
-"interacting" in: sky130A_mr.drc:891                                            
-    Polygons (raw): 161858 (flat)  12797 (hierarchical)                         
-    Elapsed: 0.390s  Memory: 892.00M                                            
-"inside" in: sky130A_mr.drc:891                                                 
-    Polygons (raw): 161858 (flat)  12797 (hierarchical)                         
-    Elapsed: 0.340s  Memory: 892.00M                                            
-"-" in: sky130A_mr.drc:891                                                      
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.020s  Memory: 892.00M                                            
-"or" in: sky130A_mr.drc:890                                                     
-    Polygons (raw): 63212 (flat)  26415 (hierarchical)                          
-    Elapsed: 0.030s  Memory: 892.00M                                            
-"width" in: sky130A_mr.drc:893                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.570s  Memory: 892.00M                                            
-"output" in: sky130A_mr.drc:893                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.050s  Memory: 892.00M                                            
-"space" in: sky130A_mr.drc:897                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 9.400s  Memory: 892.00M                                            
-"output" in: sky130A_mr.drc:897                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.020s  Memory: 892.00M                                            
-"-" in: sky130A_mr.drc:901                                                      
-    Polygons (raw): 860488 (flat)  3487 (hierarchical)                          
-    Elapsed: 0.220s  Memory: 892.00M                                            
-"enclosing" in: sky130A_mr.drc:903                                              
+                    2 floating nets.                                            
+[00:36:55] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    Missing route to pin _9517_/D in net _0000_.                
+                    (and 1000 similar warnings)                                 
+[00:36:55] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
+                    repair antennas on net with diodes.                         
+[00:36:55] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
+[00:36:55] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+                    Threshold-surpassing long wires is not set. The             
+                    checker will be skipped.                                    
+[00:36:55] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
+                    given a value, which may make the results of IR             
+                    drop analysis inaccurate. If you are not                    
+                    integrating a top-level chip for manufacture,               
+                    you may ignore this warning, otherwise, see the             
+                    documentation for 'VSRC_LOC_FILES'.                         
+[00:36:55] WARNING  [Checker.XOR] 3652 XOR differences found.        flow.py:701
+[00:36:55] WARNING  [Checker.MagicDRC] 481 Magic DRC errors found.   flow.py:701
+[00:36:55] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[00:36:55] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
