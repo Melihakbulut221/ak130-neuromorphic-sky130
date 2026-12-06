@@ -1,16 +1,22 @@
-Sun Dec  6 20:46:30 UTC 2026
+Sun Dec  6 20:49:51 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
+-------------------------                                                       
+               472033                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 34th guides tiles iteration.                              
+    Completing 100% with 2 violations.                                          
     elapsed time = 00:00:00, memory = 12894.40 (MB).                            
 [INFO DRT-0199]   Number of violations = 2.                                     
 Viol/Layer        met1   met4                                                   
 Short                1      1                                                   
 [INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 12894.40 
 (MB), peak = 13723.48 (MB)                                                      
-Total wire length = 26826119 um.                                                
+Total wire length = 26826121 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
 Total wire length on LAYER met1 = 8751038 um.                                   
 Total wire length on LAYER met2 = 8600462 um.                                   
@@ -31,16 +37,10 @@ Up-via summary (total 472033):
                472033                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 27th stubborn tiles iteration.                            
+[INFO DRT-0195] Start 35th stubborn tiles iteration.                            
     Completing 10% with 2 violations.                                           
     elapsed time = 00:00:03, memory = 12894.40 (MB).                            
     Completing 20% with 2 violations.                                           
-    elapsed time = 00:00:13, memory = 12894.40 (MB).                            
+    elapsed time = 00:00:24, memory = 12894.40 (MB).                            
     Completing 30% with 2 violations.                                           
-    elapsed time = 00:00:43, memory = 12894.40 (MB).                            
-    Completing 40% with 2 violations.                                           
-    elapsed time = 00:00:49, memory = 12894.40 (MB).                            
-    Completing 50% with 2 violations.                                           
-    elapsed time = 00:00:53, memory = 12894.40 (MB).                            
-    Completing 60% with 2 violations.                                           
-    elapsed time = 00:01:00, memory = 12894.40 (MB).                            
+    elapsed time = 00:00:48, memory = 12894.40 (MB).                            
