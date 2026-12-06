@@ -1,46 +1,46 @@
-Sun Dec  6 00:31:43 UTC 2026
+Sun Dec  6 00:35:05 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-│ sky130_fd_sc_hd__clkbuf_1                                    │ 128           │
-│ sky130_fd_sc_hd__clkbuf_16                                   │ 29            │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 1042          │
-│ sky130_fd_sc_hd__clkbuf_4                                    │ 49            │
-│ sky130_fd_sc_hd__clkbuf_8                                    │ 126           │
-└──────────────────────────────────────────────────────────────┴───────────────┘
-───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[00:31:36] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
-                    'runs/ci/55-openroad-rcx'…                                  
-[00:31:36] INFO     Running RCX for corners matching nom_*      openroad.py:2147
-                    (/work/flow/pico/runs/ci/55-openroad-rcx/no                 
-                    m/rcx.log)…                                                 
-[00:31:36] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/pico/runs/ci/55-openroad-rcx/mi                 
-                    n/rcx.log)…                                                 
-[00:31:36] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[00:31:36] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[00:31:39] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-[00:31:39] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/pico/runs/ci/55-openroad-rcx/ma                 
-                    x/rcx.log)…                                                 
-[00:31:39] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[00:31:39] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
-[00:31:42] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[00:31:42] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/56-openroad-stapostpnr'…                           
-[00:31:42] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[00:31:42] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[00:31:42] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[00:31:42] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
+"separation" in: sky130A_mr.drc:877                                             
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.010s  Memory: 804.00M                                            
+"output" in: sky130A_mr.drc:877                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.010s  Memory: 804.00M                                            
+END: 97/44 (cap2m)                                                              
+BEOL section                                                                    
+START: 67/20 (li)                                                               
+"outside" in: sky130A_mr.drc:890                                                
+    Polygons (raw): 63212 (flat)  26415 (hierarchical)                          
+    Elapsed: 4.030s  Memory: 892.00M                                            
+"interacting" in: sky130A_mr.drc:891                                            
+    Polygons (raw): 161858 (flat)  12797 (hierarchical)                         
+    Elapsed: 0.390s  Memory: 892.00M                                            
+"inside" in: sky130A_mr.drc:891                                                 
+    Polygons (raw): 161858 (flat)  12797 (hierarchical)                         
+    Elapsed: 0.340s  Memory: 892.00M                                            
+"-" in: sky130A_mr.drc:891                                                      
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.020s  Memory: 892.00M                                            
+"or" in: sky130A_mr.drc:890                                                     
+    Polygons (raw): 63212 (flat)  26415 (hierarchical)                          
+    Elapsed: 0.030s  Memory: 892.00M                                            
+"width" in: sky130A_mr.drc:893                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.570s  Memory: 892.00M                                            
+"output" in: sky130A_mr.drc:893                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.050s  Memory: 892.00M                                            
+"space" in: sky130A_mr.drc:897                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 9.400s  Memory: 892.00M                                            
+"output" in: sky130A_mr.drc:897                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 892.00M                                            
+"-" in: sky130A_mr.drc:901                                                      
+    Polygons (raw): 860488 (flat)  3487 (hierarchical)                          
+    Elapsed: 0.220s  Memory: 892.00M                                            
+"enclosing" in: sky130A_mr.drc:903                                              
