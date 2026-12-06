@@ -1,46 +1,46 @@
-Sun Dec  6 05:23:59 UTC 2026
+Sun Dec  6 05:27:20 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:02:05, memory = 4384.18 (MB).                             
-[INFO DRT-0199]   Number of violations = 68.                                    
-Viol/Layer        met1   met2   met3                                            
-Metal Spacing        7      4      0                                            
-Recheck             11      2      1                                            
-Short               24     18      1                                            
-[INFO DRT-0267] cpu time = 00:04:01, elapsed time = 00:02:06, memory = 4384.18  
-(MB), peak = 4437.77 (MB)                                                       
-Total wire length = 3286695 um.                                                 
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 1341816 um.                                   
-Total wire length on LAYER met2 = 1398066 um.                                   
-Total wire length on LAYER met3 = 361924 um.                                    
-Total wire length on LAYER met4 = 176509 um.                                    
-Total wire length on LAYER met5 = 8377 um.                                      
-Total number of vias = 525362.                                                  
-Up-via summary (total 525362):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    247049                                                       
-           met1    258537                                                       
-           met2     14787                                                       
-           met3      4507                                                       
            met4       482                                                       
 -------------------------                                                       
-               525362                                                           
+               525351                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 1st optimization iteration.                               
-    Completing 10% with 68 violations.                                          
-    elapsed time = 00:00:08, memory = 4384.18 (MB).                             
-    Completing 20% with 68 violations.                                          
-    elapsed time = 00:00:22, memory = 4384.18 (MB).                             
-    Completing 30% with 59 violations.                                          
-    elapsed time = 00:00:34, memory = 4384.18 (MB).                             
-    Completing 40% with 59 violations.                                          
-    elapsed time = 00:00:51, memory = 4384.18 (MB).                             
-    Completing 50% with 59 violations.                                          
-    elapsed time = 00:01:02, memory = 4384.18 (MB).                             
+[INFO DRT-0267] cpu time = 00:08:07, elapsed time = 00:04:15, memory = 4384.18  
+(MB), peak = 4438.26 (MB)                                                       
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
+[INFO ANT-0002] Found 1 net violations.                                         
+[INFO ANT-0001] Found 1 pin violations.                                         
+[INFO] Running antenna repair iteration 4…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20                     
+[INFO GRT-0012] Found 1 antenna violations.                                     
+[INFO GRT-0015] Inserted 1 diodes.                                              
++ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
+/work/flow/m1000/runs/ci/45-openroad-detailedrouting/drt-run-4/ak130_1000.drc   
+[INFO DRT-0018]   Complete 100000 insts.                                        
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0078]   Complete 3069 pins.                                           
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0081]   Complete 227 unique inst patterns.                            
