@@ -1,46 +1,46 @@
-Sun Dec  6 01:52:49 UTC 2026
+Sun Dec  6 01:56:11 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-           met3      334                                                        
-           met4       77                                                        
-------------------------                                                        
-               47279                                                            
-                                                                                
-                                                                                
-[INFO DRT-0267] cpu time = 00:06:18, elapsed time = 00:03:15, memory = 765.98   
-(MB), peak = 818.31 (MB)                                                        
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 7 net violations.                                         
-[INFO ANT-0001] Found 7 pin violations.                                         
-[INFO] Running antenna repair iteration 1…                                      
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 10                     
-[INFO GRT-0012] Found 8 antenna violations.                                     
-[INFO GRT-0015] Inserted 8 diodes.                                              
-+ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/pico_chip/runs/ci/44-openroad-detailedrouting/drt-run-1/ak130_pico_ch
-ip.drc                                                                          
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0078]   Complete 3687 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0081]   Complete 169 unique inst patterns.                            
+"outside_part" in: sky130A_mr.drc:610                                           
+    Edges: 0 (flat)  0 (hierarchical)                                           
+    Elapsed: 0.010s  Memory: 740.00M                                            
+"interacting" in: sky130A_mr.drc:609                                            
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 740.00M                                            
+"output" in: sky130A_mr.drc:611                                                 
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 740.00M                                            
+"space" in: sky130A_mr.drc:613                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 2.450s  Memory: 750.00M                                            
+"polygons" in: sky130A_mr.drc:613                                               
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.020s  Memory: 750.00M                                            
+"interacting" in: sky130A_mr.drc:613                                            
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 750.00M                                            
+"edges" in: sky130A_mr.drc:615                                                  
+    Edges: 0 (flat)  0 (hierarchical)                                           
+    Elapsed: 0.020s  Memory: 750.00M                                            
+"outside_part" in: sky130A_mr.drc:615                                           
+    Edges: 0 (flat)  0 (hierarchical)                                           
+    Elapsed: 0.020s  Memory: 750.00M                                            
+"interacting" in: sky130A_mr.drc:614                                            
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 750.00M                                            
+"output" in: sky130A_mr.drc:616                                                 
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 750.00M                                            
+"inside" in: sky130A_mr.drc:618                                                 
+    Polygons (raw): 4424 (flat)  2212 (hierarchical)                            
+    Elapsed: 0.210s  Memory: 750.00M                                            
+"width" in: sky130A_mr.drc:619                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 750.00M                                            
+"output" in: sky130A_mr.drc:620                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 750.00M                                            
+"inside" in: sky130A_mr.drc:622                                                 
