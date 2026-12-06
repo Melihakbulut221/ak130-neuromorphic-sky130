@@ -1,46 +1,46 @@
-Sun Dec  6 06:21:06 UTC 2026
+Sun Dec  6 06:24:28 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-"separation" in: sky130A_mr.drc:877                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.070s  Memory: 2749.00M                                           
-"output" in: sky130A_mr.drc:877                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.330s  Memory: 2749.00M                                           
-END: 97/44 (cap2m)                                                              
-BEOL section                                                                    
-START: 67/20 (li)                                                               
-"outside" in: sky130A_mr.drc:890                                                
-    Polygons (raw): 541981 (flat)  251002 (hierarchical)                        
-    Elapsed: 39.310s  Memory: 3207.00M                                          
-"interacting" in: sky130A_mr.drc:891                                            
-    Polygons (raw): 1595850 (flat)  25117 (hierarchical)                        
-    Elapsed: 1.140s  Memory: 3226.00M                                           
-"inside" in: sky130A_mr.drc:891                                                 
-    Polygons (raw): 1595850 (flat)  25117 (hierarchical)                        
-    Elapsed: 1.120s  Memory: 3226.00M                                           
-"-" in: sky130A_mr.drc:891                                                      
     Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.020s  Memory: 3226.00M                                           
-"or" in: sky130A_mr.drc:890                                                     
-    Polygons (raw): 541981 (flat)  251002 (hierarchical)                        
-    Elapsed: 0.320s  Memory: 3226.00M                                           
-"width" in: sky130A_mr.drc:893                                                  
+    Elapsed: 30.790s  Memory: 3624.00M                                          
+"output" in: sky130A_mr.drc:911                                                 
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.110s  Memory: 3624.00M                                           
+"&" in: sky130A_mr.drc:915                                                      
+    Polygons (raw): 2360840 (flat)  40 (hierarchical)                           
+    Elapsed: 1.970s  Memory: 3764.00M                                           
+"space" in: sky130A_mr.drc:916                                                  
     Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 5.970s  Memory: 3226.00M                                           
-"output" in: sky130A_mr.drc:893                                                 
+    Elapsed: 0.460s  Memory: 3615.00M                                           
+"output" in: sky130A_mr.drc:916                                                 
     Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.110s  Memory: 3226.00M                                           
-"space" in: sky130A_mr.drc:897                                                  
+    Elapsed: 0.100s  Memory: 3615.00M                                           
+"width" in: sky130A_mr.drc:920                                                  
     Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 144.630s  Memory: 3284.00M                                         
-"output" in: sky130A_mr.drc:897                                                 
+    Elapsed: 1.030s  Memory: 3615.00M                                           
+"output" in: sky130A_mr.drc:920                                                 
     Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.100s  Memory: 3284.00M                                           
-"-" in: sky130A_mr.drc:901                                                      
-    Polygons (raw): 7384521 (flat)  4700 (hierarchical)                         
-    Elapsed: 1.720s  Memory: 3284.00M                                           
-"enclosing" in: sky130A_mr.drc:903                                              
+    Elapsed: 0.110s  Memory: 3615.00M                                           
+END: 67/20 (li)                                                                 
+START: 67/13 (li_res)                                                           
+"width" in: sky130A_mr.drc:928                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.080s  Memory: 3615.00M                                           
+"output" in: sky130A_mr.drc:928                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.090s  Memory: 3615.00M                                           
+END: 67/13 (li_res)                                                             
+START: 67/44 (mcon)                                                             
+"-" in: sky130A_mr.drc:936                                                      
+    Polygons (raw): 5697729 (flat)  2607 (hierarchical)                         
+    Elapsed: 2.320s  Memory: 3845.00M                                           
+"drc" in: sky130A_mr.drc:938                                                    
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 47.110s  Memory: 5026.00M                                          
+"-" in: sky130A_mr.drc:939                                                      
+    Polygons (raw): 9917569 (flat)  2680 (hierarchical)                         
+    Elapsed: 0.110s  Memory: 4823.00M                                           
+"outside" in: sky130A_mr.drc:943                                                
