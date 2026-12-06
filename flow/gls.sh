@@ -3,7 +3,9 @@
 # OpenRAM behavioural SRAM models, then activity-based power from the VCD of
 # each test.  usage: flow/gls.sh <chip>
 chip=$1
+extra=""; sfx=""
 case $chip in
+  pico_chip) tests="tb_pico:+nimg=25 tb_kws:+nimg=3"; extra=flow/pico_chip/pads_sim.v; sfx=/chip;;
   pico*) tests="tb_pico:+nimg=25 tb_kws:+nimg=3";;
   m1500) tests="tb_1500:+nimg=2 tb_seq:+nimg=1";;
   m1000) tests="tb_1000:+nfr=3";;
@@ -20,7 +22,7 @@ for t in $tests; do
   top=${t%%:*}; args=${t#*:}
   echo "== gate-level simulation: $top $args"
   iverilog -g2012 -DFUNCTIONAL -DUNIT_DELAY=#1 -I build -s $top -o build/gls/$top.vvp \
-      tb/$top.v "$NL" build/gls/sky130_sram_*.v \
+      tb/$top.v $extra "$NL" build/gls/sky130_sram_*.v \
       $PDK/libs.ref/sky130_fd_sc_hd/verilog/primitives.v $PDK/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v 2>&1 | grep -v "warning" | head -20
   timeout 3000 vvp build/gls/$top.vvp $args > build/gls/$top.log 2>&1
   timeout 3000 vvp build/gls/$top.vvp $args +vcd=build/gls/$top.vcd 2>&1 | grep "activity window"
@@ -30,7 +32,7 @@ for t in $tests; do
   if [ -f build/gls/$top.vcd ]; then
     echo "== power: $top"
     docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work -e PDK=/pdk/${PDK#$HOME/pdk/} -e DESIGN=$design -e CHIP=$chip \
-        -e SCOPE=$top/dut -e VCD=/work/build/gls/$top.vcd \
+        -e SCOPE=$top/dut$sfx -e VCD=/work/build/gls/$top.vcd \
         ghcr.io/librelane/librelane:3.0.17 sta -exit flow/power.tcl 2>&1 | grep -v "STA-1140\|^\[WARNING\|^Warning" | tail -30
     rm -f build/gls/$top.vcd
   fi

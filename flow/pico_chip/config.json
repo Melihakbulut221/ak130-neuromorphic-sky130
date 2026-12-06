@@ -1,0 +1,112 @@
+{
+    "DESIGN_NAME": "ak130_pico_chip",
+    "VERILOG_FILES": [
+        "dir::../../rtl/ak130_pico_chip.v",
+        "dir::pads_bb.v",
+        "dir::../../rtl/ak130_pico.v",
+        "dir::../../rtl/ak_spi.v",
+        "dir::../../rtl/ak_core.v",
+        "dir::../../rtl/ak_acc.v",
+        "dir::../../rtl/ak_scan.v",
+        "dir::../../rtl/ak_learn.v",
+        "dir::../../rtl/ak_mem.v",
+        "dir::../../rtl/ak_ram.v"
+    ],
+    "VERILOG_DEFINES": [
+        "AK_SRAM_MACRO"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 50,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        1900,
+        1180
+    ],
+    "PL_TARGET_DENSITY_PCT": 35,
+    "MACROS": {
+        "sky130_sram_1kbyte_1rw1r_32x256_8": {
+            "gds": [
+                "pdk_dir::libs.ref/sky130_sram_macros/gds/sky130_sram_1kbyte_1rw1r_32x256_8.gds"
+            ],
+            "lef": [
+                "pdk_dir::libs.ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_32x256_8.lef"
+            ],
+            "lib": {
+                "*": [
+                    "dir::../sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib"
+                ]
+            },
+            "instances": {
+                "u_core.u_wmem.g256.u_sram": {
+                    "location": [
+                        301,
+                        360
+                    ],
+                    "orientation": "N"
+                },
+                "u_core.u_pmem.g256.u_sram": {
+                    "location": [
+                        1051,
+                        360
+                    ],
+                    "orientation": "N"
+                }
+            },
+            "vh": [
+                "dir::../sram_bb.v"
+            ]
+        }
+    },
+    "PDN_MACRO_CONNECTIONS": [
+        ".*u_sram VPWR VGND vccd1 vssd1"
+    ],
+    "MAGIC_EXT_ABSTRACT_CELLS": [
+        "sky130_sram_.*",
+        "sky130_ef_io__.*",
+        "sky130_fd_io__.*"
+    ],
+    "ERROR_ON_MAGIC_DRC": false,
+    "ERROR_ON_KLAYOUT_DRC": false,
+    "ERROR_ON_LVS_ERROR": false,
+    "MAGIC_DRC_USE_GDS": false,
+    "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
+    "ERROR_ON_XOR_ERROR": false,
+    "EXTRA_EXCLUDED_CELLS": [
+        "sky130_fd_sc_hd__clkdlybuf4s*",
+        "sky130_fd_sc_hd__dlygate4sd*",
+        "sky130_fd_sc_hd__dlymetal6s*"
+    ],
+    "RUN_POST_GRT_DESIGN_REPAIR": true,
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+    "meta": {
+        "version": 2,
+        "flow": "Chip"
+    },
+    "CORE_AREA": [
+        251,
+        251,
+        1649,
+        929
+    ],
+    "PAD_CFG": "dir::pad_ring.tcl",
+    "PAD_LEFS": [
+        "pdk_dir::libs.ref/sky130_fd_io/lef/sky130_ef_io.lef",
+        "pdk_dir::libs.ref/sky130_fd_io/lef/sky130_fd_io.lef"
+    ],
+    "PAD_GDS": [
+        "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_ef_io.gds",
+        "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_fd_io.gds",
+        "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_ef_io__gpiov2_pad_wrapped.gds",
+        "pdk_dir::libs.ref/sky130_fd_io/gds/sky130_ef_io__connect_vcchib_vccd_and_vswitch_vddio_slice_20um.gds"
+    ],
+    "PAD_LIBS": {
+        "*": [
+            "pdk_dir::libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib"
+        ]
+    },
+    "PDN_CORE_RING": true,
+    "PDN_CORE_RING_CONNECT_TO_PADS": true
+}

@@ -20,7 +20,7 @@
     "DIE_AREA": [
         0,
         0,
-        2000,
+        2400,
         2000
     ],
     "PL_TARGET_DENSITY_PCT": 25,
@@ -40,56 +40,56 @@
             "instances": {
                 "g_npu[0].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
+                        80,
                         70
                     ],
                     "orientation": "N"
                 },
                 "g_npu[0].u_pmem.g512.u_sram": {
                     "location": [
-                        1245,
+                        1640,
                         70
                     ],
                     "orientation": "N"
                 },
                 "g_npu[1].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
+                        80,
                         540
                     ],
                     "orientation": "N"
                 },
                 "g_npu[1].u_pmem.g512.u_sram": {
                     "location": [
-                        1245,
+                        1640,
                         540
                     ],
                     "orientation": "N"
                 },
                 "g_npu[2].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
+                        80,
                         1010
                     ],
                     "orientation": "N"
                 },
                 "g_npu[2].u_pmem.g512.u_sram": {
                     "location": [
-                        1245,
+                        1640,
                         1010
                     ],
                     "orientation": "N"
                 },
                 "g_npu[3].u_wmem.g512.u_sram": {
                     "location": [
-                        70,
+                        80,
                         1480
                     ],
                     "orientation": "N"
                 },
                 "g_npu[3].u_pmem.g512.u_sram": {
                     "location": [
-                        1245,
+                        1640,
                         1480
                     ],
                     "orientation": "N"
