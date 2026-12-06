@@ -700,6 +700,19 @@ footer { color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--li
 </section>
 
 <section>
+  <h2>Akida ile yan yana</h2>
+  <div class="tablewrap"><table><thead><tr><th>Çip</th><th>Süreç</th><th>Alan</th><th>Güç</th><th>Ölçek</th></tr></thead><tbody>
+  <tr><th>Akida Pico (yayımlanan)</th><td>22 nm</td><td>0,12 mm²</td><td>1 mW altı</td><td>tek işlem motoru, bellek hariç ~150 bin kapı</td></tr>
+  <tr><th>AK130-Pico</th><td>130 nm</td><td>0,84 mm² (pad halkalı 2,24)</td><td>≈3,0 mW, 20 MHz</td><td>1 işlemci, 12,5 bin hücre + 2 SRAM makrosu</td></tr>
+  <tr><th>AKD1500 (yayımlanan)</th><td>22 nm</td><td>–</td><td>tipik 100 mW (SPI)</td><td>32 işlemci</td></tr>
+  <tr><th>AK130-1500</th><td>130 nm</td><td>4,80 mm²</td><td>≈13,5 mW, 20 MHz</td><td>4 işlemci, 8 SRAM makrosu</td></tr>
+  <tr><th>AKD1000 (yayımlanan)</th><td>28 nm</td><td>–</td><td>–</td><td>80 işlemci, Cortex-M4, 300–400 MHz</td></tr>
+  <tr><th>AK130-1000</th><td>130 nm</td><td>6,48 mm²</td><td>≈20 mW, 20 MHz</td><td>4 işlemci, PicoRV32, çip üstü öğrenme</td></tr>
+  </tbody></table></div>
+  <p class="note">Yayımlanan değerler üretici belgelerindendir (kaynaklar: depodaki <code>docs/arastirma.md</code>); AK130 değerleri akış raporlarındandır, silikon ölçümü değildir. Ölçek farkı büyük olduğu için bu bir başarım yarışı değil, boyut karşılaştırmasıdır.</p>
+</section>
+
+<section>
   <h2>Sınırlar</h2>
   <ul>
     <li>Pad halkası yalnız Pico'da var; AK130-1500 ve AK130-1000 çekirdek düzeyindedir. Pad hücrelerinin içi denetimlerde soyut alındı ve padlerde açılış sıfırlama (POR) hücresi yok.</li>

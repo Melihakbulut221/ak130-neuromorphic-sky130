@@ -95,6 +95,19 @@ Yani tüketimi veriye bağlı mantık değil, her çevrimde saatlenen bellekler 
 kestirim de neredeyse aynı sonucu verir (Pico'da 2,89 mW'a karşı 2,96 mW). Makro gücü OpenRAM kitaplığının iç güç tablosundan gelir.
 Akida'nın olay tabanlı güç tasarrufuna yaklaşmak için saat kapılama ve boşta bellek saatini durdurma gerekir; bu tasarımda yoktur.
 
+## Akida ile yan yana
+
+| Çip | Süreç | Alan | Güç | Ölçek |
+|---|---|---|---|---|
+| Akida Pico (yayımlanan) | 22 nm | 0,12 mm² | 1 mW altı | tek işlem motoru, bellek hariç ~150 bin kapı |
+| AK130-Pico | 130 nm | 0,84 mm² (pad halkalı 2,24) | ≈3,0 mW, 20 MHz | 1 işlemci, 12,5 bin hücre + 2 SRAM makrosu |
+| AKD1500 (yayımlanan) | 22 nm | – | tipik 100 mW (SPI) | 32 işlemci |
+| AK130-1500 | 130 nm | 4,80 mm² | ≈13,5 mW, 20 MHz | 4 işlemci, 8 SRAM makrosu |
+| AKD1000 (yayımlanan) | 28 nm | – | – | 80 işlemci, Cortex-M4, 300–400 MHz |
+| AK130-1000 | 130 nm | 6,48 mm² | ≈20 mW, 20 MHz | 4 işlemci, PicoRV32, çip üstü öğrenme |
+
+Yayımlanan değerler üretici belgelerindendir (kaynaklar: [docs/arastirma.md](docs/arastirma.md)); AK130 değerleri akış raporlarındandır, silikon ölçümü değildir. Ölçek farkı büyük olduğu için bu bir başarım yarışı değil, boyut karşılaştırmasıdır.
+
 ## Sınırlar
 
 - **Pad halkası:** yalnız Pico'da vardır. AK130-1500 ve AK130-1000 çekirdek (makro) düzeyinde serilmiştir; uçları metal iğnelerdir.
