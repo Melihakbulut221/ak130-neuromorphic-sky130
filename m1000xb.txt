@@ -1,10 +1,9 @@
-Sun Dec  6 15:21:26 UTC 2026
+Sun Dec  6 15:24:48 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
                     5.lib line 1, library                                       
                     sky130_fd_sc_hd__ff_n40C_1v95 already                       
                     exists.                                                     
@@ -44,3 +43,4 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
      2000 |     +0.0% |     189 |    1226 |           616 |     31385           
      3000 |     +0.1% |     240 |    2013 |           822 |     30385           
      4000 |     +0.1% |     278 |    2344 |           884 |     29385           
+     5000 |     +0.1% |     376 |    3107 |          1035 |     28385           
