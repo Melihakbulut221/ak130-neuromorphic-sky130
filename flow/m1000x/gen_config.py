@@ -56,6 +56,7 @@ cfg = {
     "FP_OBSTRUCTIONS": obs,
     "FP_PDN_VPITCH": 90,
     "PL_TARGET_DENSITY_PCT": 20,
+    "PL_MAX_DISPLACEMENT_X": 2000, "PL_MAX_DISPLACEMENT_Y": 1000,      # clock and repair buffers must reach the row strips
     "MACROS": {
         SR: {"gds": [f"pdk_dir::libs.ref/sky130_sram_macros/gds/{SR}.gds"], "lef": [f"pdk_dir::libs.ref/sky130_sram_macros/lef/{SR}.lef"],
              "lib": {"*": [f"dir::../sramlib/{SR}_TT_1p8V_25C.lib"]}, "instances": sram, "vh": ["dir::../sram_bb.v"]},
