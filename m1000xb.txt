@@ -1,46 +1,46 @@
-Sun Dec  6 18:23:04 UTC 2026
+Sun Dec  6 18:26:26 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 50% with 32 violations.                                          
-    elapsed time = 00:00:28, memory = 13131.50 (MB).                            
-    Completing 60% with 32 violations.                                          
-    elapsed time = 00:00:28, memory = 13131.50 (MB).                            
-    Completing 70% with 32 violations.                                          
-    elapsed time = 00:00:28, memory = 13131.50 (MB).                            
-    Completing 80% with 32 violations.                                          
-    elapsed time = 00:00:28, memory = 13131.50 (MB).                            
-    Completing 90% with 32 violations.                                          
-    elapsed time = 00:00:28, memory = 13131.50 (MB).                            
-    Completing 100% with 29 violations.                                         
-    elapsed time = 00:00:28, memory = 13131.50 (MB).                            
-[INFO DRT-0199]   Number of violations = 29.                                    
-Viol/Layer        met1   met2   met3   met4                                     
-Metal Spacing        2      0      1      0                                     
-Short               10      9      0      7                                     
-[INFO DRT-0267] cpu time = 00:00:31, elapsed time = 00:00:28, memory = 13131.50 
-(MB), peak = 13210.04 (MB)                                                      
-Total wire length = 26830286 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 8792926 um.                                   
-Total wire length on LAYER met2 = 8609496 um.                                   
-Total wire length on LAYER met3 = 5895756 um.                                   
-Total wire length on LAYER met4 = 3197631 um.                                   
-Total wire length on LAYER met5 = 334475 um.                                    
-Total number of vias = 472352.                                                  
-Up-via summary (total 472352):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    148702                                                       
-           met1    222055                                                       
-           met2     53108                                                       
-           met3     43404                                                       
-           met4      5083                                                       
--------------------------                                                       
-               472352                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 12th guides tiles iteration.                              
+[INFO DRT-0018]   Complete 300000 insts.                                        
+[INFO DRT-0018]   Complete 400000 insts.                                        
+[INFO DRT-0018]   Complete 500000 insts.                                        
+[INFO DRT-0018]   Complete 600000 insts.                                        
+[INFO DRT-0018]   Complete 700000 insts.                                        
+[INFO DRT-0018]   Complete 800000 insts.                                        
+[INFO DRT-0018]   Complete 900000 insts.                                        
+[INFO DRT-0019]   Complete 1000000 insts.                                       
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0076]   Complete 4000 pins.                                           
+[INFO DRT-0076]   Complete 5000 pins.                                           
+[INFO DRT-0076]   Complete 6000 pins.                                           
+[INFO DRT-0076]   Complete 7000 pins.                                           
+[INFO DRT-0076]   Complete 8000 pins.                                           
+[INFO DRT-0076]   Complete 9000 pins.                                           
+[INFO DRT-0076]   Complete 10000 pins.                                          
+[INFO DRT-0076]   Complete 20000 pins.                                          
+[INFO DRT-0078]   Complete 25556 pins.                                          
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0081]   Complete 258 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
+[INFO DRT-0082]   Complete 20000 groups.                                        
+[INFO DRT-0082]   Complete 30000 groups.                                        
