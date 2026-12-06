@@ -1,46 +1,46 @@
-Sun Dec  6 01:55:39 UTC 2026
+Sun Dec  6 01:59:01 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-> lef read                                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef                                     
-Reading LEF data from file                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef.                                    
-This action cannot be undone.                                                   
-LEF read: Processed 582 lines.                                                  
-> lef read                                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef                                     
-Reading LEF data from file                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef.                                    
-This action cannot be undone.                                                   
-LEF read: Processed 56536 lines.                                                
-> lef read                                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef                
-Reading LEF data from file                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef.               
-This action cannot be undone.                                                   
-LEF read: Processed 1117 lines.                                                 
-> def read /work/flow/m1500/runs/ci/54-odb-cellfrequencytables/ak130_1500.def   
--noblockage                                                                     
-Reading DEF data from file                                                      
-/work/flow/m1500/runs/ci/54-odb-cellfrequencytables/ak130_1500.def.             
-This action cannot be undone.                                                   
-  Processed 5 vias total.                                                       
-  Processed 2 non-default rules total.                                          
-  Processed 600946 subcell instances total.                                     
-  Processed 61 pins total.                                                      
-  Processed 2 special nets total.                                               
-  Processed 34004 nets total.                                                   
-DEF read: Processed 1100992 lines.                                              
-[INFO] Loading ak130_1500                                                       
-                                                                                
-DRC style is now "drc(full)"                                                    
-Loading DRC CIF style.                                                          
+"-" in: sky130A_mr.drc:600                                                      
+    Polygons (raw): 707106 (flat)  205 (hierarchical)                           
+    Elapsed: 1.470s  Memory: 2046.00M                                           
+"space" in: sky130A_mr.drc:601                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 11.970s  Memory: 2052.00M                                          
+"output" in: sky130A_mr.drc:602                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.280s  Memory: 2052.00M                                           
+"outside" in: sky130A_mr.drc:604                                                
+    Polygons (raw): 61398 (flat)  2939 (hierarchical)                           
+    Elapsed: 7.580s  Memory: 2067.00M                                           
+"width" in: sky130A_mr.drc:605                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.120s  Memory: 2067.00M                                           
+"output" in: sky130A_mr.drc:606                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.100s  Memory: 2067.00M                                           
+"width" in: sky130A_mr.drc:608                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.120s  Memory: 2067.00M                                           
+"polygons" in: sky130A_mr.drc:608                                               
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.000s  Memory: 2067.00M                                           
+"interacting" in: sky130A_mr.drc:608                                            
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.260s  Memory: 2067.00M                                           
+"edges" in: sky130A_mr.drc:610                                                  
+    Edges: 0 (flat)  0 (hierarchical)                                           
+    Elapsed: 0.090s  Memory: 2067.00M                                           
+"outside_part" in: sky130A_mr.drc:610                                           
+    Edges: 0 (flat)  0 (hierarchical)                                           
+    Elapsed: 0.090s  Memory: 2067.00M                                           
+"interacting" in: sky130A_mr.drc:609                                            
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.070s  Memory: 2067.00M                                           
+"output" in: sky130A_mr.drc:611                                                 
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.090s  Memory: 2067.00M                                           
+"space" in: sky130A_mr.drc:613                                                  
