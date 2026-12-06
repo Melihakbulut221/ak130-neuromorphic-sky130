@@ -60,6 +60,26 @@ CPU ham 8 bit pikselleri posta kutusu yazmacından alır, olaya çevirir (`pikse
 çerçeveyi işlemcilere gönderir, gerekirse öğrenmeyi açar, sonucu ana bilgisayara, UART'a ve GPIO'ya yazar.
 SPI kapısı önyükleme içindir: program belleğini ve sinir belleklerini doldurur, CPU'yu serbest bırakır.
 
+## Pad halkalı tam çip (`rtl/ak130_pico_chip.v`, `flow/pico_chip/`)
+
+AK130-Pico çekirdeği, sky130 G/Ç kitaplığının hücreleriyle çevrilerek tam çip olarak da serilmiştir (1,90 × 1,18 mm).
+
+| Kenar | Padler (artan x ya da y yönünde) |
+|---|---|
+| Kuzey | vddio, sck, csn, mosi, vssio |
+| Güney | vccd, clk, rst_n, miso, vssd |
+| Batı | vssa, irq, vccd |
+| Doğu | vdda, busy, vssd |
+
+- İşaret padi `sky130_ef_io__gpiov2_pad_wrapped`; giriş için `DM = 001`, çıkış için `DM = 110`.
+  3,3 V etkinleştirme uçları Caravel'deki gibi padin kendi `TIE_HI_ESD` / `TIE_LO_ESD` çıkışlarına bağlıdır.
+  Açılış sıfırlama (POR) hücresi yoktur; padler besleme gelince etkindir.
+- Besleme padleri, köşeler ve halka dolguları yalnız fizikseldir; `pad_ring.tcl` bunları veritabanına doğrudan yerleştirir
+  (kuzey sıra R0, batı R90, güney R180, doğu R270; hücrelerin dış kenarı kalıp sınırındadır) ve halka uçlarını adlarına göre bağlar.
+- Çekirdek halkası (met4/met5), vccd ve vssd padlerinin çekirdeğe bakan met3 uçlarına şeritlerle bağlanır (`pdn_cfg.tcl`).
+- Pad hücrelerinin içi DRC/LVS'de soyut alınır. Magic, pad kitaplığının kullanılmayan `sio` hücrelerini okuyamadığı için
+  GDS'yi yalnız KLayout yazar; bu çipte Magic–KLayout XOR karşılaştırması yoktur.
+
 ## Akida'dan farklar
 
 - Ölçek: 80 (AKD1000) ya da 32 (AKD1500) yerine 4 işlemci; işlemci başına 100 kB yerine 4 kB bellek.
