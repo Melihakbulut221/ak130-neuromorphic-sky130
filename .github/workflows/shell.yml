@@ -5,6 +5,9 @@ on:
       cmd:
         description: "shell command"
         default: "ls"
+permissions:
+  contents: read
+  actions: read
 jobs:
   run:
     runs-on: ubuntu-24.04
@@ -15,3 +18,5 @@ jobs:
           path: ~/pdk
           key: pdk-sky130A-librelane-3.0.17
       - run: ${{ github.event.inputs.cmd }}
+        env:
+          GH_TOKEN: ${{ github.token }}
