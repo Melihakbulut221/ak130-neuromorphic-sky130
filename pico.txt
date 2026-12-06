@@ -1,46 +1,46 @@
-Sat Dec  5 23:57:55 UTC 2026
+Sun Dec  6 00:01:17 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 60% with 769 violations.                                         
-    elapsed time = 00:00:22, memory = 723.82 (MB).                              
-    Completing 70% with 769 violations.                                         
-    elapsed time = 00:00:24, memory = 723.82 (MB).                              
-    Completing 80% with 715 violations.                                         
-    elapsed time = 00:00:26, memory = 723.82 (MB).                              
-    Completing 90% with 715 violations.                                         
-    elapsed time = 00:00:32, memory = 723.82 (MB).                              
-    Completing 100% with 616 violations.                                        
-    elapsed time = 00:00:35, memory = 723.82 (MB).                              
-[INFO DRT-0199]   Number of violations = 616.                                   
-Viol/Layer        met1   met2   met3   met4                                     
-Metal Spacing      165      8      0      8                                     
-Short              417     15      1      2                                     
-[INFO DRT-0267] cpu time = 00:01:09, elapsed time = 00:00:36, memory = 723.82   
-(MB), peak = 751.64 (MB)                                                        
-Total wire length = 277740 um.                                                  
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 133869 um.                                    
-Total wire length on LAYER met2 = 120877 um.                                    
-Total wire length on LAYER met3 = 14922 um.                                     
-Total wire length on LAYER met4 = 7516 um.                                      
-Total wire length on LAYER met5 = 555 um.                                       
-Total number of vias = 47863.                                                   
-Up-via summary (total 47863):                                                   
-                                                                                
-------------------------                                                        
- FR_MASTERSLICE        0                                                        
-            li1    22848                                                        
-           met1    24054                                                        
-           met2      575                                                        
-           met3      320                                                        
-           met4       66                                                        
-------------------------                                                        
-               47863                                                            
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 616 violations.                                         
-    elapsed time = 00:00:00, memory = 723.89 (MB).                              
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.000s  Memory: 673.00M                                            
+--- Running XOR for layer 64/20 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 128222 (flat)  180 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 673.00M                                            
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 128222 (flat)  180 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 673.00M                                            
+"^" in: xor.drc:109                                                             
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 1.480s  Memory: 673.00M                                            
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.020s  Memory: 673.00M                                            
+--- Running XOR for layer 64/5 ---                                              
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.000s  Memory: 673.00M                                            
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.000s  Memory: 673.00M                                            
+"^" in: xor.drc:109                                                             
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.230s  Memory: 673.00M                                            
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.000s  Memory: 673.00M                                            
+--- Running XOR for layer 64/59 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.000s  Memory: 673.00M                                            
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.000s  Memory: 673.00M                                            
+"^" in: xor.drc:109                                                             
