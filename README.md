@@ -89,7 +89,7 @@ Pad listesi, SPI komutları ve yazmaçlar: [docs/ak130_pico_cip.md](docs/ak130_p
 - **SRAM zamanlaması:** OpenRAM makrolarının yalnız tipik köşe (TT, 1,8 V, 25 °C) kitaplığı vardır; yavaş ve hızlı köşe çözümlemelerinde makro gecikmeleri tipik değerdedir.
 - **XOR:** Magic ve KLayout GDS çıktıları arasındaki farklar SRAM makrolarının iki araçta farklı yazılmasından gelir (Magic makroyu soyut alır).
 - **Magic DRC:** kalan hataların hepsi soyut alınan SRAM makrolarının içindeki `nwell.4` kuralıdır (makro içi kuyu bağlantıları soyut görünümde yok). KLayout DRC tam GDS üzerinde koşar.
-- **Yavaş köşe eğim ihlalleri:** tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşar; zamanlama payları yine de artıdır. Sayılar tabloda.
+- **Yavaş köşe eğim ihlalleri:** tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşar; zamanlama payları yine de artıdır. Sayılar tabloda. Sınır 0,75 ns; en kötüler saat ağacının kök tamponunun girişidir (yavaş köşede 1500'de 2,19 ns, 1000'de 2,49 ns: saat ucundan köke giden uzun tel tamponsuz). Tam çipte en kötü değer `busy` pad çıkışındadır (8,1 ns, 3,3 V pad sürücüsü).
 - **Güç:** OpenSTA kestirimidir; ölçüm değildir. SRAM makrolarının gücü kitaplık değeridir.
 - **Çip üstü öğrenme:** 1 bit ağırlıklı son katmanda sınıf başına 10–20 örnekle ~%75; aynı özniteliklerle en yakın merkez sınıflayıcısı %83 verir, yani sınır özniteliklerde ve 1 bit ağırlıktadır.
 - **Akida ile fark:** gerçek Akida çipleri 28 nm'de 80 işlemci düğümü taşır; burada 130 nm'de 1 ve 4 işlemci vardır. Yayımlanmamış ayrıntılar (veri yolu, olay ağı, öğrenme devresi) özgün tasarımdır, Akida'nınkiyle aynı olduğu iddia edilmez.
