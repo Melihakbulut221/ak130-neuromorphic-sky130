@@ -1,0 +1,140 @@
+<main>
+<header>
+  <div class="kicker">SkyWater 130 nm · açık kaynak akış · 6 Aralık 2026</div>
+  <h1>AK130: Akida benzeri üç sinirsel çip, 130 nm'de</h1>
+  <p class="lead">BrainChip Akida ailesinin (AKD1000, AKD1500, Akida Pico) kamuya açık belgelerdeki çalışma ilkesi alındı
+  ve açık kaynak SkyWater 130 nm sürecinde üç çip baştan tasarlandı. Üçü de RTL'den yerleşime kadar götürüldü;
+  eğitim, benzetim ve yerleşim işlerinin hepsi GitHub Actions üzerinde koştu, yerelde yalnız kaynak dosyalar duruyor.</p>
+  <p class="note">Bu çipler Akida'nın kopyası değildir. Akida'nın yayımlanmamış her ayrıntısı (veri yolu, olay ağı, öğrenme devresi)
+  burada yeniden tasarlandı ve ölçek 130 nm'ye göre küçültüldü. Üretime gönderilmedi; silikon ölçümü yok.</p>
+</header>
+
+<section>
+  <h2>Üç çip</h2>
+  <div class="chips">
+    <div class="chip"><div class="ref">Akida Pico karşılığı</div><h3>AK130-Pico</h3>
+      <p>Tek sinirsel işlemci; bütün katmanlar aynı donanımda sırayla yürür. 2 × 1 kB SRAM, SPI.</p></div>
+    <div class="chip"><div class="ref">AKD1500 karşılığı</div><h3>AK130-1500</h3>
+      <p>4 işlemci, aralarında olay ağı, 8 × 2 kB SRAM. SPI ve paralel olay kapıları; çipler uç uca zincirlenebilir.</p></div>
+    <div class="chip soc"><div class="ref">AKD1000 karşılığı</div><h3>AK130-1000</h3>
+      <p>4 işlemci, RISC-V işlemci (PicoRV32), 4 kB program belleği, çip üstü öğrenme, UART ve GPIO.</p></div>
+  </div>
+  <p>{{IF_CHIP}}Pico ayrıca pad halkasıyla birlikte tam çip olarak da serildi: 8 işaret padi, 8 besleme padi, köşeler ve halka dolguları.{{ELSE}}Pico için pad halkalı tam çip denemesi yapıldı; pad halkası kuruldu ama akış bu oturumda sonuna kadar götürülemedi. Üç çip çekirdek (makro) düzeyindedir.{{END}}</p>
+</section>
+
+<section>
+  <h2>Akida'dan alınan fikir</h2>
+  <p>Akida olay tabanlı çalışır: sıfır olmayan her giriş bir olaydır ve yalnız olaylar iş üretir. Bir olay, evrişim çekirdeğinin
+  ağırlıklarını komşu nöronların potansiyeline ekler. Çerçeve bitince her potansiyel eşiklenir, 1–4 bitlik değere çevrilir ve
+  sıfırdan farklıysa sonraki katmana olay olarak gider. Ağırlıklar ve aktivasyonlar 1, 2 ya da 4 bittir; Akida 2 buna 8 bit
+  ağırlığı ve zamansal katmanları ekledi. Son katman, birkaç etiketli örnekle çip üstünde öğrenebilir.</p>
+  <figure>
+    <div class="diagram"><div class="word">
+      <div style="flex:1">eof<small>1 bit</small></div><div style="flex:8">kanal c<small>8 bit</small></div>
+      <div style="flex:5">y<small>5 bit</small></div><div style="flex:5">x<small>5 bit</small></div><div style="flex:4">değer v<small>4 bit</small></div>
+    </div></div>
+    <figcaption>AK130 olay sözcüğü, 23 bit. <code>eof</code> çerçeve sonunu işaretler.</figcaption>
+  </figure>
+  <p class="note">Kaynaklar (ürün özetleri, Linley raporu, US 11,227,210 patenti, MetaTF belgeleri) depodaki
+  <code>docs/arastirma.md</code> dosyasında maddeleriyle duruyor. Rakamların çoğu üretici kaynaklıdır.</p>
+</section>
+
+<section>
+  <h2>Sinirsel işlemci</h2>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row">
+        <div class="box io"><b>Olay girişi</b><span>x, y, c, v</span></div><div class="arrow">→</div>
+        <div class="box core"><b>Toplayıcı</b><span>her olayda çekirdeği dolaşır, çevrim başına bir hücre: potansiyel += v × w</span></div>
+        <div class="arrow">→</div>
+        <div class="box core"><b>Tarayıcı</b><span>çerçeve sonunda eşikler, 1–4 bite çevirir, olay üretir, en güçlü nöronu tutar</span></div>
+        <div class="arrow">→</div><div class="box io"><b>Olay çıkışı</b><span>sonraki katman ya da çip dışı</span></div>
+      </div>
+      <div class="row">
+        <div class="box io" style="visibility:hidden"></div><div class="arrow"></div>
+        <div class="box mem"><b>Ağırlık belleği</b><span>32 bit sözcük; 1/2/4/8 bit ağırlık; katman tanımlayıcıları başta</span></div>
+        <div class="arrow"></div>
+        <div class="box mem"><b>Potansiyel belleği</b><span>16 bit, doyurmalı; zamansal katmanda T halka düzlem</span></div>
+        <div class="arrow"></div><div class="box io" style="visibility:hidden"></div>
+      </div>
+      <div class="row"><div class="box wide"><b>Sıralayıcı</b><span>Bir işlemci birden çok katmanı sırayla yürütür: L katmanı taranırken çıkan her olay doğrudan L+1 katmanının potansiyellerine dağıtılır, arada olay tamponu yoktur.</span></div></div>
+    </div></div>
+    <figcaption>İşlemcinin iki yarısı aynı iki belleği paylaşır. Bellekler OpenRAM SRAM makrolarıdır.</figcaption>
+  </figure>
+  <ul>
+    <li><b>Zamansal katman.</b> 2, 4 ya da 8 adımlı nedensel evrişim. Geçmiş çerçeve saklanmaz: t anındaki olayın k gecikmeli katkısı, t + k anında taranacak düzleme yazılır.</li>
+    <li><b>Çip üstü öğrenme</b> (yalnız AK130-1000). Son katmanda 1 bit ağırlık: kazanan nöronun ağırlıkları, susmuş girişlerden ateşlemiş girişlere taşınır; nöron başına ağırlık sayısı sabit kalır.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Çiplerin iç düzeni</h2>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row"><div class="box io"><b>SPI</b><span>bellek yükleme, yazmaçlar, olay girişi</span></div><div class="arrow">↔</div>
+        <div class="box core wide"><b>AK130-Pico: 1 işlemci</b><span>256 sözcük ağırlık, 512 potansiyel; sonuç yazmacı, kesme ve meşgul uçları</span></div></div>
+    </div></div>
+    <figcaption>AK130-Pico.</figcaption>
+  </figure>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row"><div class="box io"><b>SPI</b></div><div class="arrow">↔</div>
+        <div class="box core"><b>İşlemci 0</b></div><div class="box core"><b>İşlemci 1</b></div><div class="box core"><b>İşlemci 2</b></div><div class="box core"><b>İşlemci 3</b></div></div>
+      <div class="bus">olay ağı: her alıcı kaynağını seçer · yayın · iki birleştirici (bir katman iki işlemciye bölünebilir)</div>
+      <div class="row"><div class="box io"><b>Paralel olay girişi</b><span>önceki çipten</span></div><div class="arrow">→</div>
+        <div class="box wide" style="visibility:hidden"></div><div class="arrow">→</div><div class="box io"><b>Paralel olay çıkışı</b><span>sonraki çipe</span></div></div>
+    </div></div>
+    <figcaption>AK130-1500. Paralel olay kapıları sayesinde bir ağ iki çipe bölünebilir; bu, iki çipli benzetimle sınandı.</figcaption>
+  </figure>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row"><div class="box io"><b>SPI</b><span>önyükleme</span></div><div class="arrow">↔</div>
+        <div class="box" style="border-color:var(--metal);border-width:2px"><b>PicoRV32</b><span>RV32I; pikseli olaya çevirir, çerçeveyi gönderir, öğrenmeyi yönetir</span></div>
+        <div class="box mem"><b>4 kB program belleği</b><span>2 SRAM makrosu</span></div>
+        <div class="box io"><b>UART · GPIO</b></div></div>
+      <div class="bus">yazmaç yolu ve posta kutusu</div>
+      <div class="row"><div class="box core"><b>İşlemci 0</b></div><div class="box core"><b>İşlemci 1</b></div><div class="box core"><b>İşlemci 2</b></div>
+        <div class="box core"><b>İşlemci 3</b><span>+ öğrenme devresi</span></div></div>
+      <div class="bus">olay ağı</div>
+    </div></div>
+    <figcaption>AK130-1000. C ile yazılmış yazılım RISC-V işlemcide koşar.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Doğrulama</h2>
+  <p>Her çip, bit düzeyinde aynı sonucu vermesi gereken bir yazılım modeliyle karşılaştırıldı. Ağlar bulutta, niceleme
+  duyarlı eğitimle eğitildi. Aşağıdaki testlerin hepsi her itmede yeniden koşar.</p>
+  <div class="tablewrap"><table><thead><tr><th>Test</th><th>Çip</th><th>Kapsam</th><th>Sonuç</th></tr></thead><tbody>
+  {{VERIF}}
+  </tbody></table></div>
+  <p class="note">Anahtar sözcük ağı (yes, no, stop, go ve diğer) Pico'nun 256 sözcüklük belleğine sığar; 2071 kayıtlık test kümesinde doğruluğu %85,1.
+  Çip üstü öğrenmede sınıf başına 20 örnekle %76 elde edildi; aynı özniteliklerle en yakın merkez sınıflayıcısı %83 veriyor.</p>
+</section>
+
+<section>
+  <h2>RTL'den yerleşime</h2>
+  <p>LibreLane 3.0.17, sky130A, sky130_fd_sc_hd hücre kitaplığı, OpenRAM SRAM makroları. Saat 20 MHz (50 ns).
+  Tamamlanan adımlar: {{STEPS}}. Bütün imza denetimlerinden geçen çipler: {{DONE}}.</p>
+  <div class="tablewrap">{{RESULTS}}</div>
+  <p class="note">"–" o sayının üretilmediğini gösterir (akış o adıma varmadı). Magic DRC sayısı, soyut alınan SRAM makrolarının
+  içindeki <code>nwell.4</code> kuralından gelir; KLayout DRC tam GDS üzerinde koşar. Güç, OpenSTA kestirimidir.</p>
+  <h3>Yerleşim sonrası kapı düzeyi benzetim</h3>
+  <div class="tablewrap">{{GLS}}</div>
+  {{LAYOUTS}}
+</section>
+
+<section>
+  <h2>Sınırlar</h2>
+  <ul>
+    <li>{{IF_CHIP}}Pad halkası yalnız Pico'da var; AK130-1500 ve AK130-1000 çekirdek düzeyindedir. Pad hücrelerinin içi denetimlerde soyut alındı ve padlerde açılış sıfırlama (POR) hücresi yok.{{ELSE}}Üç çip de çekirdek düzeyindedir; pad halkası yoktur.{{END}}</li>
+    <li>SRAM makrolarının yalnız tipik köşe zamanlama kitaplığı var; yavaş ve hızlı köşe çözümlemelerinde makro gecikmeleri tipik değerde.</li>
+    <li>Tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşıyor (sayılar tabloda).</li>
+    <li>Ölçek: Akida 28 nm'de 80 işlemci düğümü taşır; burada 1 ve 4 işlemci var. Havuzlama, atlama bağlantıları ve ViT bloğu yok.</li>
+    <li>Çip üstü öğrenmenin doğruluğu 1 bit ağırlık ve özniteliklerle sınırlı.</li>
+    <li>Üretime gönderilmedi; güç ve hız rakamları araç kestirimidir.</li>
+  </ul>
+</section>
+
+<footer>Kaynak kod, eğitim betikleri, akış ayarları ve ham raporlar özel GitHub deposunda: <span class="mono">ak130-neuromorphic-sky130</span>.</footer>
+</main>

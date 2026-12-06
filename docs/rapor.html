@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AK130 çip raporu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* layout: one reading column (max 46rem); figures and tables may break out to 64rem */
+:root {
+  --paper: #f3f5f7;
+  --panel: #ffffff;
+  --ink: #17212b;
+  --muted: #56636f;
+  --line: #d3dae0;
+  --accent: #0b6e8f;      /* oxide blue */
+  --metal: #a8691a;       /* copper */
+  --ok: #1f7a4d;
+  --bad: #b3372f;
+  --display: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #12181e; --panel: #1a222a; --ink: #e6ebef; --muted: #9aa7b2; --line: #2f3a44;
+    --accent: #58b7d6; --metal: #d9a052; --ok: #5cc08d; --bad: #ef8078;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #12181e; --panel: #1a222a; --ink: #e6ebef; --muted: #9aa7b2; --line: #2f3a44;
+  --accent: #58b7d6; --metal: #d9a052; --ok: #5cc08d; --bad: #ef8078;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1rem/1.6 var(--body); }
+main { max-width: 64rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; display: flex; flex-direction: column; gap: 2.75rem; }
+section, header { display: flex; flex-direction: column; gap: 1rem; }
+p, ul, h1, h2, h3, figure, table { margin: 0; }
+p, ul, .lead { max-width: 46rem; }
+h1 { font: 600 2.4rem/1.1 var(--display); letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font: 600 1.5rem/1.2 var(--display); text-wrap: balance; padding-top: 1rem; border-top: 2px solid var(--ink); }
+h3 { font: 600 1.05rem/1.3 var(--body); }
+.kicker { font: 500 0.8rem/1 var(--mono); color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; }
+.lead { font-size: 1.15rem; color: var(--ink); }
+.note { color: var(--muted); font-size: 0.92rem; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+code, .mono { font-family: var(--mono); font-size: 0.9em; }
+ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; }
+
+.chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
+.chip { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--accent); padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.chip.soc { border-top-color: var(--metal); }
+.chip h3 { font: 600 1.2rem/1.2 var(--display); }
+.chip .ref { font: 500 0.75rem/1 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.chip p { font-size: 0.95rem; }
+
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.93rem; background: var(--panel); }
+th, td { padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { font: 600 0.78rem/1.2 var(--mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); border-bottom: 2px solid var(--ink); }
+tbody th { font-weight: 500; }
+table.num td { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; padding: 0.05rem 0.5rem; border-radius: 999px; font: 500 0.78rem/1.5 var(--mono); border: 1px solid currentColor; }
+.pill.ok { color: var(--ok); }
+.pill.bad { color: var(--bad); }
+
+/* block diagrams */
+.diagram { background: var(--panel); border: 1px solid var(--line); padding: 1.1rem; overflow-x: auto; }
+.diagram .inner { min-width: 40rem; display: flex; flex-direction: column; gap: 0.7rem; }
+.row { display: flex; gap: 0.7rem; align-items: stretch; }
+.box { flex: 1; border: 1.5px solid var(--ink); padding: 0.55rem 0.7rem; font-size: 0.88rem; line-height: 1.35; background: var(--paper); display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+.box b { font: 600 0.95rem/1.2 var(--display); }
+.box span { color: var(--muted); font-size: 0.8rem; }
+.box.mem { border-style: dashed; border-color: var(--metal); }
+.box.core { border-color: var(--accent); border-width: 2px; }
+.box.io { background: transparent; border-color: var(--muted); flex: 0 0 8.5rem; }
+.box.wide { flex: 3; }
+.arrow { flex: 0 0 1.6rem; display: flex; align-items: center; justify-content: center; color: var(--muted); font: 500 1.1rem/1 var(--mono); }
+.bus { border: 1.5px solid var(--accent); background: transparent; text-align: center; padding: 0.35rem; font: 500 0.82rem/1.2 var(--mono); color: var(--accent); }
+.word { display: flex; font: 500 0.82rem/1.2 var(--mono); min-width: 30rem; }
+.word div { border: 1.5px solid var(--ink); border-right-width: 0; padding: 0.45rem 0.3rem; text-align: center; background: var(--paper); }
+.word div:last-child { border-right-width: 1.5px; }
+.word small { display: block; color: var(--muted); font-weight: 400; }
+figure { display: flex; flex-direction: column; gap: 0.5rem; }
+figcaption { color: var(--muted); font-size: 0.88rem; max-width: 46rem; }
+.plate { background: var(--panel); border: 1px solid var(--line); padding: 0.8rem; }
+.plate .scroll { overflow-x: auto; background: #fbfbfb; }
+.plate svg { display: block; width: 100%; min-width: 36rem; height: auto; }
+footer { color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+@media (max-width: 30rem) { h1 { font-size: 1.9rem; } main { padding-top: 1.5rem; } }
+
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="kicker">SkyWater 130 nm · açık kaynak akış · 6 Aralık 2026</div>
+  <h1>AK130: Akida benzeri üç sinirsel çip, 130 nm'de</h1>
+  <p class="lead">BrainChip Akida ailesinin (AKD1000, AKD1500, Akida Pico) kamuya açık belgelerdeki çalışma ilkesi alındı
+  ve açık kaynak SkyWater 130 nm sürecinde üç çip baştan tasarlandı. Üçü de RTL'den yerleşime kadar götürüldü;
+  eğitim, benzetim ve yerleşim işlerinin hepsi GitHub Actions üzerinde koştu, yerelde yalnız kaynak dosyalar duruyor.</p>
+  <p class="note">Bu çipler Akida'nın kopyası değildir. Akida'nın yayımlanmamış her ayrıntısı (veri yolu, olay ağı, öğrenme devresi)
+  burada yeniden tasarlandı ve ölçek 130 nm'ye göre küçültüldü. Üretime gönderilmedi; silikon ölçümü yok.</p>
+</header>
+
+<section>
+  <h2>Üç çip</h2>
+  <div class="chips">
+    <div class="chip"><div class="ref">Akida Pico karşılığı</div><h3>AK130-Pico</h3>
+      <p>Tek sinirsel işlemci; bütün katmanlar aynı donanımda sırayla yürür. 2 × 1 kB SRAM, SPI.</p></div>
+    <div class="chip"><div class="ref">AKD1500 karşılığı</div><h3>AK130-1500</h3>
+      <p>4 işlemci, aralarında olay ağı, 8 × 2 kB SRAM. SPI ve paralel olay kapıları; çipler uç uca zincirlenebilir.</p></div>
+    <div class="chip soc"><div class="ref">AKD1000 karşılığı</div><h3>AK130-1000</h3>
+      <p>4 işlemci, RISC-V işlemci (PicoRV32), 4 kB program belleği, çip üstü öğrenme, UART ve GPIO.</p></div>
+  </div>
+  <p>Pico için pad halkalı tam çip denemesi yapıldı; pad halkası kuruldu ama akış bu oturumda sonuna kadar götürülemedi. Üç çip çekirdek (makro) düzeyindedir.</p>
+</section>
+
+<section>
+  <h2>Akida'dan alınan fikir</h2>
+  <p>Akida olay tabanlı çalışır: sıfır olmayan her giriş bir olaydır ve yalnız olaylar iş üretir. Bir olay, evrişim çekirdeğinin
+  ağırlıklarını komşu nöronların potansiyeline ekler. Çerçeve bitince her potansiyel eşiklenir, 1–4 bitlik değere çevrilir ve
+  sıfırdan farklıysa sonraki katmana olay olarak gider. Ağırlıklar ve aktivasyonlar 1, 2 ya da 4 bittir; Akida 2 buna 8 bit
+  ağırlığı ve zamansal katmanları ekledi. Son katman, birkaç etiketli örnekle çip üstünde öğrenebilir.</p>
+  <figure>
+    <div class="diagram"><div class="word">
+      <div style="flex:1">eof<small>1 bit</small></div><div style="flex:8">kanal c<small>8 bit</small></div>
+      <div style="flex:5">y<small>5 bit</small></div><div style="flex:5">x<small>5 bit</small></div><div style="flex:4">değer v<small>4 bit</small></div>
+    </div></div>
+    <figcaption>AK130 olay sözcüğü, 23 bit. <code>eof</code> çerçeve sonunu işaretler.</figcaption>
+  </figure>
+  <p class="note">Kaynaklar (ürün özetleri, Linley raporu, US 11,227,210 patenti, MetaTF belgeleri) depodaki
+  <code>docs/arastirma.md</code> dosyasında maddeleriyle duruyor. Rakamların çoğu üretici kaynaklıdır.</p>
+</section>
+
+<section>
+  <h2>Sinirsel işlemci</h2>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row">
+        <div class="box io"><b>Olay girişi</b><span>x, y, c, v</span></div><div class="arrow">→</div>
+        <div class="box core"><b>Toplayıcı</b><span>her olayda çekirdeği dolaşır, çevrim başına bir hücre: potansiyel += v × w</span></div>
+        <div class="arrow">→</div>
+        <div class="box core"><b>Tarayıcı</b><span>çerçeve sonunda eşikler, 1–4 bite çevirir, olay üretir, en güçlü nöronu tutar</span></div>
+        <div class="arrow">→</div><div class="box io"><b>Olay çıkışı</b><span>sonraki katman ya da çip dışı</span></div>
+      </div>
+      <div class="row">
+        <div class="box io" style="visibility:hidden"></div><div class="arrow"></div>
+        <div class="box mem"><b>Ağırlık belleği</b><span>32 bit sözcük; 1/2/4/8 bit ağırlık; katman tanımlayıcıları başta</span></div>
+        <div class="arrow"></div>
+        <div class="box mem"><b>Potansiyel belleği</b><span>16 bit, doyurmalı; zamansal katmanda T halka düzlem</span></div>
+        <div class="arrow"></div><div class="box io" style="visibility:hidden"></div>
+      </div>
+      <div class="row"><div class="box wide"><b>Sıralayıcı</b><span>Bir işlemci birden çok katmanı sırayla yürütür: L katmanı taranırken çıkan her olay doğrudan L+1 katmanının potansiyellerine dağıtılır, arada olay tamponu yoktur.</span></div></div>
+    </div></div>
+    <figcaption>İşlemcinin iki yarısı aynı iki belleği paylaşır. Bellekler OpenRAM SRAM makrolarıdır.</figcaption>
+  </figure>
+  <ul>
+    <li><b>Zamansal katman.</b> 2, 4 ya da 8 adımlı nedensel evrişim. Geçmiş çerçeve saklanmaz: t anındaki olayın k gecikmeli katkısı, t + k anında taranacak düzleme yazılır.</li>
+    <li><b>Çip üstü öğrenme</b> (yalnız AK130-1000). Son katmanda 1 bit ağırlık: kazanan nöronun ağırlıkları, susmuş girişlerden ateşlemiş girişlere taşınır; nöron başına ağırlık sayısı sabit kalır.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Çiplerin iç düzeni</h2>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row"><div class="box io"><b>SPI</b><span>bellek yükleme, yazmaçlar, olay girişi</span></div><div class="arrow">↔</div>
+        <div class="box core wide"><b>AK130-Pico: 1 işlemci</b><span>256 sözcük ağırlık, 512 potansiyel; sonuç yazmacı, kesme ve meşgul uçları</span></div></div>
+    </div></div>
+    <figcaption>AK130-Pico.</figcaption>
+  </figure>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row"><div class="box io"><b>SPI</b></div><div class="arrow">↔</div>
+        <div class="box core"><b>İşlemci 0</b></div><div class="box core"><b>İşlemci 1</b></div><div class="box core"><b>İşlemci 2</b></div><div class="box core"><b>İşlemci 3</b></div></div>
+      <div class="bus">olay ağı: her alıcı kaynağını seçer · yayın · iki birleştirici (bir katman iki işlemciye bölünebilir)</div>
+      <div class="row"><div class="box io"><b>Paralel olay girişi</b><span>önceki çipten</span></div><div class="arrow">→</div>
+        <div class="box wide" style="visibility:hidden"></div><div class="arrow">→</div><div class="box io"><b>Paralel olay çıkışı</b><span>sonraki çipe</span></div></div>
+    </div></div>
+    <figcaption>AK130-1500. Paralel olay kapıları sayesinde bir ağ iki çipe bölünebilir; bu, iki çipli benzetimle sınandı.</figcaption>
+  </figure>
+  <figure>
+    <div class="diagram"><div class="inner">
+      <div class="row"><div class="box io"><b>SPI</b><span>önyükleme</span></div><div class="arrow">↔</div>
+        <div class="box" style="border-color:var(--metal);border-width:2px"><b>PicoRV32</b><span>RV32I; pikseli olaya çevirir, çerçeveyi gönderir, öğrenmeyi yönetir</span></div>
+        <div class="box mem"><b>4 kB program belleği</b><span>2 SRAM makrosu</span></div>
+        <div class="box io"><b>UART · GPIO</b></div></div>
+      <div class="bus">yazmaç yolu ve posta kutusu</div>
+      <div class="row"><div class="box core"><b>İşlemci 0</b></div><div class="box core"><b>İşlemci 1</b></div><div class="box core"><b>İşlemci 2</b></div>
+        <div class="box core"><b>İşlemci 3</b><span>+ öğrenme devresi</span></div></div>
+      <div class="bus">olay ağı</div>
+    </div></div>
+    <figcaption>AK130-1000. C ile yazılmış yazılım RISC-V işlemcide koşar.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Doğrulama</h2>
+  <p>Her çip, bit düzeyinde aynı sonucu vermesi gereken bir yazılım modeliyle karşılaştırıldı. Ağlar bulutta, niceleme
+  duyarlı eğitimle eğitildi. Aşağıdaki testlerin hepsi her itmede yeniden koşar.</p>
+  <div class="tablewrap"><table><thead><tr><th>Test</th><th>Çip</th><th>Kapsam</th><th>Sonuç</th></tr></thead><tbody>
+  <tr><th>Rastgele ağ taraması</th><td>Pico</td><td>300 rastgele ağ, 2245 çerçeve</td><td>modelle aynı</td></tr>
+<tr><th>El yazısı rakam, 8×8</th><td>Pico</td><td>360 çerçeve</td><td>modelle aynı, 350 doğru</td></tr>
+<tr><th>MNIST, 28×28</th><td>1500</td><td>200 çerçeve, 4 işlemci</td><td>modelle aynı, 196 doğru</td></tr>
+<tr><th>İki çip zincir</th><td>2 × 1500</td><td>50 çerçeve, 10 328 olay çipler arası</td><td>modelle aynı, 49 doğru</td></tr>
+<tr><th>Zamansal ağ</th><td>1500</td><td>100 dizi, 2800 çerçeve</td><td>modelle aynı, 99 doğru</td></tr>
+<tr><th>Anahtar sözcük</th><td>Pico</td><td>100 kayıt, 5000 çerçeve</td><td>modelle aynı, 93 doğru</td></tr>
+<tr><th>Yazılım ve çip üstü öğrenme</th><td>1000</td><td>300 çerçeve, C yazılımı RISC-V üzerinde</td><td>modelle aynı, 20 örnekle 76/100</td></tr>
+<tr><th>Bellek kapısı çakışması</th><td>hepsi</td><td>aynı sözcüğe aynı çevrimde okuma ve yazma</td><td>0</td></tr>
+  </tbody></table></div>
+  <p class="note">Anahtar sözcük ağı (yes, no, stop, go ve diğer) Pico'nun 256 sözcüklük belleğine sığar; 2071 kayıtlık test kümesinde doğruluğu %85,1.
+  Çip üstü öğrenmede sınıf başına 20 örnekle %76 elde edildi; aynı özniteliklerle en yakın merkez sınıflayıcısı %83 veriyor.</p>
+</section>
+
+<section>
+  <h2>RTL'den yerleşime</h2>
+  <p>LibreLane 3.0.17, sky130A, sky130_fd_sc_hd hücre kitaplığı, OpenRAM SRAM makroları. Saat 20 MHz (50 ns).
+  Tamamlanan adımlar: AK130-Pico 32 adım, AK130-1500 39 adım, AK130-1000 61 adım. Bütün imza denetimlerinden geçen çipler: hiçbiri.</p>
+  <div class="tablewrap"><table class="num"><thead><tr><th></th><th>AK130-Pico</th><th>AK130-1500</th><th>AK130-1000</th></tr></thead><tbody>
+<tr><th>Standart hücre</th><td>10606</td><td>54776</td><td>88829</td></tr>
+<tr><th>SRAM makrosu</th><td>2</td><td>8</td><td>10</td></tr>
+<tr><th>Kalıp alanı (mm²)</th><td>0,84</td><td>4,00</td><td>6,48</td></tr>
+<tr><th>Tel uzunluğu (m)</th><td>–</td><td>–</td><td>2,82</td></tr>
+<tr><th>Kurulum payı, tipik köşe (ns)</th><td>19,58</td><td>14,81</td><td>10,76</td></tr>
+<tr><th>Kurulum payı, yavaş köşe (ns)</th><td>9,50</td><td>8,70</td><td>-1,33</td></tr>
+<tr><th>Tutma payı, hızlı köşe (ns)</th><td>-0,02</td><td>-0,02</td><td>-0,26</td></tr>
+<tr><th>Tutma payı, en kötü köşe (ns)</th><td>-0,46</td><td>0,55</td><td>-0,29</td></tr>
+<tr><th>Güç kestirimi (mW)</th><td>2,31</td><td>12,74</td><td>20,50</td></tr>
+<tr><th>Yönlendirme DRC</th><td>–</td><td>–</td><td>0</td></tr>
+<tr><th>KLayout DRC</th><td>–</td><td>–</td><td>–</td></tr>
+<tr><th>Magic DRC</th><td>–</td><td>–</td><td>–</td></tr>
+<tr><th>LVS hatası</th><td>–</td><td>–</td><td>–</td></tr>
+<tr><th>Anten ihlali (ağ)</th><td>–</td><td>–</td><td>0</td></tr>
+<tr><th>Yavaş köşe eğim ihlali</th><td>1283</td><td>6140</td><td>15995</td></tr>
+</tbody></table></div>
+  <p class="note">"–" o sayının üretilmediğini gösterir (akış o adıma varmadı). Magic DRC sayısı, soyut alınan SRAM makrolarının
+  içindeki <code>nwell.4</code> kuralından gelir; KLayout DRC tam GDS üzerinde koşar. Güç, OpenSTA kestirimidir.</p>
+  <h3>Yerleşim sonrası kapı düzeyi benzetim</h3>
+  <div class="tablewrap"><p class="note">Kapı düzeyi benzetim kaydı yok.</p></div>
+  
+
+
+
+</section>
+
+<section>
+  <h2>Sınırlar</h2>
+  <ul>
+    <li>Üç çip de çekirdek düzeyindedir; pad halkası yoktur.</li>
+    <li>SRAM makrolarının yalnız tipik köşe zamanlama kitaplığı var; yavaş ve hızlı köşe çözümlemelerinde makro gecikmeleri tipik değerde.</li>
+    <li>Tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşıyor (sayılar tabloda).</li>
+    <li>Ölçek: Akida 28 nm'de 80 işlemci düğümü taşır; burada 1 ve 4 işlemci var. Havuzlama, atlama bağlantıları ve ViT bloğu yok.</li>
+    <li>Çip üstü öğrenmenin doğruluğu 1 bit ağırlık ve özniteliklerle sınırlı.</li>
+    <li>Üretime gönderilmedi; güç ve hız rakamları araç kestirimidir.</li>
+  </ul>
+</section>
+
+<footer>Kaynak kod, eğitim betikleri, akış ayarları ve ham raporlar özel GitHub deposunda: <span class="mono">ak130-neuromorphic-sky130</span>.</footer>
+</main>
+
+</body>
+</html>
