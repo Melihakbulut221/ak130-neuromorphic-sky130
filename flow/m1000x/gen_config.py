@@ -35,6 +35,13 @@ for k in range(COLS * ROWS):
 CX0, CX1, BAND = 4200, 8400, 120               # CPU block in the bottom strip; a row band under the tile array
 obs += [[0, 0, CX0, Y0 - BAND], [CX1, 0, DIE[2], Y0 - BAND], [0, Y0 + ROWS * TH, DIE[2], DIE[3]],
         [0, Y0, X0, Y0 + ROWS * TH], [DIE[2] - X0, Y0, DIE[2], Y0 + ROWS * TH]]
+# snap the y edges to the row grid (rows start at 10.88 um, 2.72 um high): a row that sticks 0.16 um into an
+# obstruction is kept by the floorplan but then fails the placed-in-rows check
+import math
+R0, RH = 10.88, 2.72
+for o in obs:
+    o[1] = max(0, round(R0 + RH * math.floor((o[1] - R0) / RH + 1e-6), 2))
+    o[3] = min(DIE[3], round(R0 + RH * math.ceil((o[3] - R0) / RH - 1e-6), 2))
 sram["u_ram.u_sram0"] = {"location": [5200, 300], "orientation": "N"}
 sram["u_ram.u_sram1"] = {"location": [6300, 300], "orientation": "N"}
 cfg = {
