@@ -36,7 +36,9 @@ module tb_1000x;
     reg [31:0] rd;
     integer i, n, img, vi, bad, hit, t, lim, link_events, frames1, frames2;
     reg [63:0] cyc_sum;
+`ifndef GLS
     always @(posedge clk) if (dut.sv[1] && dut.sr[1] && !dut.sd[45]) link_events = link_events + 1;
+`endif
 
     task spi_bits(input [31:0] d, input integer nb);
         integer k;

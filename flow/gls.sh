@@ -9,6 +9,8 @@ case $chip in
   pico*) tests="tb_pico:+nimg=25 tb_kws:+nimg=3";;
   m1500) tests="tb_1500:+nimg=2 tb_seq:+nimg=1";;
   m1000) tests="tb_1000:+nfr=3";;
+  m1000x) tests="tb_1000x:+nimg=1"; extra=results/node/macro/ak_node.nl.v; novcd=1;;
+  node) tests="";;
 esac
 design=$(python3 -c "import json;print(json.load(open('flow/$chip/config.json'))['DESIGN_NAME'])")
 PDK=$(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1)
@@ -23,11 +25,11 @@ done
 for t in $tests; do
   top=${t%%:*}; args=${t#*:}
   echo "== gate-level simulation: $top $args"
-  iverilog -g2012 -DFUNCTIONAL -DUNIT_DELAY=#1 -I build -s $top -o build/gls/$top.vvp \
+  iverilog -g2012 -DGLS -DFUNCTIONAL -DUNIT_DELAY=#1 -I build -s $top -o build/gls/$top.vvp \
       tb/$top.v $extra "$NL" build/gls/sky130_sram_*.v \
       $PDK/libs.ref/sky130_fd_sc_hd/verilog/primitives.v $PDK/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v 2>&1 | grep -v "warning" | head -20
-  timeout 3000 vvp build/gls/$top.vvp $args > build/gls/$top.log 2>&1
-  timeout 3000 vvp build/gls/$top.vvp $args +vcd=build/gls/$top.vcd 2>&1 | grep "activity window"
+  timeout ${GLS_TIMEOUT:-3000} vvp build/gls/$top.vvp $args > build/gls/$top.log 2>&1
+  [ -z "$novcd" ] && timeout 3000 vvp build/gls/$top.vvp $args +vcd=build/gls/$top.vcd 2>&1 | grep "activity window"
   echo "same-word read/write warnings of the SRAM models: $(grep -c simultaneously build/gls/$top.log)"
   grep -v "WARNING\|readmemh\|^VCD" build/gls/$top.log | tail -8
   ls -la build/gls/$top.vcd 2>/dev/null
