@@ -1,46 +1,46 @@
-Sun Dec  6 15:45:48 UTC 2026
+Sun Dec  6 15:49:09 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.5     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 4744 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -3.074 | -671.326 |  
-_23260_/SET_B                                                                   
-       10 |       7 |      25 |            0 |    +0.0% |  -2.467 | -643.352 |  
-g_node[2].u_node/reg_wd[24]                                                     
-       20 |      18 |      72 |            0 |    +0.0% |  -2.302 | -607.220 |  
-_23260_/SET_B                                                                   
-       30 |      38 |     145 |            0 |    +0.0% |  -2.302 | -576.803 |  
-_23260_/SET_B                                                                   
-       40 |      60 |     217 |            0 |    +0.0% |  -2.302 | -543.390 |  
-_23260_/SET_B                                                                   
        50 |      80 |     309 |            0 |    +0.0% |  -2.302 | -514.384 |  
 _23260_/SET_B                                                                   
        60 |      97 |     403 |            0 |    +0.0% |  -2.302 | -492.856 |  
 _23260_/SET_B                                                                   
        70 |     118 |     485 |            0 |    +0.0% |  -2.302 | -468.693 |  
+_23260_/SET_B                                                                   
+       80 |     125 |     567 |            0 |    +0.0% |  -2.302 | -456.419 |  
+_23260_/SET_B                                                                   
+       90 |     128 |     648 |            0 |    +0.0% |  -2.302 | -445.848 |  
+_23260_/SET_B                                                                   
+      100 |     128 |     717 |            0 |    +0.0% |  -2.302 | -439.111 |  
+_23260_/SET_B                                                                   
+      110 |     131 |     803 |            0 |    +0.0% |  -2.302 | -429.138 |  
+_23260_/SET_B                                                                   
+      120 |     133 |     892 |            0 |    +0.0% |  -2.302 | -423.890 |  
+_23260_/SET_B                                                                   
+      130 |     135 |     940 |            0 |    +0.0% |  -2.302 | -420.295 |  
+_23260_/SET_B                                                                   
+      140 |     137 |     987 |            0 |    +0.0% |  -2.302 | -420.082 |  
+_23260_/SET_B                                                                   
+      150 |     137 |    1025 |            0 |    +0.0% |  -2.302 | -415.447 |  
+_23260_/SET_B                                                                   
+      160 |     137 |    1066 |            0 |    +0.0% |  -2.302 | -408.778 |  
+_23260_/SET_B                                                                   
+      170 |     140 |    1099 |            0 |    +0.0% |  -2.302 | -407.820 |  
+_23260_/SET_B                                                                   
+      180 |     142 |    1123 |            0 |    +0.0% |  -2.302 | -401.712 |  
+_23260_/SET_B                                                                   
+      190 |     145 |    1157 |            0 |    +0.0% |  -2.302 | -386.613 |  
+_23260_/SET_B                                                                   
+      200 |     147 |    1189 |            0 |    +0.0% |  -2.302 | -378.271 |  
+_23260_/SET_B                                                                   
+      210 |     150 |    1230 |            0 |    +0.0% |  -2.302 | -372.776 |  
+_23260_/SET_B                                                                   
+      220 |     151 |    1254 |            0 |    +0.0% |  -2.302 | -370.231 |  
+_23260_/SET_B                                                                   
+      230 |     155 |    1305 |            0 |    +0.0% |  -2.302 | -362.564 |  
+_23260_/SET_B                                                                   
+      240 |     157 |    1335 |            0 |    +0.0% |  -2.302 | -351.761 |  
 _23260_/SET_B                                                                   
