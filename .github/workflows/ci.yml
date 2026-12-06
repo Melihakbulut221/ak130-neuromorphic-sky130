@@ -58,7 +58,7 @@ jobs:
     needs: [plan, sim]
     if: always() && needs.plan.outputs.chips != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 300
+    timeout-minutes: 350
     strategy:
       fail-fast: false
       matrix:
