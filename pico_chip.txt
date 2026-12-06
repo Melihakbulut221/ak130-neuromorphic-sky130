@@ -1,46 +1,46 @@
-Sat Dec  5 23:56:58 UTC 2026
+Sun Dec  6 00:00:20 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
-                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
-                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
-                    1v80_3v30 already exists.                                   
-[23:56:07] WARNING  [STA-1173]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
-                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
-                    default_fanout_load is 0.0.                                 
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:56:07] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading OpenROAD database at                                                    
-'/work/flow/pico_chip/runs/ci/27-openroad-globalplacement/ak130_pico_chip.odb'… 
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[23:56:07] WARNING  [STA-0441] set_output_delay relative to a    openroad.py:314
-                    clock defined on the same port/pin not                      
-                    allowed.                                                    
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 0 sky130_fd_sc_hd__buf_1 input buffers.                
-[INFO RSZ-0028] Inserted 0 sky130_fd_sc_hd__buf_1 output buffers.               
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 50.0 -cap_margin 30.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |      6090           
-     1000 |     +0.1% |      20 |      96 |            61 |      5090           
+                    214.000um). (and 1000 similar warnings)                     
+[00:00:06] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba            
+                    5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io            
+                    /lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C            
+                    _1v80_3v30.lib line 18, library                             
+                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80            
+                    _3v30 already exists. (and 21 similar warnings)             
+[00:00:06] ERROR    The flow has encountered an unexpected       __main__.py:185
+                    error:                                                      
+                    OpenROAD.RepairDesignPostGPL failed with an                 
+                    unexpected error. Please check                              
+                    'runs/ci/31-openroad-repairdesignpostgpl/ope                
+                    nroad-repairdesignpostgpl.log' and unless                   
+                    you wrote the step yourself, file an issue.                 
+                    Last 10 lines:                                              
+                            [INFO] Setting clock uncertainty to:                
+                    0.25                                                        
+                            [INFO] Setting clock transition to:                 
+                    0.149999999999999994448884876874217297881841                
+                    6595458984375                                               
+                            [INFO] Setting timing derate to:                    
+                    5.0%                                                        
+                            [INFO RSZ-0027] Inserted 0                          
+                    sky130_fd_sc_hd__buf_1 input buffers.                       
+                            [INFO RSZ-0028] Inserted 0                          
+                    sky130_fd_sc_hd__buf_1 output buffers.                      
+                            + repair_design -verbose                            
+                    -max_wire_length 0.0 -slew_margin 50.0                      
+                    -cap_margin 30.0                                            
+                            Iteration |   Area    | Resized |                   
+                    Buffers | Nets repaired | Remaining                         
+                            ------------------------------------                
+                    ---------------------------------                           
+                                    0 |     +0.0% |       0 |                   
+                    0 |             0 |      6090                               
+                                 1000 |     +0.1% |      20 |                   
+                    96 |            61 |      5090                              
+                                                                                
+[00:00:06] ERROR    LibreLane will now quit.                     __main__.py:186
