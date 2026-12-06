@@ -1,46 +1,46 @@
-Sun Dec  6 04:20:08 UTC 2026
+Sun Dec  6 04:23:29 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Min Hole             0      1      0      0      0      0                       
-Short                0   8051      3   1271     27     10                       
-[INFO DRT-0267] cpu time = 00:16:16, elapsed time = 00:08:24, memory = 3258.76  
-(MB), peak = 3258.53 (MB)                                                       
-Total wire length = 3288423 um.                                                 
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 1379891 um.                                   
-Total wire length on LAYER met2 = 1401522 um.                                   
-Total wire length on LAYER met3 = 326481 um.                                    
-Total wire length on LAYER met4 = 172092 um.                                    
-Total wire length on LAYER met5 = 8436 um.                                      
-Total number of vias = 517769.                                                  
-Up-via summary (total 517769):                                                  
+Up-via summary (total 524599):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
-            li1    246700                                                       
-           met1    256174                                                       
-           met2     10216                                                       
-           met3      4143                                                       
-           met4       536                                                       
+            li1    246718                                                       
+           met1    258035                                                       
+           met2     14777                                                       
+           met3      4543                                                       
+           met4       526                                                       
 -------------------------                                                       
-               517769                                                           
+               524599                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 11120 violations.                                       
-    elapsed time = 00:00:15, memory = 3258.82 (MB).                             
-    Completing 20% with 11120 violations.                                       
-    elapsed time = 00:00:26, memory = 3258.82 (MB).                             
-    Completing 30% with 8461 violations.                                        
-    elapsed time = 00:01:34, memory = 3258.82 (MB).                             
-    Completing 40% with 8461 violations.                                        
-    elapsed time = 00:01:55, memory = 3258.82 (MB).                             
-    Completing 50% with 8461 violations.                                        
-    elapsed time = 00:02:48, memory = 3258.82 (MB).                             
-    Completing 60% with 5991 violations.                                        
-    elapsed time = 00:03:05, memory = 3258.82 (MB).                             
-    Completing 70% with 5991 violations.                                        
-    elapsed time = 00:03:13, memory = 3258.82 (MB).                             
+[INFO DRT-0198] Complete detail routing.                                        
+Total wire length = 3286930 um.                                                 
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 1343593 um.                                   
+Total wire length on LAYER met2 = 1398061 um.                                   
+Total wire length on LAYER met3 = 360511 um.                                    
+Total wire length on LAYER met4 = 176300 um.                                    
+Total wire length on LAYER met5 = 8463 um.                                      
+Total number of vias = 524599.                                                  
+Up-via summary (total 524599):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    246718                                                       
+           met1    258035                                                       
+           met2     14777                                                       
+           met3      4543                                                       
+           met4       526                                                       
+-------------------------                                                       
+               524599                                                           
+                                                                                
+                                                                                
+[INFO DRT-0267] cpu time = 01:05:18, elapsed time = 00:33:44, memory = 3258.82  
+(MB), peak = 3562.78 (MB)                                                       
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
