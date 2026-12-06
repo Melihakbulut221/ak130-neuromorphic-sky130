@@ -1,46 +1,46 @@
-Sun Dec  6 10:43:30 UTC 2026
+Sun Dec  6 10:46:52 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    30000 uses                                                                  
-    35000 uses                                                                  
-    40000 uses                                                                  
-    45000 uses                                                                  
-    50000 uses                                                                  
-    55000 uses                                                                  
-    60000 uses                                                                  
-    65000 uses                                                                  
-    70000 uses                                                                  
-    75000 uses                                                                  
-    80000 uses                                                                  
-    85000 uses                                                                  
-    90000 uses                                                                  
-    95000 uses                                                                  
-    100000 uses                                                                 
-    105000 uses                                                                 
-    110000 uses                                                                 
-    115000 uses                                                                 
-    120000 uses                                                                 
-    125000 uses                                                                 
-    130000 uses                                                                 
-    135000 uses                                                                 
-    140000 uses                                                                 
-    145000 uses                                                                 
-    150000 uses                                                                 
-    155000 uses                                                                 
-    160000 uses                                                                 
-    165000 uses                                                                 
-    170000 uses                                                                 
-    175000 uses                                                                 
-    180000 uses                                                                 
-    185000 uses                                                                 
-    190000 uses                                                                 
-    195000 uses                                                                 
-    200000 uses                                                                 
-CIF file read error: Warning:  Cell ak_node boundary was redefined.             
-[INFO] Loading ak_node                                                          
-                                                                                
-DRC style is now "drc(full)"                                                    
-Loading DRC CIF style.                                                          
+"separation" in: sky130A_mr.drc:877                                             
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 1096.00M                                           
+"output" in: sky130A_mr.drc:877                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.030s  Memory: 1096.00M                                           
+END: 97/44 (cap2m)                                                              
+BEOL section                                                                    
+START: 67/20 (li)                                                               
+"outside" in: sky130A_mr.drc:890                                                
+    Polygons (raw): 873305 (flat)  118060 (hierarchical)                        
+    Elapsed: 0.020s  Memory: 1096.00M                                           
+"interacting" in: sky130A_mr.drc:891                                            
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.020s  Memory: 1096.00M                                           
+"inside" in: sky130A_mr.drc:891                                                 
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 1096.00M                                           
+"-" in: sky130A_mr.drc:891                                                      
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.020s  Memory: 1096.00M                                           
+"or" in: sky130A_mr.drc:890                                                     
+    Polygons (raw): 199009 (flat)  115823 (hierarchical)                        
+    Elapsed: 8.960s  Memory: 1250.00M                                           
+"width" in: sky130A_mr.drc:893                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 1.580s  Memory: 1250.00M                                           
+"output" in: sky130A_mr.drc:893                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.040s  Memory: 1250.00M                                           
+"space" in: sky130A_mr.drc:897                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 43.970s  Memory: 1294.00M                                          
+"output" in: sky130A_mr.drc:897                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.030s  Memory: 1294.00M                                           
+"-" in: sky130A_mr.drc:901                                                      
+    Polygons (raw): 1939809 (flat)  3783 (hierarchical)                         
+    Elapsed: 0.020s  Memory: 1294.00M                                           
+"enclosing" in: sky130A_mr.drc:903                                              
