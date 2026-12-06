@@ -1,11 +1,11 @@
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'min_ss_100C_1v60' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib'…                        
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_ss_100C                
                     _1v60.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -13,7 +13,7 @@ Reading timing models for corner nom_tt_025C_1v80…
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
                     34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
                     30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
@@ -22,14 +22,14 @@ Reading timing library for the 'nom_tt_025C_1v80' corner at
                     exists.                                                     
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_tt_025C                
                     _1v80.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -39,14 +39,14 @@ Reading timing library for the 'max_ff_n40C_1v95' corner at
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
 Reading timing library for the 'max_ff_n40C_1v95' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'max_ff_n40C_1v95' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
                     _1v95.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -54,7 +54,7 @@ Reading timing models for corner nom_ff_n40C_1v95…
 Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:40] WARNING  [STA-1140]                                   openroad.py:314
                     /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
                     34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
                     30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
@@ -63,14 +63,14 @@ Reading timing library for the 'nom_ff_n40C_1v95' corner at
                     exists.                                                     
 Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[21:09:20] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
                     _1v95.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -78,7 +78,7 @@ Reading timing models for corner max_ss_100C_1v60…
 Reading timing library for the 'max_ss_100C_1v60' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
                     34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
                     30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
@@ -87,14 +87,14 @@ Reading timing library for the 'max_ss_100C_1v60' corner at
                     exists.                                                     
 Reading timing library for the 'max_ss_100C_1v60' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'max_ss_100C_1v60' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib'…                        
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_ss_100C                
                     _1v60.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -102,7 +102,7 @@ Reading timing models for corner min_tt_025C_1v80…
 Reading timing library for the 'min_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
                     34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
                     30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
@@ -111,14 +111,14 @@ Reading timing library for the 'min_tt_025C_1v80' corner at
                     exists.                                                     
 Reading timing library for the 'min_tt_025C_1v80' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'min_tt_025C_1v80' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_tt_025C                
                     _1v80.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -126,7 +126,7 @@ Reading timing models for corner nom_ss_100C_1v60…
 Reading timing library for the 'nom_ss_100C_1v60' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
                     34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
                     30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
@@ -135,14 +135,14 @@ Reading timing library for the 'nom_ss_100C_1v60' corner at
                     exists.                                                     
 Reading timing library for the 'nom_ss_100C_1v60' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'nom_ss_100C_1v60' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_ss_100C_1v60.lib'…                        
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:41] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_ss_100C                
                     _1v60.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -150,7 +150,7 @@ Reading timing models for corner min_ff_n40C_1v95…
 Reading timing library for the 'min_ff_n40C_1v95' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[21:09:21] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:42] WARNING  [STA-1140]                                   openroad.py:314
                     /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
                     34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
                     30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
@@ -159,14 +159,14 @@ Reading timing library for the 'min_ff_n40C_1v95' corner at
                     exists.                                                     
 Reading timing library for the 'min_ff_n40C_1v95' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[21:09:22] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:42] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
                     32x512_8_TT_1p8V_25C.lib line 1, library                    
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
                     C_lib already exists.                                       
 Reading timing library for the 'min_ff_n40C_1v95' corner at                     
 '/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[21:09:22] WARNING  [STA-1140]                                   openroad.py:314
+[21:36:42] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
                     _1v95.lib line 1, library ak_node already                   
                     exists.                                                     
@@ -231,7 +231,7 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
 [INFO RSZ-0038] Inserted 20816 buffers in 7872 nets.                            
 [INFO RSZ-0042] Inserted 163 tie sky130_fd_sc_hd__conb_1 instances.             
 [INFO RSZ-0042] Inserted 320 tie sky130_fd_sc_hd__conb_1 instances.             
-[21:19:00] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
+[21:46:16] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
  VGND                                                                           
  VPWR                                                                           
 + detailed_placement -max_displacement  500 100                                 
@@ -244,11 +244,11 @@ original HPWL        23353824.2 u
 legalized HPWL       24576329.7 u                                               
 delta HPWL                    5 %                                               
                                                                                 
-[INFO DPL-0020] Mirrored 16056 instances                                        
+[INFO DPL-0020] Mirrored 16050 instances                                        
 [INFO DPL-0021] HPWL before          24576329.7 u                               
-[INFO DPL-0022] HPWL after           24536646.0 u                               
+[INFO DPL-0022] HPWL after           24536639.7 u                               
 [INFO DPL-0023] HPWL delta               -0.2 %                                 
-[21:19:40] WARNING  [DPL-0004] Placed in rows check failed (11). openroad.py:314
+[21:46:55] WARNING  [DPL-0004] Placed in rows check failed (11). openroad.py:314
  PHY_EDGE_ROW_3598_6_Left_62991                                                 
  PHY_EDGE_ROW_3598_6_Right_62123                                                
  TAP_TAPCELL_ROW_3598_6_126277                                                  
@@ -260,41 +260,41 @@ delta HPWL                    5 %
  TAP_TAPCELL_ROW_3598_6_126283                                                  
  TAP_TAPCELL_ROW_3598_6_126284                                                  
  TAP_TAPCELL_ROW_3598_6_126285                                                  
-[21:19:40] ERROR    [DPL-0033] detailed placement checks failed. openroad.py:312
+[21:46:55] ERROR    [DPL-0033] detailed placement checks failed. openroad.py:312
 Error: repair_design.tcl, 68 DPL-0033                                           
-Classic - Stage 32 - Repair Design (Post-Global Placement) ━━╸     31/80 0:15:10
-[21:19:40] WARNING  The following warnings were generated by the     flow.py:699
+Classic - Stage 32 - Repair Design (Post-Global Placement) ━━╸     31/80 0:14:31
+[21:46:55] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[21:19:40] WARNING  [Checker.LintWarnings] 529 Lint warnings found.  flow.py:701
-[21:19:40] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+[21:46:55] WARNING  [Checker.LintWarnings] 529 Lint warnings found.  flow.py:701
+[21:46:55] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
                     defined. Using generic fallback SDC for OpenROAD            
                     PnR steps.                                                  
-[21:19:40] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+[21:46:55] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
                     not defined. Using generic fallback SDC for                 
                     OpenROAD PnR steps.                                         
-[21:19:40] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+[21:46:55] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
                     'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
                     input pin(s) without antenna gate information.              
                     They might not be connected to a gate. (and 2               
                     similar warnings)                                           
-[21:19:40] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+[21:46:55] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
                     inserted between met4 and met5 at (6321.0400,               
                     3549.8700) - (6322.6400, 3550.0400) on VPWR (and            
                     3 similar warnings)                                         
-[21:19:40] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
+[21:46:55] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
                     has a large fanout of 2547 terminals.                       
-[21:19:40] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+[21:46:55] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
                     12_8_TT_1p8V_25C.lib line 1, library                        
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
                     b already exists. (and 21 similar warnings)                 
-[21:19:40] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+[21:46:55] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
                     2 floating nets.                                            
-[21:19:40] WARNING  [OpenROAD.RepairDesignPostGPL] [DPL-0004] Placed flow.py:701
+[21:46:55] WARNING  [OpenROAD.RepairDesignPostGPL] [DPL-0004] Placed flow.py:701
                     in rows check failed (11).                                  
-[21:19:40] ERROR    The following error was encountered while    __main__.py:189
+[21:46:55] ERROR    The following error was encountered while    __main__.py:189
                     running the flow:                                           
                     OpenROAD.RepairDesignPostGPL failed with the                
                     following errors:                                           
                     [DPL-0033] detailed placement checks failed.                
-[21:19:40] ERROR    LibreLane will now quit.                     __main__.py:190
+[21:46:55] ERROR    LibreLane will now quit.                     __main__.py:190
