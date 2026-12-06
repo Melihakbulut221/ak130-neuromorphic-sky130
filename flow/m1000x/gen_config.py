@@ -1,21 +1,40 @@
 """Writes flow/m1000x/config.json and node_bb.v: 20 node tiles (a hardened ak_node macro between two columns of
-SRAM macros, the floorplan of AK130-1500) in a 5 x 4 grid, above a strip for the CPU, its memory and the router."""
-import json, os, re, sys
+SRAM macros) in a 5 x 4 grid, above a strip for the CPU, its memory and the node mesh.
+
+Standard-cell rows exist only where they are needed: a 120 um strip on each side of every node, a block for the CPU
+and a band along the bottom of the tile array.  With rows over the whole die the flow needs 0.9 million well taps and
+16.4 million filler cells, and filler insertion runs out of memory."""
+import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
-WIDE = len(sys.argv) > 1          # "wide": wider channels around the node and between the SRAM rows
-OUT = os.path.join(HERE, "..", "m1000xb") if WIDE else HERE
-COLS, ROWS, TW, TH = (5, 4, 2600, 2200) if WIDE else (5, 4, 2400, 2000)
-XW, XN, XP, SP = (120, 1000, 1840, 520) if WIDE else (80, 900, 1640, 470)
+COLS, ROWS, TW, TH = 5, 4, 2600, 2200
+XW, XN, XP, SP = 120, 1000, 1840, 520          # x of the weight SRAMs, the node, the potential SRAMs; SRAM pitch in y
+SW, SH, NW, NH = 684, 417, 600, 1500           # SRAM and node size (rounded up)
+STRIP = 120                                    # width of the row strips beside the node
 X0, Y0 = 100, 1000
 DIE = [0, 0, X0 * 2 + COLS * TW, Y0 + ROWS * TH + 100]
 SR = "sky130_sram_2kbyte_1rw1r_32x512_8"
-sram, node = {}, {}
+YN = (TH - NH) // 2
+sram, node, obs = {}, {}, []
 for k in range(COLS * ROWS):
     x, y = X0 + TW * (k % COLS), Y0 + TH * (k // COLS)
-    node[f"g_node[{k}].u_node"] = {"location": [x + XN, y + (TH - 1500) // 2], "orientation": "N"}
+    node[f"g_node[{k}].u_node"] = {"location": [x + XN, y + YN], "orientation": "N"}
     for i in range(4):
         sram[f"g_node[{k}].g_m[{i}].u_wmem.g512.u_sram"] = {"location": [x + XW, y + 70 + SP * i], "orientation": "N"}
         sram[f"g_node[{k}].g_m[{i}].u_pmem.g512.u_sram"] = {"location": [x + XP, y + 70 + SP * i], "orientation": "N"}
+    # no rows: everything in the tile except the two strips beside the node (rectangles do not overlap the macros)
+    obs.append([x, y, x + XW, y + TH])                                   # west margin
+    obs.append([x + XW + SW, y, x + XN - STRIP, y + TH])                 # between the weight SRAMs and the west strip
+    obs.append([x + XN + NW + STRIP, y, x + XP, y + TH])                 # between the east strip and the potential SRAMs
+    obs.append([x + XP + SW, y, x + TW, y + TH])                         # east margin
+    obs.append([x + XN, y, x + XN + NW, y + YN])                         # below and above the node
+    obs.append([x + XN, y + YN + NH, x + XN + NW, y + TH])
+    for xs in (x + XW, x + XP):                                          # gaps between the SRAMs of a column
+        ys = [y] + [y + 70 + SP * i + d for i in range(4) for d in (0, SH)] + [y + TH]
+        for a, b in zip(ys[0::2], ys[1::2]):
+            obs.append([xs, a, xs + SW, b])
+CX0, CX1, BAND = 4200, 8400, 120               # CPU block in the bottom strip; a row band under the tile array
+obs += [[0, 0, CX0, Y0 - BAND], [CX1, 0, DIE[2], Y0 - BAND], [0, Y0 + ROWS * TH, DIE[2], DIE[3]],
+        [0, Y0, X0, Y0 + ROWS * TH], [DIE[2] - X0, Y0, DIE[2], Y0 + ROWS * TH]]
 sram["u_ram.u_sram0"] = {"location": [5200, 300], "orientation": "N"}
 sram["u_ram.u_sram1"] = {"location": [6300, 300], "orientation": "N"}
 cfg = {
@@ -24,7 +43,9 @@ cfg = {
     "VERILOG_DEFINES": ["AK_SRAM_MACRO"],
     "CLOCK_PORT": "clk", "CLOCK_PERIOD": 50,
     "FP_SIZING": "absolute", "DIE_AREA": DIE,
-    "PL_TARGET_DENSITY_PCT": 8,
+    "FP_OBSTRUCTIONS": obs,
+    "FP_PDN_VPITCH": 90,
+    "PL_TARGET_DENSITY_PCT": 20,
     "MACROS": {
         SR: {"gds": [f"pdk_dir::libs.ref/sky130_sram_macros/gds/{SR}.gds"], "lef": [f"pdk_dir::libs.ref/sky130_sram_macros/lef/{SR}.lef"],
              "lib": {"*": [f"dir::../sramlib/{SR}_TT_1p8V_25C.lib"]}, "instances": sram, "vh": ["dir::../sram_bb.v"]},
@@ -37,19 +58,19 @@ cfg = {
     "MAGIC_EXT_ABSTRACT_CELLS": ["sky130_sram_.*", "ak_node"],
     "ERROR_ON_MAGIC_DRC": False, "ERROR_ON_KLAYOUT_DRC": False, "ERROR_ON_LVS_ERROR": False, "MAGIC_DRC_USE_GDS": False,
     "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout", "ERROR_ON_XOR_ERROR": False,
-    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.5, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.3, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.2,
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
-    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 10, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+    "GRT_ALLOW_CONGESTION": True, "GRT_OVERFLOW_ITERS": 15,
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
 }
-if WIDE:
-    cfg["GRT_ALLOW_CONGESTION"] = True
-    cfg["PL_RESIZER_HOLD_SLACK_MARGIN"], cfg["GRT_RESIZER_HOLD_SLACK_MARGIN"] = 0.3, 0.2
-os.makedirs(OUT, exist_ok=True)
-json.dump(cfg, open(os.path.join(OUT, "config.json"), "w"), indent=1)
+json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
 # black-box header of the node macro (lint and synthesis)
 src = open(os.path.join(HERE, "..", "..", "rtl", "ak_node.v")).read()
 ports = re.search(r"module ak_node \((.*?)\);", src, re.S).group(1)
-open(os.path.join(OUT, "node_bb.v"), "w").write("// generated by gen_config.py from rtl/ak_node.v\n(* blackbox *)\nmodule ak_node (\n`ifdef USE_POWER_PINS\n    inout VPWR,\n    inout VGND,\n`endif"
+open(os.path.join(HERE, "node_bb.v"), "w").write("// generated by gen_config.py from rtl/ak_node.v\n(* blackbox *)\nmodule ak_node (\n`ifdef USE_POWER_PINS\n    inout VPWR,\n    inout VGND,\n`endif"
                                                   + ports.rstrip() + "\n);\nendmodule\n")
-print("die", DIE, "mm2 %.1f" % (DIE[2] * DIE[3] * 1e-6), "srams", len(sram), "nodes", len(node))
+area = lambda r: (r[2] - r[0]) * (r[3] - r[1])
+free = DIE[2] * DIE[3] - sum(area(o) for o in obs) - len(sram) * SW * SH - len(node) * NW * NH
+bad = [o for o in obs if o[2] <= o[0] or o[3] <= o[1]]
+print("die", DIE, "mm2 %.1f" % (DIE[2] * DIE[3] * 1e-6), "srams", len(sram), "nodes", len(node), "obstructions", len(obs), "bad", bad, "row area mm2 %.1f" % (free * 1e-6))

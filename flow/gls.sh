@@ -9,7 +9,7 @@ case $chip in
   pico*) tests="tb_pico:+nimg=25 tb_kws:+nimg=3";;
   m1500) tests="tb_1500:+nimg=2 tb_seq:+nimg=1";;
   m1000) tests="tb_1000:+nfr=3";;
-  m1000x*) tests="tb_1000x:+nimg=1"; extra=results/node/macro/ak_node.nl.v; novcd=1;;
+  m1000x*) tests="";;      # too big for the flow job: run afterwards with tools/gls_1000x.sh
   node) tests="";;
 esac
 design=$(python3 -c "import json;print(json.load(open('flow/$chip/config.json'))['DESIGN_NAME'])")
