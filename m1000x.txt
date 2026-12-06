@@ -1,46 +1,46 @@
-Sun Dec  6 11:23:40 UTC 2026
+Sun Dec  6 11:27:02 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    31000 |     +0.3% |    1110 |   20272 |          4075 |     13977           
-    32000 |     +0.3% |    1110 |   22047 |          4293 |     12977           
-    33000 |     +0.4% |    1110 |   23214 |          4546 |     11977           
-    34000 |     +0.4% |    1110 |   24925 |          4762 |     10977           
-    35000 |     +0.4% |    1110 |   26252 |          5015 |      9977           
-    36000 |     +0.4% |    1110 |   28107 |          5232 |      8977           
-    37000 |     +0.4% |    1110 |   29461 |          5485 |      7977           
-    38000 |     +0.5% |    1110 |   31328 |          5703 |      6977           
-    39000 |     +0.5% |    1110 |   32468 |          5956 |      5977           
-    40000 |     +0.5% |    1110 |   34060 |          6173 |      4977           
-    41000 |     +0.5% |    1110 |   35336 |          6426 |      3977           
-    42000 |     +0.5% |    1110 |   36379 |          6583 |      2977           
-    43000 |     +0.5% |    1132 |   37328 |          6625 |      1977           
-    44000 |     +0.6% |    1243 |   40614 |          6976 |       977           
-    final |     +0.6% |    1243 |   40614 |          6976 |         0           
----------------------------------------------------------------------           
-[INFO RSZ-0034] Found 4314 slew violations.                                     
-[INFO RSZ-0035] Found 1260 fanout violations.                                   
-[INFO RSZ-0036] Found 4347 capacitance violations.                              
-[INFO RSZ-0039] Resized 1243 instances.                                         
-[INFO RSZ-0038] Inserted 40614 buffers in 6976 nets.                            
-[INFO RSZ-0042] Inserted 163 tie sky130_fd_sc_hd__conb_1 instances.             
-[INFO RSZ-0042] Inserted 320 tie sky130_fd_sc_hd__conb_1 instances.             
-[11:23:27] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
- VGND                                                                           
- VPWR                                                                           
-+ detailed_placement -max_displacement  500 100                                 
-Placement Analysis                                                              
----------------------------------                                               
-total displacement    1823810.5 u                                               
-average displacement        2.4 u                                               
-max displacement          321.2 u                                               
-original HPWL        27555246.4 u                                               
-legalized HPWL       28411010.7 u                                               
-delta HPWL                    3 %                                               
-                                                                                
-[INFO DPL-0020] Mirrored 27203 instances                                        
-[INFO DPL-0021] HPWL before          28411010.7 u                               
-[INFO DPL-0022] HPWL after           28343049.9 u                               
-[INFO DPL-0023] HPWL delta               -0.2 %                                 
+  Inverter                                602    2339.74                        
+  Clock inverter                          116    2347.25                        
+  Sequential cell                        2202   47087.66                        
+  Multi-Input combinational cell        22773  239985.16                        
+  Total                                746840 65803671.32                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.odb'…                    
+Writing netlist to '/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.nl.v'…
+Writing powered netlist to                                                      
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.pnl.v'…                  
+Writing layout to '/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.def'…  
+Writing timing constraints to                                                   
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.sdc'…                    
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[11:26:49] VERBOSE  Running 'OpenROAD.STAMidPNR-1' at               step.py:1138
+                    'runs/ci/36-openroad-stamidpnr-1'…                          
+[11:26:49] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/36-openroad-stamidpnr-1/openroad-stami             
+                    dpnr-1.log'…                                                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.odb'…                    
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
