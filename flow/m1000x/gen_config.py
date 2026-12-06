@@ -33,8 +33,11 @@ for k in range(COLS * ROWS):
         for a, b in zip(ys[0::2], ys[1::2]):
             obs.append([xs, a, xs + SW, b])
 CX0, CX1, BAND = 4200, 8400, 120               # CPU block in the bottom strip; a row band under the tile array
-obs += [[0, 0, CX0, Y0 - BAND], [CX1, 0, DIE[2], Y0 - BAND], [0, Y0 + ROWS * TH, DIE[2], DIE[3]],
+obs += [[0, 0, CX0, Y0 - BAND], [CX1, 0, DIE[2], Y0 - BAND],
         [0, Y0, X0, Y0 + ROWS * TH], [DIE[2] - X0, Y0, DIE[2], Y0 + ROWS * TH]]
+# the core ends at the top of the tile array (on the row grid).  An obstruction across the top margin instead left one
+# piece of the top row uncut (ROW_3598_6), and its taps then failed the placed-in-rows check.
+CORE = [5.52, 10.88, DIE[2] - 5.82, 10.88 + 2.72 * int((Y0 + ROWS * TH - 10.88) / 2.72)]
 # snap the y edges to the row grid (rows start at 10.88 um, 2.72 um high): a row that sticks 0.16 um into an
 # obstruction is kept by the floorplan but then fails the placed-in-rows check
 import math
@@ -49,7 +52,7 @@ cfg = {
     "VERILOG_FILES": ["dir::../../rtl/ak130_1000x.v", "dir::picorv32.v", "dir::../../rtl/ak_spi.v", "dir::../../rtl/ak_mem.v", "dir::../../rtl/ak_ram.v"],
     "VERILOG_DEFINES": ["AK_SRAM_MACRO"],
     "CLOCK_PORT": "clk", "CLOCK_PERIOD": 50,
-    "FP_SIZING": "absolute", "DIE_AREA": DIE,
+    "FP_SIZING": "absolute", "DIE_AREA": DIE, "CORE_AREA": CORE,
     "FP_OBSTRUCTIONS": obs,
     "FP_PDN_VPITCH": 90,
     "PL_TARGET_DENSITY_PCT": 20,
