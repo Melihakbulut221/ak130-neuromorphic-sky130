@@ -686,6 +686,20 @@ footer { color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--li
 </section>
 
 <section>
+  <h2>Çıkarım süresi ve enerji</h2>
+  <p>Kapı düzeyi benzetimdeki çevrim sayıları ile etkinlik tabanlı güçten türetilmiş kestirimlerdir (20 MHz, tipik köşe, 1,8 V); ölçüm değildir.
+  Süre, çerçevenin son olayından sonuca kadardır; olayların SPI üzerinden gönderilmesi dahil değildir.</p>
+  <div class="tablewrap"><table class="num"><thead><tr><th>Çip, ağ</th><th>Çevrim / çerçeve</th><th>Süre</th><th>Güç</th><th>Enerji / çerçeve</th></tr></thead><tbody>
+  <tr><th>Pico, 8×8 rakam</th><td>1 238</td><td>62 µs</td><td>2,96 mW</td><td>≈0,18 µJ</td></tr>
+  <tr><th>Pico, anahtar sözcük</th><td>3 605</td><td>180 µs</td><td>3,05 mW</td><td>≈0,55 µJ</td></tr>
+  <tr><th>1500, MNIST 28×28</th><td>87 937</td><td>4,4 ms</td><td>13,5 mW</td><td>≈59 µJ</td></tr>
+  </tbody></table></div>
+  <p>Gücün yarısından çoğu SRAM makrolarında (Pico'da %52, 1500'de %66), gerisi saat ağacı ve flip-floplarda; veriye bağlı
+  birleşik mantığın payı %2–4. Tüketimi her çevrimde saatlenen bellekler belirlediği için güç, işlenen olay sayısıyla
+  neredeyse değişmez. Akida'nın olay tabanlı tasarrufuna yaklaşmak için saat kapılama gerekir; bu tasarımda yoktur.</p>
+</section>
+
+<section>
   <h2>Sınırlar</h2>
   <ul>
     <li>Pad halkası yalnız Pico'da var; AK130-1500 ve AK130-1000 çekirdek düzeyindedir. Pad hücrelerinin içi denetimlerde soyut alındı ve padlerde açılış sıfırlama (POR) hücresi yok.</li>
