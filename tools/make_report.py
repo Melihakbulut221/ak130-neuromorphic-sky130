@@ -98,6 +98,7 @@ VERIF = [
     ('El yazısı rakam, 8×8', 'Pico', '360 çerçeve', 'modelle aynı, 350 doğru'),
     ('MNIST, 28×28', '1500', '200 çerçeve, 4 işlemci', 'modelle aynı, 196 doğru'),
     ('İki çip zincir', '2 × 1500', '50 çerçeve, 10 328 olay çipler arası', 'modelle aynı, 49 doğru'),
+    ('80 işlemci', '1000X', '20 düğüme yayın ve on zincirli düğüm çifti, 3 çerçeve', 'modelle aynı, 90 sonucun 90\'ı doğru'),
     ('Zamansal ağ', '1500', '100 dizi, 2800 çerçeve', 'modelle aynı, 99 doğru'),
     ('Anahtar sözcük', 'Pico', '100 kayıt, 5000 çerçeve', 'modelle aynı, 93 doğru'),
     ('Yazılım ve çip üstü öğrenme', '1000', '300 çerçeve, C yazılımı RISC-V üzerinde', 'modelle aynı, 20 örnekle 76/100'),

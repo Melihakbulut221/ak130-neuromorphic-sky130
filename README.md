@@ -12,6 +12,7 @@ Bütün hesap (eğitim, benzetim, RTL'den GDS'ye akış) GitHub Actions üzerind
 | AK130-Pico | Akida Pico | 1 sinirsel işlemci, 2 × 1 kB SRAM, SPI |
 | AK130-1500 | AKD1500 | 4 işlemci, olay ağı, 8 × 2 kB SRAM, SPI + paralel olay kapıları (çipler zincirlenebilir) |
 | AK130-1000 | AKD1000 | 4 işlemci + RISC-V (PicoRV32) + 4 kB program belleği + çip üstü öğrenme, UART/GPIO |
+| AK130-1000X | AKD1000, tam ölçek | 80 işlemci: 20 düğüm × 4 işlemci, düğümler arası ızgara olay ağı, 162 SRAM makrosu, PicoRV32. Düğüm bir kez serilir, 20 kez makro olarak yerleştirilir ([sayfası](docs/ak130_1000x_cip.md)) |
 
 Mimari: [docs/mimari.md](docs/mimari.md).
 
@@ -35,6 +36,7 @@ Tüm testler her itmede CI'da koşar ([tools/ci_sim.sh](tools/ci_sim.sh)).
 | El yazısı rakam (8×8) | Pico | 360 çerçeve | modelle aynı, 350 doğru |
 | MNIST (28×28) | 1500 | 200 çerçeve, 4 işlemci olay ağı üzerinden | modelle aynı, 196 doğru, ~86 bin çevrim/çerçeve |
 | İki çip zincir | 2 × 1500 | 50 çerçeve, ağ iki çipe bölünmüş, 10 328 olay çipler arası | modelle aynı, 49 doğru |
+| 80 işlemci | 1000X | 20 düğüme yayın (60 sonuç) ve on zincirli düğüm çifti (30 sonuç), MNIST | modelle aynı, 60/60 ve 30/30 doğru |
 | Zamansal ağ (satır satır MNIST) | 1500 | 100 dizi, 2800 çerçeve | modelle aynı, 99 doğru |
 | Anahtar sözcük (yes/no/stop/go/diğer) | Pico | 100 kayıt, 5000 çerçeve | modelle aynı, 93 doğru, ~3650 çevrim/çerçeve |
 | Yazılım + çip üstü öğrenme | 1000 | C yazılımı RISC-V'de, 300 çerçeve | modelle aynı; sınıf başına 20 örnekle 76/100 |
