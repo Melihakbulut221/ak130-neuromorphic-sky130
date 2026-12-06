@@ -1,46 +1,46 @@
-Sun Dec  6 15:18:05 UTC 2026
+Sun Dec  6 15:21:26 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GPL-0080] Restoring 846 previously removed fillers.                       
-[INFO GPL-0081] Number of fillers before restoration 137602 and after 138448 .  
-Relative change: +0.61%%                                                        
-[INFO GPL-0082] Total filler area before restoration 4577858.37 and after       
-4606003.81 (um^2). Relative change: +0.61%%                                     
-[INFO GPL-0089] Routability finished. Reverting to minimal observed routing     
-congestion, could not reach target.                                             
-Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
----------------------------------------------------------------                 
-      540 |   0.3342 |  2.147717e+07 |   +4.35% |  2.73e-10 |                   
-      550 |   0.3661 |  2.084354e+07 |   -2.95% |  4.01e-10 |                   
-      560 |   0.3459 |  2.071584e+07 |   -0.61% |  5.91e-10 |                   
-      570 |   0.3373 |  2.064070e+07 |   -0.36% |  8.71e-10 |                   
-      580 |   0.3278 |  2.058798e+07 |   -0.26% |  1.28e-09 |                   
-      590 |   0.3023 |  2.054436e+07 |   -0.21% |  1.89e-09 |                   
-      600 |   0.2813 |  2.051389e+07 |   -0.15% |  2.78e-09 |                   
-      610 |   0.2522 |  2.050938e+07 |   -0.02% |  4.10e-09 |                   
-      620 |   0.2320 |  2.050216e+07 |   -0.04% |  6.04e-09 |                   
-      630 |   0.2042 |  2.049909e+07 |   -0.01% |  8.90e-09 |                   
-      640 |   0.1836 |  2.049095e+07 |   -0.04% |  1.31e-08 |                   
-      650 |   0.1634 |  2.048951e+07 |   -0.01% |  1.93e-08 |                   
-      660 |   0.1469 |  2.045506e+07 |   -0.17% |  2.84e-08 |                   
-      670 |   0.1335 |  2.045948e+07 |   +0.02% |  4.19e-08 |                   
-      680 |   0.1185 |  2.046132e+07 |   +0.01% |  6.17e-08 |                   
-      690 |   0.1071 |  2.046116e+07 |   -0.00% |  9.08e-08 |                   
-      696 |   0.1000 |  2.046337e+07 |          |  1.19e-07 |                   
----------------------------------------------------------------                 
-[INFO GPL-1001] Global placement finished at iteration 696                      
-[INFO GPL-1003] Routability mode iteration count: 355                           
-[INFO GPL-1005] Routability final weighted congestion: 1.2532                   
-[INFO GPL-1002] Placed Cell Area            199738.2580                         
-[INFO GPL-1003] Available Free Area         59854111.0880                       
-[INFO GPL-1004] Minimum Feasible Density        0.0100 (cell_area / free_area)  
-[INFO GPL-1006]   Suggested Target Densities:                                   
-[INFO GPL-1007]     - For 90% usage of free space: 0.0037                       
-[INFO GPL-1008]     - For 80% usage of free space: 0.0042                       
-[INFO GPL-1009]     - For 50% usage of free space: 0.0067                       
-[INFO GPL-1011] Original area (um^2): 182294.41                                 
-[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)           
-[INFO GPL-1014] Final placement area: 199738.26 (+9.57%)                        
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[15:18:56] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
+[15:18:56] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_node already                  
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xb/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…       
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
+[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |     33385           
+     1000 |     +0.0% |      55 |     108 |            71 |     32385           
+     2000 |     +0.0% |     189 |    1226 |           616 |     31385           
+     3000 |     +0.1% |     240 |    2013 |           822 |     30385           
+     4000 |     +0.1% |     278 |    2344 |           884 |     29385           
