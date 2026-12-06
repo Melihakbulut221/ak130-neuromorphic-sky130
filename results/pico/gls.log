@@ -1,1 +1,77 @@
-no final netlist
+/dev/mapper/cow-root   72G   65G  7.4G  90% /
+== gate-level simulation: tb_pico +nimg=25
+activity window written
+same-word read/write warnings of the SRAM models: 0
+frames 25  mismatches 0  overflow 0  correct 25 / 25  avg cycles after last event 1238
+PASS
+tb/tb_pico.v:96: $finish called at 10301760000 (1ps)
+-rw-r--r-- 1 runner runner 58634246 Dec  6 00:37 build/gls/tb_pico.vcd
+== power: tb_pico
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+== default activity
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.26e-04   1.44e-05   6.39e-09   6.40e-04  22.2%
+Combinational          1.89e-05   1.59e-05   2.35e-08   3.49e-05   1.2%
+Clock                  3.45e-04   3.16e-04   2.50e-07   6.61e-04  22.9%
+Macro                  1.53e-03   0.00e+00   1.90e-05   1.55e-03  53.8%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.52e-03   3.46e-04   1.93e-05   2.89e-03 100.0%
+                          87.3%      12.0%       0.7%
+Annotated 22996 pin activities.
+== activity from gate-level simulation (TT 25C 1.8V)
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.18e-04   3.50e-06   6.41e-09   6.22e-04  21.0%
+Combinational          4.61e-05   7.47e-05   2.31e-08   1.21e-04   4.1%
+Clock                  3.45e-04   3.16e-04   2.50e-07   6.61e-04  22.4%
+Macro                  1.53e-03   0.00e+00   1.90e-05   1.55e-03  52.5%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.54e-03   3.94e-04   1.93e-05   2.96e-03 100.0%
+                          86.0%      13.3%       0.7%
+== gate-level simulation: tb_kws +nimg=3
+activity window written
+same-word read/write warnings of the SRAM models: 0
+clips 3  frames 150  mismatches 0  overflow 0  correct 2 / 3  avg cycles per frame after last event 3605
+PASS
+tb/tb_kws.v:103: $finish called at 46184880000 (1ps)
+-rw-r--r-- 1 runner runner 238235991 Dec  6 00:41 build/gls/tb_kws.vcd
+== power: tb_kws
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+== default activity
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.26e-04   1.44e-05   6.39e-09   6.40e-04  22.2%
+Combinational          1.89e-05   1.59e-05   2.35e-08   3.49e-05   1.2%
+Clock                  3.45e-04   3.16e-04   2.50e-07   6.61e-04  22.9%
+Macro                  1.53e-03   0.00e+00   1.90e-05   1.55e-03  53.8%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.52e-03   3.46e-04   1.93e-05   2.89e-03 100.0%
+                          87.3%      12.0%       0.7%
+Annotated 22996 pin activities.
+== activity from gate-level simulation (TT 25C 1.8V)
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             6.19e-04   4.36e-06   6.43e-09   6.23e-04  20.4%
+Combinational          7.88e-05   1.34e-04   2.31e-08   2.13e-04   7.0%
+Clock                  3.45e-04   3.16e-04   2.50e-07   6.61e-04  21.7%
+Macro                  1.53e-03   0.00e+00   1.90e-05   1.55e-03  50.9%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.58e-03   4.54e-04   1.93e-05   3.05e-03 100.0%
+                          84.5%      14.9%       0.6%

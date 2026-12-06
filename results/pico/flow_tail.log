@@ -1,300 +1,300 @@
-     1120 |   0.4316 |  1.866016e+05 |   -0.88% |  5.48e-09 |                   
-     1130 |   0.3974 |  1.870698e+05 |   +0.25% |  8.07e-09 |                   
-     1140 |   0.3550 |  1.869411e+05 |   -0.07% |  1.19e-08 |                   
-     1150 |   0.3168 |  1.862462e+05 |   -0.37% |  1.75e-08 |                   
-     1160 |   0.2785 |  1.854987e+05 |   -0.40% |  2.58e-08 |                   
-     1170 |   0.2423 |  1.842488e+05 |   -0.67% |  3.80e-08 |                   
-     1180 |   0.2126 |  1.843553e+05 |   +0.06% |  5.60e-08 |                   
-     1190 |   0.1856 |  1.836802e+05 |   -0.37% |  8.25e-08 |                   
-     1200 |   0.1599 |  1.835706e+05 |   -0.06% |  1.22e-07 |                   
-     1210 |   0.1421 |  1.832767e+05 |   -0.16% |  1.79e-07 |                   
-     1220 |   0.1193 |  1.832278e+05 |   -0.03% |  2.64e-07 |                   
-     1230 |   0.1022 |  1.833626e+05 |   +0.07% |  3.88e-07 |                   
-     1232 |   0.0985 |  1.833303e+05 |          |  4.36e-07 |                   
----------------------------------------------------------------                 
-[INFO GPL-1001] Global placement finished at iteration 1232                     
-[INFO GPL-1003] Routability mode iteration count: 879                           
-[INFO GPL-1005] Routability final weighted congestion: 1.0620                   
-[INFO GPL-1002] Placed Cell Area            66895.7935                          
-[INFO GPL-1003] Available Free Area         364787.3600                         
-[INFO GPL-1004] Minimum Feasible Density        0.1800 (cell_area / free_area)  
-[INFO GPL-1006]   Suggested Target Densities:                                   
-[INFO GPL-1007]     - For 90% usage of free space: 0.2038                       
-[INFO GPL-1008]     - For 80% usage of free space: 0.2292                       
-[INFO GPL-1009]     - For 50% usage of free space: 0.3668                       
-[INFO GPL-1011] Original area (um^2): 65181.42                                  
-[INFO GPL-1012] Total routability artificial inflation: 1359.34 (+2.09%)        
-[INFO GPL-1014] Final placement area: 66895.79 (+2.63%)                         
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
-.*u_sram matched with u_pmem.g256.u_sram                                        
-.*u_sram matched with u_wmem.g256.u_sram                                        
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                     2  381425.10                        
-  Fill cell                              1058    3971.31                        
-  Tap cell                               5441    6807.78                        
-  Inverter                                114     427.91                        
-  Sequential cell                         756   16090.43                        
-  Multi-Input combinational cell         4295   39877.00                        
-  Total                                 11666  448599.53                        
-Writing OpenROAD database to                                                    
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
-Writing netlist to                                                              
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.nl.v'…          
-Writing powered netlist to                                                      
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.pnl.v'…         
-Writing layout to                                                               
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.def'…           
-Writing timing constraints to                                                   
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.sdc'…           
-───────────────────────────── Write Verilog Header ─────────────────────────────
-[23:31:15] VERBOSE  Running 'Odb.WriteVerilogHeader' at             step.py:1138
-                    'runs/ci/29-odb-writeverilogheader'…                        
-[23:31:15] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/29-odb-writeverilogheader/odb-writever             
-                    ilogheader.log'…                                            
-───────────────────────── Power Grid Violation Checker ─────────────────────────
-[23:31:16] VERBOSE  Running 'Checker.PowerGridViolations' at        step.py:1138
-                    'runs/ci/30-checker-powergridviolations'…                   
-[23:31:16] INFO     Check for power grid violations (as reported  checker.py:131
-                    by OpenROAD PSM- you may ignore these if LVS                
-                    passes) clear.                                              
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[23:31:16] VERBOSE  Running 'OpenROAD.STAMidPNR' at                 step.py:1138
-                    'runs/ci/31-openroad-stamidpnr'…                            
-[23:31:16] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/31-openroad-stamidpnr/openroad-stamidp             
-                    nr.log'…                                                    
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-Reading OpenROAD database at                                                    
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-──────────────────── Repair Design (Post-Global Placement) ─────────────────────
-[23:31:19] VERBOSE  Running 'OpenROAD.RepairDesignPostGPL' at       step.py:1138
-                    'runs/ci/32-openroad-repairdesignpostgpl'…                  
-[23:31:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/32-openroad-repairdesignpostgpl/openro             
-                    ad-repairdesignpostgpl.log'…                                
-Reading timing models for corner max_tt_025C_1v80…                              
-Reading timing library for the 'max_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'max_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-Reading timing models for corner min_ss_100C_1v60…                              
-Reading timing library for the 'min_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-Reading timing library for the 'min_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:19] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[23:31:19] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:20] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner max_ff_n40C_1v95…                              
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-Reading timing library for the 'max_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:20] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner nom_ff_n40C_1v95…                              
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[23:31:20] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:20] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner max_ss_100C_1v60…                              
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[23:31:20] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing library for the 'max_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner min_tt_025C_1v80…                              
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-[23:31:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v8                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__tt_025C_1v80 already                       
-                    exists.                                                     
-Reading timing library for the 'min_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner nom_ss_100C_1v60…                              
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-[23:31:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v6                
-                    0.lib line 1, library                                       
-                    sky130_fd_sc_hd__ss_100C_1v60 already                       
-                    exists.                                                     
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[23:31:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[23:31:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading OpenROAD database at                                                    
-'/work/flow/pico/runs/ci/28-openroad-globalplacement/ak130_pico.odb'…           
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 4 sky130_fd_sc_hd__buf_1 input buffers.                
-[INFO RSZ-0028] Inserted 3 sky130_fd_sc_hd__buf_1 output buffers.               
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 65.0 -cap_margin 30.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |      5312           
-Classic - Stage 32 - Repair Design (Post-Global Placement) ━━╸     31/80 0:05:30
-[23:36:13] WARNING  The following warnings were generated by the     flow.py:699
+  Class: sky130_fd_sc_hd__and3_2 instances: 186                                 
+  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
+  Class: sky130_fd_sc_hd__or2_2 instances: 472                                  
+  Class: sky130_fd_sc_hd__nand2_2 instances: 348                                
+  Class: sky130_fd_sc_hd__nand3b_2 instances:   1                               
+  Class: sky130_fd_sc_hd__mux2_1 instances: 158                                 
+  Class: sky130_fd_sc_hd__mux2_2 instances:  11                                 
+  Class: sky130_fd_sc_hd__mux2_4 instances:   8                                 
+  Class: sky130_fd_sc_hd__o2bb2ai_2 instances:   2                              
+  Class: sky130_fd_sc_hd__a211oi_2 instances:  10                               
+  Class: sky130_fd_sc_hd__and2_2 instances: 285                                 
+  Class: sky130_fd_sc_hd__a211oi_4 instances:   1                               
+  Class: sky130_fd_sc_hd__or4b_2 instances:   5                                 
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   2                             
+  Class: sky130_fd_sc_hd__nor4_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__nor4_4 instances:   2                                 
+  Class: sky130_fd_sc_hd__o32a_2 instances:   8                                 
+  Class: sky130_fd_sc_hd__o22a_2 instances:  31                                 
+  Class: sky130_fd_sc_hd__xnor2_1 instances:   5                                
+  Class: sky130_fd_sc_hd__xnor2_2 instances: 274                                
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   2                                
+  Class: sky130_fd_sc_hd__o221a_2 instances:  29                                
+  Class: sky130_fd_sc_hd__o21bai_2 instances:  11                               
+  Class: sky130_fd_sc_hd__o211a_2 instances: 356                                
+  Class: sky130_fd_sc_hd__nand2b_2 instances:  60                               
+  Class: sky130_fd_sc_hd__diode_2 instances:  22                                
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   1                               
+  Class: sky130_fd_sc_hd__a221o_2 instances:  53                                
+  Class: sky130_fd_sc_hd__a211o_2 instances:  31                                
+  Class: sky130_fd_sc_hd__o2111a_2 instances:   3                               
+  Class: sky130_fd_sc_hd__or3b_2 instances:  22                                 
+  Class: sky130_fd_sc_hd__nor3_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__or4bb_2 instances:   2                                
+  Class: sky130_fd_sc_hd__nor3_2 instances:  30                                 
+  Class: sky130_fd_sc_hd__nor3_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__a32o_2 instances:  19                                 
+  Class: sky130_fd_sc_hd__a22o_2 instances: 149                                 
+  Class: sky130_fd_sc_hd__o31a_2 instances:  12                                 
+  Class: sky130_fd_sc_hd__o2bb2a_2 instances:  38                               
+  Class: sky130_fd_sc_hd__o21a_2 instances: 102                                 
+  Class: sky130_fd_sc_hd__o311a_2 instances:   6                                
+  Class: sky130_fd_sc_hd__o22ai_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o22ai_4 instances:   1                                
+  Class: sky130_fd_sc_hd__a22oi_2 instances:  30                                
+  Class: sky130_fd_sc_hd__o21ai_1 instances:   1                                
+  Class: sky130_fd_sc_hd__and4b_2 instances:   8                                
+  Class: sky130_fd_sc_hd__o21ai_2 instances: 136                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   1                                
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 205                                
+  Class: sky130_fd_sc_hd__a21oi_4 instances:  12                                
+  Class: sky130_fd_sc_hd__a311o_2 instances:   5                                
+  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o211ai_1 instances:   1                               
+  Class: sky130_fd_sc_hd__o211ai_2 instances:   4                               
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   3                               
+  Class: sky130_fd_sc_hd__nor2_1 instances:   5                                 
+  Class: sky130_fd_sc_hd__nor2_2 instances: 335                                 
+  Class: sky130_fd_sc_hd__nor2_4 instances:   7                                 
+Circuit contains 7206 nets.                                                     
+Contents of circuit 2:  Circuit: 'ak130_pico'                                   
+Circuit ak130_pico contains 7092 device instances.                              
+  Class: sky130_fd_sc_hd__bufinv_16 instances:   5                              
+  Class: sky130_fd_sc_hd__a41o_2 instances:   4                                 
+  Class: sky130_fd_sc_hd__a31o_2 instances:  80                                 
+  Class: sky130_fd_sc_hd__a21o_2 instances: 185                                 
+  Class: sky130_fd_sc_hd__clkbuf_16 instances:  29                              
+  Class: sky130_fd_sc_hd__dfxtp_2 instances: 754                                
+  Class: sky130_fd_sc_hd__a32oi_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o31ai_1 instances:   2                                
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   3                                
+  Class: sky130_fd_sc_hd__or4_2 instances:  15                                  
+  Class: sky130_fd_sc_hd__a31oi_2 instances:   1                                
+  Class: sky130_fd_sc_hd__nand4_1 instances:   2                                
+  Class: sky130_fd_sc_hd__buf_1 instances: 241                                  
+  Class: sky130_fd_sc_hd__nand4_2 instances:  21                                
+  Class: sky130_fd_sc_hd__buf_2 instances: 223                                  
+  Class: sky130_fd_sc_hd__buf_4 instances:  24                                  
+  Class: sky130_fd_sc_hd__buf_6 instances:  21                                  
+  Class: sky130_fd_sc_hd__a2bb2o_2 instances:  10                               
+  Class: sky130_fd_sc_hd__and3b_2 instances:  26                                
+  Class: sky130_fd_sc_hd__xor2_2 instances: 124                                 
+  Class: sky130_fd_sc_hd__o221ai_2 instances:   4                               
+  Class: sky130_fd_sc_hd__mux4_2 instances:  35                                 
+  Class: sky130_sram_1kbyte_1rw1r_32x256_8 instances:   2                       
+  Class: sky130_fd_sc_hd__dfstp_2 instances:   2                                
+  Class: sky130_fd_sc_hd__and4_2 instances:  36                                 
+  Class: sky130_fd_sc_hd__inv_2 instances: 114                                  
+  Class: sky130_fd_sc_hd__inv_6 instances:   1                                  
+  Class: sky130_fd_sc_hd__inv_8 instances:   1                                  
+  Class: sky130_fd_sc_hd__clkbuf_1 instances: 128                               
+  Class: sky130_fd_sc_hd__clkbuf_2 instances: 1042                              
+  Class: sky130_fd_sc_hd__clkbuf_4 instances:  49                               
+  Class: sky130_fd_sc_hd__clkbuf_8 instances: 126                               
+  Class: sky130_fd_sc_hd__or3_2 instances:  48                                  
+  Class: sky130_fd_sc_hd__nand3_2 instances:  54                                
+  Class: sky130_fd_sc_hd__o21ba_2 instances:  31                                
+  Class: sky130_fd_sc_hd__conb_1 instances:   7                                 
+  Class: sky130_fd_sc_hd__and2b_2 instances:  67                                
+  Class: sky130_fd_sc_hd__a21boi_2 instances:  14                               
+  Class: sky130_fd_sc_hd__nand4b_2 instances:   1                               
+  Class: sky130_fd_sc_hd__buf_12 instances:   2                                 
+  Class: sky130_fd_sc_hd__a21bo_2 instances:  31                                
+  Class: sky130_fd_sc_hd__a221oi_4 instances:   1                               
+  Class: sky130_fd_sc_hd__clkinv_2 instances:   5                               
+  Class: sky130_fd_sc_hd__and3_2 instances: 186                                 
+  Class: sky130_fd_sc_hd__decap_3 instances:   1                                
+  Class: sky130_fd_sc_hd__or2_2 instances: 472                                  
+  Class: sky130_fd_sc_hd__nand2_2 instances: 348                                
+  Class: sky130_fd_sc_hd__nand3b_2 instances:   1                               
+  Class: sky130_fd_sc_hd__mux2_1 instances: 158                                 
+  Class: sky130_fd_sc_hd__mux2_2 instances:  11                                 
+  Class: sky130_fd_sc_hd__mux2_4 instances:   8                                 
+  Class: sky130_fd_sc_hd__o2bb2ai_2 instances:   2                              
+  Class: sky130_fd_sc_hd__and2_2 instances: 285                                 
+  Class: sky130_fd_sc_hd__a211oi_2 instances:  10                               
+  Class: sky130_fd_sc_hd__a211oi_4 instances:   1                               
+  Class: sky130_fd_sc_hd__or4b_2 instances:   5                                 
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   2                             
+  Class: sky130_fd_sc_hd__nor4_2 instances:   2                                 
+  Class: sky130_fd_sc_hd__nor4_4 instances:   2                                 
+  Class: sky130_fd_sc_hd__o32a_2 instances:   8                                 
+  Class: sky130_fd_sc_hd__o22a_2 instances:  31                                 
+  Class: sky130_fd_sc_hd__xnor2_1 instances:   5                                
+  Class: sky130_fd_sc_hd__xnor2_2 instances: 274                                
+  Class: sky130_fd_sc_hd__nor3b_4 instances:   2                                
+  Class: sky130_fd_sc_hd__o221a_2 instances:  29                                
+  Class: sky130_fd_sc_hd__o21bai_2 instances:  11                               
+  Class: sky130_fd_sc_hd__o211a_2 instances: 356                                
+  Class: sky130_fd_sc_hd__nand2b_2 instances:  60                               
+  Class: sky130_fd_sc_hd__diode_2 instances:  22                                
+  Class: sky130_fd_sc_hd__a311oi_4 instances:   1                               
+  Class: sky130_fd_sc_hd__a221o_2 instances:  53                                
+  Class: sky130_fd_sc_hd__a211o_2 instances:  31                                
+  Class: sky130_fd_sc_hd__o2111a_2 instances:   3                               
+  Class: sky130_fd_sc_hd__or3b_2 instances:  22                                 
+  Class: sky130_fd_sc_hd__or4bb_2 instances:   2                                
+  Class: sky130_fd_sc_hd__nor3_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__nor3_2 instances:  30                                 
+  Class: sky130_fd_sc_hd__nor3_4 instances:   1                                 
+  Class: sky130_fd_sc_hd__a32o_2 instances:  19                                 
+  Class: sky130_fd_sc_hd__a22o_2 instances: 149                                 
+  Class: sky130_fd_sc_hd__o31a_2 instances:  12                                 
+  Class: sky130_fd_sc_hd__o2bb2a_2 instances:  38                               
+  Class: sky130_fd_sc_hd__o21a_2 instances: 102                                 
+  Class: sky130_fd_sc_hd__o311a_2 instances:   6                                
+  Class: sky130_fd_sc_hd__o22ai_2 instances:   1                                
+  Class: sky130_fd_sc_hd__o22ai_4 instances:   1                                
+  Class: sky130_fd_sc_hd__a22oi_2 instances:  30                                
+  Class: sky130_fd_sc_hd__o21ai_1 instances:   1                                
+  Class: sky130_fd_sc_hd__and4b_2 instances:   8                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
+  Class: sky130_fd_sc_hd__o21ai_2 instances: 136                                
+  Class: sky130_fd_sc_hd__o21ai_4 instances:   1                                
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 205                                
+  Class: sky130_fd_sc_hd__a21oi_4 instances:  12                                
+  Class: sky130_fd_sc_hd__a311o_2 instances:   5                                
+  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
+  Class: sky130_fd_sc_hd__o211ai_1 instances:   1                               
+  Class: sky130_fd_sc_hd__o211ai_2 instances:   4                               
+  Class: sky130_fd_sc_hd__and4bb_2 instances:   3                               
+  Class: sky130_fd_sc_hd__nor2_1 instances:   5                                 
+  Class: sky130_fd_sc_hd__nor2_2 instances: 335                                 
+  Class: sky130_fd_sc_hd__nor2_4 instances:   7                                 
+Circuit contains 7206 nets.                                                     
+                                                                                
+Circuit 1 contains 7092 devices, Circuit 2 contains 7092 devices.               
+Circuit 1 contains 7206 nets,    Circuit 2 contains 7206 nets.                  
+                                                                                
+                                                                                
+Final result:                                                                   
+Circuits match uniquely.                                                        
+.                                                                               
+Logging to file "/work/flow/pico/runs/ci/71-netgen-lvs/reports/lvs.netgen.rpt"  
+disabled                                                                        
+LVS Done.                                                                       
+────────────────────── Layout vs. Schematic Error Checker ──────────────────────
+[00:36:55] VERBOSE  Running 'Checker.LVS' at                        step.py:1138
+                    'runs/ci/72-checker-lvs'…                                   
+[00:36:55] INFO     Check for LVS errors clear.                   checker.py:131
+[00:36:55] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[00:36:55] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+─────────────────────── Setup Timing Violations Checker ────────────────────────
+[00:36:55] VERBOSE  Running 'Checker.SetupViolations' at            step.py:1138
+                    'runs/ci/73-checker-setupviolations'…                       
+[00:36:55] VERBOSE  No setup violations found                     checker.py:628
+──────────────────────── Hold Timing Violations Checker ────────────────────────
+[00:36:55] VERBOSE  Running 'Checker.HoldViolations' at             step.py:1138
+                    'runs/ci/74-checker-holdviolations'…                        
+[00:36:55] VERBOSE  No hold violations found                      checker.py:628
+─────────────────────── Maximum Slew Violations Checker ────────────────────────
+[00:36:55] VERBOSE  Running 'Checker.MaxSlewViolations' at          step.py:1138
+                    'runs/ci/75-checker-maxslewviolations'…                     
+[00:36:55] WARNING  Max Slew violations found in the following    checker.py:626
+                    corners:                                                    
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[00:36:55] VERBOSE  No max slew violations found                  checker.py:628
+──────────────────── Maximum Capacitance Violations Checker ────────────────────
+[00:36:55] VERBOSE  Running 'Checker.MaxCapViolations' at           step.py:1138
+                    'runs/ci/76-checker-maxcapviolations'…                      
+[00:36:55] WARNING  Max Cap violations found in the following     checker.py:626
+                    corners:                                                    
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[00:36:55] VERBOSE  No max cap violations found                   checker.py:628
+───────────────── Report Manufacturability (DRC, LVS, Antenna) ─────────────────
+[00:36:55] VERBOSE  Running 'Misc.ReportManufacturability' at       step.py:1138
+                    'runs/ci/77-misc-reportmanufacturability'…                  
+* Antenna
+Passed ✅
+
+* LVS
+Passed ✅
+
+* DRC
+Failed 𐄂
+KLayout DRC errors: 0
+Magic DRC errors: 481
+Check the report directories of KLayout.DRC and Magic.DRC.
+
+[00:36:55] INFO     Saving views to                                 state.py:209
+                    '/work/flow/pico/runs/ci/final'…                            
+[00:36:55] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:13:39
+
+[00:36:55] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[23:36:13] WARNING  [Checker.LintWarnings] 48 Lint warnings found.   flow.py:701
-[23:36:13] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+[00:36:55] WARNING  [Checker.LintWarnings] 48 Lint warnings found.   flow.py:701
+[00:36:55] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
                     defined. Using generic fallback SDC for OpenROAD            
                     PnR steps.                                                  
-[23:36:13] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+[00:36:55] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
                     not defined. Using generic fallback SDC for                 
                     OpenROAD PnR steps.                                         
-[23:36:13] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+[00:36:55] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
                     'sky130_sram_1kbyte_1rw1r_32x256_8' has (57)                
                     input pin(s) without antenna gate information.              
                     They might not be connected to a gate. (and 1               
                     similar warnings)                                           
-[23:36:13] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+[00:36:55] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
                     /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x2            
                     56_8_TT_1p8V_25C.lib line 1, library                        
                     sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C_li            
-                    b already exists. (and 13 similar warnings)                 
-[23:36:13] ERROR    The flow has encountered an unexpected       __main__.py:185
-                    error:                                                      
-                    OpenROAD.RepairDesignPostGPL failed with an                 
-                    unexpected error. Please check                              
-                    'runs/ci/32-openroad-repairdesignpostgpl/ope                
-                    nroad-repairdesignpostgpl.log' and unless                   
-                    you wrote the step yourself, file an issue.                 
-                    Last 10 lines:                                              
-                            [INFO] Setting load to: 0.033442                    
-                            [INFO] Setting clock uncertainty to:                
-                    0.25                                                        
-                            [INFO] Setting clock transition to:                 
-                    0.149999999999999994448884876874217297881841                
-                    6595458984375                                               
-                            [INFO] Setting timing derate to:                    
-                    5.0%                                                        
-                            [INFO RSZ-0027] Inserted 4                          
-                    sky130_fd_sc_hd__buf_1 input buffers.                       
-                            [INFO RSZ-0028] Inserted 3                          
-                    sky130_fd_sc_hd__buf_1 output buffers.                      
-                            + repair_design -verbose                            
-                    -max_wire_length 0.0 -slew_margin 65.0                      
-                    -cap_margin 30.0                                            
-                            Iteration |   Area    | Resized |                   
-                    Buffers | Nets repaired | Remaining                         
-                            ------------------------------------                
-                    ---------------------------------                           
-                                    0 |     +0.0% |       0 |                   
-                    0 |             0 |      5312                               
-                                                                                
-[23:36:13] ERROR    LibreLane will now quit.                     __main__.py:186
+                    b already exists. (and 55 similar warnings)                 
+[00:36:55] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[00:36:55] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    Missing route to pin _9517_/D in net _0000_.                
+                    (and 1000 similar warnings)                                 
+[00:36:55] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
+                    repair antennas on net with diodes.                         
+[00:36:55] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
+[00:36:55] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+                    Threshold-surpassing long wires is not set. The             
+                    checker will be skipped.                                    
+[00:36:55] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
+                    given a value, which may make the results of IR             
+                    drop analysis inaccurate. If you are not                    
+                    integrating a top-level chip for manufacture,               
+                    you may ignore this warning, otherwise, see the             
+                    documentation for 'VSRC_LOC_FILES'.                         
+[00:36:55] WARNING  [Checker.XOR] 3652 XOR differences found.        flow.py:701
+[00:36:55] WARNING  [Checker.MagicDRC] 481 Magic DRC errors found.   flow.py:701
+[00:36:55] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[00:36:55] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          

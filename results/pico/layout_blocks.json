@@ -1,30 +1,43 @@
 {
- "SPI port": {
-  "cells": 522,
-  "area_um2": 6337.3
- },
- "Scan": {
-  "cells": 436,
-  "area_um2": 5082.4
- },
- "Clock tree / buffers": {
-  "cells": 2845,
-  "area_um2": 29524.6
- },
- "Sequencer": {
-  "cells": 1980,
-  "area_um2": 20882.5
- },
- "Accumulator": {
-  "cells": 1041,
-  "area_um2": 10540.1
- },
- "SRAM macro": {
-  "cells": 2,
-  "area_um2": 381425.1
- },
- "Registers / glue": {
-  "cells": 4,
-  "area_um2": 15.0
+ "die_um": [
+  1350.0,
+  620.0
+ ],
+ "blocks": {
+  "SPI port": {
+   "cells": 508,
+   "area_um2": 5681.7,
+   "color": "#8c564b"
+  },
+  "Scan": {
+   "cells": 501,
+   "area_um2": 5530.3,
+   "color": "#2ca02c"
+  },
+  "Clock tree / buffers": {
+   "cells": 3063,
+   "area_um2": 26763.2,
+   "color": "#bcbd22"
+  },
+  "Sequencer": {
+   "cells": 1990,
+   "area_um2": 20129.3,
+   "color": "#ff7f0e"
+  },
+  "Accumulator": {
+   "cells": 998,
+   "area_um2": 9636.7,
+   "color": "#1f77b4"
+  },
+  "SRAM macro": {
+   "cells": 2,
+   "area_um2": 381425.1,
+   "color": "#f2e6c8"
+  },
+  "Registers / glue": {
+   "cells": 4,
+   "area_um2": 15.0,
+   "color": "#7f7f7f"
+  }
  }
 }
