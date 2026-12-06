@@ -1,46 +1,46 @@
-Sun Dec  6 17:31:41 UTC 2026
+Sun Dec  6 17:35:03 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     33385           
-     1000 |     +0.0% |      55 |     108 |            71 |     32385           
-     2000 |     +0.0% |     189 |    1226 |           616 |     31385           
-     3000 |     +0.1% |     240 |    2013 |           822 |     30385           
-     4000 |     +0.1% |     278 |    2344 |           884 |     29385           
-     5000 |     +0.1% |     376 |    3107 |          1035 |     28385           
-     6000 |     +0.1% |     614 |    4840 |          1290 |     27385           
-     7000 |     +0.1% |     857 |    5716 |          1563 |     26385           
-     8000 |     +0.2% |     901 |    5829 |          1617 |     25385           
-     9000 |     +0.2% |     910 |    6068 |          1820 |     24385           
-    10000 |     +0.2% |     910 |    6068 |          2091 |     23385           
-    11000 |     +0.2% |     910 |    6068 |          2328 |     22385           
-    12000 |     +0.2% |     910 |    6068 |          2590 |     21385           
-    13000 |     +0.2% |     917 |    6175 |          2805 |     20385           
-    14000 |     +0.2% |     972 |    7278 |          2983 |     19385           
-    15000 |     +0.2% |    1107 |    7663 |          3337 |     18385           
-    16000 |     +0.2% |    1416 |    8402 |          4161 |     17385           
-    17000 |     +0.2% |    1552 |   10816 |          4429 |     16385           
-    18000 |     +0.2% |    1552 |   11445 |          4652 |     15385           
-    19000 |     +0.3% |    1552 |   12096 |          4895 |     14385           
-    20000 |     +0.3% |    1552 |   12777 |          5118 |     13385           
-    21000 |     +0.3% |    1552 |   13577 |          5372 |     12385           
-    22000 |     +0.3% |    1552 |   14197 |          5593 |     11385           
-    23000 |     +0.3% |    1552 |   14995 |          5846 |     10385           
-    24000 |     +0.3% |    1552 |   15651 |          6068 |      9385           
-    25000 |     +0.3% |    1552 |   16351 |          6321 |      8385           
-    26000 |     +0.3% |    1552 |   17061 |          6544 |      7385           
-    27000 |     +0.3% |    1552 |   17876 |          6798 |      6385           
-    28000 |     +0.3% |    1552 |   18494 |          7020 |      5385           
-    29000 |     +0.3% |    1552 |   19300 |          7274 |      4385           
-    30000 |     +0.4% |    1552 |   19984 |          7497 |      3385           
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with u_ram.u_sram0                                           
+.*u_sram.* matched with u_ram.u_sram1                                           
+.*u_node matched with g_node\[0\].u_node                                        
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
