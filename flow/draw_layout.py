@@ -15,10 +15,16 @@ RULES = [(r'u_cpu\.', 'RISC-V CPU'), (r'g_learn', 'Learning'), (r'u_spi\.', 'SPI
 COL = {'RISC-V CPU': '#d62728', 'Learning': '#e377c2', 'SPI port': '#8c564b', 'Event mesh': '#17becf',
        'Processor 0': '#1f77b4', 'Processor 1': '#2ca02c', 'Processor 2': '#ff7f0e', 'Processor 3': '#9467bd',
        'Accumulator': '#1f77b4', 'Scan': '#2ca02c', 'Sequencer': '#ff7f0e',
+       'Signal pad': '#4a6fa5', 'Power pad': '#b5651d', 'Ring corner / filler': '#c9ced6',
        'Registers / glue': '#7f7f7f', 'Clock tree / buffers': '#bcbd22', 'SRAM macro': '#f2e6c8'}
 
 
+CHIP = design.endswith('_chip')
+
+
 def block_of(name):
+    if CHIP and name.startswith('u_core.'):
+        name = name[7:]
     for rx, b in RULES:
         if re.search(rx, name):
             return b
@@ -27,7 +33,7 @@ def block_of(name):
 
 # ---- cell sizes
 size = {}
-for lef in glob.glob(pdk + '/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef') + glob.glob(pdk + '/libs.ref/sky130_sram_macros/lef/*.lef'):
+for lef in glob.glob(pdk + '/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef') + glob.glob(pdk + '/libs.ref/sky130_sram_macros/lef/*.lef') + glob.glob(pdk + '/libs.ref/sky130_fd_io/lef/sky130_ef_io.lef'):
     cur = None
     for line in open(lef, errors='replace'):
         t = line.split()
@@ -87,7 +93,13 @@ for m in re.finditer(r'-\s+(\S+)\s+(\S+)[^;]*?\+\s+(?:PLACED|FIXED)\s+\(\s*(-?\d
     w, h = size[cell]
     if ori in ('E', 'W', 'FE', 'FW'):
         w, h = h, w
-    if cell.startswith('sky130_sram'):
+    if cell.startswith('sky130_ef_io'):
+        b = 'Signal pad' if 'gpiov2' in cell else ('Power pad' if cell.endswith('_pad') and 'corner' not in cell else 'Ring corner / filler')
+        macros.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s" stroke="%s"/>' % (x * S, (H - y - h) * S, w * S, h * S, COL[b], '#333' if b != 'Ring corner / filler' else 'none'))
+        if b != 'Ring corner / filler':
+            lab = name.replace('u_pad_', '').replace('u_pwr_', '').rstrip('01')
+            macros.append('<text x="%.1f" y="%.1f" font-size="13" text-anchor="middle" fill="#fff">%s</text>' % ((x + w / 2) * S, (H - y - h / 2) * S + 4, lab))
+    elif cell.startswith('sky130_sram'):
         b = 'SRAM macro'
         label = 'CPU RAM' if 'u_ram' in name else ('weights' if 'wmem' in name else 'potentials')
         pm = re.search(r'g_npu\[(\d)\]', name)
