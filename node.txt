@@ -1,28 +1,30 @@
-Sun Dec  6 10:23:20 UTC 2026
+Sun Dec  6 10:26:42 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
+           met3      1428                                                       
+           met4         0                                                       
 -------------------------                                                       
-               248373                                                           
+               248672                                                           
                                                                                 
                                                                                 
-[INFO DRT-0267] cpu time = 00:56:42, elapsed time = 00:15:19, memory = 1779.32  
-(MB), peak = 1877.91 (MB)                                                       
+[INFO DRT-0267] cpu time = 00:07:16, elapsed time = 00:01:58, memory = 2087.38  
+(MB), peak = 2241.68 (MB)                                                       
                                                                                 
 [INFO DRT-0180] Post processing.                                                
 + check_antennas                                                                
-[INFO ANT-0002] Found 49 net violations.                                        
-[INFO ANT-0001] Found 50 pin violations.                                        
-[INFO] Running antenna repair iteration 1…                                      
+[INFO ANT-0002] Found 4 net violations.                                         
+[INFO ANT-0001] Found 4 pin violations.                                         
+[INFO] Running antenna repair iteration 2…                                      
 + repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 10                     
-[INFO GRT-0012] Found 66 antenna violations.                                    
-[10:19:54] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+[INFO GRT-0012] Found 6 antenna violations.                                     
+[10:26:09] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
                     with diodes.                                                
-[INFO GRT-0015] Inserted 70 diodes.                                             
+[INFO GRT-0015] Inserted 7 diodes.                                              
 + detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/node/runs/ci/45-openroad-detailedrouting/drt-run-1/ak_node.drc       
+/work/flow/node/runs/ci/45-openroad-detailedrouting/drt-run-2/ak_node.drc       
 [INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
 [INFO DRT-0024]   Complete licon.                                               
 [INFO DRT-0024]   Complete li1.                                                 
@@ -42,5 +44,3 @@ warning.log
 [INFO DRT-0079]   Complete 100 unique inst patterns.                            
 [INFO DRT-0079]   Complete 200 unique inst patterns.                            
 [INFO DRT-0081]   Complete 201 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
