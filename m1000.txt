@@ -1,15 +1,9 @@
-Sun Dec  6 06:04:18 UTC 2026
+Sun Dec  6 06:07:40 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-ignoring.                                                                       
-LEF read, Line 294 (Message): Unknown keyword "ANTENNAMODEL" in LEF file;       
-ignoring.                                                                       
-LEF read, Line 295 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF 
-file; ignoring.                                                                 
-LEF read: Processed 801 lines.                                                  
 > lef read                                                                      
 /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
 ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef                                     
@@ -44,3 +38,9 @@ This action cannot be undone.
   Processed 861516 subcell instances total.                                     
   Processed 78 pins total.                                                      
   Processed 2 special nets total.                                               
+  Processed 94944 nets total.                                                   
+DEF read: Processed 2004087 lines.                                              
+[INFO] Loading ak130_1000                                                       
+                                                                                
+DRC style is now "drc(full)"                                                    
+Loading DRC CIF style.                                                          
