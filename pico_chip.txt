@@ -1,46 +1,46 @@
-Sun Dec  6 01:59:33 UTC 2026
-error.log
+Sun Dec  6 02:02:55 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-"outside_part" in: sky130A_mr.drc:1141                                          
-    Edges: 1386 (flat)  1150 (hierarchical)                                     
-    Elapsed: 0.230s  Memory: 1326.00M                                           
-"-" in: sky130A_mr.drc:1142                                                     
-    Polygons (raw): 235466 (flat)  144298 (hierarchical)                        
-    Elapsed: 0.780s  Memory: 1326.00M                                           
-"space" in: sky130A_mr.drc:1144                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 3.210s  Memory: 1330.00M                                           
-"output" in: sky130A_mr.drc:1144                                                
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.030s  Memory: 1330.00M                                           
-"separation" in: sky130A_mr.drc:1150                                            
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.290s  Memory: 1330.00M                                           
-"space" in: sky130A_mr.drc:1151                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.040s  Memory: 1330.00M                                           
-"+" in: sky130A_mr.drc:1150                                                     
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.020s  Memory: 1330.00M                                           
-"output" in: sky130A_mr.drc:1152                                                
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.010s  Memory: 1330.00M                                           
-"with_area" in: sky130A_mr.drc:1154                                             
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.030s  Memory: 1330.00M                                           
-"output" in: sky130A_mr.drc:1154                                                
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.040s  Memory: 1330.00M                                           
-"holes" in: sky130A_mr.drc:1156                                                 
-    Polygons (raw): 4 (flat)  4 (hierarchical)                                  
-    Elapsed: 0.020s  Memory: 1330.00M                                           
-"with_area" in: sky130A_mr.drc:1157                                             
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.220s  Memory: 1330.00M                                           
-"output" in: sky130A_mr.drc:1158                                                
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.010s  Memory: 1330.00M                                           
-"enclosing" in: sky130A_mr.drc:1166                                             
+                    unset. KLayout.SealRing may not be supported for            
+                    the sky130A PDK. This step will be skipped.                 
+[02:01:14] WARNING  [KLayout.Filler] KLAYOUT_FILLER_SCRIPT is unset. flow.py:701
+                    KLayout.Filler may not be supported for the                 
+                    sky130A PDK. This step will be skipped.                     
+[02:01:14] WARNING  [KLayout.Density] KLAYOUT_DENSITY_RUNSET is      flow.py:701
+                    unset. KLayout.Density may not be supported for             
+                    the sky130A PDK. This step will be skipped.                 
+[02:01:14] WARNING  [Checker.KLayoutDensity] The KLayout density     flow.py:701
+                    errors metric was not found. Are you sure the               
+                    relevant step was run?                                      
+[02:01:14] WARNING  [Checker.MagicDRC] 473 Magic DRC errors found.   flow.py:701
+[02:01:14] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[02:01:14] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[02:01:14] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    One or more deferred errors were                            
+                    encountered:                                                
+                    1067 Magic Illegal Overlap errors found.                    
+[02:01:14] ERROR    LibreLane will now quit.                     __main__.py:190
