@@ -1,46 +1,46 @@
-Sun Dec  6 15:15:34 UTC 2026
+Sun Dec  6 15:18:55 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with u_ram.u_sram0                                           
-.*u_sram.* matched with u_ram.u_sram1                                           
-.*u_node matched with g_node\[0\].u_node                                        
-.*u_node matched with g_node\[10\].u_node                                       
-.*u_node matched with g_node\[11\].u_node                                       
-.*u_node matched with g_node\[12\].u_node                                       
-.*u_node matched with g_node\[13\].u_node                                       
-.*u_node matched with g_node\[14\].u_node                                       
-.*u_node matched with g_node\[15\].u_node                                       
-.*u_node matched with g_node\[16\].u_node                                       
-.*u_node matched with g_node\[17\].u_node                                       
-.*u_node matched with g_node\[18\].u_node                                       
-.*u_node matched with g_node\[19\].u_node                                       
-.*u_node matched with g_node\[1\].u_node                                        
-.*u_node matched with g_node\[2\].u_node                                        
-.*u_node matched with g_node\[3\].u_node                                        
-.*u_node matched with g_node\[4\].u_node                                        
-.*u_node matched with g_node\[5\].u_node                                        
-.*u_node matched with g_node\[6\].u_node                                        
-.*u_node matched with g_node\[7\].u_node                                        
-.*u_node matched with g_node\[8\].u_node                                        
-.*u_node matched with g_node\[9\].u_node                                        
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-+ pdngen                                                                        
-[INFO PDN-0001] Inserting grid: stdcell_grid                                    
+[INFO GPL-0030] Number of bins:                 262144                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.8859 |  1.896846e+07 |   +0.00% |  4.01e-15 |                   
+       10 |   0.8773 |  1.951498e+07 |   +2.88% |  5.57e-15 |                   
+       20 |   0.8727 |  1.955127e+07 |   +0.19% |  9.01e-15 |                   
+       30 |   0.8731 |  1.954093e+07 |   -0.05% |  1.47e-14 |                   
+       40 |   0.8750 |  1.954065e+07 |   -0.00% |  2.39e-14 |                   
+       50 |   0.8789 |  1.954094e+07 |   +0.00% |  3.90e-14 |                   
+       60 |   0.8825 |  1.953375e+07 |   -0.04% |  6.34e-14 |                   
+       70 |   0.8852 |  1.951851e+07 |   -0.08% |  1.03e-13 |                   
+       80 |   0.8863 |  1.950148e+07 |   -0.09% |  1.68e-13 |                   
+       90 |   0.8874 |  1.948595e+07 |   -0.08% |  2.74e-13 |                   
+      100 |   0.8886 |  1.947404e+07 |   -0.06% |  4.47e-13 |                   
+      110 |   0.8890 |  1.947031e+07 |   -0.02% |  7.28e-13 |                   
+      120 |   0.8892 |  1.947970e+07 |   +0.05% |  1.18e-12 |                   
+      130 |   0.8881 |  1.950688e+07 |   +0.14% |  1.92e-12 |                   
+      140 |   0.8869 |  1.957584e+07 |   +0.35% |  3.11e-12 |                   
+      150 |   0.8850 |  1.968624e+07 |   +0.56% |  5.01e-12 |                   
+      160 |   0.8832 |  1.981596e+07 |   +0.66% |  8.04e-12 |                   
+      170 |   0.8820 |  1.987618e+07 |   +0.30% |  1.30e-11 |                   
+      180 |   0.8815 |  1.991059e+07 |   +0.17% |  2.11e-11 |                   
+      190 |   0.8778 |  1.995896e+07 |   +0.24% |  3.42e-11 |                   
+      200 |   0.8500 |  1.996235e+07 |   +0.02% |  5.56e-11 |                   
+      210 |   0.8120 |  2.001059e+07 |   +0.24% |  9.02e-11 |                   
+      220 |   0.7560 |  2.002679e+07 |   +0.08% |  1.47e-10 |                   
+      230 |   0.6981 |  2.005398e+07 |   +0.14% |  2.38e-10 |                   
+      240 |   0.6193 |  2.006290e+07 |   +0.04% |  3.87e-10 |                   
+[INFO GPL-0038] Routability snapshot saved at iter = 244                        
+      243 |   0.5987 |  2.005375e+07 |          |           |                   
+      250 |   0.5688 |  1.990901e+07 |   -0.77% |  6.30e-10 |                   
+      260 |   0.5259 |  1.976439e+07 |   -0.73% |  1.03e-09 |                   
+      270 |   0.4827 |  1.957584e+07 |   -0.95% |  1.67e-09 |                   
+      280 |   0.4346 |  1.939815e+07 |   -0.91% |  2.72e-09 |                   
+      290 |   0.3833 |  1.923395e+07 |   -0.85% |  4.44e-09 |                   
+      300 |   0.3290 |  1.902643e+07 |   -1.08% |  7.01e-09 |                   
+      310 |   0.2991 |  1.896309e+07 |   -0.33% |  1.03e-08 |                   
+[INFO GPL-0040] Routability iteration: 1                                        
