@@ -1,15 +1,9 @@
-Sun Dec  6 13:28:01 UTC 2026
+Sun Dec  6 13:31:23 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[13:27:27] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
                     34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
                     30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
                     5.lib line 1, library                                       
@@ -44,3 +38,9 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
 [INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
 + repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |     44977           
+     1000 |     +0.0% |      58 |     131 |            82 |     43977           
+     2000 |     +0.0% |     205 |    1348 |           672 |     42977           
+     3000 |     +0.1% |     368 |    2020 |           960 |     41977           
