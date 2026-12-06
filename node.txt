@@ -1,46 +1,46 @@
-Sun Dec  6 09:53:04 UTC 2026
+Sun Dec  6 09:56:26 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     1690 |       0 |    4488 |            0 |    +8.4% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1700 |       0 |    4516 |            0 |    +8.4% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1710 |       0 |    4545 |            0 |    +8.5% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1720 |       0 |    4574 |            0 |    +8.5% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1730 |       0 |    4602 |            0 |    +8.6% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1740 |       0 |    4632 |            0 |    +8.6% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1750 |       0 |    4664 |            0 |    +8.7% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1760 |       0 |    4690 |            0 |    +8.7% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1770 |       0 |    4717 |            0 |    +8.8% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1780 |       0 |    4744 |            0 |    +8.8% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1790 |       0 |    4773 |            0 |    +8.9% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1800 |       0 |    4798 |            0 |    +8.9% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1810 |       0 |    4827 |            0 |    +9.0% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1820 |       0 |    4855 |            0 |    +9.1% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1830 |       0 |    4884 |            0 |    +9.1% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1840 |       0 |    4913 |            0 |    +9.2% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1850 |       0 |    4943 |            0 |    +9.2% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1860 |       0 |    4973 |            0 |    +9.3% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1870 |       0 |    5003 |            0 |    +9.3% |   0.079 |   0.000 |   
-_41436_/D                                                                       
-     1880 |       0 |    5034 |            0 |    +9.4% |   0.079 |   0.000 |   
-_41436_/D                                                                       
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Fill cell                              1086    4076.41                        
+  Tap cell                              12262   15342.21                        
+  Buffer                                  123     615.59                        
+  Clock buffer                            398    5630.40                        
+  Timing Repair Buffer                  14753   75592.50                        
+  Inverter                                475    1782.96                        
+  Clock inverter                           58     674.40                        
+  Sequential cell                        2596   55217.96                        
+  Multi-Input combinational cell        19665  182834.10                        
+  Total                                 51416  341766.53                        
+Writing OpenROAD database to                                                    
+'/work/flow/node/runs/ci/39-openroad-globalrouting/ak_node.odb'…                
+Writing layout to                                                               
+'/work/flow/node/runs/ci/39-openroad-globalrouting/ak_node.def'…                
+──────────────────────────────── Check Antennas ────────────────────────────────
+[09:56:07] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
+                    'runs/ci/40-openroad-checkantennas'…                        
+[09:56:07] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/40-openroad-checkantennas/openroad-che             
+                    ckantennas.log'…                                            
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading OpenROAD database at                                                    
+'/work/flow/node/runs/ci/39-openroad-globalrouting/ak_node.odb'…                
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 12.5                                            
+[INFO] Setting input delay to: 12.5                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
