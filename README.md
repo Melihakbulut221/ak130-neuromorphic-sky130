@@ -84,7 +84,7 @@ Pad listesi, SPI komutları ve yazmaçlar: [docs/ak130_pico_cip.md](docs/ak130_p
 - **Pad halkası:** yalnız Pico'da vardır. AK130-1500 ve AK130-1000 çekirdek (makro) düzeyinde serilmiştir; uçları metal iğnelerdir.
   Tam çipte pad hücrelerinin içi DRC/LVS'de soyut alınır, padlerde açılış sıfırlama (POR) hücresi yoktur, mühür halkası ve yoğunluk dolgusu eklenmemiştir.
   Magic pad kitaplığının kullanılmayan `sio` hücrelerini okuyamadığı için GDS'yi yalnız KLayout yazar (Magic–KLayout XOR yok);
-  Magic çıkarımı soyut pad hücreleri arasında örtüşme iletileri verir (sayı: `results/pico_chip/magic_overlaps.txt`), LVS yine de temizdir.
+  Magic çıkarımı 1067 örtüşme iletisi verir; hepsi güç ızgarasının halka–pad bağlantılarındaki metal 4 ve via'ların soyut pad hücrelerinin metal 4 engel alanına girdiği yerlerdir (`results/pico_chip/magic_overlaps.txt`). LVS yine de temizdir.
 - **SRAM zamanlaması:** OpenRAM makrolarının yalnız tipik köşe (TT, 1,8 V, 25 °C) kitaplığı vardır; yavaş ve hızlı köşe çözümlemelerinde makro gecikmeleri tipik değerdedir.
 - **XOR:** Magic ve KLayout GDS çıktıları arasındaki farklar SRAM makrolarının iki araçta farklı yazılmasından gelir (Magic makroyu soyut alır).
 - **Magic DRC:** kalan hataların hepsi soyut alınan SRAM makrolarının içindeki `nwell.4` kuralıdır (makro içi kuyu bağlantıları soyut görünümde yok). KLayout DRC tam GDS üzerinde koşar.

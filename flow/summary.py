@@ -107,4 +107,4 @@ for d in glob.glob(os.path.join(run, '*-magic-spiceextraction')):
             kinds = _c.Counter(_re.sub(r'[-\d.]+', '#', lines[i].strip())[:200] for i in idx)
             for k, c in kinds.most_common(12):
                 f.write('%d\t%s\n' % (c, k))
-            f.write('--- around the first one\n' + '\n'.join(lines[max(0, idx[0] - 6):idx[0] + 10]) + '\n')
+            f.write('--- around the first one\n' + '\n'.join(l[:300] for l in lines[max(0, idx[0] - 6):idx[0] + 10]) + '\n')
