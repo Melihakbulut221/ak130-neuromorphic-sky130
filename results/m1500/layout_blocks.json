@@ -1,0 +1,48 @@
+{
+ "die_um": [
+  2400.0,
+  2000.0
+ ],
+ "blocks": {
+  "Clock tree / buffers": {
+   "cells": 19737,
+   "area_um2": 145913.7,
+   "color": "#bcbd22"
+  },
+  "Processor 3": {
+   "cells": 3446,
+   "area_um2": 35495.3,
+   "color": "#9467bd"
+  },
+  "Processor 2": {
+   "cells": 3308,
+   "area_um2": 34613.2,
+   "color": "#ff7f0e"
+  },
+  "Processor 1": {
+   "cells": 3267,
+   "area_um2": 33945.1,
+   "color": "#2ca02c"
+  },
+  "Processor 0": {
+   "cells": 3679,
+   "area_um2": 38429.4,
+   "color": "#1f77b4"
+  },
+  "Event mesh": {
+   "cells": 9,
+   "area_um2": 81.3,
+   "color": "#17becf"
+  },
+  "SPI port": {
+   "cells": 237,
+   "area_um2": 3235.6,
+   "color": "#8c564b"
+  },
+  "SRAM macro": {
+   "cells": 8,
+   "area_um2": 2276307.8,
+   "color": "#f2e6c8"
+  }
+ }
+}

@@ -1,1 +1,44 @@
-no final netlist
+/dev/root        72G   69G  3.2G  96% /
+== gate-level simulation: tb_1500 +nimg=2
+activity window written
+same-word read/write warnings of the SRAM models: 0
+frames 2  mismatches 0  overflow 0  correct 2 / 2  avg cycles after last event 87937
+PASS
+tb/tb_1500.v:119: $finish called at 16455560000 (1ps)
+-rw-r--r-- 1 runner runner 426951100 Dec  6 02:25 build/gls/tb_1500.vcd
+== power: tb_1500
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+== default activity
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.85e-03   8.10e-06   1.92e-08   1.85e-03  13.8%
+Combinational          6.34e-05   1.50e-04   1.24e-07   2.13e-04   1.6%
+Clock                  1.20e-03   1.21e-03   1.59e-06   2.41e-03  17.9%
+Macro                  8.84e-03   0.00e+00   1.42e-04   8.98e-03  66.7%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.19e-02   1.37e-03   1.43e-04   1.35e-02 100.0%
+                          88.8%      10.1%       1.1%
+Annotated 103735 pin activities.
+== activity from gate-level simulation (TT 25C 1.8V)
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.84e-03   6.24e-06   1.89e-08   1.85e-03  13.6%
+Combinational          1.11e-04   2.04e-04   1.21e-07   3.15e-04   2.3%
+Clock                  1.20e-03   1.21e-03   1.59e-06   2.41e-03  17.8%
+Macro                  8.84e-03   0.00e+00   1.42e-04   8.98e-03  66.3%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.20e-02   1.42e-03   1.43e-04   1.35e-02 100.0%
+                          88.5%      10.5%       1.1%
+== gate-level simulation: tb_seq +nimg=1
+same-word read/write warnings of the SRAM models: 0
+sequences 1  frames 28  mismatches 0  overflow 0  correct 1 / 1
+PASS
+tb/tb_seq.v:109: $finish called at 23548040000 (1ps)
