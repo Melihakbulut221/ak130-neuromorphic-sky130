@@ -1,46 +1,46 @@
-Sun Dec  6 13:21:18 UTC 2026
+Sun Dec  6 13:24:40 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO PDN-0001] Inserting grid: macro - g_node\[7\].g_m\[3\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[0\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[0\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[1\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[1\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[2\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[2\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[3\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[3\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[0\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[0\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[1\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[1\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[2\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[2\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[3\].u_pmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[3\].u_wmem.g512.u_sram 
-[INFO PDN-0001] Inserting grid: macro - u_ram.u_sram0                           
-[INFO PDN-0001] Inserting grid: macro - u_ram.u_sram1                           
-[13:21:17] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
-                    met4 at (485.1400, 7659.2800) - (486.7400,                  
-                    7659.4000) on VGND                                          
-[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
-                    met4 at (3249.9400, 5897.1400) - (3251.5400,                
-                    5897.2000) on VGND                                          
-[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
-                    met4 at (3249.9400, 7659.2800) - (3251.5400,                
-                    7659.4000) on VGND                                          
-[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
-                    met4 at (3249.9400, 8617.1400) - (3251.5400,                
-                    8617.2000) on VGND                                          
-[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
-                    met4 at (5861.1400, 5897.1400) - (5862.7400,                
-                    5897.2000) on VGND                                          
-[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
-                    met4 at (5861.1400, 7659.2800) - (5862.7400,                
-                    7659.4000) on VGND                                          
-[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
-                    met4 at (5861.1400, 8617.1400) - (5862.7400,                
-                    8617.2000) on VGND                                          
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00001467 HPWL:           
+57005720790                                                                     
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00001419 HPWL:           
+56844342438                                                                     
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00001318 HPWL:           
+56734727053                                                                     
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00001032 HPWL:           
+56626948959                                                                     
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00000809 HPWL:           
+56567642686                                                                     
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
+[INFO GPL-0023] Placement target density:       0.0800                          
+[INFO GPL-0024] Movable insts average area:     12.118 um^2                     
+[INFO GPL-0025] Ideal bin area:                151.474 um^2                     
+[INFO GPL-0026] Ideal bin count:                859922                          
+[INFO GPL-0027] Total bin area:             130255426.531 um^2                  
+[INFO GPL-0028] Bin count (X, Y):         512 ,    512                          
+[INFO GPL-0029] Bin size (W * H):      25.759 * 19.290 um                       
+[INFO GPL-0030] Number of bins:                 262144                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.9131 |  2.152563e+07 |   +0.00% |  3.09e-15 |                   
+       10 |   0.7816 |  2.317130e+07 |   +7.65% |  3.81e-15 |                   
+       20 |   0.7531 |  2.325697e+07 |   +0.37% |  6.13e-15 |                   
+       30 |   0.7524 |  2.318906e+07 |   -0.29% |  9.97e-15 |                   
+       40 |   0.7590 |  2.318706e+07 |   -0.01% |  1.62e-14 |                   
+       50 |   0.7719 |  2.330020e+07 |   +0.49% |  2.61e-14 |                   
+       60 |   0.7814 |  2.336064e+07 |   +0.26% |  4.22e-14 |                   
+       70 |   0.7836 |  2.336888e+07 |   +0.04% |  6.86e-14 |                   
+       80 |   0.7887 |  2.336054e+07 |   -0.04% |  1.12e-13 |                   
+       90 |   0.7901 |  2.335578e+07 |   -0.02% |  1.82e-13 |                   
+      100 |   0.7883 |  2.335853e+07 |   +0.01% |  2.96e-13 |                   
+      110 |   0.7847 |  2.336988e+07 |   +0.05% |  4.82e-13 |                   
+      120 |   0.7805 |  2.338533e+07 |   +0.07% |  7.84e-13 |                   
+      130 |   0.7780 |  2.340973e+07 |   +0.10% |  1.27e-12 |                   
+      140 |   0.7759 |  2.346045e+07 |   +0.22% |  2.07e-12 |                   
+      150 |   0.7732 |  2.354271e+07 |   +0.35% |  3.34e-12 |                   
+      160 |   0.7703 |  2.363960e+07 |   +0.41% |  5.37e-12 |                   
