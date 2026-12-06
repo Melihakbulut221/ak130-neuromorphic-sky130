@@ -16,6 +16,13 @@
 // scanned in frame t + kt. This is a causal temporal convolution without
 // storing past frames (the buffered temporal layers of Akida 2 / TENNs).
 // With k1d the kernel is K x 1 (rows are time steps of a 1-D signal).
+//
+// AK_BITSER (experiment, after the INT8-spiking coding of SpikingBrain 2.0):
+// a multi-bit event v is expanded into one binary spike per set bit b and
+// each spike adds w << b. The 4x8 multiplier becomes a 0..3 shifter, zero
+// bits cost nothing, and every set bit costs one more pass over the kernel.
+// The result is bit-identical: all partial sums of one event have the sign
+// of w, so the saturating adds give the same potential.
 module ak_acc #(parameter PA = 10, parameter WA = 10) (
     input               clk,
     input               rst,
@@ -71,6 +78,7 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
     reg [8:0]  kcnt;
     reg [15:0] wacc, pacc, t1;
     reg [4:0]  sel;
+    reg [1:0]  bsh;        // bit of v being processed (AK_BITSER), registered with sel
     reg [PA-1:0] paddr_q;
 
     assign busy     = (st != S_IDLE) | wr_v;
@@ -119,7 +127,13 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
                           (cfg_wmode == 2'd2) ? $signed({{4{nib[3]}}, nib}) :
                           (cfg_wmode == 2'd1) ? $signed({{6{duo[1]}}, duo}) :
                                                 $signed({7'b0, bitw});
+`ifdef AK_BITSER
+    wire [1:0] bcur = v[0] ? 2'd0 : v[1] ? 2'd1 : v[2] ? 2'd2 : 2'd3;   // lowest set bit
+    wire [3:0] vnext = v & ~(4'd1 << bcur);
+    wire signed [12:0] prod = $signed({{5{w[7]}}, w}) <<< bsh;
+`else
     wire signed [12:0] prod = $signed({1'b0, v}) * w;
+`endif
     wire signed [16:0] sum  = $signed({p_rdata[15], p_rdata}) + $signed({{4{prod[12]}}, prod});
     wire [15:0] sat = (sum > 17'sd32767)  ? 16'h7fff :
                       (sum < -17'sd32768) ? 16'h8000 : sum[15:0];
@@ -137,7 +151,7 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
         if (rst) begin
             st <= S_IDLE; wr_v <= 1'b0;
             x <= 0; y <= 0; c <= 0; v <= 0; f <= 0; kx <= 0; ky <= 0; kt <= 0; kcnt <= 0;
-            wacc <= 0; pacc <= 0; t1 <= 0; sel <= 0; paddr_q <= 0;
+            wacc <= 0; pacc <= 0; t1 <= 0; sel <= 0; paddr_q <= 0; bsh <= 0;
         end else begin
             wr_v <= (st == S_RD) & hit;
             case (st)
@@ -163,6 +177,9 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
                                    (cfg_wmode == 2'd2) ? {2'b0, n[2:0]} :
                                    (cfg_wmode == 2'd1) ? {1'b0, n[3:0]} : n[4:0];
                         paddr_q <= paddr_full[PA-1:0];
+`ifdef AK_BITSER
+                        bsh     <= bcur;
+`endif
                     end
                     begin
                         kcnt <= kcnt + 9'd1;
@@ -175,7 +192,15 @@ module ak_acc #(parameter PA = 10, parameter WA = 10) (
                                     f    <= f + 9'd1;
                                     wacc <= wacc + cfg_fstride;
                                     pacc <= pacc + (cfg_fc ? 16'd1 : {4'b0, cfg_pstride});
+`ifdef AK_BITSER
+                                    // next set bit: another pass over the kernel
+                                    if (last_f) begin
+                                        if (vnext != 4'd0) begin v <= vnext; st <= S_PRE2; end
+                                        else st <= S_IDLE;
+                                    end
+`else
                                     if (last_f) st <= S_IDLE;
+`endif
                                 end else kt <= kt + 3'd1;
                             end else ky <= ky + 3'd1;
                         end else kx <= kx + 3'd1;

@@ -112,7 +112,7 @@ class Chip:
                     for L, (_, _, _, ho, wo, f) in zip(self.layers, self.shp)]
 
     def frame(self, events):
-        stats = {'events': [len(events)], 'updates': 0}
+        stats = {'events': [len(events)], 'updates': 0, 'updates_bits': 0}
         win = (0, 0)
         for li, (L, (hin, win_, cin, ho, wo, f)) in enumerate(zip(self.layers, self.shp)):
             T, kh, kw, py, px, s = geom(L)
@@ -126,6 +126,7 @@ class Chip:
                     if fc:
                         pot[pl, :, 0, 0] += v * w[:, slot, kt, 0, 0]
                         stats['updates'] += f
+                        stats['updates_bits'] += f * bin(v).count('1')
                         continue
                     for ky in range(kh):
                         ty = y + py - ky
@@ -137,6 +138,7 @@ class Chip:
                                 continue
                             pot[pl, :, ty // s, tx // s] += v * w[:, slot, kt, ky, kx]
                             stats['updates'] += f
+                            stats['updates_bits'] += f * bin(v).count('1')
             assert pot.max() <= 32767 and pot.min() >= -32768, 'potential overflow'
             pl = self.tc % T
             tot = pot[pl] + np.asarray(L['b'], dtype=np.int64).reshape(f, 1, 1)
