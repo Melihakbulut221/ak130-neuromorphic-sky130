@@ -80,21 +80,27 @@ for rpt in glob.glob(os.path.join(run, '*-klayout-xor', '*.log')) + glob.glob(os
 
 # illegal overlaps reported by the Magic extraction (which cells, how many)
 import re as _re, collections as _c
-for lg in glob.glob(os.path.join(run, '*-magic-spiceextraction', '*.log')) + glob.glob(os.path.join(run, '*-magic-spiceextraction', '*', '*')):
-    try:
-        t = open(lg, errors='replace').read()
-    except (IsADirectoryError, OSError):
-        continue
-    hits = [l for l in t.split('\n') if 'llegal overlap' in l]
-    if not hits:
-        continue
-    kinds = _c.Counter(_re.sub(r'[-\d.]+', '#', l.strip())[:160] for l in hits)
-    ctx = []
-    i = t.find('llegal overlap')
-    ctx = t[max(0, i - 600):i + 900]
+for d in glob.glob(os.path.join(run, '*-magic-spiceextraction')):
+    found = []
+    for root, _, files in os.walk(d):
+        for fn in files:
+            p = os.path.join(root, fn)
+            try:
+                if os.path.getsize(p) > 80e6:
+                    continue
+                t = open(p, errors='replace').read()
+            except OSError:
+                continue
+            n = len(_re.findall(r'(?i)illegal overlap', t))
+            if n:
+                found.append((n, p, t))
     with open(os.path.join(out, 'magic_overlaps.txt'), 'w') as f:
-        f.write('%d lines with "illegal overlap" in %s\n' % (len(hits), os.path.basename(lg)))
-        for k, n in kinds.most_common(30):
-            f.write('%d\t%s\n' % (n, k))
-        f.write('\n--- context of the first one\n' + ctx + '\n')
-    break
+        f.write('files in the extraction step that mention "illegal overlap": %d\n' % len(found))
+        for n, p, t in sorted(found, key=lambda x: -x[0])[:3]:
+            f.write('\n== %s: %d\n' % (os.path.relpath(p, d), n))
+            lines = t.split('\n')
+            idx = [i for i, l in enumerate(lines) if _re.search(r'(?i)illegal overlap', l)]
+            kinds = _c.Counter(_re.sub(r'[-\d.]+', '#', lines[i].strip())[:200] for i in idx)
+            for k, c in kinds.most_common(12):
+                f.write('%d\t%s\n' % (c, k))
+            f.write('--- around the first one\n' + '\n'.join(lines[max(0, idx[0] - 6):idx[0] + 10]) + '\n')

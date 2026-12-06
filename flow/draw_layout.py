@@ -81,7 +81,7 @@ die = [float(v) / dbu for v in re.search(r'DIEAREA \( (\S+) (\S+) \) \( (\S+) (\
 W, H = die[2], die[3]
 comp = deff[deff.index('COMPONENTS'):deff.index('END COMPONENTS')]
 S = 1000.0 / max(W, H)
-svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="Helvetica,Arial,sans-serif">' % (W * S + 250, H * S + 20),
+svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="Helvetica,Arial,sans-serif">' % (W * S + 330, max(H * S + 20, 330)),
        '<rect x="0" y="0" width="%.1f" height="%.1f" fill="#fbfbfb" stroke="#333"/>' % (W * S, H * S)]
 area = collections.Counter(); count = collections.Counter()
 rects = collections.defaultdict(list)                 # block -> (y, x, w, h) in picture units
