@@ -77,7 +77,7 @@ Kapı düzeyi benzetim ve etkinlik tabanlı güç: `results/<çip>/gls.log`. Tü
 AK130-Pico ayrıca sky130 G/Ç hücreleriyle çevrilmiş tam çip olarak serildi ([rtl/ak130_pico_chip.v](rtl/ak130_pico_chip.v),
 [flow/pico_chip](flow/pico_chip)): 8 işaret padi, 8 besleme padi, köşeler ve halka dolguları; 1,90 × 1,18 mm.
 Çekirdek halkası vccd/vssd padlerine met3 şeritlerle bağlıdır. Kapı düzeyi benzetim padler üzerinden geçer.
-Pad listesi, SPI komutları ve yazmaçlar: [docs/ak130_pico_cip.md](docs/ak130_pico_cip.md).
+Pad listesi, SPI komutları ve yazmaçlar: [docs/ak130_pico_cip.md](docs/ak130_pico_cip.md). Diğer iki çipin kullanım sayfaları: [docs/ak130_1500_cip.md](docs/ak130_1500_cip.md), [docs/ak130_1000_cip.md](docs/ak130_1000_cip.md).
 
 ## Sınırlar
 
