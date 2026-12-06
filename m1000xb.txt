@@ -1,0 +1,46 @@
+Sun Dec  6 13:21:18 UTC 2026
+error.log
+flow.log
+resolved.json
+tmp
+warning.log
+[INFO PDN-0001] Inserting grid: macro - g_node\[7\].g_m\[3\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[0\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[0\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[1\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[1\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[2\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[2\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[3\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[8\].g_m\[3\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[0\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[0\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[1\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[1\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[2\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[2\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[3\].u_pmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - g_node\[9\].g_m\[3\].u_wmem.g512.u_sram 
+[INFO PDN-0001] Inserting grid: macro - u_ram.u_sram0                           
+[INFO PDN-0001] Inserting grid: macro - u_ram.u_sram1                           
+[13:21:17] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
+                    met4 at (485.1400, 7659.2800) - (486.7400,                  
+                    7659.4000) on VGND                                          
+[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
+                    met4 at (3249.9400, 5897.1400) - (3251.5400,                
+                    5897.2000) on VGND                                          
+[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
+                    met4 at (3249.9400, 7659.2800) - (3251.5400,                
+                    7659.4000) on VGND                                          
+[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
+                    met4 at (3249.9400, 8617.1400) - (3251.5400,                
+                    8617.2000) on VGND                                          
+[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
+                    met4 at (5861.1400, 5897.1400) - (5862.7400,                
+                    5897.2000) on VGND                                          
+[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
+                    met4 at (5861.1400, 7659.2800) - (5862.7400,                
+                    7659.4000) on VGND                                          
+[13:21:18] WARNING  [PDN-0110] No via inserted between met1 and  openroad.py:314
+                    met4 at (5861.1400, 8617.1400) - (5862.7400,                
+                    8617.2000) on VGND                                          
