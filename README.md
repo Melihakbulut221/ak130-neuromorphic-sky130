@@ -50,20 +50,23 @@ LibreLane 3.0.17, sky130A, sky130_fd_sc_hd, OpenRAM SRAM makroları. Saat 20 MHz
 <!-- results:start -->
 | | AK130-Pico | AK130-1500 | AK130-1000 | Pico tam çip (pad halkalı) |
 |---|---|---|---|---|
-| Standart hücre | 12538 | 54776 | 88829 | 14320 |
+| Standart hücre | 12538 | 66504 | 88829 | 14320 |
 | SRAM makrosu | 2 | 8 | 10 | 2 |
-| Kalıp alanı (mm²) | 0.84 | 4.00 | 6.48 | 2.24 |
-| Tel uzunluğu (m) | 0.28 | – | 2.82 | 0.28 |
-| Kurulum payı, tipik köşe (ns) | 15.10 | 14.81 | 10.76 | 16.13 |
-| Kurulum payı, yavaş köşe (ns) | 5.97 | 8.70 | -1.33 | 6.80 |
-| Tutma payı, hızlı köşe (ns) | 0.10 | -0.02 | -0.26 | 0.09 |
-| Güç, yerleşim sonrası kestirim (mW) | 3.10 | 12.74 | 20.50 | 3.64 |
-| Yönlendirme DRC | 0 | – | 0 | 0 |
-| KLayout DRC | 0 | – | – | 0 |
-| Magic DRC | 481 | – | – | 473 |
-| LVS hatası | 0 | – | – | 0 |
-| Anten ihlali (ağ) | 0 | – | 0 | 0 |
-| Yavaş köşe eğim ihlali | 347 | 6140 | 15995 | 624 |
+| Kalıp alanı (mm²) | 0.84 | 4.80 | 6.48 | 2.24 |
+| Tel uzunluğu (m) | 0.28 | 1.73 | 2.82 | 0.28 |
+| Kurulum payı, tipik köşe (ns) | 15.10 | 13.76 | 10.76 | 16.13 |
+| Kurulum payı, yavaş köşe (ns) | 5.97 | 3.80 | -1.33 | 6.80 |
+| Tutma payı, hızlı köşe (ns) | 0.10 | 0.17 | -0.26 | 0.09 |
+| Güç, yerleşim sonrası kestirim (mW) | 3.10 | 14.19 | 20.50 | 3.64 |
+| Yönlendirme DRC | 0 | 0 | 0 | 0 |
+| KLayout DRC | 0 | 0 | – | 0 |
+| Magic DRC | 481 | 2675 | – | 473 |
+| LVS hatası | 0 | 0 | – | 0 |
+| Magic–KLayout XOR farkı | 3652 | 14624 | – | – |
+| Güç ızgarası ihlali | 0 | 0 | 0 | 0 |
+| En kötü IR düşümü (mV) | 0.19 | 0.37 | 0.38 | 0.56 |
+| Anten ihlali (ağ) | 0 | 0 | 0 | 0 |
+| Yavaş köşe eğim ihlali | 347 | 4415 | 15995 | 624 |
 <!-- results:end -->
 
 Tablodaki "–", o sayının üretilmediğini gösterir. Yerleşim resimleri (hücreler bloğa göre renkli): `results/<çip>/layout.svg`.
@@ -83,6 +86,7 @@ Pad listesi, SPI komutları ve yazmaçlar: [docs/ak130_pico_cip.md](docs/ak130_p
   Magic pad kitaplığının kullanılmayan `sio` hücrelerini okuyamadığı için GDS'yi yalnız KLayout yazar (Magic–KLayout XOR yok);
   Magic çıkarımı soyut pad hücreleri arasında örtüşme iletileri verir (sayı: `results/pico_chip/magic_overlaps.txt`), LVS yine de temizdir.
 - **SRAM zamanlaması:** OpenRAM makrolarının yalnız tipik köşe (TT, 1,8 V, 25 °C) kitaplığı vardır; yavaş ve hızlı köşe çözümlemelerinde makro gecikmeleri tipik değerdedir.
+- **XOR:** Magic ve KLayout GDS çıktıları arasındaki farklar SRAM makrolarının iki araçta farklı yazılmasından gelir (Magic makroyu soyut alır).
 - **Magic DRC:** kalan hataların hepsi soyut alınan SRAM makrolarının içindeki `nwell.4` kuralıdır (makro içi kuyu bağlantıları soyut görünümde yok). KLayout DRC tam GDS üzerinde koşar.
 - **Yavaş köşe eğim ihlalleri:** tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşar; zamanlama payları yine de artıdır. Sayılar tabloda.
 - **Güç:** OpenSTA kestirimidir; ölçüm değildir. SRAM makrolarının gücü kitaplık değeridir.

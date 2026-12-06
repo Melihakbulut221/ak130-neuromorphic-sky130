@@ -28,6 +28,9 @@ rows = [
     ('KLayout DRC', 'klayout__drc_error__count', '%d', 1),
     ('Magic DRC', 'magic__drc_error__count', '%d', 1),
     ('LVS hatası', 'design__lvs_error__count', '%d', 1),
+    ('Magic–KLayout XOR farkı', 'design__xor_difference__count', '%d', 1),
+    ('Güç ızgarası ihlali', 'design__power_grid_violation__count', '%d', 1),
+    ('En kötü IR düşümü (mV)', 'design_powergrid__drop__worst', '%.2f', 1e3),
     ('Anten ihlali (ağ)', 'antenna__violating__nets', '%d', 1),
     ('Yavaş köşe eğim ihlali', 'design__max_slew_violation__count__corner:nom_ss_100C_1v60', '%d', 1),
 ]

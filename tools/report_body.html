@@ -118,7 +118,8 @@
   Tamamlanan adımlar: {{STEPS}}. Bütün imza denetimlerinden geçen çipler: {{DONE}}.</p>
   <div class="tablewrap">{{RESULTS}}</div>
   <p class="note">"–" o sayının üretilmediğini gösterir (akış o adıma varmadı). Magic DRC sayısı, soyut alınan SRAM makrolarının
-  içindeki <code>nwell.4</code> kuralından gelir; KLayout DRC tam GDS üzerinde koşar. Güç, OpenSTA kestirimidir.</p>
+  içindeki <code>nwell.4</code> kuralından gelir; KLayout DRC tam GDS üzerinde koşar. XOR farkları SRAM makrolarının
+  iki araçta farklı yazılmasından gelir (Magic makroyu soyut alır). Güç, OpenSTA kestirimidir.</p>
   <h3>Yerleşim sonrası kapı düzeyi benzetim</h3>
   <div class="tablewrap">{{GLS}}</div>
   {{LAYOUTS}}
