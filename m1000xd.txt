@@ -1,46 +1,46 @@
-Sun Dec  6 20:46:35 UTC 2026
+Sun Dec  6 20:49:56 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    Sinks per sub-region: 26                                                    
-    Sub-region size: 198.7125 X 166.1619                                        
-[INFO CTS-0034]     Segment length (rounded): 84.                               
- Level 5                                                                        
-    Direction: Horizontal                                                       
-    Sinks per sub-region: 13                                                    
-    Sub-region size: 99.3563 X 166.1619                                         
-[INFO CTS-0034]     Segment length (rounded): 50.                               
- Level 6                                                                        
-    Direction: Vertical                                                         
-    Sinks per sub-region: 7                                                     
-    Sub-region size: 99.3563 X 83.0810                                          
-[INFO CTS-0034]     Segment length (rounded): 42.                               
-[INFO CTS-0032]  Stop criterion found. Max number of sinks is 10.               
-[INFO CTS-0035]  Number of sinks covered: 411.                                  
-[INFO CTS-0018]     Created 185 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 20.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 20.            
-[INFO CTS-0015]     Created 185 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 4:87, 5:8, 6:7..
-[INFO CTS-0017]     Max level of the clock tree: 4.                             
-[INFO CTS-0018]     Created 563 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 22.            
-[INFO CTS-0015]     Created 563 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 1:1, 2:6, 3:8,  
-4:26, 5:54, 6:94, 7:109, 8:71, 9:24, 10:1..                                     
-[INFO CTS-0017]     Max level of the clock tree: 6.                             
-[INFO CTS-0098] Clock net "clk"                                                 
-[INFO CTS-0099]  Sinks 344                                                      
-[INFO CTS-0100]  Leaf buffers 86                                                
-[INFO CTS-0101]  Average sink wire length 21880.14 um                           
-[INFO CTS-0102]  Path depth 20 - 20                                             
-[INFO CTS-0207]  Dummy loads inserted 62                                        
-[INFO CTS-0098] Clock net "clk_regs"                                            
-[INFO CTS-0099]  Sinks 2468                                                     
-[INFO CTS-0100]  Leaf buffers 330                                               
-[INFO CTS-0101]  Average sink wire length 9170.31 um                            
-[INFO CTS-0102]  Path depth 21 - 22                                             
-[INFO CTS-0207]  Dummy loads inserted 266                                       
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xd/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
+[20:48:29] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xd/macro/ak_node__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_node already                  
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xd/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_timing -verbose -setup -setup_margin                                   
+0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
+50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0098] No setup violations found                                       
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 4672 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -3.632 | -2036.243 | 
+g_node[2].u_node/reg_wd[23]                                                     
+       10 |      17 |      45 |            0 |    +0.0% |  -3.177 | -1954.719 | 
+g_node[2].u_node/reg_wd[22]                                                     
