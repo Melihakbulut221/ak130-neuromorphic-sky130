@@ -1,46 +1,46 @@
-Sun Dec  6 23:14:50 UTC 2026
+Sun Dec  6 23:18:12 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     7000 |     +0.1% |     819 |    5661 |          1535 |     26385           
-     8000 |     +0.1% |     862 |    5767 |          1590 |     25385           
-     9000 |     +0.2% |     872 |    5990 |          1800 |     24385           
-    10000 |     +0.2% |     872 |    5990 |          2071 |     23385           
-    11000 |     +0.2% |     872 |    5990 |          2308 |     22385           
-    12000 |     +0.2% |     872 |    5990 |          2570 |     21385           
-    13000 |     +0.2% |     879 |    6112 |          2788 |     20385           
-    14000 |     +0.2% |     932 |    7167 |          2959 |     19385           
-    15000 |     +0.2% |    1059 |    7524 |          3309 |     18385           
-    16000 |     +0.2% |    1353 |    8278 |          4133 |     17385           
-    17000 |     +0.2% |    1487 |   10602 |          4409 |     16385           
-    18000 |     +0.2% |    1487 |   11231 |          4632 |     15385           
-    19000 |     +0.2% |    1487 |   11863 |          4872 |     14385           
-    20000 |     +0.3% |    1487 |   12522 |          5095 |     13385           
-    21000 |     +0.3% |    1487 |   13314 |          5349 |     12385           
-    22000 |     +0.3% |    1487 |   13935 |          5570 |     11385           
-    23000 |     +0.3% |    1487 |   14722 |          5823 |     10385           
-    24000 |     +0.3% |    1487 |   15377 |          6045 |      9385           
-    25000 |     +0.3% |    1487 |   16098 |          6298 |      8385           
-    26000 |     +0.3% |    1487 |   16811 |          6521 |      7385           
-    27000 |     +0.3% |    1487 |   17622 |          6775 |      6385           
-    28000 |     +0.3% |    1487 |   18247 |          6997 |      5385           
-    29000 |     +0.3% |    1487 |   19059 |          7251 |      4385           
-    30000 |     +0.3% |    1487 |   19739 |          7474 |      3385           
-    31000 |     +0.4% |    1542 |   20797 |          7683 |      2385           
-    32000 |     +0.4% |    1542 |   21023 |          7789 |      1385           
-    33000 |     +0.4% |    1589 |   21274 |          7841 |       385           
-    final |     +0.4% |    1589 |   21274 |          7841 |         0           
----------------------------------------------------------------------           
-[INFO RSZ-0034] Found 5200 slew violations.                                     
-[INFO RSZ-0035] Found 525 fanout violations.                                    
-[INFO RSZ-0036] Found 4450 capacitance violations.                              
-[INFO RSZ-0039] Resized 1589 instances.                                         
-[INFO RSZ-0038] Inserted 21274 buffers in 7841 nets.                            
-[INFO RSZ-0042] Inserted 163 tie sky130_fd_sc_hd__conb_1 instances.             
-[INFO RSZ-0042] Inserted 320 tie sky130_fd_sc_hd__conb_1 instances.             
-[23:05:38] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
- VGND                                                                           
- VPWR                                                                           
-+ detailed_placement -max_displacement  2000 1000                               
+ Level 6                                                                        
+    Direction: Vertical                                                         
+    Sinks per sub-region: 6                                                     
+    Sub-region size: 95.6403 X 88.0750                                          
+[INFO CTS-0034]     Segment length (rounded): 44.                               
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 10.               
+[INFO CTS-0035]  Number of sinks covered: 374.                                  
+[INFO CTS-0018]     Created 189 clock buffers.                                  
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 21.            
+[INFO CTS-0015]     Created 189 clock nets.                                     
+[INFO CTS-0016]     Fanout distribution for the current clock = 4:86, 5:10,     
+6:6..                                                                           
+[INFO CTS-0017]     Max level of the clock tree: 4.                             
+[INFO CTS-0018]     Created 561 clock buffers.                                  
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 22.            
+[INFO CTS-0015]     Created 561 clock nets.                                     
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:9, 3:23, 4:22,
+5:32, 6:36, 7:67, 8:82, 9:71, 10:15, 11:3..                                     
+[INFO CTS-0017]     Max level of the clock tree: 6.                             
+[INFO CTS-0098] Clock net "clk"                                                 
+[INFO CTS-0099]  Sinks 344                                                      
+[INFO CTS-0100]  Leaf buffers 86                                                
+[INFO CTS-0101]  Average sink wire length 26923.01 um                           
+[INFO CTS-0102]  Path depth 21 - 21                                             
+[INFO CTS-0207]  Dummy loads inserted 51                                        
+[INFO CTS-0098] Clock net "clk_regs"                                            
+[INFO CTS-0099]  Sinks 2423                                                     
+[INFO CTS-0100]  Leaf buffers 296                                               
+[INFO CTS-0101]  Average sink wire length 10333.64 um                           
+[INFO CTS-0102]  Path depth 21 - 22                                             
+[INFO CTS-0207]  Dummy loads inserted 221                                       
+[INFO CTS-0033] Balancing latency for clock clk                                 
+[INFO CTS-0036]  inserted 4 delay buffers                                       
+[INFO CTS-0037] Total number of delay buffers: 4                                
+[INFO] Repairing long wires on clock nets…                                      
+[INFO RSZ-0058] Using max wire length 5977um.                                   
+[INFO RSZ-0047] Found 8 long wires.                                             
+[INFO RSZ-0048] Inserted 30 buffers in 8 nets.                                  
