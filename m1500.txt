@@ -1,46 +1,46 @@
-Sun Dec  6 01:42:12 UTC 2026
+Sun Dec  6 01:45:34 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_33".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_32".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_39".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_38".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_cr_5".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_cr_4".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_cr_3".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_data_dff".                           
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_wmask_dff".                          
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_addr_dff".                       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_row_addr_dff".                       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_control_logic_r".                    
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_control_logic_rw".                   
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_bank".                               
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8".                                    
-    5000 uses                                                                   
-Cell (REFRESHLAYOUT?) couldn't be read                                          
-No such file or directory                                                       
-Creating new cell                                                               
-> def read /work/flow/m1500/runs/ci/54-odb-cellfrequencytables/ak130_1500.def   
--noblockage                                                                     
-Reading DEF data from file                                                      
-/work/flow/m1500/runs/ci/54-odb-cellfrequencytables/ak130_1500.def.             
-This action cannot be undone.                                                   
-  Processed 5 vias total.                                                       
-  Processed 2 non-default rules total.                                          
-  Processed 600946 subcell instances total.                                     
-  Processed 61 pins total.                                                      
-  Processed 2 special nets total.                                               
-  Processed 34004 nets total.                                                   
-DEF read: Processed 1100992 lines.                                              
-[INFO] Ignoring 'VPWR VGND'                                                     
-[INFO] Writing abstract LEF…                                                    
-[INFO] Not specifiying -pinonly (nets connected to pins on the same layer are   
-declared as part of the pin)…                                                   
-Generating LEF output /work/flow/m1500/runs/ci/61-magic-writelef/ak130_1500.lef 
-for cell ak130_1500:                                                            
-Diagnostic:  Write LEF header for cell ak130_1500                               
-Diagnostic:  Writing LEF output for cell ak130_1500                             
-Diagnostic:  Scale value is 0.005000                                            
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.020s  Memory: 932.00M                                            
+--- Running XOR for layer 235/4 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 460625 (flat)  201 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 932.00M                                            
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 460625 (flat)  201 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 932.00M                                            
+"^" in: xor.drc:109                                                             
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 12.980s  Memory: 932.00M                                           
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 932.00M                                            
+--- Running XOR for layer 236/0 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 527561 (flat)  112 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 932.00M                                            
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 527561 (flat)  112 (hierarchical)                           
+    Elapsed: 0.000s  Memory: 932.00M                                            
+"^" in: xor.drc:109                                                             
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 8.450s  Memory: 946.00M                                            
+XOR differences: 0                                                              
+"output" in: xor.drc:86                                                         
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 946.00M                                            
+--- Running XOR for layer 33/42 ---                                             
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 6489600 (flat)  144 (hierarchical)                          
+    Elapsed: 0.000s  Memory: 946.00M                                            
+"input" in: xor.drc:109                                                         
+    Polygons (raw): 6512480 (flat)  155 (hierarchical)                          
+    Elapsed: 0.000s  Memory: 946.00M                                            
+"^" in: xor.drc:109                                                             
