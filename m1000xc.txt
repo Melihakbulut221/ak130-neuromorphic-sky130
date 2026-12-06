@@ -1,46 +1,46 @@
-Sun Dec  6 20:12:55 UTC 2026
+Sun Dec  6 20:16:16 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Recheck              5   2527      0   2853      0    662      0    351     16  
-Short                0  18983     14  13304      9   3222      1    952     25  
-[INFO DRT-0267] cpu time = 00:19:44, elapsed time = 00:05:15, memory = 12894.40 
+    Completing 80% with 11841 violations.                                       
+    elapsed time = 00:00:54, memory = 12894.40 (MB).                            
+    Completing 90% with 11450 violations.                                       
+    elapsed time = 00:01:11, memory = 12894.40 (MB).                            
+    Completing 100% with 11402 violations.                                      
+    elapsed time = 00:01:13, memory = 12894.40 (MB).                            
+[INFO DRT-0199]   Number of violations = 11402.                                 
+Viol/Layer        met1    via   met2   met3   met4   met5                       
+Metal Spacing      266      0    329    283      6      7                       
+Short             6528      4   2798    950    227      4                       
+[INFO DRT-0267] cpu time = 00:04:33, elapsed time = 00:01:14, memory = 12894.40 
 (MB), peak = 12927.39 (MB)                                                      
-Total wire length = 26826062 um.                                                
+Total wire length = 26820793 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 8773110 um.                                   
-Total wire length on LAYER met2 = 8604909 um.                                   
-Total wire length on LAYER met3 = 5909021 um.                                   
-Total wire length on LAYER met4 = 3198587 um.                                   
-Total wire length on LAYER met5 = 340433 um.                                    
-Total number of vias = 463406.                                                  
-Up-via summary (total 463406):                                                  
+Total wire length on LAYER met1 = 8768929 um.                                   
+Total wire length on LAYER met2 = 8601459 um.                                   
+Total wire length on LAYER met3 = 5910273 um.                                   
+Total wire length on LAYER met4 = 3199710 um.                                   
+Total wire length on LAYER met5 = 340420 um.                                    
+Total number of vias = 463183.                                                  
+Up-via summary (total 463183):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
-            li1    148525                                                       
-           met1    216863                                                       
-           met2     50212                                                       
-           met3     42628                                                       
+            li1    148545                                                       
+           met1    216220                                                       
+           met2     50538                                                       
+           met3     42702                                                       
            met4      5178                                                       
 -------------------------                                                       
-               463406                                                           
+               463183                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 1st optimization iteration.                               
-    Completing 10% with 44102 violations.                                       
-    elapsed time = 00:00:18, memory = 12894.40 (MB).                            
-    Completing 20% with 38108 violations.                                       
-    elapsed time = 00:00:59, memory = 12894.40 (MB).                            
-    Completing 30% with 37278 violations.                                       
-    elapsed time = 00:01:16, memory = 12894.40 (MB).                            
-    Completing 40% with 30924 violations.                                       
-    elapsed time = 00:02:01, memory = 12894.40 (MB).                            
-    Completing 50% with 28584 violations.                                       
-    elapsed time = 00:02:24, memory = 12894.40 (MB).                            
-    Completing 60% with 27773 violations.                                       
-    elapsed time = 00:02:41, memory = 12894.40 (MB).                            
-    Completing 70% with 22154 violations.                                       
-    elapsed time = 00:03:18, memory = 12894.40 (MB).                            
+[INFO DRT-0195] Start 3rd optimization iteration.                               
+    Completing 10% with 11283 violations.                                       
+    elapsed time = 00:00:01, memory = 12894.40 (MB).                            
+    Completing 20% with 9516 violations.                                        
+    elapsed time = 00:00:44, memory = 12894.40 (MB).                            
+    Completing 30% with 9360 violations.                                        
+    elapsed time = 00:00:49, memory = 12894.40 (MB).                            
