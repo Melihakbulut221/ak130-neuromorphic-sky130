@@ -15,6 +15,8 @@ PDK=$(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1)
 NL=flow/$chip/runs/ci/final/nl/$design.nl.v
 [ -f "$NL" ] || { echo "no final netlist"; exit 1; }
 mkdir -p build/gls
+# keep only the final views: the VCDs need the disk
+sudo rm -rf flow/$chip/runs/ci/[0-9]* 2>/dev/null; df -h / | tail -1
 for m in sky130_sram_1kbyte_1rw1r_32x256_8 sky130_sram_2kbyte_1rw1r_32x512_8; do
   sed 's/parameter VERBOSE = 1/parameter VERBOSE = 0/' $PDK/libs.ref/sky130_sram_macros/verilog/$m.v > build/gls/$m.v
 done

@@ -20,6 +20,11 @@ module tb_pico;
     reg [63:0] cyc_sum;
     reg [1023:0] vcd_file;
     integer vcd_on;
+    reg vcd_go = 0;
+`ifndef VERILATOR
+    // the activity window is at most 30000 clock cycles (keeps the gate-level VCD small)
+    initial begin wait (vcd_go); #1200000; $display("activity window written"); $finish; end
+`endif
 
     task spi_bits(input [31:0] d, input integer n);
         integer k;
@@ -63,7 +68,7 @@ module tb_pico;
         for (img = 0; img < lim; img = img + 1) begin
 `ifndef VERILATOR
             // activity window for the power estimate: one whole frame, then stop
-            if (vcd_on && img == 1) begin $dumpfile(vcd_file); $dumpvars(0, dut); end
+            if (vcd_on && img == 1) begin $dumpfile(vcd_file); $dumpvars(0, dut); vcd_go = 1; end
             if (vcd_on && img == 2) begin $display("activity window written"); $finish; end
 `endif
             csn = 0; #160; spi_bits(8'h04, 8);
