@@ -1,46 +1,46 @@
-Sun Dec  6 06:37:54 UTC 2026
-error.log
+Sun Dec  6 06:41:15 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21bai_2'                    
-Circuit sky130_fd_sc_hd__o21bai_2 contains 14 device instances.                 
-  Class: sky130_fd_pr__nfet_01v8 instances:   7                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7                             
-Circuit contains 11 nets.                                                       
-                                                                                
-Circuit sky130_fd_sc_hd__o21bai_2 contains no devices.                          
-                                                                                
-Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o22ai_2'                     
-Circuit sky130_fd_sc_hd__o22ai_2 contains 0 device instances.                   
-Circuit contains 0 nets, and 9 disconnected pins.                               
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o22ai_2'                     
-Circuit sky130_fd_sc_hd__o22ai_2 contains 16 device instances.                  
-  Class: sky130_fd_pr__nfet_01v8 instances:   8                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8                             
-Circuit contains 12 nets.                                                       
-                                                                                
-Circuit sky130_fd_sc_hd__o22ai_2 contains no devices.                           
-                                                                                
-Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or4_2'                       
-Circuit sky130_fd_sc_hd__or4_2 contains 0 device instances.                     
-Circuit contains 0 nets, and 9 disconnected pins.                               
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4_2'                       
-Circuit sky130_fd_sc_hd__or4_2 contains 12 device instances.                    
-  Class: sky130_fd_pr__nfet_01v8 instances:   6                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6                             
-Circuit contains 13 nets.                                                       
-                                                                                
-Circuit sky130_fd_sc_hd__or4_2 contains no devices.                             
-                                                                                
-Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand4_2'                     
-Circuit sky130_fd_sc_hd__nand4_2 contains 0 device instances.                   
-Circuit contains 0 nets, and 9 disconnected pins.                               
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand4_2'                     
-Circuit sky130_fd_sc_hd__nand4_2 contains 16 device instances.                  
-  Class: sky130_fd_pr__nfet_01v8 instances:   8                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8                             
-Circuit contains 12 nets.                                                       
-                                                                                
-Circuit sky130_fd_sc_hd__nand4_2 contains no devices.                           
+[06:39:40] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
+                    repair antennas on net with diodes. (and 2                  
+                    similar warnings)                                           
+[06:39:40] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
+[06:39:40] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+                    Threshold-surpassing long wires is not set. The             
+                    checker will be skipped.                                    
+[06:39:40] WARNING  [OpenROAD.IRDropReport] 'VSRC_LOC_FILES' was not flow.py:701
+                    given a value, which may make the results of IR             
+                    drop analysis inaccurate. If you are not                    
+                    integrating a top-level chip for manufacture,               
+                    you may ignore this warning, otherwise, see the             
+                    documentation for 'VSRC_LOC_FILES'.                         
+[06:39:40] WARNING  [Checker.XOR] 18284 XOR differences found.       flow.py:701
+[06:39:40] WARNING  [Checker.MagicDRC] 3690 Magic DRC errors found.  flow.py:701
+[06:39:40] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[06:39:40] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
