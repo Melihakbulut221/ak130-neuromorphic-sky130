@@ -1,46 +1,46 @@
-Sun Dec  6 00:31:33 UTC 2026
+Sun Dec  6 00:34:55 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-  Inverter                                426    1599.03                        
-  Clock inverter                           62     860.83                        
-  Sequential cell                        2259   48166.20                        
-  Multi-Input combinational cell        17590  165139.63                        
-  Total                                 69982 2622285.86                        
-Writing OpenROAD database to                                                    
-'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.odb'…     
-Writing netlist to                                                              
-'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.nl.v'…    
-Writing powered netlist to                                                      
-'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.pnl.v'…   
-Writing layout to                                                               
-'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.def'…     
-Writing timing constraints to                                                   
-'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.sdc'…     
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[00:31:28] VERBOSE  Running 'OpenROAD.STAMidPNR-2' at               step.py:1138
-                    'runs/ci/38-openroad-stamidpnr-2'…                          
-[00:31:28] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/38-openroad-stamidpnr-2/openroad-stami             
-                    dpnr-2.log'…                                                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading OpenROAD database at                                                    
-'/work/flow/m1500/runs/ci/37-openroad-resizertimingpostcts/ak130_1500.odb'…     
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 8                                                       
+[INFO GRT-0004] Blockages: 43828                                                
+[INFO GRT-0019] Found 413 clock nets.                                           
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 12                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal     804428        537048          33.24%                  
+met2       Vertical       753212        500983          33.49%                  
+met3       Horizontal     520936        357591          31.36%                  
+met4       Vertical       375826        226945          39.61%                  
+met5       Horizontal      96900         50015          48.38%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
