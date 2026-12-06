@@ -1,46 +1,46 @@
-Sun Dec  6 03:09:34 UTC 2026
+Sun Dec  6 03:12:56 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with g_npu\[3\].u_wmem.g512.u_sram                           
-.*u_sram.* matched with u_ram.u_sram0                                           
-.*u_sram.* matched with u_ram.u_sram1                                           
-[INFO ODB-0403] 4336 connections made, 0 conflicts skipped.                     
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    10 2845384.74                        
-  Fill cell                              5196   19503.71                        
-  Tap cell                              47341   59233.06                        
-  Buffer                                   32     120.12                        
-  Clock buffer                            953   12999.97                        
-  Timing Repair Buffer                   6057   34924.75                        
-  Inverter                                583    2188.35                        
-  Clock inverter                          131    1610.29                        
-  Sequential cell                        4510   95963.29                        
-  Multi-Input combinational cell        25804  249390.44                        
-  Total                                 90617 3321318.70                        
-Writing OpenROAD database to                                                    
-'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.odb'…                      
-Writing netlist to '/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.pnl.v'…                    
-Writing layout to '/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.def'…    
-Writing timing constraints to                                                   
-'/work/flow/m1000/runs/ci/35-openroad-cts/ak130_1000.sdc'…                      
-[INFO] Legalizing…                                                              
-+ detailed_placement -max_displacement  500 100                                 
-Placement Analysis                                                              
----------------------------------                                               
-total displacement       3529.2 u                                               
-average displacement        0.0 u                                               
-max displacement           16.8 u                                               
-original HPWL         2480210.3 u                                               
-legalized HPWL        2506032.8 u                                               
-delta HPWL                    1 %                                               
-                                                                                
-[INFO DPL-0020] Mirrored 13447 instances                                        
-[INFO DPL-0021] HPWL before          2506032.8 u                                
-[INFO DPL-0022] HPWL after           2479521.7 u                                
-[INFO DPL-0023] HPWL delta               -1.1 %                                 
+     4020 |      10 |   10338 |            0 |    +1.6% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4030 |      14 |   10371 |            0 |    +1.6% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4040 |      18 |   10404 |            0 |    +1.6% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4050 |      18 |   10434 |            0 |    +1.6% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4060 |      18 |   10465 |            0 |    +1.6% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4070 |      18 |   10495 |            0 |    +1.6% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4080 |      19 |   10528 |            0 |    +1.6% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4090 |      19 |   10561 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4100 |      20 |   10593 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4110 |      20 |   10627 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4120 |      20 |   10664 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4130 |      20 |   10697 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4140 |      20 |   10729 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4150 |      20 |   10757 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4160 |      20 |   10790 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4170 |      20 |   10824 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4180 |      20 |   10858 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4190 |      20 |   10891 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4200 |      20 |   10931 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
+     4210 |      20 |   10969 |            0 |    +1.7% |   0.014 |   0.000 |   
+_56918_/D                                                                       
