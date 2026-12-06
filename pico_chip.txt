@@ -1,46 +1,46 @@
-Sun Dec  6 02:17:43 UTC 2026
-error.log
+Sun Dec  6 02:21:05 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-"&" in: sky130A_mr.drc:981                                                      
-    Polygons (raw): 150 (flat)  110 (hierarchical)                              
-    Elapsed: 0.500s  Memory: 1317.00M                                           
-"edges" in: sky130A_mr.drc:982                                                  
-    Edges: 814180 (flat)  421392 (hierarchical)                                 
-    Elapsed: 0.170s  Memory: 1318.00M                                           
-"-" in: sky130A_mr.drc:982                                                      
-    Edges: 813660 (flat)  420972 (hierarchical)                                 
-    Elapsed: 0.400s  Memory: 1345.00M                                           
-"edges" in: sky130A_mr.drc:983                                                  
-    Edges: 1148 (flat)  824 (hierarchical)                                      
-    Elapsed: 0.280s  Memory: 1345.00M                                           
-"merged" in: sky130A_mr.drc:983                                                 
-    Polygons (raw): 77443 (flat)  30700 (hierarchical)                          
-    Elapsed: 4.550s  Memory: 1346.00M                                           
-"outside_part" in: sky130A_mr.drc:983                                           
-    Edges: 818 (flat)  622 (hierarchical)                                       
-    Elapsed: 0.180s  Memory: 1346.00M                                           
-"space" in: sky130A_mr.drc:985                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 3.640s  Memory: 1363.00M                                           
-"output" in: sky130A_mr.drc:985                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.160s  Memory: 1363.00M                                           
-"separation" in: sky130A_mr.drc:991                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.240s  Memory: 1306.00M                                           
-"space" in: sky130A_mr.drc:992                                                  
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.050s  Memory: 1306.00M                                           
-"+" in: sky130A_mr.drc:991                                                      
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.020s  Memory: 1306.00M                                           
-"output" in: sky130A_mr.drc:993                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.040s  Memory: 1306.00M                                           
-"input" in: sky130A_mr.drc:1004                                                 
-    Polygons (raw): 1129442 (flat)  83909 (hierarchical)                        
-    Elapsed: 0.080s  Memory: 1306.00M                                           
-"enclosing" in: sky130A_mr.drc:1006                                             
+[02:20:21] WARNING  [Checker.KLayoutAntenna] The KLayout antenna     flow.py:701
+                    errors metric was not found. Are you sure the               
+                    relevant step was run?                                      
+[02:20:21] WARNING  [KLayout.SealRing] KLAYOUT_SEALRING_SCRIPT is    flow.py:701
+                    unset. KLayout.SealRing may not be supported for            
+                    the sky130A PDK. This step will be skipped.                 
+[02:20:21] WARNING  [KLayout.Filler] KLAYOUT_FILLER_SCRIPT is unset. flow.py:701
+                    KLayout.Filler may not be supported for the                 
+                    sky130A PDK. This step will be skipped.                     
+[02:20:21] WARNING  [KLayout.Density] KLAYOUT_DENSITY_RUNSET is      flow.py:701
+                    unset. KLayout.Density may not be supported for             
+                    the sky130A PDK. This step will be skipped.                 
+[02:20:21] WARNING  [Checker.KLayoutDensity] The KLayout density     flow.py:701
+                    errors metric was not found. Are you sure the               
+                    relevant step was run?                                      
+[02:20:21] WARNING  [Checker.MagicDRC] 473 Magic DRC errors found.   flow.py:701
+[02:20:21] WARNING  [Checker.IllegalOverlap] 1067 Magic Illegal      flow.py:701
+                    Overlap errors found.                                       
+[02:20:21] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[02:20:21] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
