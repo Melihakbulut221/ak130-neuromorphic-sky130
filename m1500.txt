@@ -1,46 +1,46 @@
-Sun Dec  6 01:52:18 UTC 2026
+Sun Dec  6 01:55:39 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-XOR differences: 0                                                              
-"output" in: xor.drc:86                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.010s  Memory: 1077.00M                                           
---- Running XOR for layer 69/16 ---                                             
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 551234 (flat)  51 (hierarchical)                            
-    Elapsed: 0.000s  Memory: 1077.00M                                           
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 551234 (flat)  51 (hierarchical)                            
-    Elapsed: 0.000s  Memory: 1077.00M                                           
-"^" in: xor.drc:109                                                             
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 6.040s  Memory: 1077.00M                                           
-XOR differences: 0                                                              
-"output" in: xor.drc:86                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.010s  Memory: 1077.00M                                           
---- Running XOR for layer 69/20 ---                                             
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 3310668 (flat)  88349 (hierarchical)                        
-    Elapsed: 0.010s  Memory: 1077.00M                                           
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 4004257 (flat)  111577 (hierarchical)                       
-    Elapsed: 0.000s  Memory: 1077.00M                                           
-"^" in: xor.drc:109                                                             
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 48.570s  Memory: 1077.00M                                          
-XOR differences: 0                                                              
-"output" in: xor.drc:86                                                         
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.030s  Memory: 1077.00M                                           
---- Running XOR for layer 69/44 ---                                             
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 72810 (flat)  31951 (hierarchical)                          
-    Elapsed: 0.000s  Memory: 1077.00M                                           
-"input" in: xor.drc:109                                                         
-    Polygons (raw): 72810 (flat)  10 (hierarchical)                             
-    Elapsed: 0.000s  Memory: 1077.00M                                           
-"^" in: xor.drc:109                                                             
+> lef read                                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef                                     
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef.                                    
+This action cannot be undone.                                                   
+LEF read: Processed 582 lines.                                                  
+> lef read                                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef                                     
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef.                                    
+This action cannot be undone.                                                   
+LEF read: Processed 56536 lines.                                                
+> lef read                                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef                
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef.               
+This action cannot be undone.                                                   
+LEF read: Processed 1117 lines.                                                 
+> def read /work/flow/m1500/runs/ci/54-odb-cellfrequencytables/ak130_1500.def   
+-noblockage                                                                     
+Reading DEF data from file                                                      
+/work/flow/m1500/runs/ci/54-odb-cellfrequencytables/ak130_1500.def.             
+This action cannot be undone.                                                   
+  Processed 5 vias total.                                                       
+  Processed 2 non-default rules total.                                          
+  Processed 600946 subcell instances total.                                     
+  Processed 61 pins total.                                                      
+  Processed 2 special nets total.                                               
+  Processed 34004 nets total.                                                   
+DEF read: Processed 1100992 lines.                                              
+[INFO] Loading ak130_1500                                                       
+                                                                                
+DRC style is now "drc(full)"                                                    
+Loading DRC CIF style.                                                          
