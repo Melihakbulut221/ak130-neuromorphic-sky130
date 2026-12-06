@@ -31,8 +31,9 @@
 //   0x40 EVENT   w push event / r [0] ready      0x41 UART w data / r [0] busy
 //   0x42 UARTDIV rw   0x43 GPIO out rw   0x44 GPIO in r   0x45 TIMER r
 //   0x60+k XROUTE rw [4:0] source of node k's input (k = NODES: the event output):
-//                    0 = host, 1+n = node n, 31 = none
-module ak130_1000x #(parameter NODES = 20) (
+//                    0 = host, 1+n = node n, 31 = none.  A node can listen to its grid neighbours only
+//                    (n = k-1, k+1, k-COLS, k+COLS); the event output can listen to any node
+module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     input         clk,
     input         rst_n,
     input         sck,
@@ -139,6 +140,7 @@ module ak130_1000x #(parameter NODES = 20) (
 
     reg [4:0]     nodesel, resnode;
     reg [5*(NODES+1)-1:0] xroute;
+    wire [(NODES+1)*(NODES+1)-1:0] xs;      // xs[(NODES+1)*sink + source]: sink listens to source
     wire [4:0]    bus_node = (c_own & ~s_mem_we) ? c_addr[20:16] : nodesel;
     reg           done, ovf, timing;
     reg [31:0]    frames, cycles, cyc_cnt, timer;
@@ -175,25 +177,41 @@ module ak130_1000x #(parameter NODES = 20) (
 
     genvar i, j, k;
     generate
+        // Node event mesh.  Sink j (the input of node j) may listen to the host (source 0) or to one of its
+        // neighbours on the COLS-wide grid: node j-1, j+1, j-COLS or j+COLS (source 1+n is node n).  Any other
+        // value means "none".  The event output (sink NODES) may listen to every source.  A full crossbar
+        // would send every node's events to every tile, which the channels between the tiles cannot carry.
+        for (j = 0; j <= NODES; j = j + 1) begin : g_sel
+            for (i = 0; i <= NODES; i = i + 1) begin : g_i
+                if (j == NODES || i == 0 || i == j || i == j + 2 || i + COLS == j + 1 || i == j + 1 + COLS) begin : g_on
+                    assign xs[(NODES+1)*j + i] = (xroute[5*j +: 5] == i);
+                end else begin : g_off
+                    assign xs[(NODES+1)*j + i] = 1'b0;
+                end
+            end
+        end
         for (i = 0; i <= NODES; i = i + 1) begin : g_src
             wire [NODES:0] sub;
             for (j = 0; j <= NODES; j = j + 1) begin : g_s
-                assign sub[j] = (xroute[5*j +: 5] == i);
+                assign sub[j] = xs[(NODES+1)*j + i];
             end
             // ready when every listener is ready; events nobody listens to are dropped
             assign sr[i] = &(kr | ~sub);
         end
         for (j = 0; j <= NODES; j = j + 1) begin : g_snk
-            wire [4:0]     s      = xroute[5*j +: 5];
-            wire           legal  = (s <= NODES);
-            wire [4:0]     sl     = legal ? s : 5'd0;
+            wire [NODES:0] mine = xs[(NODES+1)*j +: NODES+1];
             reg  [NODES:0] oth;
+            reg  [22:0]    dsel;
             integer m;
             always @(*) begin
-                for (m = 0; m <= NODES; m = m + 1) oth[m] = (xroute[5*m +: 5] == sl) & (m != j);
+                dsel = 23'd0;
+                for (m = 0; m <= NODES; m = m + 1) begin
+                    oth[m] = (|(xs[(NODES+1)*m +: NODES+1] & mine)) & (m != j);
+                    if (mine[m]) dsel = dsel | sd[23*m +: 23];
+                end
             end
-            assign kv[j] = legal & sv[sl] & (&(kr | ~oth));
-            assign kd[23*j +: 23] = sd[23*sl +: 23];
+            assign kv[j] = (|(mine & sv)) & (&(kr | ~oth));
+            assign kd[23*j +: 23] = dsel;
         end
         for (k = 0; k < NODES; k = k + 1) begin : g_node
             wire [3:0]   w_we, w_re, p_we, p_re;
