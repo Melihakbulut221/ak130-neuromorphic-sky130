@@ -1,0 +1,43 @@
+{
+ "die_um": [
+  600.0,
+  1500.0
+ ],
+ "blocks": {
+  "Processor 1": {
+   "cells": 3544,
+   "area_um2": 36727.7,
+   "color": "#2ca02c"
+  },
+  "Clock tree / buffers": {
+   "cells": 22743,
+   "area_um2": 161527.4,
+   "color": "#bcbd22"
+  },
+  "Processor 0": {
+   "cells": 3353,
+   "area_um2": 34865.9,
+   "color": "#1f77b4"
+  },
+  "Processor 3": {
+   "cells": 3564,
+   "area_um2": 36981.7,
+   "color": "#9467bd"
+  },
+  "Learning": {
+   "cells": 1691,
+   "area_um2": 19533.7,
+   "color": "#e377c2"
+  },
+  "Processor 2": {
+   "cells": 3304,
+   "area_um2": 34365.5,
+   "color": "#ff7f0e"
+  },
+  "Event mesh": {
+   "cells": 8,
+   "area_um2": 73.8,
+   "color": "#17becf"
+  }
+ }
+}
