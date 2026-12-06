@@ -77,3 +77,24 @@ for rpt in glob.glob(os.path.join(run, '*-magic-drc', 'reports', '*.rpt')) + glo
 for rpt in glob.glob(os.path.join(run, '*-klayout-xor', '*.log')) + glob.glob(os.path.join(run, '*-klayout-xor', 'reports', '*')):
     if os.path.isfile(rpt) and os.path.getsize(rpt) < 200000:
         print('=====', rpt); print(open(rpt, errors='replace').read()[-1500:])
+
+# illegal overlaps reported by the Magic extraction (which cells, how many)
+import re as _re, collections as _c
+for lg in glob.glob(os.path.join(run, '*-magic-spiceextraction', '*.log')) + glob.glob(os.path.join(run, '*-magic-spiceextraction', '*', '*')):
+    try:
+        t = open(lg, errors='replace').read()
+    except (IsADirectoryError, OSError):
+        continue
+    hits = [l for l in t.split('\n') if 'llegal overlap' in l]
+    if not hits:
+        continue
+    kinds = _c.Counter(_re.sub(r'[-\d.]+', '#', l.strip())[:160] for l in hits)
+    ctx = []
+    i = t.find('llegal overlap')
+    ctx = t[max(0, i - 600):i + 900]
+    with open(os.path.join(out, 'magic_overlaps.txt'), 'w') as f:
+        f.write('%d lines with "illegal overlap" in %s\n' % (len(hits), os.path.basename(lg)))
+        for k, n in kinds.most_common(30):
+            f.write('%d\t%s\n' % (n, k))
+        f.write('\n--- context of the first one\n' + ctx + '\n')
+    break
