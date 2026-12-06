@@ -1,46 +1,46 @@
-Sun Dec  6 14:15:13 UTC 2026
+Sun Dec  6 14:18:34 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-'/work/flow/m1000xc/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 4979 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -3.898 | -2447.770 | 
-g_node[2].u_node/reg_wd[12]                                                     
-       10 |      16 |      38 |            0 |    +0.0% |  -3.674 | -2349.675 | 
-g_node[2].u_node/reg_wd[14]                                                     
-       20 |      37 |      96 |            0 |    +0.0% |  -3.532 | -2242.630 | 
-g_node[2].u_node/reg_wd[26]                                                     
-       30 |      55 |     152 |            0 |    +0.0% |  -3.506 | -2132.850 | 
-g_node[2].u_node/reg_wd[16]                                                     
-       40 |      80 |     228 |            0 |    +0.0% |  -3.345 | -2006.893 | 
-g_node[1].u_node/reg_wd[25]                                                     
        50 |     104 |     336 |            0 |    +0.0% |  -3.288 | -1890.378 | 
 g_node[2].u_node/reg_wd[19]                                                     
        60 |     115 |     466 |            0 |    +0.0% |  -3.226 | -1841.564 | 
 g_node[2].u_node/reg_wd[26]                                                     
+       70 |     131 |     553 |            0 |    +0.0% |  -3.226 | -1771.607 | 
+g_node[2].u_node/reg_wd[26]                                                     
+       80 |     145 |     694 |            0 |    +0.0% |  -3.226 | -1724.697 | 
+g_node[2].u_node/reg_wd[26]                                                     
+       90 |     148 |     764 |            0 |    +0.0% |  -2.979 | -1711.629 | 
+g_node[0].u_node/p3_rdata[0]                                                    
+      100 |     160 |     838 |            0 |    +0.0% |  -2.720 | -1672.330 | 
+g_node[0].u_node/reg_wd[1]                                                      
+      110 |     163 |     932 |            0 |    +0.0% |  -2.720 | -1663.518 | 
+g_node[0].u_node/reg_wd[1]                                                      
+      120 |     163 |     964 |            0 |    +0.0% |  -2.720 | -1663.518 | 
+g_node[0].u_node/reg_wd[1]                                                      
+      130 |     171 |     991 |            0 |    +0.0% |  -2.653 | -1640.792 | 
+g_node[1].u_node/p3_rdata[0]                                                    
+      140 |     177 |    1032 |            0 |    +0.0% |  -2.523 | -1606.098 | 
+g_node[1].u_node/reg_wd[6]                                                      
+      150 |     184 |    1055 |            0 |    +0.0% |  -2.430 | -1574.394 | 
+g_node[6].u_node/p1_rdata[0]                                                    
+      160 |     189 |    1082 |            0 |    +0.0% |  -2.413 | -1540.090 | 
+g_node[7].u_node/p0_rdata[3]                                                    
+      170 |     197 |    1147 |            0 |    +0.0% |  -2.331 | -1464.090 | 
+g_node[11].u_node/p0_rdata[3]                                                   
+      180 |     211 |    1191 |            0 |    +0.0% |  -2.331 | -1436.972 | 
+g_node[11].u_node/p0_rdata[3]                                                   
+      190 |     216 |    1225 |            0 |    +0.0% |  -2.304 | -1393.823 | 
+u_ram.u_sram1/addr1[8]                                                          
+      200 |     222 |    1247 |            0 |    +0.0% |  -2.279 | -1369.770 | 
+u_ram.u_sram1/addr1[6]                                                          
+      210 |     223 |    1284 |            0 |    +0.0% |  -2.253 | -1343.891 | 
+g_node[11].u_node/p1_rdata[0]                                                   
+      220 |     226 |    1320 |            0 |    +0.0% |  -2.186 | -1321.473 | 
+g_node[7].u_node/eo_ready                                                       
+      230 |     231 |    1358 |            0 |    +0.0% |  -2.162 | -1300.036 | 
+g_node[1].u_node/reg_wd[5]                                                      
+      240 |     238 |    1394 |            0 |    +0.0% |  -2.144 | -1276.097 | 
+g_node[7].u_node/reg_we                                                         
