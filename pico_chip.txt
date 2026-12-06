@@ -1,46 +1,46 @@
-Sun Dec  6 02:24:27 UTC 2026
-final
+Sun Dec  6 03:05:35 UTC 2026
+error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[02:20:21] WARNING  [Checker.KLayoutAntenna] The KLayout antenna     flow.py:701
-                    errors metric was not found. Are you sure the               
-                    relevant step was run?                                      
-[02:20:21] WARNING  [KLayout.SealRing] KLAYOUT_SEALRING_SCRIPT is    flow.py:701
-                    unset. KLayout.SealRing may not be supported for            
-                    the sky130A PDK. This step will be skipped.                 
-[02:20:21] WARNING  [KLayout.Filler] KLAYOUT_FILLER_SCRIPT is unset. flow.py:701
-                    KLayout.Filler may not be supported for the                 
-                    sky130A PDK. This step will be skipped.                     
-[02:20:21] WARNING  [KLayout.Density] KLAYOUT_DENSITY_RUNSET is      flow.py:701
-                    unset. KLayout.Density may not be supported for             
-                    the sky130A PDK. This step will be skipped.                 
-[02:20:21] WARNING  [Checker.KLayoutDensity] The KLayout density     flow.py:701
-                    errors metric was not found. Are you sure the               
-                    relevant step was run?                                      
-[02:20:21] WARNING  [Checker.MagicDRC] 473 Magic DRC errors found.   flow.py:701
-[02:20:21] WARNING  [Checker.IllegalOverlap] 1067 Magic Illegal      flow.py:701
-                    Overlap errors found.                                       
-[02:20:21] WARNING  [Checker.MaxSlewViolations] Max Slew violations  flow.py:701
-                    found in the following corners:                             
-                    * max_ff_n40C_1v95                                          
-                    * max_ss_100C_1v60                                          
-                    * max_tt_025C_1v80                                          
-                    * min_ff_n40C_1v95                                          
-                    * min_ss_100C_1v60                                          
-                    * min_tt_025C_1v80                                          
-                    * nom_ff_n40C_1v95                                          
-                    * nom_ss_100C_1v60                                          
-                    * nom_tt_025C_1v80                                          
-[02:20:21] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
-                    found in the following corners:                             
-                    * max_ff_n40C_1v95                                          
-                    * max_ss_100C_1v60                                          
-                    * max_tt_025C_1v80                                          
-                    * min_ff_n40C_1v95                                          
-                    * min_ss_100C_1v60                                          
-                    * min_tt_025C_1v80                                          
-                    * nom_ff_n40C_1v95                                          
-                    * nom_ss_100C_1v60                                          
-                    * nom_tt_025C_1v80                                          
+[03:05:32] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
+                    'runs/ci/42-openroad-repairantennas/1-openroad-             
+                    diodeinsertion'…                                            
+[03:05:32] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/42-openroad-repairantennas/1-openroad-             
+                    diodeinsertion/openroad-diodeinsertion.log'…                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib'
+…                                                                               
+[03:05:32] WARNING  [STA-1173]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
+                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
+                    default_fanout_load is 0.0.                                 
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
+Reading OpenROAD database at                                                    
+'/work/flow/pico_chip/runs/ci/40-openroad-repairdesignpostgrt/ak130_pico_chip.od
+b'…                                                                             
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[03:05:33] WARNING  [STA-0441] set_output_delay relative to a    openroad.py:314
+                    clock defined on the same port/pin not                      
+                    allowed.                                                    
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 3 -ratio_margin 10       
