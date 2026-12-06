@@ -1,46 +1,46 @@
-Sun Dec  6 06:31:11 UTC 2026
+Sun Dec  6 06:34:32 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    Elapsed: 0.020s  Memory: 5927.00M                                           
-"interacting" in: sky130A_mr.drc:1126                                           
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.080s  Memory: 5927.00M                                           
-"output" in: sky130A_mr.drc:1127                                                
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.120s  Memory: 5927.00M                                           
-END: 68/44 (via)                                                                
-START: 69/20 (m2)                                                               
-"&" in: sky130A_mr.drc:1136                                                     
-    Polygons (raw): 1183000 (flat)  21 (hierarchical)                           
-    Elapsed: 0.750s  Memory: 5927.00M                                           
-"width" in: sky130A_mr.drc:1137                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 6.580s  Memory: 5927.00M                                           
-"output" in: sky130A_mr.drc:1137                                                
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.120s  Memory: 5927.00M                                           
-"sized" in: sky130A_mr.drc:1139                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 1.380s  Memory: 5927.00M                                           
-"sized" in: sky130A_mr.drc:1139                                                 
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.090s  Memory: 5927.00M                                           
-"snap" in: sky130A_mr.drc:1139                                                  
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.080s  Memory: 5927.00M                                           
-"&" in: sky130A_mr.drc:1139                                                     
-    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
-    Elapsed: 0.090s  Memory: 5927.00M                                           
-"edges" in: sky130A_mr.drc:1140                                                 
-    Edges: 4832376 (flat)  2079772 (hierarchical)                               
-    Elapsed: 0.090s  Memory: 5927.00M                                           
-"-" in: sky130A_mr.drc:1140                                                     
-    Edges: 4832376 (flat)  2079772 (hierarchical)                               
-    Elapsed: 0.120s  Memory: 5927.00M                                           
-"edges" in: sky130A_mr.drc:1141                                                 
-    Edges: 0 (flat)  0 (hierarchical)                                           
-    Elapsed: 0.090s  Memory: 5927.00M                                           
-"merged" in: sky130A_mr.drc:1141                                                
+Extracting sky130_fd_sc_hd__a41oi_2 into sky130_fd_sc_hd__a41oi_2.ext:          
+Extracting sky130_fd_sc_hd__nand3b_2 into sky130_fd_sc_hd__nand3b_2.ext:        
+Extracting sky130_fd_sc_hd__o221ai_2 into sky130_fd_sc_hd__o221ai_2.ext:        
+Extracting sky130_fd_sc_hd__o21ai_1 into sky130_fd_sc_hd__o21ai_1.ext:          
+Extracting sky130_fd_sc_hd__a221oi_1 into sky130_fd_sc_hd__a221oi_1.ext:        
+Extracting sky130_fd_sc_hd__o31ai_1 into sky130_fd_sc_hd__o31ai_1.ext:          
+Extracting sky130_fd_sc_hd__a31oi_4 into sky130_fd_sc_hd__a31oi_4.ext:          
+Extracting sky130_fd_sc_hd__or3b_4 into sky130_fd_sc_hd__or3b_4.ext:            
+Extracting sky130_fd_sc_hd__or3_4 into sky130_fd_sc_hd__or3_4.ext:              
+Extracting sky130_fd_sc_hd__nand3b_1 into sky130_fd_sc_hd__nand3b_1.ext:        
+Extracting sky130_fd_sc_hd__o21bai_4 into sky130_fd_sc_hd__o21bai_4.ext:        
+Extracting sky130_fd_sc_hd__nand2_4 into sky130_fd_sc_hd__nand2_4.ext:          
+Extracting sky130_fd_sc_hd__xnor2_4 into sky130_fd_sc_hd__xnor2_4.ext:          
+Extracting sky130_fd_sc_hd__mux2_2 into sky130_fd_sc_hd__mux2_2.ext:            
+Extracting sky130_fd_sc_hd__o221ai_4 into sky130_fd_sc_hd__o221ai_4.ext:        
+Extracting sky130_fd_sc_hd__a221oi_4 into sky130_fd_sc_hd__a221oi_4.ext:        
+Extracting sky130_fd_sc_hd__a21boi_4 into sky130_fd_sc_hd__a21boi_4.ext:        
+Extracting sky130_fd_sc_hd__o211ai_4 into sky130_fd_sc_hd__o211ai_4.ext:        
+Extracting sky130_fd_sc_hd__o211a_1 into sky130_fd_sc_hd__o211a_1.ext:          
+Extracting sky130_fd_sc_hd__a211oi_4 into sky130_fd_sc_hd__a211oi_4.ext:        
+Extracting sky130_fd_sc_hd__a21bo_4 into sky130_fd_sc_hd__a21bo_4.ext:          
+Extracting sky130_fd_sc_hd__a21o_4 into sky130_fd_sc_hd__a21o_4.ext:            
+Extracting sky130_fd_sc_hd__o32ai_4 into sky130_fd_sc_hd__o32ai_4.ext:          
+Extracting sky130_fd_sc_hd__nor3_4 into sky130_fd_sc_hd__nor3_4.ext:            
+Extracting sky130_fd_sc_hd__nor3b_4 into sky130_fd_sc_hd__nor3b_4.ext:          
+Extracting sky130_fd_sc_hd__nor4_4 into sky130_fd_sc_hd__nor4_4.ext:            
+Extracting sky130_fd_sc_hd__mux2_4 into sky130_fd_sc_hd__mux2_4.ext:            
+Extracting sky130_fd_sc_hd__mux2_8 into sky130_fd_sc_hd__mux2_8.ext:            
+Extracting sky130_fd_sc_hd__or2_4 into sky130_fd_sc_hd__or2_4.ext:              
+Extracting sky130_fd_sc_hd__o32ai_2 into sky130_fd_sc_hd__o32ai_2.ext:          
+Extracting sky130_fd_sc_hd__a2111oi_2 into sky130_fd_sc_hd__a2111oi_2.ext:      
+Extracting sky130_fd_sc_hd__nand4b_2 into sky130_fd_sc_hd__nand4b_2.ext:        
+Extracting sky130_fd_sc_hd__nand3_1 into sky130_fd_sc_hd__nand3_1.ext:          
+Extracting sky130_fd_sc_hd__tapvpwrvgnd_1 into                                  
+sky130_fd_sc_hd__tapvpwrvgnd_1.ext:                                             
+Extracting sky130_fd_sc_hd__decap_3 into sky130_fd_sc_hd__decap_3.ext:          
+Extracting sky130_fd_sc_hd__fill_1 into sky130_fd_sc_hd__fill_1.ext:            
+Extracting sky130_fd_sc_hd__fill_2 into sky130_fd_sc_hd__fill_2.ext:            
+Extracting sky130_fd_sc_hd__diode_2 into sky130_fd_sc_hd__diode_2.ext:          
+Extracting ak130_1000 into ak130_1000.ext:                                      
