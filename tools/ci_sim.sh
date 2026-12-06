@@ -10,6 +10,8 @@ $VL --lint-only --top-module ak130_1500 rtl/*.v flow/pico_chip/pads_bb.v 2>&1 | 
 [ -f build/picorv32.v ] || curl -sL -o build/picorv32.v https://raw.githubusercontent.com/YosysHQ/picorv32/ef203c2b0a3fb793280f5114941416c425c5b461/picorv32.v
 $VL -Wno-lint --lint-only --top-module ak130_1000 rtl/*.v flow/pico_chip/pads_bb.v build/picorv32.v 2>&1 | head -60
 
+$VL -Wno-lint --lint-only --top-module ak130_1000x rtl/*.v flow/pico_chip/pads_bb.v build/picorv32.v 2>&1 | head -60
+
 echo "== random-network regression"
 (cd model && python3 random_nets.py ../build/rand 300 1)
 verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_rand -Mdir build/vl_rand \
@@ -43,6 +45,12 @@ verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_chain -
     tb/tb_chain.v rtl/*.v flow/pico_chip/pads_bb.v build/picorv32.v > build/vl_chain.log 2>&1 || (tail -40 build/vl_chain.log; exit 1)
 build/vl_chain/Vtb_chain +nimg=50 | tee build/sim_chain.log
 grep -q '^PASS' build/sim_chain.log
+
+echo "== 1000X: 80 processors in 20 nodes (broadcast, then ten chained pairs)"
+verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1000x -Mdir build/vl_1000x \
+    tb/tb_1000x.v rtl/*.v flow/pico_chip/pads_bb.v build/picorv32.v > build/vl_1000x.log 2>&1 || (tail -40 build/vl_1000x.log; exit 1)
+build/vl_1000x/Vtb_1000x | tee build/sim_1000x.log
+grep -q '^PASS' build/sim_1000x.log
 
 echo "== 1500: temporal network (row-by-row MNIST)"
 (cd model && python3 train_seq.py ../build/seq 10 100) | grep -v "^ *\"\|^ *[\]\[{}]" | tail -30

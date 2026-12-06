@@ -1,0 +1,323 @@
+// AK130-1000X: the AKD1000 counterpart at full processor count.
+// 80 neural processors in 20 nodes of four (ak_node.v), a RISC-V CPU (PicoRV32)
+// and an event router between the nodes: every node input (and the chip's
+// event output) picks one source - the host or any node - and a source with
+// several listeners is broadcast. Every node keeps its own local mesh and
+// can learn on its fourth processor.
+//
+// The SPI port is the boot/debug port (CPU program memory with 0x05). SPI
+// register addresses 0x80-0xBF and SPI memory writes go to the node chosen
+// by NODESEL.
+//
+// CPU address map
+//   0x0000_0000  4 KB program/data RAM
+//   0x1000_0000 + 4*r                          chip registers (below)
+//   0x1000_0800 + (node << 16) + 4*r           node registers (ak_node.v)
+//   0x2000_0000 + (node << 16) + (processor << 14) + 4*word   neural memories (write only)
+//
+// Chip registers (r = SPI register address)
+//   0x00 CTRL    w  init pulse, sent to every node ([3:0] = processors)
+//   0x01 STATUS  r  [0] busy [1] done [2] event overflow; write clears done/overflow
+//   0x03 ID      r  0xA1301080
+//   0x04 FRAMES  r     0x05 CYCLES r
+//   0x06 NBUSY   r  busy bit per node
+//   0x09 RESNODE rw node whose frame-done ends the frame and raises done
+//   0x0C CPUCTL  rw [0] run (0 = CPU held in reset)
+//   0x0D NODESEL rw node addressed by SPI
+//   0x30 MBOX    host writes, CPU reads (read clears MBOXSTAT)
+//   0x31 MBOXSTAT r [0] word waiting
+//   0x32 OUT0    CPU writes (raises irq), host reads     0x33 OUT1
+//   0x35 OUTACK  w  clears irq
+//   0x40 EVENT   w push event / r [0] ready      0x41 UART w data / r [0] busy
+//   0x42 UARTDIV rw   0x43 GPIO out rw   0x44 GPIO in r   0x45 TIMER r
+//   0x60+k XROUTE rw [4:0] source of node k's input (k = NODES: the event output):
+//                    0 = host, 1+n = node n, 31 = none
+module ak130_1000x #(parameter NODES = 20) (
+    input         clk,
+    input         rst_n,
+    input         sck,
+    input         csn,
+    input         mosi,
+    output        miso,
+    output        irq,
+    output        busy,
+    output        host_rdy,      // mailbox empty: the host may write the next word
+    output        in_rdy,        // the host may send the next SPI event
+    output        uart_tx,
+    output [7:0]  gpio_out,
+    input  [7:0]  gpio_in,
+    input         ei_valid,
+    output        ei_ready,
+    input  [22:0] ei_data,
+    output        eo_valid,
+    input         eo_ready,
+    output [22:0] eo_data
+);
+    reg [1:0] rst_s;
+    always @(posedge clk or negedge rst_n)
+        if (!rst_n) rst_s <= 2'b11; else rst_s <= {rst_s[0], 1'b0};
+    wire rst = rst_s[1];
+
+    // ------------------------------------------------------------ SPI port
+    wire        s_mem_we, s_ram_we, s_reg_we, s_ev_push;
+    wire [15:0] s_addr;
+    wire [31:0] s_wdata, s_reg_wdata;
+    wire [7:0]  s_reg_addr;
+    wire [23:0] s_ev_data;
+    reg  [31:0] s_reg_rdata;
+
+    ak_spi u_spi (
+        .clk(clk), .rst(rst), .sck(sck), .csn(csn), .mosi(mosi), .miso(miso),
+        .mem_we(s_mem_we), .ram_we(s_ram_we), .mem_addr(s_addr), .mem_wdata(s_wdata),
+        .reg_we(s_reg_we), .reg_addr(s_reg_addr), .reg_wdata(s_reg_wdata), .reg_rdata(s_reg_rdata),
+        .ev_push(s_ev_push), .ev_data(s_ev_data)
+    );
+
+    // ------------------------------------------------------------ CPU
+    reg         cpu_run;
+    wire        c_valid, c_instr;
+    wire [31:0] c_addr, c_wdata;
+    wire [3:0]  c_wstrb;
+    reg         ram_ack, per_ack;
+    reg  [31:0] per_rdata;
+    wire [31:0] ram_rdata;
+    wire        c_ready = ram_ack | per_ack;
+    wire [31:0] c_rdata = ram_ack ? ram_rdata : per_rdata;
+    wire        trap;
+
+    picorv32 #(
+        .ENABLE_COUNTERS(0), .ENABLE_COUNTERS64(0), .ENABLE_REGS_16_31(1), .ENABLE_REGS_DUALPORT(1),
+        .LATCHED_MEM_RDATA(0), .TWO_STAGE_SHIFT(1), .BARREL_SHIFTER(0), .TWO_CYCLE_COMPARE(0),
+        .TWO_CYCLE_ALU(0), .COMPRESSED_ISA(0), .CATCH_MISALIGN(0), .CATCH_ILLINSN(0),
+        .ENABLE_MUL(0), .ENABLE_DIV(0), .ENABLE_IRQ(0), .ENABLE_TRACE(0),
+        .PROGADDR_RESET(32'h0000_0000), .STACKADDR(32'h0000_1000)
+    ) u_cpu (
+        .clk(clk), .resetn(~rst & cpu_run), .trap(trap),
+        .mem_valid(c_valid), .mem_instr(c_instr), .mem_ready(c_ready),
+        .mem_addr(c_addr), .mem_wdata(c_wdata), .mem_wstrb(c_wstrb), .mem_rdata(c_rdata),
+        .mem_la_read(), .mem_la_write(), .mem_la_addr(), .mem_la_wdata(), .mem_la_wstrb(),
+        .pcpi_valid(), .pcpi_insn(), .pcpi_rs1(), .pcpi_rs2(),
+        .pcpi_wr(1'b0), .pcpi_rd(32'd0), .pcpi_wait(1'b0), .pcpi_ready(1'b0),
+        .irq(32'd0), .eoi(),
+        .trace_valid(), .trace_data()
+    );
+
+    wire ram_sel = c_valid & (c_addr[31:28] == 4'h0);
+    wire per_sel = c_valid & (c_addr[31:28] == 4'h1);
+    wire nm_sel  = c_valid & (c_addr[31:28] == 4'h2);
+    wire oth_sel = c_valid & (c_addr[31:28] != 4'h0);
+    wire ram_go  = ram_sel & ~ram_ack;
+    wire per_go  = oth_sel & ~per_ack;
+    wire c_wr    = |c_wstrb;
+
+    ak_cpuram u_ram (
+        .clk(clk),
+        .we(s_ram_we | (ram_go & c_wr)),
+        .wstrb(s_ram_we ? 4'hF : c_wstrb),
+        .waddr(s_ram_we ? s_addr[9:0] : c_addr[11:2]),
+        .wdata(s_ram_we ? s_wdata : c_wdata),
+        .re(ram_go & ~c_wr), .raddr(c_addr[11:2]), .rdata(ram_rdata)
+    );
+
+    // ------------------------------------------------------------ shared register bus
+    wire        c_reg_we = per_go & per_sel & c_wr;
+    wire        c_reg_rd = per_go & per_sel & ~c_wr;
+    wire        c_node   = c_addr[11];                       // node register space
+    // the CPU has priority on the shared bus; the host-side registers
+    // (MBOX, OUTACK, CPUCTL) are written from SPI independently
+    wire        c_own    = c_valid & oth_sel;
+    wire        g_we     = (s_reg_we & ~s_reg_addr[7]) | (c_reg_we & ~c_node);       // chip registers
+    wire [7:0]  reg_addr = c_reg_we ? c_addr[9:2] : s_reg_addr;
+    wire [31:0] reg_wdata = c_reg_we ? c_wdata : s_reg_wdata;
+    wire        init_all = g_we & (reg_addr == 8'h00);
+    wire        n_reg_we = (s_reg_we & s_reg_addr[7]) | (c_reg_we & c_node) | init_all;
+    wire [5:0]  n_addr   = init_all ? 6'd0 : (c_own ? c_addr[7:2] : s_reg_addr[5:0]);
+    wire        mem_we   = s_mem_we | (per_go & nm_sel & c_wr);
+    wire [1:0]  mem_np   = s_mem_we ? s_addr[13:12] : c_addr[15:14];
+    wire [8:0]  mem_wa   = s_mem_we ? s_addr[8:0] : c_addr[10:2];
+    wire [31:0] mem_wd   = s_mem_we ? s_wdata : c_wdata;
+
+    reg [4:0]     nodesel, resnode;
+    reg [5*(NODES+1)-1:0] xroute;
+    wire [4:0]    bus_node = (c_own & ~s_mem_we) ? c_addr[20:16] : nodesel;
+    reg           done, ovf, timing;
+    reg [31:0]    frames, cycles, cyc_cnt, timer;
+    reg           ev_valid;
+    reg [22:0]    ev_q;
+    reg [31:0]    mbox, out0, out1;
+    reg           mbox_valid, out_flag;
+    reg [15:0]    uart_div, uart_cnt;
+    reg [9:0]     uart_sh;
+    reg [3:0]     uart_bits;
+    reg [7:0]     gpo;
+    reg [7:0]     gpi_s;
+
+    // ------------------------------------------------------------ event router between the nodes
+    // sources: 0 host, 1+n node n.  sinks: node inputs, then the chip's event output
+    wire [NODES:0]        sv, sr, kv, kr;
+    wire [23*(NODES+1)-1:0] sd, kd;
+    wire [NODES-1:0]      nbusy, nfdone;
+    wire [32*NODES-1:0]   nrd_all;
+    reg  [31:0]           nrd;
+    integer q;
+    always @(*) begin
+        nrd = 32'd0;
+        for (q = 0; q < NODES; q = q + 1) nrd = nrd | nrd_all[32*q +: 32];
+    end
+
+    assign sv[0]       = ev_valid | ei_valid;
+    assign sd[22:0]    = ev_valid ? ev_q : ei_data;
+    assign ei_ready    = sr[0] & ~ev_valid;
+    wire   ev_take     = ev_valid & sr[0];
+    assign eo_valid    = kv[NODES];
+    assign eo_data     = kd[23*NODES +: 23];
+    assign kr[NODES]   = eo_ready;
+
+    genvar i, j, k;
+    generate
+        for (i = 0; i <= NODES; i = i + 1) begin : g_src
+            wire [NODES:0] sub;
+            for (j = 0; j <= NODES; j = j + 1) begin : g_s
+                assign sub[j] = (xroute[5*j +: 5] == i);
+            end
+            // ready when every listener is ready; events nobody listens to are dropped
+            assign sr[i] = &(kr | ~sub);
+        end
+        for (j = 0; j <= NODES; j = j + 1) begin : g_snk
+            wire [4:0]     s      = xroute[5*j +: 5];
+            wire           legal  = (s <= NODES);
+            wire [4:0]     sl     = legal ? s : 5'd0;
+            reg  [NODES:0] oth;
+            integer m;
+            always @(*) begin
+                for (m = 0; m <= NODES; m = m + 1) oth[m] = (xroute[5*m +: 5] == sl) & (m != j);
+            end
+            assign kv[j] = legal & sv[sl] & (&(kr | ~oth));
+            assign kd[23*j +: 23] = sd[23*sl +: 23];
+        end
+        for (k = 0; k < NODES; k = k + 1) begin : g_node
+            wire [3:0]   w_we, w_re, p_we, p_re;
+            wire [35:0]  w_waddr, w_raddr;
+            wire [127:0] w_wdata, w_rdata;
+            wire [39:0]  p_waddr, p_raddr;
+            wire [63:0]  p_wdata, p_rdata;
+            wire         nsel = init_all | (bus_node == k);
+            ak_node u_node (
+                .clk(clk), .rst(rst), .sel(nsel),
+                .mem_we(mem_we), .mem_np(mem_np), .mem_wa(mem_wa), .mem_wd(mem_wd),
+                .reg_we(n_reg_we), .reg_addr(n_addr), .reg_wd(reg_wdata), .reg_rd(nrd_all[32*k +: 32]),
+                .ei_valid(kv[k]), .ei_ready(kr[k]), .ei_data(kd[23*k +: 23]),
+                .eo_valid(sv[k+1]), .eo_ready(sr[k+1]), .eo_data(sd[23*(k+1) +: 23]),
+                .busy(nbusy[k]), .fdone(nfdone[k]),
+                .w_we(w_we), .w_waddr(w_waddr), .w_wdata(w_wdata), .w_re(w_re), .w_raddr(w_raddr), .w_rdata(w_rdata),
+                .p_we(p_we), .p_waddr(p_waddr), .p_wdata(p_wdata), .p_re(p_re), .p_raddr(p_raddr), .p_rdata(p_rdata)
+            );
+            for (i = 0; i < 4; i = i + 1) begin : g_m
+                ak_wmem #(.AW(9)) u_wmem (.clk(clk), .we(w_we[i]), .waddr(w_waddr[9*i +: 9]), .wdata(w_wdata[32*i +: 32]),
+                                .re(w_re[i]), .raddr(w_raddr[9*i +: 9]), .rdata(w_rdata[32*i +: 32]));
+                ak_pmem #(.AW(9)) u_pmem (.clk(clk), .we(p_we[i]), .waddr(p_waddr[10*i +: 10]), .wdata(p_wdata[16*i +: 16]),
+                                .re(p_re[i]), .raddr(p_raddr[10*i +: 10]), .rdata(p_rdata[16*i +: 16]));
+            end
+        end
+    endgenerate
+
+    assign busy     = (|nbusy) | ev_valid;
+    assign irq      = out_flag;
+    assign host_rdy = ~mbox_valid;
+    assign in_rdy   = ~ev_valid;
+    assign gpio_out = gpo;
+    wire   uart_busy = (uart_bits != 4'd0);
+    assign uart_tx  = uart_busy ? uart_sh[0] : 1'b1;
+
+    function [31:0] rdmux(input [7:0] a);
+        begin
+            casez (a)
+                8'h01:   rdmux = {29'b0, ovf, done, busy};
+                8'h03:   rdmux = 32'hA1301080;
+                8'h04:   rdmux = frames;
+                8'h05:   rdmux = cycles;
+                8'h06:   rdmux = {{(32-NODES){1'b0}}, nbusy};
+                8'h09:   rdmux = {27'b0, resnode};
+                8'h0C:   rdmux = {31'b0, cpu_run};
+                8'h0D:   rdmux = {27'b0, nodesel};
+                8'h30:   rdmux = mbox;
+                8'h31:   rdmux = {31'b0, mbox_valid};
+                8'h32:   rdmux = out0;
+                8'h33:   rdmux = out1;
+                8'h40:   rdmux = {31'b0, ~ev_valid};
+                8'h41:   rdmux = {31'b0, uart_busy};
+                8'h42:   rdmux = {16'b0, uart_div};
+                8'h43:   rdmux = {24'b0, gpo};
+                8'h44:   rdmux = {24'b0, gpi_s};
+                8'h45:   rdmux = timer;
+                8'b011?_????: rdmux = (a[4:0] <= NODES) ? {27'b0, xroute[5*a[4:0] +: 5]} : 32'd0;
+                default: rdmux = 32'd0;
+            endcase
+        end
+    endfunction
+
+    always @(*) s_reg_rdata = s_reg_addr[7] ? nrd : rdmux(s_reg_addr);
+
+    wire eof_in = sv[0] & sr[0] & sd[22];
+    wire ev_wr  = s_ev_push | (c_reg_we & ~c_node & (c_addr[9:2] == 8'h40));
+
+    always @(posedge clk) begin
+        if (rst) begin
+            nodesel <= 5'd0; resnode <= 5'd0; xroute <= {(5*(NODES+1)){1'b1}};
+            done <= 1'b0; ovf <= 1'b0; timing <= 1'b0; cpu_run <= 1'b0;
+            frames <= 0; cycles <= 0; cyc_cnt <= 0; timer <= 0; ev_valid <= 1'b0; ev_q <= 0;
+            mbox <= 0; out0 <= 0; out1 <= 0; mbox_valid <= 1'b0; out_flag <= 1'b0;
+            uart_div <= 16'd8; uart_cnt <= 0; uart_sh <= 10'h3FF; uart_bits <= 0; gpo <= 0; gpi_s <= 0;
+            ram_ack <= 1'b0; per_ack <= 1'b0; per_rdata <= 0;
+        end else begin
+            timer <= timer + 32'd1;
+            gpi_s <= gpio_in;
+            ram_ack <= ram_go;
+            per_ack <= per_go;
+            if (per_go) per_rdata <= c_node ? nrd : rdmux(c_addr[9:2]);
+            if (c_reg_rd && !c_node && c_addr[9:2] == 8'h30) mbox_valid <= 1'b0;
+
+            if (g_we) begin
+                casez (reg_addr)
+                    8'h01: begin done <= 1'b0; ovf <= 1'b0; end
+                    8'h09: resnode <= reg_wdata[4:0];
+                    8'h0C: cpu_run <= reg_wdata[0];
+                    8'h0D: nodesel <= reg_wdata[4:0];
+                    8'h32: begin out0 <= reg_wdata; out_flag <= 1'b1; end
+                    8'h33: out1 <= reg_wdata;
+                    8'h41: if (!uart_busy) begin uart_sh <= {1'b1, reg_wdata[7:0], 1'b0}; uart_bits <= 4'd10; uart_cnt <= 0; end
+                    8'h42: uart_div <= reg_wdata[15:0];
+                    8'h43: gpo <= reg_wdata[7:0];
+                    8'b011?_????: if (reg_addr[4:0] <= NODES) xroute[5*reg_addr[4:0] +: 5] <= reg_wdata[4:0];
+                    default: ;
+                endcase
+            end
+
+            if (s_reg_we) begin
+                case (s_reg_addr)
+                    8'h0C: cpu_run <= s_reg_wdata[0];
+                    8'h30: begin mbox <= s_reg_wdata; mbox_valid <= 1'b1; end
+                    8'h35: out_flag <= 1'b0;
+                    default: ;
+                endcase
+            end
+
+            if (uart_busy) begin
+                if (uart_cnt == uart_div) begin
+                    uart_cnt <= 0; uart_sh <= {1'b1, uart_sh[9:1]}; uart_bits <= uart_bits - 4'd1;
+                end else uart_cnt <= uart_cnt + 16'd1;
+            end
+
+            if (ev_take) ev_valid <= 1'b0;
+            if (ev_wr) begin
+                if (ev_valid && !ev_take) ovf <= 1'b1;
+                else begin ev_valid <= 1'b1; ev_q <= s_ev_push ? s_ev_data[22:0] : c_wdata[22:0]; end
+            end
+            if (eof_in) begin timing <= 1'b1; cyc_cnt <= 0; done <= 1'b0; end
+            else if (timing) cyc_cnt <= cyc_cnt + 32'd1;
+            if (nfdone[resnode]) begin
+                done <= 1'b1; frames <= frames + 32'd1; cycles <= cyc_cnt; timing <= 1'b0;
+            end
+        end
+    end
+endmodule
