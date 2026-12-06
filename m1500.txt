@@ -1,46 +1,46 @@
-Sun Dec  6 01:01:50 UTC 2026
+Sun Dec  6 01:05:11 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:02:36, memory = 1596.46 (MB).                             
-    Completing 70% with 4955 violations.                                        
-    elapsed time = 00:03:23, memory = 1596.46 (MB).                             
-    Completing 80% with 4735 violations.                                        
-    elapsed time = 00:03:38, memory = 1596.46 (MB).                             
-    Completing 90% with 4735 violations.                                        
-    elapsed time = 00:04:28, memory = 1596.46 (MB).                             
-    Completing 100% with 4434 violations.                                       
-    elapsed time = 00:04:44, memory = 1596.46 (MB).                             
-[INFO DRT-0199]   Number of violations = 4434.                                  
-Viol/Layer        mcon   met1    via   met2   met3   met4                       
-Cut Spacing          5      0      1      0      0      0                       
-Metal Spacing        0    748      0     64      7      7                       
-Short                0   3339      1    226     29      7                       
-[INFO DRT-0267] cpu time = 00:09:07, elapsed time = 00:04:45, memory = 1596.46  
-(MB), peak = 1622.03 (MB)                                                       
-Total wire length = 1730982 um.                                                 
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 822454 um.                                    
-Total wire length on LAYER met2 = 687265 um.                                    
-Total wire length on LAYER met3 = 168780 um.                                    
-Total wire length on LAYER met4 = 44883 um.                                     
-Total wire length on LAYER met5 = 7598 um.                                      
-Total number of vias = 218827.                                                  
-Up-via summary (total 218827):                                                  
+Up-via summary (total 221617):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
-            li1    103257                                                       
-           met1    109255                                                       
-           met2      4362                                                       
-           met3      1617                                                       
-           met4       336                                                       
+            li1    103252                                                       
+           met1    110477                                                       
+           met2      5849                                                       
+           met3      1707                                                       
+           met4       332                                                       
 -------------------------                                                       
-               218827                                                           
+               221617                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 4434 violations.                                        
-    elapsed time = 00:00:14, memory = 1596.52 (MB).                             
+[INFO DRT-0267] cpu time = 00:37:43, elapsed time = 00:19:45, memory = 1557.62  
+(MB), peak = 1689.27 (MB)                                                       
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
+[INFO ANT-0002] Found 81 net violations.                                        
+[INFO ANT-0001] Found 84 pin violations.                                        
+[INFO] Running antenna repair iteration 1…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 10                     
+[INFO GRT-0012] Found 113 antenna violations.                                   
+[INFO GRT-0015] Inserted 123 diodes.                                            
++ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
+/work/flow/m1500/runs/ci/45-openroad-detailedrouting/drt-run-1/ak130_1500.drc   
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0165] Start pin access.                                               
