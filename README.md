@@ -79,6 +79,20 @@ AK130-Pico ayrıca sky130 G/Ç hücreleriyle çevrilmiş tam çip olarak serildi
 Çekirdek halkası vccd/vssd padlerine met3 şeritlerle bağlıdır. Kapı düzeyi benzetim padler üzerinden geçer.
 Pad listesi, SPI komutları ve yazmaçlar: [docs/ak130_pico_cip.md](docs/ak130_pico_cip.md). Diğer iki çipin kullanım sayfaları: [docs/ak130_1500_cip.md](docs/ak130_1500_cip.md), [docs/ak130_1000_cip.md](docs/ak130_1000_cip.md).
 
+## Çıkarım süresi ve enerji (kestirim)
+
+Kapı düzeyi benzetimdeki çevrim sayıları ve etkinlik tabanlı güçten türetilmiştir (20 MHz, tipik köşe, 1,8 V); ölçüm değildir.
+Süre, çerçevenin son olayından sonuca kadardır; olayların SPI üzerinden gönderilme süresi dahil değildir.
+
+| Çip, ağ | Çevrim / çerçeve | Süre | Güç | Enerji / çerçeve |
+|---|---|---|---|---|
+| Pico, 8×8 rakam | 1 238 | 62 µs | 2,96 mW | ≈0,18 µJ |
+| Pico, anahtar sözcük | 3 605 | 180 µs | 3,05 mW | ≈0,55 µJ |
+| 1500, MNIST 28×28 (4 işlemci) | 87 937 | 4,4 ms | 13,5 mW | ≈59 µJ |
+
+Güç, işlem yokken de neredeyse aynıdır (Pico'da 2,89 mW'a karşı 2,96 mW): saat kapılama olmadığı için tüketimi saat ağacı ve
+flip-floplar belirler. Akida'nın olay tabanlı güç tasarrufunu yakalamak için saat kapılama gerekir; bu tasarımda yoktur.
+
 ## Sınırlar
 
 - **Pad halkası:** yalnız Pico'da vardır. AK130-1500 ve AK130-1000 çekirdek (makro) düzeyinde serilmiştir; uçları metal iğnelerdir.
