@@ -1,27 +1,9 @@
-Sun Dec  6 23:21:33 UTC 2026
+Sun Dec  6 23:24:55 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0094] Found 1 endpoints with setup violations.                        
-[INFO RSZ-0099] Repairing 1 out of 1 (100.00%) violating endpoints...           
-   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   
-|   TNS      |  Viol  | Worst                                                   
-          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          
 |            | Endpts | Endpt                                                   
 --------------------------------------------------------------------------------
 ------------------------------                                                  
@@ -44,3 +26,21 @@ Endpoint
 ------                                                                          
         0 |       0 |       0 |            0 |    +0.0% |  -5.862 | -6282.480 | 
 g_node[2].u_node/reg_wd[9]                                                      
+       10 |      16 |      27 |            0 |    +0.0% |  -5.535 | -6213.532 | 
+g_node[2].u_node/reg_wd[9]                                                      
+       20 |      52 |      82 |            0 |    +0.0% |  -5.177 | -6103.658 | 
+g_node[2].u_node/reg_wd[20]                                                     
+       30 |      83 |     129 |            0 |    +0.0% |  -5.142 | -6001.755 | 
+g_node[2].u_node/reg_wd[15]                                                     
+       40 |     127 |     213 |            0 |    +0.0% |  -5.108 | -5819.503 | 
+g_node[2].u_node/reg_wd[23]                                                     
+       50 |     145 |     305 |            0 |    +0.0% |  -4.778 | -5655.691 | 
+g_node[2].u_node/reg_wd[25]                                                     
+       60 |     162 |     389 |            0 |    +0.0% |  -4.778 | -5495.742 | 
+g_node[2].u_node/reg_wd[25]                                                     
+       70 |     185 |     501 |            0 |    +0.0% |  -4.778 | -5327.306 | 
+g_node[2].u_node/reg_wd[25]                                                     
+       80 |     200 |     618 |            0 |    +0.0% |  -4.778 | -5266.991 | 
+g_node[2].u_node/reg_wd[25]                                                     
+       90 |     213 |     735 |            0 |    +0.0% |  -4.329 | -5140.432 | 
+g_node[2].u_node/reg_wd[13]                                                     
