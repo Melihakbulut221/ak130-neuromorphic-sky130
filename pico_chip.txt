@@ -1,46 +1,46 @@
-Sun Dec  6 00:14:58 UTC 2026
+Sun Dec  6 01:33:06 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
-                    d_tt_tt_025C_1v80_3v30.lib line 18, library                 
-                    sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_                
-                    1v80_3v30 already exists.                                   
-[00:14:52] WARNING  [STA-1173]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_io/lib/sky130_ef_io__gpiov2_pad_wrappe                
-                    d_tt_tt_025C_1v80_3v30.lib line 33,                         
-                    default_fanout_load is 0.0.                                 
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib'…         
-[00:14:52] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_                
-                    32x256_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading OpenROAD database at                                                    
-'/work/flow/pico_chip/runs/ci/34-openroad-cts/ak130_pico_chip.odb'…             
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[00:14:52] WARNING  [STA-0441] set_output_delay relative to a    openroad.py:314
-                    clock defined on the same port/pin not                      
-                    allowed.                                                    
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
+      200 |       0 |     375 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      210 |       0 |     390 |            0 |    +0.4% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      220 |       0 |     400 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      230 |       0 |     412 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      240 |       0 |     423 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      250 |       0 |     434 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      260 |       0 |     448 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      270 |       0 |     458 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      280 |       0 |     468 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      290 |       0 |     479 |            0 |    +0.5% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      300 |       0 |     492 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      310 |       0 |     499 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      320 |       0 |     508 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      330 |       0 |     514 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      340 |       0 |     521 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      350 |       0 |     526 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      360 |       0 |     530 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      370 |       0 |     536 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      380 |       0 |     544 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
+      390 |       0 |     550 |            0 |    +0.6% |   0.008 |   0.000 |   
+_9640_/D                                                                        
