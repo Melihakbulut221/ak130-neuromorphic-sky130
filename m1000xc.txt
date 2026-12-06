@@ -1,46 +1,46 @@
-Sun Dec  6 18:15:21 UTC 2026
+Sun Dec  6 18:18:42 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     5940 |     442 |    4726 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     5950 |     442 |    4761 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     5960 |     442 |    4791 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     5970 |     442 |    4820 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     5980 |     442 |    4848 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     5990 |     442 |    4879 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6000 |     442 |    4911 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6010 |     442 |    4948 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6020 |     442 |    4977 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6030 |     442 |    5011 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6040 |     442 |    5037 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6050 |     442 |    5058 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6060 |     442 |    5082 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6070 |     442 |    5110 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6080 |     442 |    5130 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6090 |     442 |    5149 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6100 |     442 |    5165 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6110 |     442 |    5178 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6120 |     442 |    5198 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
-     6130 |     442 |    5223 |            0 |    +0.1% |  -0.339 |  -0.590 |   
-_22447_/D                                                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 50 -verbose -allow_congestion             
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 182                                                     
+[INFO GRT-0004] Blockages: 97084                                                
+[INFO GRT-0019] Found 769 clock nets.                                           
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 11                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal   21670997      14432806          33.40%                  
+met2       Vertical     20151491      13409023          33.46%                  
+met3       Horizontal   13972552       9601857          31.28%                  
+met4       Vertical     10149029       6112295          39.77%                  
+met5       Horizontal    2665254       1382849          48.12%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
