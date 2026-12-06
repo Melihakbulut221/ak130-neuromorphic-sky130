@@ -1,46 +1,46 @@
-Sun Dec  6 23:18:12 UTC 2026
+Sun Dec  6 23:21:33 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
- Level 6                                                                        
-    Direction: Vertical                                                         
-    Sinks per sub-region: 6                                                     
-    Sub-region size: 95.6403 X 88.0750                                          
-[INFO CTS-0034]     Segment length (rounded): 44.                               
-[INFO CTS-0032]  Stop criterion found. Max number of sinks is 10.               
-[INFO CTS-0035]  Number of sinks covered: 374.                                  
-[INFO CTS-0018]     Created 189 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 21.            
-[INFO CTS-0015]     Created 189 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 4:86, 5:10,     
-6:6..                                                                           
-[INFO CTS-0017]     Max level of the clock tree: 4.                             
-[INFO CTS-0018]     Created 561 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 22.            
-[INFO CTS-0015]     Created 561 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 2:9, 3:23, 4:22,
-5:32, 6:36, 7:67, 8:82, 9:71, 10:15, 11:3..                                     
-[INFO CTS-0017]     Max level of the clock tree: 6.                             
-[INFO CTS-0098] Clock net "clk"                                                 
-[INFO CTS-0099]  Sinks 344                                                      
-[INFO CTS-0100]  Leaf buffers 86                                                
-[INFO CTS-0101]  Average sink wire length 26923.01 um                           
-[INFO CTS-0102]  Path depth 21 - 21                                             
-[INFO CTS-0207]  Dummy loads inserted 51                                        
-[INFO CTS-0098] Clock net "clk_regs"                                            
-[INFO CTS-0099]  Sinks 2423                                                     
-[INFO CTS-0100]  Leaf buffers 296                                               
-[INFO CTS-0101]  Average sink wire length 10333.64 um                           
-[INFO CTS-0102]  Path depth 21 - 22                                             
-[INFO CTS-0207]  Dummy loads inserted 221                                       
-[INFO CTS-0033] Balancing latency for clock clk                                 
-[INFO CTS-0036]  inserted 4 delay buffers                                       
-[INFO CTS-0037] Total number of delay buffers: 4                                
-[INFO] Repairing long wires on clock nets…                                      
-[INFO RSZ-0058] Using max wire length 5977um.                                   
-[INFO RSZ-0047] Found 8 long wires.                                             
-[INFO RSZ-0048] Inserted 30 buffers in 8 nets.                                  
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_timing -verbose -setup -setup_margin                                   
+0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
+50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0094] Found 1 endpoints with setup violations.                        
+[INFO RSZ-0099] Repairing 1 out of 1 (100.00%) violating endpoints...           
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   
+|   TNS      |  Viol  | Worst                                                   
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          
+|            | Endpts | Endpt                                                   
+--------------------------------------------------------------------------------
+------------------------------                                                  
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.145 
+|       -0.1 |      1 | busy                                                    
+        3 |       0 |       2 |        0 |      0 |     0 |    +0.0% |    0.265 
+|        0.0 |      0 | busy                                                    
+    final |       0 |       2 |        0 |      0 |     0 |    +0.0% |    0.265 
+|        0.0 |      0 | busy                                                    
+--------------------------------------------------------------------------------
+------------------------------                                                  
+[INFO RSZ-0051] Resized 2 instances: 2 up, 0 up match, 0 down, 0 VT             
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 6840 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -5.862 | -6282.480 | 
+g_node[2].u_node/reg_wd[9]                                                      
