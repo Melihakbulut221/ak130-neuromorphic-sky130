@@ -194,3 +194,33 @@ Threshold for Threshold-surpassing long wires is not set. The checker will be sk
 [STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
 [STA-0441] set_output_delay relative to a clock defined on the same port/pin not allowed.
 [STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.
+[STA-1173] /pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_wrapped_tt_tt_025C_1v80_3v30.lib line 33, default_fanout_load is 0.0.
+[STA-0441] set_output_delay relative to a clock defined on the same port/pin not allowed.
+KLAYOUT_ANTENNA_RUNSET is unset. KLayout.Antenna may not be supported for the sky130A PDK. This step will be skipped.
+The KLayout antenna errors metric was not found. Are you sure the relevant step was run?
+KLAYOUT_SEALRING_SCRIPT is unset. KLayout.SealRing may not be supported for the sky130A PDK. This step will be skipped.
+KLAYOUT_FILLER_SCRIPT is unset. KLayout.Filler may not be supported for the sky130A PDK. This step will be skipped.
+KLAYOUT_DENSITY_RUNSET is unset. KLayout.Density may not be supported for the sky130A PDK. This step will be skipped.
+The KLayout density errors metric was not found. Are you sure the relevant step was run?
+473 Magic DRC errors found.
+Max Slew violations found in the following corners:
+* max_ff_n40C_1v95
+* max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ff_n40C_1v95
+* min_ss_100C_1v60
+* min_tt_025C_1v80
+* nom_ff_n40C_1v95
+* nom_ss_100C_1v60
+* nom_tt_025C_1v80
+Max Cap violations found in the following corners:
+* max_ff_n40C_1v95
+* max_ss_100C_1v60
+* max_tt_025C_1v80
+* min_ff_n40C_1v95
+* min_ss_100C_1v60
+* min_tt_025C_1v80
+* nom_ff_n40C_1v95
+* nom_ss_100C_1v60
+* nom_tt_025C_1v80
