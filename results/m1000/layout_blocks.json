@@ -5,43 +5,43 @@
  ],
  "blocks": {
   "Clock tree / buffers": {
-   "cells": 37245,
-   "area_um2": 264746.4,
+   "cells": 82546,
+   "area_um2": 538008.5,
    "color": "#bcbd22"
   },
-  "Processor 3": {
-   "cells": 4038,
-   "area_um2": 41365.9,
-   "color": "#9467bd"
-  },
-  "RISC-V CPU": {
-   "cells": 4966,
-   "area_um2": 63275.7,
-   "color": "#d62728"
-  },
   "Learning": {
-   "cells": 1776,
-   "area_um2": 20325.7,
+   "cells": 1177,
+   "area_um2": 14946.8,
    "color": "#e377c2"
   },
-  "Processor 0": {
-   "cells": 3856,
-   "area_um2": 40821.7,
-   "color": "#1f77b4"
+  "Processor 3": {
+   "cells": 2163,
+   "area_um2": 24372.1,
+   "color": "#9467bd"
   },
   "Processor 2": {
-   "cells": 3677,
-   "area_um2": 37364.6,
+   "cells": 1832,
+   "area_um2": 20749.9,
    "color": "#ff7f0e"
   },
   "Processor 1": {
-   "cells": 3066,
-   "area_um2": 31764.2,
+   "cells": 1801,
+   "area_um2": 20554.7,
    "color": "#2ca02c"
   },
+  "Processor 0": {
+   "cells": 1955,
+   "area_um2": 22611.7,
+   "color": "#1f77b4"
+  },
+  "RISC-V CPU": {
+   "cells": 2994,
+   "area_um2": 38988.6,
+   "color": "#d62728"
+  },
   "SPI port": {
-   "cells": 212,
-   "area_um2": 2860.2,
+   "cells": 219,
+   "area_um2": 3089.2,
    "color": "#8c564b"
   },
   "Event mesh": {
