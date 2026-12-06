@@ -1,9 +1,27 @@
-Sun Dec  6 15:28:10 UTC 2026
+Sun Dec  6 15:31:32 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
+[15:31:18] VERBOSE  Running 'OpenROAD.DetailedPlacement' at         step.py:1138
+                    'runs/ci/34-openroad-detailedplacement'…                    
+[15:31:18] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/34-openroad-detailedplacement/openroad             
+                    -detailedplacement.log'…                                    
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_tt_025C_1v80.lib'…                       
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xb/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.odb'…   
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
 [INFO] Using clock clk…                                                         
 [INFO] Setting output delay to: 10.0                                            
 [INFO] Setting input delay to: 10.0                                             
@@ -12,35 +30,17 @@ warning.log
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     33385           
-     1000 |     +0.0% |      55 |     108 |            71 |     32385           
-     2000 |     +0.0% |     189 |    1226 |           616 |     31385           
-     3000 |     +0.1% |     240 |    2013 |           822 |     30385           
-     4000 |     +0.1% |     278 |    2344 |           884 |     29385           
-     5000 |     +0.1% |     376 |    3107 |          1035 |     28385           
-     6000 |     +0.1% |     614 |    4840 |          1290 |     27385           
-     7000 |     +0.1% |     857 |    5716 |          1563 |     26385           
-     8000 |     +0.2% |     901 |    5829 |          1617 |     25385           
-     9000 |     +0.2% |     910 |    6068 |          1820 |     24385           
-    10000 |     +0.2% |     910 |    6068 |          2091 |     23385           
-    11000 |     +0.2% |     910 |    6068 |          2328 |     22385           
-    12000 |     +0.2% |     910 |    6068 |          2590 |     21385           
-    13000 |     +0.2% |     917 |    6175 |          2805 |     20385           
-    14000 |     +0.2% |     972 |    7278 |          2983 |     19385           
-    15000 |     +0.2% |    1107 |    7663 |          3337 |     18385           
-    16000 |     +0.2% |    1416 |    8402 |          4161 |     17385           
-    17000 |     +0.2% |    1552 |   10816 |          4429 |     16385           
-    18000 |     +0.2% |    1552 |   11445 |          4652 |     15385           
-    19000 |     +0.3% |    1552 |   12096 |          4895 |     14385           
-    20000 |     +0.3% |    1552 |   12777 |          5118 |     13385           
-    21000 |     +0.3% |    1552 |   13577 |          5372 |     12385           
-    22000 |     +0.3% |    1552 |   14197 |          5593 |     11385           
-    23000 |     +0.3% |    1552 |   14995 |          5846 |     10385           
-    24000 |     +0.3% |    1552 |   15651 |          6068 |      9385           
-    25000 |     +0.3% |    1552 |   16351 |          6321 |      8385           
-    26000 |     +0.3% |    1552 |   17061 |          6544 |      7385           
++ detailed_placement -max_displacement  500 100                                 
+Placement Analysis                                                              
+---------------------------------                                               
+total displacement          0.0 u                                               
+average displacement        0.0 u                                               
+max displacement            0.0 u                                               
+original HPWL        23992921.0 u                                               
+legalized HPWL       24034257.4 u                                               
+delta HPWL                    0 %                                               
+                                                                                
+[INFO DPL-0020] Mirrored 11858 instances                                        
+[INFO DPL-0021] HPWL before          24034257.4 u                               
+[INFO DPL-0022] HPWL after           23992921.0 u                               
+[INFO DPL-0023] HPWL delta               -0.2 %                                 
