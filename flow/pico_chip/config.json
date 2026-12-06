@@ -110,5 +110,7 @@
     "PDN_CORE_RING": true,
     "PDN_CORE_RING_CONNECT_TO_PADS": true,
     "PDN_CFG": "dir::pdn_cfg.tcl",
-    "ERROR_ON_ILLEGAL_OVERLAPS": false
+    "ERROR_ON_ILLEGAL_OVERLAPS": false,
+    "PNR_SDC_FILE": "dir::chip.sdc",
+    "SIGNOFF_SDC_FILE": "dir::chip.sdc"
 }
