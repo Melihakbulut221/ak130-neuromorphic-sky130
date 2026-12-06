@@ -108,5 +108,6 @@
         ]
     },
     "PDN_CORE_RING": true,
-    "PDN_CORE_RING_CONNECT_TO_PADS": true
+    "PDN_CORE_RING_CONNECT_TO_PADS": true,
+    "PDN_CFG": "dir::pdn_cfg.tcl"
 }
