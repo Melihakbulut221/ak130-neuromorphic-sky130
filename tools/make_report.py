@@ -2,12 +2,12 @@
 Text processing only: every number comes from files that CI wrote."""
 import json, os, re, html
 
-CHIPS = [('pico', 'AK130-Pico'), ('m1500', 'AK130-1500'), ('m1000', 'AK130-1000'), ('pico_chip', 'Pico tam çip')]
+CHIPS = [('pico', 'AK130-Pico'), ('m1500', 'AK130-1500'), ('m1000', 'AK130-1000'), ('node', '1000X düğümü'), ('m1000x', 'AK130-1000X'), ('pico_chip', 'Pico tam çip')]
 M = {}
 for c, _ in CHIPS:
     f = 'results/%s/metrics_all.json' % c
     M[c] = json.load(open(f)) if os.path.exists(f) else {}
-CH = [(c, n) for c, n in CHIPS if M[c].get('route__drc_errors') is not None or c != 'pico_chip']
+CH = [(c, n) for c, n in CHIPS if M[c].get('route__drc_errors') is not None or c in ('pico', 'm1500', 'm1000')]
 
 
 def g(c, k, fmt='%s', scale=1.0):
@@ -22,7 +22,7 @@ def g(c, k, fmt='%s', scale=1.0):
 
 ROWS = [
     ('Standart hücre', 'design__instance__count__stdcell', '%d', 1),
-    ('SRAM makrosu', 'design__instance__count__macros', '%d', 1),
+    ('Makro', 'design__instance__count__macros', '%d', 1),
     ('Kalıp alanı (mm²)', 'design__die__area', '%.2f', 1e-6),
     ('Tel uzunluğu (m)', 'route__wirelength', '%.2f', 1e-6),
     ('Kurulum payı, tipik köşe (ns)', 'timing__setup__ws__corner:nom_tt_025C_1v80', '%.2f', 1),
