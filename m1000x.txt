@@ -1,46 +1,46 @@
-Sun Dec  6 15:18:55 UTC 2026
+Sun Dec  6 15:22:17 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GPL-0030] Number of bins:                 262144                          
-[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
-[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
-Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
----------------------------------------------------------------                 
-        0 |   0.8859 |  1.896846e+07 |   +0.00% |  4.01e-15 |                   
-       10 |   0.8773 |  1.951498e+07 |   +2.88% |  5.57e-15 |                   
-       20 |   0.8727 |  1.955127e+07 |   +0.19% |  9.01e-15 |                   
-       30 |   0.8731 |  1.954093e+07 |   -0.05% |  1.47e-14 |                   
-       40 |   0.8750 |  1.954065e+07 |   -0.00% |  2.39e-14 |                   
-       50 |   0.8789 |  1.954094e+07 |   +0.00% |  3.90e-14 |                   
-       60 |   0.8825 |  1.953375e+07 |   -0.04% |  6.34e-14 |                   
-       70 |   0.8852 |  1.951851e+07 |   -0.08% |  1.03e-13 |                   
-       80 |   0.8863 |  1.950148e+07 |   -0.09% |  1.68e-13 |                   
-       90 |   0.8874 |  1.948595e+07 |   -0.08% |  2.74e-13 |                   
-      100 |   0.8886 |  1.947404e+07 |   -0.06% |  4.47e-13 |                   
-      110 |   0.8890 |  1.947031e+07 |   -0.02% |  7.28e-13 |                   
-      120 |   0.8892 |  1.947970e+07 |   +0.05% |  1.18e-12 |                   
-      130 |   0.8881 |  1.950688e+07 |   +0.14% |  1.92e-12 |                   
-      140 |   0.8869 |  1.957584e+07 |   +0.35% |  3.11e-12 |                   
-      150 |   0.8850 |  1.968624e+07 |   +0.56% |  5.01e-12 |                   
-      160 |   0.8832 |  1.981596e+07 |   +0.66% |  8.04e-12 |                   
-      170 |   0.8820 |  1.987618e+07 |   +0.30% |  1.30e-11 |                   
-      180 |   0.8815 |  1.991059e+07 |   +0.17% |  2.11e-11 |                   
-      190 |   0.8778 |  1.995896e+07 |   +0.24% |  3.42e-11 |                   
-      200 |   0.8500 |  1.996235e+07 |   +0.02% |  5.56e-11 |                   
-      210 |   0.8120 |  2.001059e+07 |   +0.24% |  9.02e-11 |                   
-      220 |   0.7560 |  2.002679e+07 |   +0.08% |  1.47e-10 |                   
-      230 |   0.6981 |  2.005398e+07 |   +0.14% |  2.38e-10 |                   
-      240 |   0.6193 |  2.006290e+07 |   +0.04% |  3.87e-10 |                   
-[INFO GPL-0038] Routability snapshot saved at iter = 244                        
-      243 |   0.5987 |  2.005375e+07 |          |           |                   
-      250 |   0.5688 |  1.990901e+07 |   -0.77% |  6.30e-10 |                   
-      260 |   0.5259 |  1.976439e+07 |   -0.73% |  1.03e-09 |                   
-      270 |   0.4827 |  1.957584e+07 |   -0.95% |  1.67e-09 |                   
-      280 |   0.4346 |  1.939815e+07 |   -0.91% |  2.72e-09 |                   
-      290 |   0.3833 |  1.923395e+07 |   -0.85% |  4.44e-09 |                   
-      300 |   0.3290 |  1.902643e+07 |   -1.08% |  7.01e-09 |                   
-      310 |   0.2991 |  1.896309e+07 |   -0.33% |  1.03e-08 |                   
-[INFO GPL-0040] Routability iteration: 1                                        
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[15:20:33] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
+[15:20:33] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
+                    _1v95.lib line 1, library ak_node already                   
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…        
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
+[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |     33385           
+     1000 |     +0.0% |      42 |      95 |            67 |     32385           
+     2000 |     +0.0% |     177 |    1092 |           608 |     31385           
