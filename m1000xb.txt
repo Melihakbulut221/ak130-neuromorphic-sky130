@@ -1,46 +1,46 @@
-Sun Dec  6 15:38:15 UTC 2026
+Sun Dec  6 15:41:37 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 4672 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -3.632 | -2036.243 | 
-g_node[2].u_node/reg_wd[23]                                                     
-       10 |      17 |      45 |            0 |    +0.0% |  -3.177 | -1954.719 | 
-g_node[2].u_node/reg_wd[22]                                                     
-       20 |      45 |     124 |            0 |    +0.0% |  -3.084 | -1843.052 | 
-g_node[7].u_node/reg_wd[17]                                                     
-       30 |      52 |     195 |            0 |    +0.0% |  -2.894 | -1815.582 | 
-g_node[2].u_node/reg_wd[26]                                                     
-       40 |      79 |     259 |            0 |    +0.0% |  -2.857 | -1731.678 | 
-g_node[2].u_node/reg_wd[15]                                                     
-       50 |      97 |     342 |            0 |    +0.0% |  -2.857 | -1665.197 | 
-g_node[2].u_node/reg_wd[14]                                                     
-       60 |     105 |     406 |            0 |    +0.0% |  -2.857 | -1643.487 | 
-g_node[2].u_node/reg_wd[14]                                                     
-       70 |     123 |     490 |            0 |    +0.0% |  -2.713 | -1584.015 | 
-g_node[2].u_node/reg_wd[26]                                                     
-       80 |     132 |     560 |            0 |    +0.0% |  -2.713 | -1548.609 | 
-g_node[2].u_node/reg_wd[26]                                                     
        90 |     140 |     626 |            0 |    +0.0% |  -2.713 | -1517.025 | 
 g_node[2].u_node/reg_wd[26]                                                     
       100 |     146 |     707 |            0 |    +0.0% |  -2.713 | -1475.633 | 
 g_node[2].u_node/reg_wd[26]                                                     
+      110 |     149 |     766 |            0 |    +0.0% |  -2.713 | -1441.917 | 
+g_node[2].u_node/reg_wd[26]                                                     
+      120 |     156 |     827 |            0 |    +0.0% |  -2.329 | -1409.020 | 
+g_node[12].u_node/p2_rdata[13]                                                  
+      130 |     162 |     910 |            0 |    +0.0% |  -2.277 | -1370.931 | 
+g_node[1].u_node/p3_rdata[0]                                                    
+      140 |     166 |     982 |            0 |    +0.0% |  -2.277 | -1345.743 | 
+g_node[1].u_node/p3_rdata[0]                                                    
+      150 |     169 |    1059 |            0 |    +0.0% |  -2.214 | -1318.029 | 
+g_node[6].u_node/p0_rdata[3]                                                    
+      160 |     170 |    1127 |            0 |    +0.0% |  -2.186 | -1303.930 | 
+g_node[7].u_node/p3_rdata[0]                                                    
+      170 |     171 |    1176 |            0 |    +0.0% |  -2.175 | -1286.792 | 
+g_node[7].u_node/eo_ready                                                       
+      180 |     178 |    1250 |            0 |    +0.0% |  -2.175 | -1263.382 | 
+g_node[7].u_node/eo_ready                                                       
+      190 |     180 |    1312 |            0 |    +0.0% |  -2.175 | -1224.038 | 
+g_node[7].u_node/eo_ready                                                       
+      200 |     183 |    1392 |            0 |    +0.0% |  -2.175 | -1203.576 | 
+g_node[7].u_node/eo_ready                                                       
+      210 |     186 |    1435 |            0 |    +0.0% |  -2.175 | -1155.613 | 
+g_node[7].u_node/eo_ready                                                       
+      220 |     187 |    1468 |            0 |    +0.0% |  -2.175 | -1130.558 | 
+g_node[7].u_node/eo_ready                                                       
+      230 |     188 |    1513 |            0 |    +0.0% |  -2.175 | -1105.284 | 
+g_node[7].u_node/eo_ready                                                       
+      240 |     190 |    1564 |            0 |    +0.0% |  -2.175 | -1077.600 | 
+g_node[7].u_node/eo_ready                                                       
+      250 |     193 |    1597 |            0 |    +0.0% |  -2.175 | -1045.049 | 
+g_node[7].u_node/eo_ready                                                       
+      260 |     196 |    1672 |            0 |    +0.0% |  -2.175 | -1013.929 | 
+g_node[7].u_node/eo_ready                                                       
+      270 |     196 |    1723 |            0 |    +0.0% |  -2.175 | -1000.594 | 
+g_node[7].u_node/eo_ready                                                       
+      280 |     197 |    1780 |            0 |    +0.0% |  -2.175 | -965.521 |  
+g_node[7].u_node/eo_ready                                                       
