@@ -1,6 +1,7 @@
 """Markdown table of the sign-off numbers in results/<chip>/metrics_all.json."""
 import json, os
-chips = [('pico', 'AK130-Pico'), ('m1500', 'AK130-1500'), ('m1000', 'AK130-1000')]
+chips = [('pico', 'AK130-Pico'), ('m1500', 'AK130-1500'), ('m1000', 'AK130-1000'), ('pico_chip', 'Pico tam çip (pad halkalı)')]
+chips = [c for c in chips if os.path.exists('results/%s/metrics_all.json' % c[0])]
 M = {}
 for c, _ in chips:
     f = 'results/%s/metrics_all.json' % c
