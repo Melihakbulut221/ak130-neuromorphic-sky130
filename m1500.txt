@@ -1,46 +1,46 @@
-Sat Dec  5 23:57:51 UTC 2026
+Sun Dec  6 00:15:07 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     3160 |      72 |    8231 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3170 |      72 |    8264 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3180 |      72 |    8288 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3190 |      72 |    8309 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3200 |      72 |    8333 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3210 |      72 |    8357 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3220 |      72 |    8380 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3230 |      72 |    8407 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3240 |      72 |    8429 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3250 |      72 |    8449 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3260 |      72 |    8467 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3270 |      72 |    8490 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3280 |      72 |    8510 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3290 |      72 |    8529 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3300 |      72 |    8548 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3310 |      72 |    8566 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3320 |      72 |    8584 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3330 |      72 |    8602 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3340 |      72 |    8620 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
-     3350 |      72 |    8640 |            0 |    +1.7% |   0.129 |   0.000 |   
-_36599_/D                                                                       
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[00:15:00] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing models for corner min_ff_n40C_1v95…                              
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[00:15:00] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[00:15:01] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading OpenROAD database at                                                    
+'/work/flow/m1500/runs/ci/28-openroad-globalplacement/ak130_1500.odb'…          
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 29 sky130_fd_sc_hd__buf_1 input buffers.               
+[INFO RSZ-0028] Inserted 29 sky130_fd_sc_hd__buf_1 output buffers.              
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
