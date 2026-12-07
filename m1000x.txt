@@ -1,46 +1,46 @@
-Mon Dec  7 02:06:06 UTC 2026
+Mon Dec  7 02:08:14 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 2797483.                          
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 796539.                          
-[INFO DRT-0033] via shape region query size = 256410.                           
-[INFO DRT-0033] met2 shape region query size = 162645.                          
-[INFO DRT-0033] via2 shape region query size = 205128.                          
-[INFO DRT-0033] met3 shape region query size = 187576.                          
-[INFO DRT-0033] via3 shape region query size = 205128.                          
-[INFO DRT-0033] met4 shape region query size = 106580.                          
-[INFO DRT-0033] via4 shape region query size = 12258.                           
-[INFO DRT-0033] met5 shape region query size = 12514.                           
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0076]   Complete 4000 pins.                                           
-[INFO DRT-0076]   Complete 5000 pins.                                           
-[INFO DRT-0076]   Complete 6000 pins.                                           
-[INFO DRT-0076]   Complete 7000 pins.                                           
-[INFO DRT-0076]   Complete 8000 pins.                                           
-[INFO DRT-0076]   Complete 9000 pins.                                           
-[INFO DRT-0076]   Complete 10000 pins.                                          
-[INFO DRT-0076]   Complete 20000 pins.                                          
-[INFO DRT-0078]   Complete 25633 pins.                                          
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 268 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
-[INFO DRT-0082]   Complete 30000 groups.                                        
+     2030 |     856 |    9958 |            0 |    +0.1% |  -2.992 | -428.363 |  
+g_node[7].u_node/eo_ready                                                       
+     2040 |     865 |    9990 |            0 |    +0.1% |  -2.992 | -420.659 |  
+g_node[7].u_node/eo_ready                                                       
+     2050 |     869 |   10037 |            0 |    +0.1% |  -2.992 | -413.577 |  
+g_node[7].u_node/eo_ready                                                       
+     2060 |     882 |   10112 |            0 |    +0.1% |  -2.992 | -400.394 |  
+g_node[7].u_node/eo_ready                                                       
+     2070 |     895 |   10153 |            0 |    +0.1% |  -2.992 | -389.619 |  
+g_node[7].u_node/eo_ready                                                       
+     2080 |     908 |   10186 |            0 |    +0.1% |  -2.992 | -376.044 |  
+g_node[7].u_node/eo_ready                                                       
+     2090 |     912 |   10211 |            0 |    +0.1% |  -2.992 | -365.617 |  
+g_node[7].u_node/eo_ready                                                       
+     2100 |     912 |   10248 |            0 |    +0.1% |  -2.992 | -360.022 |  
+g_node[7].u_node/eo_ready                                                       
+     2110 |     921 |   10286 |            0 |    +0.1% |  -2.992 | -352.342 |  
+g_node[7].u_node/eo_ready                                                       
+     2120 |     924 |   10312 |            0 |    +0.1% |  -2.992 | -348.497 |  
+g_node[7].u_node/eo_ready                                                       
+     2130 |     925 |   10346 |            0 |    +0.1% |  -2.992 | -341.878 |  
+g_node[7].u_node/eo_ready                                                       
+     2140 |     934 |   10390 |            0 |    +0.1% |  -2.992 | -329.546 |  
+g_node[7].u_node/eo_ready                                                       
+     2150 |     940 |   10437 |            0 |    +0.1% |  -2.992 | -321.343 |  
+g_node[7].u_node/eo_ready                                                       
+     2160 |     942 |   10468 |            0 |    +0.1% |  -2.992 | -319.710 |  
+g_node[7].u_node/eo_ready                                                       
+     2170 |     949 |   10521 |            0 |    +0.1% |  -2.992 | -311.714 |  
+g_node[7].u_node/eo_ready                                                       
+     2180 |     950 |   10555 |            0 |    +0.1% |  -2.992 | -309.432 |  
+g_node[7].u_node/eo_ready                                                       
+     2190 |     952 |   10591 |            0 |    +0.1% |  -2.992 | -308.642 |  
+g_node[7].u_node/eo_ready                                                       
+     2200 |     958 |   10639 |            0 |    +0.1% |  -2.992 | -301.336 |  
+g_node[7].u_node/eo_ready                                                       
+     2210 |     962 |   10659 |            0 |    +0.1% |  -2.992 | -292.985 |  
+g_node[7].u_node/eo_ready                                                       
+     2220 |     970 |   10736 |            0 |    +0.1% |  -2.992 | -281.798 |  
+g_node[7].u_node/eo_ready                                                       
