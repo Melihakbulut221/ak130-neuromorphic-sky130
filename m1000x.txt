@@ -1,46 +1,46 @@
-Mon Dec  7 18:29:29 UTC 2026
+Mon Dec  7 18:29:37 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with g_node\[8\].g_m\[0\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram                 
-.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram                 
-.*u_sram.* matched with u_ram.u_sram0                                           
-.*u_sram.* matched with u_ram.u_sram1                                           
-.*u_node matched with g_node\[0\].u_node                                        
-.*u_node matched with g_node\[10\].u_node                                       
-.*u_node matched with g_node\[11\].u_node                                       
-.*u_node matched with g_node\[12\].u_node                                       
-.*u_node matched with g_node\[13\].u_node                                       
-.*u_node matched with g_node\[14\].u_node                                       
-.*u_node matched with g_node\[15\].u_node                                       
-.*u_node matched with g_node\[16\].u_node                                       
-.*u_node matched with g_node\[17\].u_node                                       
-.*u_node matched with g_node\[18\].u_node                                       
-.*u_node matched with g_node\[19\].u_node                                       
-.*u_node matched with g_node\[1\].u_node                                        
-.*u_node matched with g_node\[2\].u_node                                        
-.*u_node matched with g_node\[3\].u_node                                        
-.*u_node matched with g_node\[4\].u_node                                        
-.*u_node matched with g_node\[5\].u_node                                        
-.*u_node matched with g_node\[6\].u_node                                        
-.*u_node matched with g_node\[7\].u_node                                        
-.*u_node matched with g_node\[8\].u_node                                        
-.*u_node matched with g_node\[9\].u_node                                        
-[INFO ODB-0403] 19507684 connections made, 0 conflicts skipped.                 
-Updating metrics…                                                               
+     2150 |     496 |    6760 |            0 |    +0.1% |  -6.081 | -30.789 |   
+_23260_/SET_B                                                                   
+     2160 |     496 |    6768 |            0 |    +0.1% |  -6.081 | -30.328 |   
+_23260_/SET_B                                                                   
+     2170 |     496 |    6794 |            0 |    +0.1% |  -6.081 | -29.495 |   
+_23260_/SET_B                                                                   
+     2180 |     496 |    6800 |            0 |    +0.1% |  -6.081 | -29.234 |   
+_23260_/SET_B                                                                   
+     2190 |     496 |    6805 |            0 |    +0.1% |  -6.081 | -29.234 |   
+_23260_/SET_B                                                                   
+     2200 |     496 |    6815 |            0 |    +0.1% |  -6.081 | -28.257 |   
+_23260_/SET_B                                                                   
+     2210 |     496 |    6834 |            0 |    +0.1% |  -6.081 | -27.824 |   
+_23260_/SET_B                                                                   
+     2220 |     496 |    6840 |            0 |    +0.1% |  -6.081 | -27.717 |   
+_23260_/SET_B                                                                   
+     2230 |     497 |    6864 |            0 |    +0.1% |  -6.081 | -26.834 |   
+_23260_/SET_B                                                                   
+     2240 |     498 |    6894 |            0 |    +0.1% |  -6.081 | -24.956 |   
+_23260_/SET_B                                                                   
+     2250 |     498 |    6911 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2260 |     498 |    6935 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2270 |     498 |    6951 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2280 |     498 |    6980 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2290 |     498 |    6998 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2300 |     498 |    7011 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2310 |     498 |    7029 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2320 |     498 |    7043 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2330 |     498 |    7067 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2340 |     498 |    7084 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
