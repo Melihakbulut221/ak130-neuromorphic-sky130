@@ -6,7 +6,7 @@ and a band along the bottom of the tile array.  With rows over the whole die the
 16.4 million filler cells, and filler insertion runs out of memory."""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-VAR = sys.argv[1] if len(sys.argv) > 1 else ""      # "b": no antenna repair in global routing, more passes after detailed routing
+VAR = sys.argv[1] if len(sys.argv) > 1 else ""      # "b": no antenna repair at all (fallback: OpenROAD's repair has crashed with GRT-0183 on this chip)
 OUT = HERE + VAR
 COLS, ROWS, TW, TH = 5, 4, 2600, 2200
 XW, XN, XP, SP = 120, 1000, 1840, 520          # x of the weight SRAMs, the node, the potential SRAMs; SRAM pitch in y
@@ -83,7 +83,7 @@ cfg = {
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
     "GRT_ALLOW_CONGESTION": True, "GRT_OVERFLOW_ITERS": 15,
-    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 8 if VAR else 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 0 if VAR else 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
 }
 json.dump(cfg, open(os.path.join(OUT, "config.json"), "w"), indent=1)
 # black-box header of the node macro (lint and synthesis)
