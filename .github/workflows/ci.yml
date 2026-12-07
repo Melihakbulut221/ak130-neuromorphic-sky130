@@ -209,7 +209,7 @@ jobs:
             done ) > /dev/null 2>&1 &
           docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.chip }} \
             ghcr.io/librelane/librelane:3.0.17 \
-            librelane --pdk-root /pdk --pdk sky130A --run-tag ci --from $(cat flow/${{ matrix.chip }}/split_from) $(cat flow/${{ matrix.chip }}/args 2>/dev/null) config.json > flow.log 2>&1 || echo "FLOW FAILED"
+            librelane --pdk-root /pdk --pdk sky130A --run-tag ci --from $(cat flow/${{ matrix.chip }}/split_from) $(cat flow/${{ matrix.chip }}/args flow/${{ matrix.chip }}/args2 2>/dev/null) config.json > flow.log 2>&1 || echo "FLOW FAILED"
           tail -120 flow.log
           sudo chown -R $USER flow ~/pdk
       - name: summary
