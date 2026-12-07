@@ -1,46 +1,46 @@
-Mon Dec  7 17:49:19 UTC 2026
+Mon Dec  7 17:52:40 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     7000 |     +0.1% |     800 |    5494 |          1510 |     26385           
-     8000 |     +0.1% |     843 |    5585 |          1561 |     25385           
-     9000 |     +0.1% |     850 |    5777 |          1767 |     24385           
-    10000 |     +0.1% |     850 |    5777 |          2038 |     23385           
-    11000 |     +0.1% |     850 |    5777 |          2275 |     22385           
-    12000 |     +0.1% |     850 |    5777 |          2537 |     21385           
-    13000 |     +0.1% |     857 |    5838 |          2752 |     20385           
-    14000 |     +0.2% |     903 |    6791 |          2923 |     19385           
-    15000 |     +0.2% |    1040 |    7143 |          3280 |     18385           
-    16000 |     +0.2% |    1364 |    7880 |          4117 |     17385           
-    17000 |     +0.2% |    1495 |   10221 |          4411 |     16385           
-    18000 |     +0.2% |    1495 |   10857 |          4634 |     15385           
-    19000 |     +0.2% |    1495 |   11499 |          4863 |     14385           
-    20000 |     +0.3% |    1495 |   12169 |          5086 |     13385           
-    21000 |     +0.3% |    1495 |   12968 |          5340 |     12385           
-    22000 |     +0.3% |    1495 |   13593 |          5561 |     11385           
-    23000 |     +0.3% |    1495 |   14390 |          5814 |     10385           
-    24000 |     +0.3% |    1495 |   15056 |          6037 |      9385           
-    25000 |     +0.3% |    1495 |   15785 |          6290 |      8385           
-    26000 |     +0.3% |    1495 |   16498 |          6513 |      7385           
-    27000 |     +0.3% |    1495 |   17350 |          6767 |      6385           
-    28000 |     +0.3% |    1495 |   17979 |          6989 |      5385           
-    29000 |     +0.3% |    1495 |   18785 |          7243 |      4385           
-    30000 |     +0.3% |    1495 |   19470 |          7466 |      3385           
-    31000 |     +0.4% |    1530 |   20450 |          7651 |      2385           
-    32000 |     +0.4% |    1530 |   20673 |          7757 |      1385           
-    33000 |     +0.4% |    1579 |   20872 |          7810 |       385           
-    final |     +0.4% |    1579 |   20872 |          7810 |         0           
----------------------------------------------------------------------           
-[INFO RSZ-0034] Found 5051 slew violations.                                     
-[INFO RSZ-0035] Found 525 fanout violations.                                    
-[INFO RSZ-0036] Found 4475 capacitance violations.                              
-[INFO RSZ-0039] Resized 1579 instances.                                         
-[INFO RSZ-0038] Inserted 20872 buffers in 7810 nets.                            
-[INFO RSZ-0042] Inserted 163 tie sky130_fd_sc_hd__conb_1 instances.             
-[INFO RSZ-0042] Inserted 320 tie sky130_fd_sc_hd__conb_1 instances.             
-[17:48:53] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
- VGND                                                                           
- VPWR                                                                           
-+ detailed_placement -max_displacement  2000 1000                               
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[17:51:54] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
+[17:51:54] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
+                    _1v95.lib line 1, library ak_node already                   
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.odb'…                    
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_timing -verbose -setup -setup_margin                                   
+0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
+50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0098] No setup violations found                                       
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 5399 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
