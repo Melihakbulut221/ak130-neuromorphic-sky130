@@ -1,46 +1,46 @@
-Mon Dec  7 21:14:54 UTC 2026
+Mon Dec  7 21:18:15 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 100% with 6 violations.                                          
-    elapsed time = 00:00:00, memory = 5537.67 (MB).                             
-[INFO DRT-0199]   Number of violations = 6.                                     
-Viol/Layer        met1   met4                                                   
-Metal Spacing        0      2                                                   
-Short                1      3                                                   
-[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 5537.67  
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 5537.67  
 (MB), peak = 5586.92 (MB)                                                       
-Total wire length = 29343533 um.                                                
+Total wire length = 29343572 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 13850561 um.                                  
-Total wire length on LAYER met2 = 11564802 um.                                  
-Total wire length on LAYER met3 = 2622533 um.                                   
-Total wire length on LAYER met4 = 1246459 um.                                   
-Total wire length on LAYER met5 = 59176 um.                                     
-Total number of vias = 649465.                                                  
-Up-via summary (total 649465):                                                  
+Total wire length on LAYER met1 = 13850551 um.                                  
+Total wire length on LAYER met2 = 11564819 um.                                  
+Total wire length on LAYER met3 = 2622550 um.                                   
+Total wire length on LAYER met4 = 1246453 um.                                   
+Total wire length on LAYER met5 = 59197 um.                                     
+Total number of vias = 649473.                                                  
+Up-via summary (total 649473):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
             li1    234329                                                       
-           met1    328388                                                       
-           met2     57893                                                       
-           met3     28265                                                       
-           met4       590                                                       
+           met1    328392                                                       
+           met2     57897                                                       
+           met3     28267                                                       
+           met4       588                                                       
 -------------------------                                                       
-               649465                                                           
+               649473                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 21st stubborn tiles iteration.                            
-    Completing 10% with 6 violations.                                           
-    elapsed time = 00:00:01, memory = 5537.67 (MB).                             
-    Completing 20% with 6 violations.                                           
+[INFO DRT-0195] Start 60th stubborn tiles iteration.                            
+    Completing 10% with 2 violations.                                           
     elapsed time = 00:00:02, memory = 5537.67 (MB).                             
-    Completing 30% with 6 violations.                                           
-    elapsed time = 00:00:03, memory = 5537.67 (MB).                             
-    Completing 40% with 6 violations.                                           
-    elapsed time = 00:00:04, memory = 5537.67 (MB).                             
-    Completing 50% with 6 violations.                                           
-    elapsed time = 00:00:05, memory = 5537.67 (MB).                             
+    Completing 20% with 2 violations.                                           
+    elapsed time = 00:00:07, memory = 5537.67 (MB).                             
+    Completing 30% with 2 violations.                                           
+    elapsed time = 00:00:11, memory = 5537.67 (MB).                             
+    Completing 40% with 2 violations.                                           
+    elapsed time = 00:00:16, memory = 5537.67 (MB).                             
+    Completing 50% with 2 violations.                                           
+    elapsed time = 00:00:23, memory = 5537.67 (MB).                             
+    Completing 60% with 2 violations.                                           
+    elapsed time = 00:00:27, memory = 5537.67 (MB).                             
+    Completing 70% with 2 violations.                                           
+    elapsed time = 00:00:33, memory = 5537.67 (MB).                             
+    Completing 80% with 2 violations.                                           
+    elapsed time = 00:00:37, memory = 5537.67 (MB).                             
