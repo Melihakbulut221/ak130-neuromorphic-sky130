@@ -1,30 +1,9 @@
-Mon Dec  7 15:00:53 UTC 2026
+Mon Dec  7 15:04:15 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[15:00:38] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[15:00:39] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
-[15:00:39] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
                     C_1v95.lib line 1, library ak_node already                  
                     exists.                                                     
@@ -44,3 +23,24 @@ ite-packages/librelane/scripts/base.sdc'…
 + repair_timing -verbose -setup -setup_margin                                   
 0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
 50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0098] No setup violations found                                       
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 5399 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -7.708 | -3503.208 | 
+_23260_/SET_B                                                                   
+       10 |       7 |      23 |            0 |    +0.0% |  -6.081 | -3468.412 | 
+_23260_/SET_B                                                                   
+       20 |      21 |      50 |            0 |    +0.0% |  -6.081 | -3386.188 | 
+_23260_/SET_B                                                                   
+       30 |      63 |     115 |            0 |    +0.0% |  -6.081 | -3228.883 | 
+_23260_/SET_B                                                                   
+       40 |     111 |     199 |            0 |    +0.0% |  -6.081 | -3060.051 | 
+_23260_/SET_B                                                                   
