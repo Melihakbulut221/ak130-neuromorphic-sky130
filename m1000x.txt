@@ -1,46 +1,46 @@
-Mon Dec  7 16:48:54 UTC 2026
+Mon Dec  7 16:52:16 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[16:43:05] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
-                    in net _00068_.                                             
-[16:43:05] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
-                    net _00068_.                                                
-[16:43:05] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
-                    in net _00068_.                                             
-[16:43:05] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
-                    net _00068_.                                                
-[16:43:05] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
-                    in net _00068_.                                             
-[16:43:05] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
-                    net _00068_.                                                
-[16:43:05] WARNING  [EST-0026] Missing route to pin _10117_/Y in openroad.py:314
-                    net _00069_.                                                
-[16:43:05] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
-                    This message will no longer print.                          
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
-[16:47:36] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
-                    congestion) for net: clknet_2_1_4_clk_regs                  
-[INFO GRT-0102] Start extra iteration 1/15                                      
-[INFO GRT-0102] Start extra iteration 2/15                                      
-[INFO GRT-0102] Start extra iteration 3/15                                      
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
+                    'runs/ci/42-odb-diodesonports'…                             
+[16:51:19] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
+                    'Odb.DiodesOnPorts'…                                        
+[16:51:19] INFO     Gating variable for step                   sequential.py:362
+                    'Odb.HeuristicDiodeInsertion' set to                        
+                    'False'- the step will be skipped.                          
+[16:51:19] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
+──────────────────────────────── Antenna Repair ────────────────────────────────
+[16:51:19] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas'…                       
+─────────────────────────────── Diode Insertion ────────────────────────────────
+[16:51:19] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion'…                                            
+[16:51:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion/openroad-diodeinsertion.log'…                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…    
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
+-allow_congestion                                                               
