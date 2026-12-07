@@ -1,46 +1,46 @@
-Mon Dec  7 01:49:19 UTC 2026
+Mon Dec  7 01:51:27 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[01:42:54] WARNING  [EST-0026] Missing route to pin _10124_/Y in openroad.py:314
-                    net _00056_.                                                
-[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
-                    in net _00057_.                                             
-[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
-                    net _00057_.                                                
-[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
-                    in net _00057_.                                             
-[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
-                    net _00057_.                                                
-[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
-                    in net _00057_.                                             
-[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
-                    net _00057_.                                                
-[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
-                    in net _00057_.                                             
-[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
-                    net _00057_.                                                
-[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
-                    in net _00057_.                                             
-[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
-                    net _00057_.                                                
-[01:42:54] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
-                    This message will no longer print.                          
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
+      980 |     601 |    5920 |            0 |    +0.1% |  -3.163 | -1713.281 | 
+g_node[2].u_node/eo_ready                                                       
+      990 |     604 |    6009 |            0 |    +0.1% |  -3.163 | -1689.347 | 
+g_node[2].u_node/eo_ready                                                       
+     1000 |     605 |    6094 |            0 |    +0.1% |  -3.163 | -1674.842 | 
+g_node[2].u_node/eo_ready                                                       
+     1010 |     605 |    6156 |            0 |    +0.1% |  -3.163 | -1648.970 | 
+g_node[2].u_node/eo_ready                                                       
+     1020 |     606 |    6192 |            0 |    +0.1% |  -3.163 | -1611.382 | 
+g_node[2].u_node/eo_ready                                                       
+     1030 |     608 |    6244 |            0 |    +0.1% |  -3.163 | -1565.761 | 
+g_node[2].u_node/eo_ready                                                       
+     1040 |     612 |    6331 |            0 |    +0.1% |  -3.163 | -1506.013 | 
+g_node[2].u_node/eo_ready                                                       
+     1050 |     614 |    6379 |            0 |    +0.1% |  -3.163 | -1499.440 | 
+g_node[2].u_node/eo_ready                                                       
+     1060 |     614 |    6396 |            0 |    +0.1% |  -3.163 | -1481.348 | 
+g_node[2].u_node/eo_ready                                                       
+     1070 |     616 |    6433 |            0 |    +0.1% |  -3.163 | -1457.755 | 
+g_node[2].u_node/eo_ready                                                       
+     1080 |     618 |    6506 |            0 |    +0.1% |  -3.163 | -1440.531 | 
+g_node[2].u_node/eo_ready                                                       
+     1090 |     619 |    6523 |            0 |    +0.1% |  -3.163 | -1434.186 | 
+g_node[2].u_node/eo_ready                                                       
+     1100 |     621 |    6565 |            0 |    +0.1% |  -3.163 | -1427.582 | 
+g_node[2].u_node/eo_ready                                                       
+     1110 |     622 |    6621 |            0 |    +0.1% |  -3.163 | -1393.597 | 
+g_node[2].u_node/eo_ready                                                       
+     1120 |     628 |    6686 |            0 |    +0.1% |  -3.163 | -1360.884 | 
+g_node[2].u_node/eo_ready                                                       
+     1130 |     635 |    6724 |            0 |    +0.1% |  -3.163 | -1333.358 | 
+g_node[2].u_node/eo_ready                                                       
+     1140 |     637 |    6762 |            0 |    +0.1% |  -3.163 | -1298.615 | 
+g_node[2].u_node/eo_ready                                                       
+     1150 |     639 |    6800 |            0 |    +0.1% |  -3.163 | -1281.169 | 
+g_node[2].u_node/eo_ready                                                       
+     1160 |     643 |    6889 |            0 |    +0.1% |  -3.163 | -1268.446 | 
+g_node[2].u_node/eo_ready                                                       
+     1170 |     644 |    6948 |            0 |    +0.1% |  -3.163 | -1254.169 | 
+g_node[2].u_node/eo_ready                                                       
