@@ -1,46 +1,46 @@
-Mon Dec  7 13:42:08 UTC 2026
+Mon Dec  7 13:45:30 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-           met1    124069                                                       
-           met2      6664                                                       
-           met3      1492                                                       
-           met4         0                                                       
--------------------------                                                       
-               249131                                                           
-                                                                                
-                                                                                
-[INFO DRT-0267] cpu time = 00:08:05, elapsed time = 00:02:10, memory = 2193.69  
+[INFO DRT-0035]   Complete met2 (guide).                                        
+[INFO DRT-0035]   Complete via2 (guide).                                        
+[INFO DRT-0035]   Complete met3 (guide).                                        
+[INFO DRT-0035]   Complete via3 (guide).                                        
+[INFO DRT-0035]   Complete met4 (guide).                                        
+[INFO DRT-0035]   Complete via4 (guide).                                        
+[INFO DRT-0035]   Complete met5 (guide).                                        
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
+[INFO DRT-0036] licon guide region query size = 0.                              
+[INFO DRT-0036] li1 guide region query size = 93524.                            
+[INFO DRT-0036] mcon guide region query size = 0.                               
+[INFO DRT-0036] met1 guide region query size = 79100.                           
+[INFO DRT-0036] via guide region query size = 0.                                
+[INFO DRT-0036] met2 guide region query size = 40745.                           
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 2395.                            
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 575.                             
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 0.                               
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 2193.69  
 (MB), peak = 2229.95 (MB)                                                       
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 7 net violations.                                         
-[INFO ANT-0001] Found 8 pin violations.                                         
-[INFO] Running antenna repair iteration 2…                                      
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 10                     
-[INFO GRT-0012] Found 7 antenna violations.                                     
-[INFO GRT-0015] Inserted 8 diodes.                                              
-+ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/node/runs/ci/45-openroad-detailedrouting/drt-run-2/ak_node.drc       
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0078]   Complete 1618 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 201 unique inst patterns.                            
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 134844 vertical wires in 2 frboxes and 81495          
+horizontal wires in 5 frboxes.                                                  
+[INFO DRT-0186] Done with 14142 vertical wires in 2 frboxes and 22236 horizontal
+wires in 5 frboxes.                                                             
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:00:18, elapsed time = 00:00:07, memory = 2193.69  
+(MB), peak = 2229.95 (MB)                                                       
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2193.69  
+(MB), peak = 2229.95 (MB)                                                       
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 0 violations.                                           
+    elapsed time = 00:00:03, memory = 2193.69 (MB).                             
