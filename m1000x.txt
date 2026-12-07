@@ -1,46 +1,46 @@
-Mon Dec  7 02:21:40 UTC 2026
+Mon Dec  7 02:22:54 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     3410 |    1043 |   14145 |            0 |    +0.1% |  -2.521 | -74.891 |   
-_23260_/SET_B                                                                   
-     3420 |    1043 |   14149 |            0 |    +0.1% |  -2.521 | -74.523 |   
-_23260_/SET_B                                                                   
-     3430 |    1043 |   14152 |            0 |    +0.1% |  -2.521 | -74.367 |   
-_23260_/SET_B                                                                   
-     3440 |    1043 |   14157 |            0 |    +0.1% |  -2.521 | -74.210 |   
-_23260_/SET_B                                                                   
-     3450 |    1043 |   14163 |            0 |    +0.1% |  -2.521 | -74.210 |   
-_23260_/SET_B                                                                   
-     3460 |    1043 |   14171 |            0 |    +0.1% |  -2.521 | -73.888 |   
-_23260_/SET_B                                                                   
-     3470 |    1043 |   14171 |            0 |    +0.1% |  -2.521 | -73.888 |   
-_23260_/SET_B                                                                   
-     3480 |    1043 |   14179 |            0 |    +0.1% |  -2.521 | -73.413 |   
-_23260_/SET_B                                                                   
-     3490 |    1043 |   14184 |            0 |    +0.1% |  -2.521 | -73.413 |   
-_23260_/SET_B                                                                   
-     3500 |    1043 |   14195 |            0 |    +0.1% |  -2.521 | -72.817 |   
-_23260_/SET_B                                                                   
-     3510 |    1043 |   14217 |            0 |    +0.1% |  -2.521 | -72.524 |   
-_23260_/SET_B                                                                   
-     3520 |    1043 |   14236 |            0 |    +0.1% |  -2.521 | -71.180 |   
-_23260_/SET_B                                                                   
-     3530 |    1043 |   14239 |            0 |    +0.1% |  -2.521 | -71.112 |   
-_23260_/SET_B                                                                   
-     3540 |    1043 |   14256 |            0 |    +0.1% |  -2.521 | -70.931 |   
-_23260_/SET_B                                                                   
-     3550 |    1043 |   14259 |            0 |    +0.1% |  -2.521 | -70.931 |   
-_23260_/SET_B                                                                   
-     3560 |    1043 |   14261 |            0 |    +0.1% |  -2.521 | -70.931 |   
-_23260_/SET_B                                                                   
-     3570 |    1043 |   14273 |            0 |    +0.1% |  -2.521 | -70.748 |   
-_23260_/SET_B                                                                   
-     3580 |    1043 |   14287 |            0 |    +0.1% |  -2.521 | -70.260 |   
-_23260_/SET_B                                                                   
-     3590 |    1043 |   14302 |            0 |    +0.1% |  -2.521 | -69.980 |   
-_23260_/SET_B                                                                   
-     3600 |    1043 |   14302 |            0 |    +0.1% |  -2.521 | -69.980 |   
-_23260_/SET_B                                                                   
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 53366.                           
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 35111.                           
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 3454.                            
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 1472.88  
+(MB), peak = 1472.39 (MB)                                                       
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 291722 vertical wires in 39 frboxes and 214822        
+horizontal wires in 29 frboxes.                                                 
+[INFO DRT-0186] Done with 44073 vertical wires in 39 frboxes and 49945          
+horizontal wires in 29 frboxes.                                                 
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:05:03, elapsed time = 00:01:40, memory = 3205.67  
+(MB), peak = 3458.11 (MB)                                                       
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3664.69  
+(MB), peak = 3664.23 (MB)                                                       
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 1025 violations.                                        
+    elapsed time = 00:00:31, memory = 3985.99 (MB).                             
+    Completing 20% with 18028 violations.                                       
+    elapsed time = 00:03:29, memory = 4131.09 (MB).                             
+    Completing 30% with 18779 violations.                                       
+    elapsed time = 00:03:54, memory = 4130.96 (MB).                             
+    Completing 40% with 35064 violations.                                       
+    elapsed time = 00:06:46, memory = 4130.96 (MB).                             
+    Completing 50% with 36575 violations.                                       
+    elapsed time = 00:07:20, memory = 4101.23 (MB).                             
+    Completing 60% with 37563 violations.                                       
+    elapsed time = 00:07:50, memory = 4101.23 (MB).                             
+    Completing 70% with 55131 violations.                                       
+    elapsed time = 00:12:09, memory = 4121.78 (MB).                             
+    Completing 80% with 56339 violations.                                       
+    elapsed time = 00:12:39, memory = 4121.78 (MB).                             
