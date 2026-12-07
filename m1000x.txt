@@ -1,46 +1,46 @@
-Mon Dec  7 15:38:20 UTC 2026
+Mon Dec  7 15:41:42 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     6460 |     503 |    3843 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6470 |     503 |    3883 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6480 |     503 |    3923 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6490 |     503 |    3963 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6500 |     503 |    4003 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6510 |     503 |    4043 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6520 |     503 |    4083 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6530 |     503 |    4123 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6540 |     503 |    4163 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6550 |     503 |    4203 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6560 |     503 |    4243 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6570 |     503 |    4281 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6580 |     503 |    4321 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6590 |     503 |    4361 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6600 |     503 |    4400 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6610 |     503 |    4440 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6620 |     503 |    4476 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6630 |     503 |    4513 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6640 |     503 |    4548 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6650 |     503 |    4578 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
+                    'runs/ci/39-openroad-globalrouting'…                        
+[15:41:40] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/39-openroad-globalrouting/openroad-glo             
+                    balrouting.log'…                                            
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.odb'…   
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 15 -verbose -allow_congestion             
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
