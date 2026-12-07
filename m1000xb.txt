@@ -1,46 +1,46 @@
-Mon Dec  7 18:16:50 UTC 2026
+Mon Dec  7 18:19:30 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-      980 |     395 |    4360 |            0 |    +0.0% |  -6.081 | -342.484 |  
-_23260_/SET_B                                                                   
-      990 |     395 |    4375 |            0 |    +0.0% |  -6.081 | -341.245 |  
-_23260_/SET_B                                                                   
-     1000 |     395 |    4384 |            0 |    +0.0% |  -6.081 | -338.868 |  
-_23260_/SET_B                                                                   
-     1010 |     396 |    4425 |            0 |    +0.0% |  -6.081 | -324.010 |  
-_23260_/SET_B                                                                   
-     1020 |     396 |    4446 |            0 |    +0.0% |  -6.081 | -312.129 |  
-_23260_/SET_B                                                                   
-     1030 |     396 |    4474 |            0 |    +0.0% |  -6.081 | -297.998 |  
-_23260_/SET_B                                                                   
-     1040 |     396 |    4486 |            0 |    +0.0% |  -6.081 | -295.258 |  
-_23260_/SET_B                                                                   
-     1050 |     396 |    4531 |            0 |    +0.0% |  -6.081 | -284.299 |  
-_23260_/SET_B                                                                   
-     1060 |     400 |    4567 |            0 |    +0.0% |  -6.081 | -268.567 |  
-_23260_/SET_B                                                                   
-     1070 |     400 |    4585 |            0 |    +0.0% |  -6.081 | -267.135 |  
-_23260_/SET_B                                                                   
-     1080 |     400 |    4610 |            0 |    +0.0% |  -6.081 | -262.113 |  
-_23260_/SET_B                                                                   
-     1090 |     402 |    4637 |            0 |    +0.0% |  -6.081 | -258.690 |  
-_23260_/SET_B                                                                   
-     1100 |     402 |    4658 |            0 |    +0.0% |  -6.081 | -256.445 |  
-_23260_/SET_B                                                                   
-     1110 |     403 |    4678 |            0 |    +0.0% |  -6.081 | -254.824 |  
-_23260_/SET_B                                                                   
-     1120 |     403 |    4697 |            0 |    +0.0% |  -6.081 | -252.012 |  
-_23260_/SET_B                                                                   
-     1130 |     403 |    4719 |            0 |    +0.0% |  -6.081 | -249.620 |  
-_23260_/SET_B                                                                   
-     1140 |     403 |    4730 |            0 |    +0.0% |  -6.081 | -245.715 |  
-_23260_/SET_B                                                                   
-     1150 |     407 |    4768 |            0 |    +0.0% |  -6.081 | -234.491 |  
-_23260_/SET_B                                                                   
-     1160 |     407 |    4770 |            0 |    +0.0% |  -6.081 | -234.491 |  
-_23260_/SET_B                                                                   
-     1170 |     407 |    4803 |            0 |    +0.0% |  -6.081 | -227.339 |  
-_23260_/SET_B                                                                   
+           met3     42837                                                       
+           met4      1815                                                       
+-------------------------                                                       
+               456043                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 61st guides tiles iteration.                              
+    Completing 50% with 7 violations.                                           
+    elapsed time = 00:00:00, memory = 4296.61 (MB).                             
+    Completing 100% with 7 violations.                                          
+    elapsed time = 00:00:00, memory = 4296.61 (MB).                             
+[INFO DRT-0199]   Number of violations = 7.                                     
+Viol/Layer        met5                                                          
+Short                7                                                          
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 4296.61  
+(MB), peak = 4525.73 (MB)                                                       
+Total wire length = 28504039 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9541804 um.                                   
+Total wire length on LAYER met2 = 9283512 um.                                   
+Total wire length on LAYER met3 = 6205718 um.                                   
+Total wire length on LAYER met4 = 3130414 um.                                   
+Total wire length on LAYER met5 = 342589 um.                                    
+Total number of vias = 456043.                                                  
+Up-via summary (total 456043):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    135110                                                       
+           met1    241253                                                       
+           met2     35028                                                       
+           met3     42837                                                       
+           met4      1815                                                       
+-------------------------                                                       
+               456043                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 62nd stubborn tiles iteration.                            
+    Completing 10% with 7 violations.                                           
+    elapsed time = 00:00:29, memory = 4296.61 (MB).                             
