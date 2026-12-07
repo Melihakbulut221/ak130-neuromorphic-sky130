@@ -1,35 +1,9 @@
-Mon Dec  7 14:54:39 UTC 2026
+Mon Dec  7 14:58:01 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[14:53:02] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
-                    _1v95.lib line 1, library ak_node already                   
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000x/runs/ci/35-openroad-cts/ak130_1000x.odb'…                    
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
 + repair_timing -verbose -hold -setup_margin                                    
 0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
 -max_buffer_percent 50.0                                                        
@@ -43,4 +17,30 @@ _23260_/SET_B
        10 |       7 |      23 |            0 |    +0.0% |  -6.081 | -3468.258 | 
 _23260_/SET_B                                                                   
        20 |      21 |      50 |            0 |    +0.0% |  -6.081 | -3386.034 | 
+_23260_/SET_B                                                                   
+       30 |      63 |     115 |            0 |    +0.0% |  -6.081 | -3228.729 | 
+_23260_/SET_B                                                                   
+       40 |     111 |     199 |            0 |    +0.0% |  -6.081 | -3059.906 | 
+_23260_/SET_B                                                                   
+       50 |     130 |     284 |            0 |    +0.0% |  -6.081 | -2892.292 | 
+_23260_/SET_B                                                                   
+       60 |     144 |     388 |            0 |    +0.0% |  -6.081 | -2786.763 | 
+_23260_/SET_B                                                                   
+       70 |     172 |     499 |            0 |    +0.0% |  -6.081 | -2650.426 | 
+_23260_/SET_B                                                                   
+       80 |     193 |     607 |            0 |    +0.0% |  -6.081 | -2529.414 | 
+_23260_/SET_B                                                                   
+       90 |     208 |     748 |            0 |    +0.0% |  -6.081 | -2430.968 | 
+_23260_/SET_B                                                                   
+      100 |     217 |     868 |            0 |    +0.0% |  -6.081 | -2379.770 | 
+_23260_/SET_B                                                                   
+      110 |     223 |     945 |            0 |    +0.0% |  -6.081 | -2360.454 | 
+_23260_/SET_B                                                                   
+      120 |     234 |    1020 |            0 |    +0.0% |  -6.081 | -2337.835 | 
+_23260_/SET_B                                                                   
+      130 |     239 |    1087 |            0 |    +0.0% |  -6.081 | -2319.014 | 
+_23260_/SET_B                                                                   
+      140 |     239 |    1180 |            0 |    +0.0% |  -6.081 | -2268.809 | 
+_23260_/SET_B                                                                   
+      150 |     253 |    1269 |            0 |    +0.0% |  -6.081 | -2216.573 | 
 _23260_/SET_B                                                                   
