@@ -1,46 +1,46 @@
-Mon Dec  7 17:52:34 UTC 2026
+Mon Dec  7 17:53:17 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Metal Spacing        0    902    160     95    111     30                       
-Min Hole             0      1      0      0      0      0                       
-Recheck              0      8      1      0      0      0                       
-Short                0   5377    658    191    143     59                       
-[INFO DRT-0267] cpu time = 00:35:01, elapsed time = 00:09:13, memory = 4184.31  
-(MB), peak = 4220.60 (MB)                                                       
-Total wire length = 28510448 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9561418 um.                                   
-Total wire length on LAYER met2 = 9283600 um.                                   
-Total wire length on LAYER met3 = 6193092 um.                                   
-Total wire length on LAYER met4 = 3129385 um.                                   
-Total wire length on LAYER met5 = 342952 um.                                    
-Total number of vias = 452808.                                                  
-Up-via summary (total 452808):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    135115                                                       
-           met1    240423                                                       
-           met2     32777                                                       
-           met3     42634                                                       
-           met4      1859                                                       
--------------------------                                                       
-               452808                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 2nd optimization iteration.                               
-    Completing 10% with 7716 violations.                                        
-    elapsed time = 00:00:02, memory = 4184.31 (MB).                             
-    Completing 20% with 7491 violations.                                        
-    elapsed time = 00:00:54, memory = 4184.31 (MB).                             
-    Completing 30% with 7453 violations.                                        
-    elapsed time = 00:00:57, memory = 4184.31 (MB).                             
-    Completing 40% with 7121 violations.                                        
-    elapsed time = 00:01:58, memory = 4184.51 (MB).                             
-    Completing 50% with 7024 violations.                                        
-    elapsed time = 00:02:01, memory = 4184.51 (MB).                             
-    Completing 60% with 6979 violations.                                        
-    elapsed time = 00:02:03, memory = 4184.51 (MB).                             
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
+[17:51:32] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_node already                  
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xb/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_timing -verbose -setup -setup_margin                                   
+0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
+50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0098] No setup violations found                                       
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 5399 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -7.708 | -3503.053 | 
+_23260_/SET_B                                                                   
+       10 |       7 |      23 |            0 |    +0.0% |  -6.081 | -3468.257 | 
+_23260_/SET_B                                                                   
+       20 |      21 |      50 |            0 |    +0.0% |  -6.081 | -3386.033 | 
+_23260_/SET_B                                                                   
