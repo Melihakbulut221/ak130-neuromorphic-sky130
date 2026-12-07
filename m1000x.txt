@@ -1,46 +1,46 @@
-Mon Dec  7 02:12:50 UTC 2026
+Mon Dec  7 02:14:57 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0035]   Complete met4 (guide).                                        
-[INFO DRT-0035]   Complete via4 (guide).                                        
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
-[INFO DRT-0036] licon guide region query size = 0.                              
-[INFO DRT-0036] li1 guide region query size = 142183.                           
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 158002.                          
-[INFO DRT-0036] via guide region query size = 0.                                
-[INFO DRT-0036] met2 guide region query size = 114428.                          
-[INFO DRT-0036] via2 guide region query size = 0.                               
-[INFO DRT-0036] met3 guide region query size = 53366.                           
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 35111.                           
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 3454.                            
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 1472.88  
-(MB), peak = 1472.39 (MB)                                                       
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 291722 vertical wires in 39 frboxes and 214822        
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0186] Done with 44073 vertical wires in 39 frboxes and 49945          
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:05:03, elapsed time = 00:01:40, memory = 3205.67  
-(MB), peak = 3458.11 (MB)                                                       
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3664.69  
-(MB), peak = 3664.23 (MB)                                                       
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 1025 violations.                                        
-    elapsed time = 00:00:31, memory = 3985.99 (MB).                             
-    Completing 20% with 18028 violations.                                       
-    elapsed time = 00:03:29, memory = 4131.09 (MB).                             
-    Completing 30% with 18779 violations.                                       
-    elapsed time = 00:03:54, memory = 4130.96 (MB).                             
+     2300 |     985 |   11144 |            0 |    +0.1% |  -2.992 | -230.492 |  
+g_node[7].u_node/eo_ready                                                       
+     2310 |     988 |   11223 |            0 |    +0.1% |  -2.992 | -227.400 |  
+g_node[7].u_node/eo_ready                                                       
+     2320 |     990 |   11306 |            0 |    +0.1% |  -2.992 | -221.338 |  
+g_node[7].u_node/eo_ready                                                       
+     2330 |     991 |   11384 |            0 |    +0.1% |  -2.992 | -214.334 |  
+g_node[7].u_node/eo_ready                                                       
+     2340 |     991 |   11432 |            0 |    +0.1% |  -2.992 | -208.437 |  
+g_node[7].u_node/eo_ready                                                       
+     2350 |     991 |   11495 |            0 |    +0.1% |  -2.992 | -205.405 |  
+g_node[7].u_node/eo_ready                                                       
+     2360 |     993 |   11562 |            0 |    +0.1% |  -2.992 | -200.425 |  
+g_node[7].u_node/eo_ready                                                       
+     2370 |     994 |   11595 |            0 |    +0.1% |  -2.992 | -197.851 |  
+g_node[7].u_node/eo_ready                                                       
+     2380 |     995 |   11666 |            0 |    +0.1% |  -2.992 | -195.546 |  
+g_node[7].u_node/eo_ready                                                       
+     2390 |     995 |   11692 |            0 |    +0.1% |  -2.992 | -194.498 |  
+g_node[7].u_node/eo_ready                                                       
+     2400 |     995 |   11748 |            0 |    +0.1% |  -2.992 | -192.658 |  
+g_node[7].u_node/eo_ready                                                       
+     2410 |     997 |   11804 |            0 |    +0.1% |  -2.992 | -191.600 |  
+g_node[7].u_node/eo_ready                                                       
+     2420 |    1000 |   11869 |            0 |    +0.1% |  -2.992 | -188.855 |  
+g_node[7].u_node/eo_ready                                                       
+     2430 |    1002 |   11918 |            0 |    +0.1% |  -2.992 | -187.217 |  
+g_node[7].u_node/eo_ready                                                       
+     2440 |    1004 |   11991 |            0 |    +0.1% |  -2.992 | -184.542 |  
+g_node[7].u_node/eo_ready                                                       
+     2450 |    1006 |   12052 |            0 |    +0.1% |  -2.992 | -181.084 |  
+g_node[7].u_node/eo_ready                                                       
+     2460 |    1006 |   12095 |            0 |    +0.1% |  -2.992 | -180.049 |  
+g_node[7].u_node/eo_ready                                                       
+     2470 |    1008 |   12142 |            0 |    +0.1% |  -2.992 | -178.277 |  
+g_node[7].u_node/eo_ready                                                       
+     2480 |    1009 |   12175 |            0 |    +0.1% |  -2.992 | -177.015 |  
+g_node[7].u_node/eo_ready                                                       
+     2490 |    1009 |   12226 |            0 |    +0.1% |  -2.992 | -176.165 |  
+g_node[7].u_node/eo_ready                                                       
