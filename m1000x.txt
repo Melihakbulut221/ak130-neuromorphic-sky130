@@ -1,29 +1,38 @@
-Mon Dec  7 01:11:09 UTC 2026
+Mon Dec  7 01:12:22 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+  Tap cell                             201374  251959.15                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            923   12588.32                        
+  Timing Repair Buffer                  46942  370891.96                        
+  Inverter                                542    2054.47                        
+  Clock inverter                          134    2741.38                        
+  Sequential cell                        2202   47011.34                        
+  Multi-Input combinational cell        11264  121571.60                        
+  Total                                329669 65152186.49                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000x/runs/ci/39-openroad-globalrouting/ak130_1000x.odb'…          
+Writing layout to                                                               
+'/work/flow/m1000x/runs/ci/39-openroad-globalrouting/ak130_1000x.def'…          
+──────────────────────────────── Check Antennas ────────────────────────────────
+[01:11:16] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
+                    'runs/ci/40-openroad-checkantennas'…                        
+[01:11:16] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/40-openroad-checkantennas/openroad-che             
+                    ckantennas.log'…                                            
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[01:09:30] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_ff_n40C_1v95.lib'…                        
-[01:09:30] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000x/macro/ak_node__nom_ff_n40C                
-                    _1v95.lib line 1, library ak_node already                   
-                    exists.                                                     
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
 Reading OpenROAD database at                                                    
-'/work/flow/m1000x/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…        
+'/work/flow/m1000x/runs/ci/39-openroad-globalrouting/ak130_1000x.odb'…          
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
@@ -35,12 +44,3 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     33385           
-     1000 |     +0.0% |      57 |     104 |            71 |     32385           
-     2000 |     +0.0% |     196 |    1238 |           632 |     31385           
-     3000 |     +0.1% |     243 |    2026 |           840 |     30385           
