@@ -1,46 +1,46 @@
-Mon Dec  7 01:07:48 UTC 2026
+Mon Dec  7 01:09:00 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GPL-0010] Number of nets:                  32826                          
-[INFO GPL-0011] Number of pins:                  90335                          
-[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 13200.000 9900.000 ) um          
-[INFO GPL-0013] Core BBox: (  5.520 10.880 ) ( 13194.180 9797.440 ) um          
-[INFO GPL-0016] Core area:                  129071612.410 um^2                  
-[INFO GPL-0014] Region name: top-level.                                         
-[INFO GPL-0015] Region area:                129071612.410 um^2                  
-[INFO GPL-0017] Fixed instances area:       115081050.602 um^2                  
-[INFO GPL-0018] Movable instances area:     182294.410 um^2                     
-[INFO GPL-0019] Utilization:                     1.303 %                        
-[INFO GPL-0020] Standard cells area:        182294.410 um^2                     
-[INFO GPL-0021] Large instances area:            0.000 um^2                     
-[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.              
-[INFO GPL-0051] Source of initial instance position counters:                   
-        Odb location = 14040    Core center = 0 Region center = 0               
-[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00015614 HPWL:           
-64507807576                                                                     
-[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00003276 HPWL:           
-56838459014                                                                     
-[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00002061 HPWL:           
-56383112650                                                                     
-[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00001195 HPWL:           
-56245526985                                                                     
-[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000841 HPWL:           
-56183918317                                                                     
-[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
-[INFO GPL-0023] Placement target density:       0.2000                          
-[INFO GPL-0024] Movable insts average area:     12.984 um^2                     
-[INFO GPL-0025] Ideal bin area:                 64.920 um^2                     
-[INFO GPL-0026] Ideal bin count:               1988174                          
-[INFO GPL-0027] Total bin area:             129071612.410 um^2                  
-[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
-[INFO GPL-0029] Bin size (W * H):      12.880 *  9.557 um                       
-[INFO GPL-0030] Number of bins:                1048576                          
-[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
-[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
-Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 182                                                     
+[INFO GRT-0004] Blockages: 96954                                                
+[INFO GRT-0019] Found 786 clock nets.                                           
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 12                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
 ---------------------------------------------------------------                 
-        0 |   0.9575 |  2.071824e+07 |   +0.00% |  4.99e-15 |                   
-       10 |   0.9388 |  2.103108e+07 |   +1.51% |  7.47e-15 |                   
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal   26783319      18346514          31.50%                  
+met2       Vertical     20497923      13658663          33.37%                  
+met3       Horizontal   14084669       9705061          31.09%                  
+met4       Vertical     10020300       6042377          39.70%                  
+met5       Horizontal    2683307       1385221          48.38%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
+[INFO GRT-0102] Start extra iteration 9/15                                      
+[INFO GRT-0102] Start extra iteration 10/15                                     
+[INFO GRT-0102] Start extra iteration 11/15                                     
+[INFO GRT-0102] Start extra iteration 12/15                                     
