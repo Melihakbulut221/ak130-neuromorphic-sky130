@@ -1,46 +1,46 @@
-Mon Dec  7 23:35:03 UTC 2026
+Mon Dec  7 23:38:25 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_csb1                              
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[4] 
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[31]
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[28]
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[0] 
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[30]
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[27]
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[29]
-.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_csb0    
-.*u_sram.* matched with ANTENNA_g_node\[1\].g_m\[0\].u_wmem.g512.u_sram_csb0    
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_csb0    
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_csb0    
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[0]                         
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[0]                         
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[2]                         
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[2]                         
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[3]                         
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[3]                         
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[1]                         
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[1]                         
-.*u_node matched with g_node\[0\].u_node                                        
-.*u_node matched with g_node\[10\].u_node                                       
-.*u_node matched with g_node\[11\].u_node                                       
-.*u_node matched with g_node\[12\].u_node                                       
-.*u_node matched with g_node\[13\].u_node                                       
-.*u_node matched with g_node\[14\].u_node                                       
-.*u_node matched with g_node\[15\].u_node                                       
-.*u_node matched with g_node\[16\].u_node                                       
-.*u_node matched with g_node\[17\].u_node                                       
-.*u_node matched with g_node\[18\].u_node                                       
-.*u_node matched with g_node\[19\].u_node                                       
-.*u_node matched with g_node\[1\].u_node                                        
-.*u_node matched with g_node\[2\].u_node                                        
-.*u_node matched with g_node\[3\].u_node                                        
-.*u_node matched with g_node\[4\].u_node                                        
-.*u_node matched with g_node\[5\].u_node                                        
-.*u_node matched with g_node\[6\].u_node                                        
-.*u_node matched with g_node\[7\].u_node                                        
-.*u_node matched with g_node\[8\].u_node                                        
-.*u_node matched with g_node\[9\].u_node                                        
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                               ┃ Count                    ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                   │ 5300580                  │
+└───────────────────────────────────────────────────┴──────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 847           │
+│ sky130_fd_sc_hd__buf_12                                      │ 7241          │
+│ sky130_fd_sc_hd__buf_2                                       │ 7948          │
+│ sky130_fd_sc_hd__buf_4                                       │ 2712          │
+│ sky130_fd_sc_hd__buf_6                                       │ 133           │
+│ sky130_fd_sc_hd__buf_8                                       │ 562           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 722           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 103           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 17336         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 611           │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 1377          │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[23:37:38] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[23:37:38] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xb/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[23:37:38] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xb/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[23:37:38] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xb/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[23:37:38] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+[23:37:38] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[23:37:38] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
