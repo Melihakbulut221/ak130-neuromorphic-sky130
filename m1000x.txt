@@ -1,46 +1,46 @@
-Mon Dec  7 03:16:40 UTC 2026
+Mon Dec  7 03:18:45 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0267] cpu time = 00:42:14, elapsed time = 00:12:37, memory = 4148.71  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28475939 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9295600 um.                                   
-Total wire length on LAYER met2 = 8402608 um.                                   
-Total wire length on LAYER met3 = 6789834 um.                                   
-Total wire length on LAYER met4 = 3659493 um.                                   
-Total wire length on LAYER met5 = 328403 um.                                    
-Total number of vias = 511636.                                                  
-Up-via summary (total 511636):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165256                                                       
-           met1    234150                                                       
-           met2     52592                                                       
-           met3     53809                                                       
-           met4      5829                                                       
--------------------------                                                       
-               511636                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 49036 violations.                                       
-    elapsed time = 00:00:01, memory = 4148.79 (MB).                             
-    Completing 20% with 45069 violations.                                       
-    elapsed time = 00:06:36, memory = 4148.79 (MB).                             
-    Completing 30% with 45007 violations.                                       
-    elapsed time = 00:06:37, memory = 4148.79 (MB).                             
-    Completing 40% with 41452 violations.                                       
-    elapsed time = 00:12:55, memory = 4148.79 (MB).                             
-    Completing 50% with 41252 violations.                                       
-    elapsed time = 00:13:09, memory = 4148.79 (MB).                             
-    Completing 60% with 41117 violations.                                       
-    elapsed time = 00:13:12, memory = 4148.79 (MB).                             
-    Completing 70% with 37312 violations.                                       
-    elapsed time = 00:20:48, memory = 4148.79 (MB).                             
-    Completing 80% with 37157 violations.                                       
-    elapsed time = 00:20:51, memory = 4148.79 (MB).                             
+                    'Odb.DiodesOnPorts'…                                        
+[03:17:13] INFO     Gating variable for step                   sequential.py:362
+                    'Odb.HeuristicDiodeInsertion' set to                        
+                    'False'- the step will be skipped.                          
+[03:17:13] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
+──────────────────────────────── Antenna Repair ────────────────────────────────
+[03:17:13] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas'…                       
+─────────────────────────────── Diode Insertion ────────────────────────────────
+[03:17:13] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion'…                                            
+[03:17:13] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion/openroad-diodeinsertion.log'…                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…    
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
+-allow_congestion                                                               
+[INFO GRT-0012] Found 8745 antenna violations.                                  
+[INFO GRT-0302] Inserted 10729 jumpers for 8200 nets.                           
