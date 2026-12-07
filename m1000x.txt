@@ -1,46 +1,46 @@
-Mon Dec  7 12:48:54 UTC 2026
+Mon Dec  7 14:37:51 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5         
-Cut Spacing          3      0      0      0      2      0      0      0         
-Metal Spacing        0    478      0    618      0    122     44      0         
-Short                0   4701      5   2489      0    502    263      1         
-[INFO DRT-0267] cpu time = 00:50:07, elapsed time = 00:30:08, memory = 4533.70  
-(MB), peak = 5130.30 (MB)                                                       
-Total wire length = 27449367 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 8560125 um.                                   
-Total wire length on LAYER met2 = 8518391 um.                                   
-Total wire length on LAYER met3 = 6415906 um.                                   
-Total wire length on LAYER met4 = 3581989 um.                                   
-Total wire length on LAYER met5 = 372953 um.                                    
-Total number of vias = 507335.                                                  
-Up-via summary (total 507335):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    146235                                                       
-           met1    240600                                                       
-           met2     56649                                                       
-           met3     56739                                                       
-           met4      7112                                                       
--------------------------                                                       
-               507335                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 13th optimization iteration.                              
-    Completing 10% with 9228 violations.                                        
-    elapsed time = 00:00:00, memory = 4533.70 (MB).                             
-    Completing 20% with 8874 violations.                                        
-    elapsed time = 00:08:04, memory = 4533.70 (MB).                             
-    Completing 30% with 8874 violations.                                        
-    elapsed time = 00:08:04, memory = 4533.70 (MB).                             
-    Completing 40% with 8857 violations.                                        
-    elapsed time = 00:08:16, memory = 4533.70 (MB).                             
-    Completing 50% with 8857 violations.                                        
-    elapsed time = 00:08:16, memory = 4533.70 (MB).                             
-    Completing 60% with 8857 violations.                                        
-    elapsed time = 00:08:16, memory = 4533.70 (MB).                             
+[INFO GPL-0015] Region area:                129071612.410 um^2                  
+[INFO GPL-0017] Fixed instances area:       110919915.994 um^2                  
+[INFO GPL-0018] Movable instances area:     182294.410 um^2                     
+[INFO GPL-0019] Utilization:                     1.004 %                        
+[INFO GPL-0020] Standard cells area:        182294.410 um^2                     
+[INFO GPL-0021] Large instances area:            0.000 um^2                     
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.              
+[INFO GPL-0051] Source of initial instance position counters:                   
+        Odb location = 0        Core center = 14040     Region center = 0       
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
+[INFO GPL-0023] Placement target density:       0.2000                          
+[INFO GPL-0024] Movable insts average area:     12.984 um^2                     
+[INFO GPL-0025] Ideal bin area:                 64.920 um^2                     
+[INFO GPL-0026] Ideal bin count:               1988174                          
+[INFO GPL-0027] Total bin area:             129071612.410 um^2                  
+[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
+[INFO GPL-0029] Bin size (W * H):      12.880 *  9.557 um                       
+[INFO GPL-0030] Number of bins:                1048576                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.9807 |  3.786712e+07 |   +0.00% |  1.20e-14 |                   
+       10 |   0.9706 |  2.071331e+07 |  -45.30% |  1.96e-14 |                   
+       20 |   0.9698 |  2.057944e+07 |   -0.65% |  3.19e-14 |                   
+       30 |   0.9599 |  2.057799e+07 |   -0.01% |  5.19e-14 |                   
+       40 |   0.9633 |  2.057755e+07 |   -0.00% |  8.46e-14 |                   
+       50 |   0.9593 |  2.058317e+07 |   +0.03% |  1.38e-13 |                   
+       60 |   0.9540 |  2.059110e+07 |   +0.04% |  2.24e-13 |                   
+       70 |   0.9469 |  2.058783e+07 |   -0.02% |  3.65e-13 |                   
+       80 |   0.9434 |  2.057912e+07 |   -0.04% |  5.94e-13 |                   
+       90 |   0.9420 |  2.057424e+07 |   -0.02% |  9.68e-13 |                   
+      100 |   0.9403 |  2.057919e+07 |   +0.02% |  1.58e-12 |                   
+      110 |   0.9379 |  2.060211e+07 |   +0.11% |  2.56e-12 |                   
+      120 |   0.9313 |  2.067075e+07 |   +0.33% |  4.14e-12 |                   
+      130 |   0.9183 |  2.084982e+07 |   +0.87% |  6.63e-12 |                   
+      140 |   0.9055 |  2.113363e+07 |   +1.36% |  1.05e-11 |                   
+      150 |   0.8984 |  2.138093e+07 |   +1.17% |  1.66e-11 |                   
+      160 |   0.8882 |  2.152206e+07 |   +0.66% |  2.66e-11 |                   
+      170 |   0.8493 |  2.146856e+07 |   -0.25% |  4.32e-11 |                   
