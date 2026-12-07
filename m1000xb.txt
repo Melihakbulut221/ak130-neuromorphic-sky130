@@ -1,46 +1,46 @@
-Mon Dec  7 17:49:55 UTC 2026
+Mon Dec  7 17:52:34 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO CTS-0034]     Segment length (rounded): 84.                               
- Level 5                                                                        
-    Direction: Horizontal                                                       
-    Sinks per sub-region: 12                                                    
-    Sub-region size: 95.6959 X 166.2205                                         
-[INFO CTS-0034]     Segment length (rounded): 48.                               
- Level 6                                                                        
-    Direction: Vertical                                                         
-    Sinks per sub-region: 6                                                     
-    Sub-region size: 95.6959 X 83.1102                                          
-[INFO CTS-0034]     Segment length (rounded): 42.                               
-[INFO CTS-0032]  Stop criterion found. Max number of sinks is 10.               
-[INFO CTS-0035]  Number of sinks covered: 357.                                  
-[INFO CTS-0018]     Created 189 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 21.            
-[INFO CTS-0015]     Created 189 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 4:86, 5:10,     
-6:6..                                                                           
-[INFO CTS-0017]     Max level of the clock tree: 4.                             
-[INFO CTS-0018]     Created 540 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 22.            
-[INFO CTS-0015]     Created 540 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 2:8, 3:15, 4:2, 
-5:24, 6:40, 7:64, 8:97, 9:67, 10:21, 11:1..                                     
-[INFO CTS-0017]     Max level of the clock tree: 6.                             
-[INFO CTS-0098] Clock net "clk"                                                 
-[INFO CTS-0099]  Sinks 344                                                      
-[INFO CTS-0100]  Leaf buffers 86                                                
-[INFO CTS-0101]  Average sink wire length 26201.42 um                           
-[INFO CTS-0102]  Path depth 21 - 21                                             
-[INFO CTS-0207]  Dummy loads inserted 51                                        
-[INFO CTS-0098] Clock net "clk_regs"                                            
-[INFO CTS-0099]  Sinks 2408                                                     
-[INFO CTS-0100]  Leaf buffers 275                                               
-[INFO CTS-0101]  Average sink wire length 11157.88 um                           
-[INFO CTS-0102]  Path depth 21 - 22                                             
-[INFO CTS-0207]  Dummy loads inserted 206                                       
-[INFO CTS-0033] Balancing latency for clock clk                                 
+Metal Spacing        0    902    160     95    111     30                       
+Min Hole             0      1      0      0      0      0                       
+Recheck              0      8      1      0      0      0                       
+Short                0   5377    658    191    143     59                       
+[INFO DRT-0267] cpu time = 00:35:01, elapsed time = 00:09:13, memory = 4184.31  
+(MB), peak = 4220.60 (MB)                                                       
+Total wire length = 28510448 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9561418 um.                                   
+Total wire length on LAYER met2 = 9283600 um.                                   
+Total wire length on LAYER met3 = 6193092 um.                                   
+Total wire length on LAYER met4 = 3129385 um.                                   
+Total wire length on LAYER met5 = 342952 um.                                    
+Total number of vias = 452808.                                                  
+Up-via summary (total 452808):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    135115                                                       
+           met1    240423                                                       
+           met2     32777                                                       
+           met3     42634                                                       
+           met4      1859                                                       
+-------------------------                                                       
+               452808                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 2nd optimization iteration.                               
+    Completing 10% with 7716 violations.                                        
+    elapsed time = 00:00:02, memory = 4184.31 (MB).                             
+    Completing 20% with 7491 violations.                                        
+    elapsed time = 00:00:54, memory = 4184.31 (MB).                             
+    Completing 30% with 7453 violations.                                        
+    elapsed time = 00:00:57, memory = 4184.31 (MB).                             
+    Completing 40% with 7121 violations.                                        
+    elapsed time = 00:01:58, memory = 4184.51 (MB).                             
+    Completing 50% with 7024 violations.                                        
+    elapsed time = 00:02:01, memory = 4184.51 (MB).                             
+    Completing 60% with 6979 violations.                                        
+    elapsed time = 00:02:03, memory = 4184.51 (MB).                             
