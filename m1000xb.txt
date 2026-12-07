@@ -1,27 +1,9 @@
-Mon Dec  7 07:29:48 UTC 2026
+Mon Dec  7 07:33:10 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 5378 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -5.383 | -3704.484 | 
-g_node[2].u_node/reg_wd[23]                                                     
        10 |       9 |      18 |            0 |    +0.0% |  -5.079 | -3655.747 | 
 g_node[2].u_node/reg_wd[23]                                                     
        20 |      29 |      51 |            0 |    +0.0% |  -5.017 | -3578.118 | 
@@ -44,3 +26,21 @@ g_node[2].u_node/reg_wd[21]
 g_node[2].u_node/reg_wd[15]                                                     
       110 |     191 |    1162 |            0 |    +0.0% |  -3.943 | -2573.431 | 
 g_node[2].u_node/reg_wd[15]                                                     
+      120 |     201 |    1284 |            0 |    +0.0% |  -3.943 | -2516.767 | 
+g_node[2].u_node/reg_wd[15]                                                     
+      130 |     222 |    1383 |            0 |    +0.0% |  -3.943 | -2428.083 | 
+g_node[2].u_node/reg_wd[15]                                                     
+      140 |     233 |    1461 |            0 |    +0.0% |  -3.943 | -2394.609 | 
+g_node[2].u_node/reg_wd[15]                                                     
+      150 |     237 |    1567 |            0 |    +0.0% |  -3.943 | -2325.582 | 
+g_node[2].u_node/reg_wd[15]                                                     
+      160 |     239 |    1721 |            0 |    +0.0% |  -3.511 | -2270.597 | 
+g_node[2].u_node/reg_wd[8]                                                      
+      170 |     239 |    1826 |            0 |    +0.0% |  -3.511 | -2263.469 | 
+g_node[2].u_node/reg_wd[8]                                                      
+      180 |     243 |    1900 |            0 |    +0.0% |  -3.511 | -2245.990 | 
+g_node[2].u_node/reg_wd[8]                                                      
+      190 |     243 |    1954 |            0 |    +0.0% |  -3.511 | -2239.671 | 
+g_node[2].u_node/reg_wd[8]                                                      
+      200 |     244 |    2040 |            0 |    +0.0% |  -3.511 | -2063.499 | 
+g_node[2].u_node/reg_wd[8]                                                      
