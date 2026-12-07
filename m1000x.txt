@@ -1,46 +1,46 @@
-Mon Dec  7 01:42:35 UTC 2026
+Mon Dec  7 01:44:44 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-max displacement           40.8 u                                               
-original HPWL        25529418.7 u                                               
-legalized HPWL       25595917.1 u                                               
-delta HPWL                    0 %                                               
-                                                                                
-[INFO DPL-0020] Mirrored 29610 instances                                        
-[INFO DPL-0021] HPWL before          25595917.1 u                               
-[INFO DPL-0022] HPWL after           25538207.6 u                               
-[INFO DPL-0023] HPWL delta               -0.2 %                                 
-+ global_route -congestion_iterations 15 -verbose -allow_congestion             
-[INFO GRT-0020] Min routing layer: met1                                         
-[INFO GRT-0021] Max routing layer: met5                                         
-[INFO GRT-0022] Global adjustment: 30%                                          
-[INFO GRT-0023] Grid origin: (0, 0)                                             
-[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
-[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
-[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
-[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
-[INFO GRT-0003] Macros: 182                                                     
-[INFO GRT-0004] Blockages: 96989                                                
-[INFO GRT-0019] Found 786 clock nets.                                           
-[INFO GRT-0001] Minimum degree: 2                                               
-[INFO GRT-0002] Maximum degree: 12                                              
-                                                                                
-[INFO GRT-0053] Routing resources analysis:                                     
-          Routing      Original      Derated      Resource                      
-Layer     Direction    Resources     Resources    Reduction (%)                 
----------------------------------------------------------------                 
-li1        Vertical            0             0          0.00%                   
-met1       Horizontal   26783313      18346509          31.50%                  
-met2       Vertical     20497923      13658663          33.37%                  
-met3       Horizontal   14084669       9705061          31.09%                  
-met4       Vertical     10020300       6042377          39.70%                  
-met5       Horizontal    2683307       1385221          48.38%                  
----------------------------------------------------------------                 
-                                                                                
-[INFO GRT-0101] Running extra iterations to remove overflow.                    
-[INFO GRT-0102] Start extra iteration 1/15                                      
+      520 |     423 |    3525 |            0 |    +0.0% |  -3.163 | -3372.616 | 
+g_node[2].u_node/eo_ready                                                       
+      530 |     430 |    3571 |            0 |    +0.0% |  -3.163 | -3331.077 | 
+g_node[2].u_node/eo_ready                                                       
+      540 |     438 |    3625 |            0 |    +0.0% |  -3.163 | -3281.057 | 
+g_node[2].u_node/eo_ready                                                       
+      550 |     440 |    3671 |            0 |    +0.0% |  -3.163 | -3259.138 | 
+g_node[2].u_node/eo_ready                                                       
+      560 |     441 |    3733 |            0 |    +0.0% |  -3.163 | -3230.880 | 
+g_node[2].u_node/eo_ready                                                       
+      570 |     442 |    3800 |            0 |    +0.0% |  -3.163 | -3186.331 | 
+g_node[2].u_node/eo_ready                                                       
+      580 |     446 |    3854 |            0 |    +0.0% |  -3.163 | -3149.706 | 
+g_node[2].u_node/eo_ready                                                       
+      590 |     450 |    3911 |            0 |    +0.0% |  -3.163 | -3115.024 | 
+g_node[2].u_node/eo_ready                                                       
+      600 |     461 |    4005 |            0 |    +0.0% |  -3.163 | -3050.205 | 
+g_node[2].u_node/eo_ready                                                       
+      610 |     463 |    4046 |            0 |    +0.0% |  -3.163 | -3034.390 | 
+g_node[2].u_node/eo_ready                                                       
+      620 |     467 |    4081 |            0 |    +0.0% |  -3.163 | -2991.131 | 
+g_node[2].u_node/eo_ready                                                       
+      630 |     471 |    4119 |            0 |    +0.0% |  -3.163 | -2958.640 | 
+g_node[2].u_node/eo_ready                                                       
+      640 |     473 |    4166 |            0 |    +0.0% |  -3.163 | -2915.418 | 
+g_node[2].u_node/eo_ready                                                       
+      650 |     477 |    4237 |            0 |    +0.0% |  -3.163 | -2877.970 | 
+g_node[2].u_node/eo_ready                                                       
+      660 |     482 |    4291 |            0 |    +0.0% |  -3.163 | -2827.885 | 
+g_node[2].u_node/eo_ready                                                       
+      670 |     490 |    4318 |            0 |    +0.0% |  -3.163 | -2803.964 | 
+g_node[2].u_node/eo_ready                                                       
+      680 |     497 |    4390 |            0 |    +0.0% |  -3.163 | -2763.990 | 
+g_node[2].u_node/eo_ready                                                       
+      690 |     502 |    4449 |            0 |    +0.0% |  -3.163 | -2729.520 | 
+g_node[2].u_node/eo_ready                                                       
+      700 |     507 |    4520 |            0 |    +0.0% |  -3.163 | -2683.318 | 
+g_node[2].u_node/eo_ready                                                       
+      710 |     512 |    4586 |            0 |    +0.0% |  -3.163 | -2634.388 | 
+g_node[2].u_node/eo_ready                                                       
