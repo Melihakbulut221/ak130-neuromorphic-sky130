@@ -1,46 +1,46 @@
-Mon Dec  7 09:13:58 UTC 2026
+Mon Dec  7 09:17:20 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    13000 |     +0.0% |     173 |      10 |          2097 |     61049           
-    14000 |     +0.0% |     197 |      14 |          2291 |     60049           
-    15000 |     +0.0% |     211 |      14 |          2460 |     59049           
-    16000 |     +0.0% |     232 |      17 |          2681 |     58049           
-    17000 |     +0.0% |     248 |      18 |          2958 |     57049           
-    18000 |     +0.0% |     259 |      18 |          3204 |     56049           
-    19000 |     +0.0% |     268 |      19 |          3480 |     55049           
-    20000 |     +0.0% |     301 |      20 |          3838 |     54049           
-    21000 |     +0.0% |     320 |      20 |          4242 |     53049           
-    22000 |     +0.0% |     326 |      20 |          4858 |     52049           
-    23000 |     +0.0% |     351 |      20 |          5424 |     51049           
-    24000 |     +0.0% |     367 |      20 |          5931 |     50049           
-    25000 |     +0.0% |     390 |      20 |          6459 |     49049           
-    26000 |     +0.0% |     408 |      20 |          6938 |     48049           
-    27000 |     +0.0% |     434 |      20 |          7294 |     47049           
-    28000 |     +0.0% |     458 |      21 |          7407 |     46049           
-    29000 |     +0.0% |     484 |      24 |          7451 |     45049           
-    30000 |     +0.0% |     519 |      33 |          7506 |     44049           
-    31000 |     +0.0% |     575 |      48 |          7570 |     43049           
-    32000 |     +0.0% |     665 |      73 |          7691 |     42049           
-    33000 |     +0.0% |     720 |      84 |          7812 |     41049           
-    34000 |     +0.0% |     845 |     101 |          8068 |     40049           
-    35000 |     +0.0% |     877 |     105 |          8288 |     39049           
-    36000 |     +0.0% |     896 |     109 |          8423 |     38049           
-    37000 |     +0.0% |     936 |     112 |          8674 |     37049           
-    38000 |     +0.0% |     941 |     112 |          8774 |     36049           
-    39000 |     +0.0% |     996 |     116 |          8975 |     35049           
-    40000 |     +0.0% |     999 |     116 |          9085 |     34049           
-    41000 |     +0.0% |     999 |     116 |          9215 |     33049           
-    42000 |     +0.0% |    1007 |     116 |          9277 |     32049           
-    43000 |     +0.0% |    1075 |     120 |          9397 |     31049           
-    44000 |     +0.0% |    1092 |     120 |          9603 |     30049           
-    45000 |     +0.0% |    1111 |     120 |          9711 |     29049           
-    46000 |     +0.0% |    1138 |     120 |          9853 |     28049           
-    47000 |     +0.0% |    1187 |     121 |          9955 |     27049           
-    48000 |     +0.0% |    1198 |     121 |         10094 |     26049           
-    49000 |     +0.0% |    1198 |     121 |         10126 |     25049           
-    50000 |     +0.0% |    1203 |     121 |         10185 |     24049           
-    51000 |     +0.0% |    1204 |     121 |         10245 |     23049           
-    52000 |     +0.0% |    1204 |     121 |         10246 |     22049           
+[09:14:51] WARNING  [EST-0026] Missing route to pin _10034_/Y in openroad.py:314
+                    net _00066_.                                                
+[09:14:51] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[0\].u_wmem.g512.u_sram/csb0                 
+                    in net _00066_.                                             
+[09:14:51] WARNING  [EST-0026] Missing route to pin _10034_/Y in openroad.py:314
+                    net _00066_.                                                
+[09:14:51] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[0\].u_wmem.g512.u_sram/csb1                 
+                    in net _00067_.                                             
+[09:14:51] WARNING  [EST-0026] Missing route to pin _10033_/Y in openroad.py:314
+                    net _00067_.                                                
+[09:14:51] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[0\].u_wmem.g512.u_sram/csb1                 
+                    in net _00067_.                                             
+[09:14:51] WARNING  [EST-0026] Missing route to pin _10033_/Y in openroad.py:314
+                    net _00067_.                                                
+[09:14:51] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[0\].u_wmem.g512.u_sram/csb1                 
+                    in net _00067_.                                             
+[09:14:51] WARNING  [EST-0026] Missing route to pin _10033_/Y in openroad.py:314
+                    net _00067_.                                                
+[09:14:51] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[0\].u_wmem.g512.u_sram/csb1                 
+                    in net _00067_.                                             
+[09:14:51] WARNING  [EST-0026] Missing route to pin _10033_/Y in openroad.py:314
+                    net _00067_.                                                
+[09:14:51] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[0\].u_wmem.g512.u_sram/csb1                 
+                    in net _00067_.                                             
+[09:14:51] WARNING  [EST-0026] Missing route to pin _10033_/Y in openroad.py:314
+                    net _00067_.                                                
+[09:14:51] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
+                    This message will no longer print.                          
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
+[INFO GRT-0102] Start extra iteration 9/15                                      
