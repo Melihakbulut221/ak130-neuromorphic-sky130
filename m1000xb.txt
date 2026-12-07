@@ -1,28 +1,28 @@
-Mon Dec  7 09:54:19 UTC 2026
+Mon Dec  7 09:57:40 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
+           met4      1830                                                       
+-------------------------                                                       
+               463762                                                           
                                                                                 
-[INFO DRT-0195] Start 38th guides tiles iteration.                              
-    Completing 100% with 8 violations.                                          
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-[INFO DRT-0199]   Number of violations = 8.                                     
-Viol/Layer        met4   met5                                                   
-Metal Spacing        2      0                                                   
-Short                3      3                                                   
-[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 4325.80  
-(MB), peak = 4394.65 (MB)                                                       
-Total wire length = 28650617 um.                                                
+                                                                                
+[INFO DRT-0200] Skipping iteration 61                                           
+[INFO DRT-0200] Skipping iteration 62                                           
+[INFO DRT-0200] Skipping iteration 63                                           
+[INFO DRT-0200] Skipping iteration 64                                           
+[INFO DRT-0198] Complete detail routing.                                        
+Total wire length = 28650552 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
 Total wire length on LAYER met1 = 9567388 um.                                   
-Total wire length on LAYER met2 = 9369064 um.                                   
+Total wire length on LAYER met2 = 9369093 um.                                   
 Total wire length on LAYER met3 = 6261119 um.                                   
-Total wire length on LAYER met4 = 3114424 um.                                   
-Total wire length on LAYER met5 = 338620 um.                                    
-Total number of vias = 463764.                                                  
-Up-via summary (total 463764):                                                  
+Total wire length on LAYER met4 = 3114381 um.                                   
+Total wire length on LAYER met5 = 338569 um.                                    
+Total number of vias = 463762.                                                  
+Up-via summary (total 463762):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
@@ -30,17 +30,17 @@ Up-via summary (total 463764):
            met1    244741                                                       
            met2     36118                                                       
            met3     43523                                                       
-           met4      1832                                                       
+           met4      1830                                                       
 -------------------------                                                       
-               463764                                                           
+               463762                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 39th stubborn tiles iteration.                            
-    Completing 10% with 8 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 20% with 8 violations.                                           
-    elapsed time = 00:00:01, memory = 4325.80 (MB).                             
-    Completing 30% with 8 violations.                                           
-    elapsed time = 00:00:02, memory = 4325.80 (MB).                             
-    Completing 40% with 8 violations.                                           
-    elapsed time = 00:00:03, memory = 4325.80 (MB).                             
+[INFO DRT-0267] cpu time = 01:37:27, elapsed time = 00:27:56, memory = 4325.86  
+(MB), peak = 4394.65 (MB)                                                       
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
+[INFO ANT-0002] Found 7767 net violations.                                      
+[INFO ANT-0001] Found 8149 pin violations.                                      
+[INFO] Running antenna repair iteration 1…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
