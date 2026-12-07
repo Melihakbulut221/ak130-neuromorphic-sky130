@@ -1,46 +1,46 @@
-Mon Dec  7 09:24:03 UTC 2026
+Mon Dec  7 09:27:24 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    'runs/ci/42-odb-diodesonports'…                             
-[09:23:48] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-[09:23:48] INFO     Gating variable for step                   sequential.py:362
-                    'Odb.HeuristicDiodeInsertion' set to                        
-                    'False'- the step will be skipped.                          
-[09:23:48] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-[09:23:48] INFO     Skipping step 'Antenna Repair'…            sequential.py:370
-[09:23:48] INFO     Gating variable for step                   sequential.py:362
-                    'OpenROAD.ResizerTimingPostGRT' set to                      
-                    'False'- the step will be skipped.                          
-[09:23:48] INFO     Skipping step 'Resizer Timing              sequential.py:370
-                    Optimizations (Post-Global Routing)'…                       
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[09:23:48] VERBOSE  Running 'OpenROAD.STAMidPNR-3' at               step.py:1138
-                    'runs/ci/43-openroad-stamidpnr-3'…                          
-[09:23:48] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-openroad-stamidpnr-3/openroad-stami             
-                    dpnr-3.log'…                                                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xb/macro/ak_node__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
+[INFO DRT-0033] licon shape region query size = 0.                              
+[INFO DRT-0033] li1 shape region query size = 2916314.                          
+[INFO DRT-0033] mcon shape region query size = 0.                               
+[INFO DRT-0033] met1 shape region query size = 926319.                          
+[INFO DRT-0033] via shape region query size = 353210.                           
+[INFO DRT-0033] met2 shape region query size = 220724.                          
+[INFO DRT-0033] via2 shape region query size = 282568.                          
+[INFO DRT-0033] met3 shape region query size = 245657.                          
+[INFO DRT-0033] via3 shape region query size = 282568.                          
+[INFO DRT-0033] met4 shape region query size = 128694.                          
+[INFO DRT-0033] via4 shape region query size = 13308.                           
+[INFO DRT-0033] met5 shape region query size = 13784.                           
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0076]   Complete 4000 pins.                                           
+[INFO DRT-0076]   Complete 5000 pins.                                           
+[INFO DRT-0076]   Complete 6000 pins.                                           
+[INFO DRT-0076]   Complete 7000 pins.                                           
+[INFO DRT-0076]   Complete 8000 pins.                                           
+[INFO DRT-0076]   Complete 9000 pins.                                           
+[INFO DRT-0076]   Complete 10000 pins.                                          
+[INFO DRT-0076]   Complete 20000 pins.                                          
+[INFO DRT-0078]   Complete 26953 pins.                                          
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0079]   Complete 300 unique inst patterns.                            
+[INFO DRT-0079]   Complete 400 unique inst patterns.                            
+[INFO DRT-0081]   Complete 431 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
+[INFO DRT-0082]   Complete 20000 groups.                                        
