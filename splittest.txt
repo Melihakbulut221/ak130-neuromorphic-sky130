@@ -1,46 +1,46 @@
-Mon Dec  7 00:58:02 UTC 2026
-error.log
+Mon Dec  7 01:20:14 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-    default via: M2M3_PR                                                        
-  Layer via3                                                                    
-    default via: M3M4_PR                                                        
-  Layer via4                                                                    
-    default via: M4M5_PR                                                        
-[INFO DRT-0162] Library cell analysis.                                          
-[INFO DRT-0163] Instance analysis.                                              
-[INFO DRT-0164] Number of unique instances = 185.                               
-[INFO DRT-0168] Init region query.                                              
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 227519.                           
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 37352.                           
-[INFO DRT-0033] via shape region query size = 6070.                             
-[INFO DRT-0033] met2 shape region query size = 3652.                            
-[INFO DRT-0033] via2 shape region query size = 4856.                            
-[INFO DRT-0033] met3 shape region query size = 3742.                            
-[INFO DRT-0033] via3 shape region query size = 4856.                            
-[INFO DRT-0033] met4 shape region query size = 1822.                            
-[INFO DRT-0033] via4 shape region query size = 84.                              
-[INFO DRT-0033] met5 shape region query size = 108.                             
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0078]   Complete 1677 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0081]   Complete 183 unique inst patterns.                            
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef                                     
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef.                                    
+This action cannot be undone.                                                   
+LEF read: Processed 56536 lines.                                                
+> lef read                                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef                                     
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef.                                    
+This action cannot be undone.                                                   
+LEF read: Processed 582 lines.                                                  
+> lef read                                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_32x256_8.lef                
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_32x256_8.lef.               
+This action cannot be undone.                                                   
+LEF read: Processed 1094 lines.                                                 
+> def read                                                                      
+/work/flow/splittest/runs/ci/54-odb-cellfrequencytables/ak130_pico.def          
+-noblockage                                                                     
+Reading DEF data from file                                                      
+/work/flow/splittest/runs/ci/54-odb-cellfrequencytables/ak130_pico.def.         
+This action cannot be undone.                                                   
+  Processed 5 vias total.                                                       
+  Processed 2 non-default rules total.                                          
+  Processed 96776 subcell instances total.                                      
+  Processed 10 pins total.                                                      
+  Processed 2 special nets total.                                               
+  Processed 7135 nets total.                                                    
+DEF read: Processed 205218 lines.                                               
+[INFO] Loading ak130_pico                                                       
+                                                                                
+DRC style is now "drc(full)"                                                    
+Loading DRC CIF style.                                                          
