@@ -1,14 +1,9 @@
-Mon Dec  7 19:06:35 UTC 2026
+Mon Dec  7 19:09:57 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0023] Grid origin: (0, 0)                                             
-[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
-[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
 [INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
 [INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
 [INFO GRT-0003] Macros: 182                                                     
@@ -44,3 +39,8 @@ met5       Horizontal    2668493       1382527          48.19%
 [INFO GRT-0102] Start extra iteration 12/15                                     
 [INFO GRT-0102] Start extra iteration 13/15                                     
 [INFO GRT-0102] Start extra iteration 14/15                                     
+[19:06:44] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
+                    congestion) for net: clknet_2_1_4_clk_regs                  
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
