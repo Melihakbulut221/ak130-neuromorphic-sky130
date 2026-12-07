@@ -1,46 +1,46 @@
-Mon Dec  7 17:35:44 UTC 2026
+Mon Dec  7 17:36:29 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
-[INFO DRT-0036] licon guide region query size = 0.                              
-[INFO DRT-0036] li1 guide region query size = 121598.                           
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 157958.                          
-[INFO DRT-0036] via guide region query size = 0.                                
-[INFO DRT-0036] met2 guide region query size = 116736.                          
-[INFO DRT-0036] via2 guide region query size = 0.                               
-[INFO DRT-0036] met3 guide region query size = 43485.                           
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 29583.                           
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 1129.                            
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 1536.07  
-(MB), peak = 1535.82 (MB)                                                       
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 267917 vertical wires in 39 frboxes and 202572        
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0186] Done with 24954 vertical wires in 39 frboxes and 36138          
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:04:56, elapsed time = 00:01:38, memory = 3399.31  
-(MB), peak = 3548.13 (MB)                                                       
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3849.48  
-(MB), peak = 3849.29 (MB)                                                       
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 885 violations.                                         
-    elapsed time = 00:00:32, memory = 3837.06 (MB).                             
-    Completing 20% with 5819 violations.                                        
-    elapsed time = 00:02:10, memory = 4036.35 (MB).                             
-    Completing 30% with 6509 violations.                                        
-    elapsed time = 00:02:36, memory = 4036.35 (MB).                             
-    Completing 40% with 11577 violations.                                       
-    elapsed time = 00:04:13, memory = 4036.35 (MB).                             
+[INFO GPL-0024] Movable insts average area:     12.984 um^2                     
+[INFO GPL-0025] Ideal bin area:                 64.920 um^2                     
+[INFO GPL-0026] Ideal bin count:               1988174                          
+[INFO GPL-0027] Total bin area:             129071612.410 um^2                  
+[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
+[INFO GPL-0029] Bin size (W * H):      12.880 *  9.557 um                       
+[INFO GPL-0030] Number of bins:                1048576                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.9807 |  3.786712e+07 |   +0.00% |  1.20e-14 |                   
+       10 |   0.9706 |  2.071331e+07 |  -45.30% |  1.96e-14 |                   
+       20 |   0.9698 |  2.057944e+07 |   -0.65% |  3.19e-14 |                   
+       30 |   0.9599 |  2.057799e+07 |   -0.01% |  5.19e-14 |                   
+       40 |   0.9633 |  2.057755e+07 |   -0.00% |  8.46e-14 |                   
+       50 |   0.9593 |  2.058317e+07 |   +0.03% |  1.38e-13 |                   
+       60 |   0.9540 |  2.059110e+07 |   +0.04% |  2.24e-13 |                   
+       70 |   0.9469 |  2.058783e+07 |   -0.02% |  3.65e-13 |                   
+       80 |   0.9434 |  2.057912e+07 |   -0.04% |  5.94e-13 |                   
+       90 |   0.9420 |  2.057424e+07 |   -0.02% |  9.68e-13 |                   
+      100 |   0.9403 |  2.057919e+07 |   +0.02% |  1.58e-12 |                   
+      110 |   0.9379 |  2.060211e+07 |   +0.11% |  2.56e-12 |                   
+      120 |   0.9313 |  2.067075e+07 |   +0.33% |  4.14e-12 |                   
+      130 |   0.9183 |  2.084982e+07 |   +0.87% |  6.63e-12 |                   
+      140 |   0.9055 |  2.113363e+07 |   +1.36% |  1.05e-11 |                   
+      150 |   0.8984 |  2.138093e+07 |   +1.17% |  1.66e-11 |                   
+      160 |   0.8882 |  2.152206e+07 |   +0.66% |  2.66e-11 |                   
+      170 |   0.8493 |  2.146856e+07 |   -0.25% |  4.32e-11 |                   
+      180 |   0.7947 |  2.132855e+07 |   -0.65% |  7.03e-11 |                   
+      190 |   0.7418 |  2.137274e+07 |   +0.21% |  1.14e-10 |                   
+      200 |   0.6860 |  2.129107e+07 |   -0.38% |  1.86e-10 |                   
+      210 |   0.6224 |  2.126655e+07 |   -0.12% |  3.02e-10 |                   
+      220 |   0.5784 |  2.126252e+07 |   -0.02% |  4.92e-10 |                   
+      230 |   0.5108 |  2.127983e+07 |   +0.08% |  7.99e-10 |                   
+      240 |   0.4557 |  2.128464e+07 |   +0.02% |  1.30e-09 |                   
+      250 |   0.3979 |  2.123595e+07 |   -0.23% |  2.10e-09 |                   
+      260 |   0.3648 |  2.125089e+07 |   +0.07% |  3.41e-09 |                   
+      270 |   0.3342 |  2.111421e+07 |   -0.64% |  5.34e-09 |                   
+      280 |   0.3097 |  2.096354e+07 |   -0.71% |  7.87e-09 |                   
