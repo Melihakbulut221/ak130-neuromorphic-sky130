@@ -1,46 +1,46 @@
-Mon Dec  7 18:26:16 UTC 2026
+Mon Dec  7 18:29:29 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     1710 |     457 |    5658 |            0 |    +0.1% |  -6.081 | -94.129 |   
-_23260_/SET_B                                                                   
-     1720 |     457 |    5659 |            0 |    +0.1% |  -6.081 | -94.129 |   
-_23260_/SET_B                                                                   
-     1730 |     463 |    5700 |            0 |    +0.1% |  -6.081 | -87.373 |   
-_23260_/SET_B                                                                   
-     1740 |     467 |    5721 |            0 |    +0.1% |  -6.081 | -83.954 |   
-_23260_/SET_B                                                                   
-     1750 |     472 |    5760 |            0 |    +0.1% |  -6.081 | -78.195 |   
-_23260_/SET_B                                                                   
-     1760 |     475 |    5784 |            0 |    +0.1% |  -6.081 | -75.665 |   
-_23260_/SET_B                                                                   
-     1770 |     475 |    5809 |            0 |    +0.1% |  -6.081 | -75.038 |   
-_23260_/SET_B                                                                   
-     1780 |     475 |    5824 |            0 |    +0.1% |  -6.081 | -74.146 |   
-_23260_/SET_B                                                                   
-     1790 |     475 |    5850 |            0 |    +0.1% |  -6.081 | -70.052 |   
-_23260_/SET_B                                                                   
-     1800 |     475 |    5858 |            0 |    +0.1% |  -6.081 | -70.052 |   
-_23260_/SET_B                                                                   
-     1810 |     475 |    5866 |            0 |    +0.1% |  -6.081 | -70.052 |   
-_23260_/SET_B                                                                   
-     1820 |     476 |    5878 |            0 |    +0.1% |  -6.081 | -68.558 |   
-_23260_/SET_B                                                                   
-     1830 |     478 |    5902 |            0 |    +0.1% |  -6.081 | -66.573 |   
-_23260_/SET_B                                                                   
-     1840 |     481 |    5925 |            0 |    +0.1% |  -6.081 | -63.410 |   
-_23260_/SET_B                                                                   
-     1850 |     481 |    5964 |            0 |    +0.1% |  -6.081 | -62.335 |   
-_23260_/SET_B                                                                   
-     1860 |     486 |    6018 |            0 |    +0.1% |  -6.081 | -56.070 |   
-_23260_/SET_B                                                                   
-     1870 |     488 |    6042 |            0 |    +0.1% |  -6.081 | -54.705 |   
-_23260_/SET_B                                                                   
-     1880 |     488 |    6067 |            0 |    +0.1% |  -6.081 | -53.512 |   
-_23260_/SET_B                                                                   
-     1890 |     488 |    6098 |            0 |    +0.1% |  -6.081 | -51.846 |   
-_23260_/SET_B                                                                   
-     1900 |     489 |    6120 |            0 |    +0.1% |  -6.081 | -50.778 |   
-_23260_/SET_B                                                                   
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with u_ram.u_sram0                                           
+.*u_sram.* matched with u_ram.u_sram1                                           
+.*u_node matched with g_node\[0\].u_node                                        
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 19507684 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
