@@ -1,46 +1,46 @@
-Mon Dec  7 07:09:39 UTC 2026
+Mon Dec  7 07:13:01 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GPL-0018] Movable instances area:     182294.410 um^2                     
-[INFO GPL-0019] Utilization:                     1.004 %                        
-[INFO GPL-0020] Standard cells area:        182294.410 um^2                     
-[INFO GPL-0021] Large instances area:            0.000 um^2                     
-[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.              
-[INFO GPL-0051] Source of initial instance position counters:                   
-        Odb location = 0        Core center = 14040     Region center = 0       
-[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
-[INFO GPL-0023] Placement target density:       0.2000                          
-[INFO GPL-0024] Movable insts average area:     12.984 um^2                     
-[INFO GPL-0025] Ideal bin area:                 64.920 um^2                     
-[INFO GPL-0026] Ideal bin count:               1988174                          
-[INFO GPL-0027] Total bin area:             129071612.410 um^2                  
-[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
-[INFO GPL-0029] Bin size (W * H):      12.880 *  9.557 um                       
-[INFO GPL-0030] Number of bins:                1048576                          
-[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
-[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
-Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
----------------------------------------------------------------                 
-        0 |   0.9807 |  3.786712e+07 |   +0.00% |  1.20e-14 |                   
-       10 |   0.9706 |  2.071331e+07 |  -45.30% |  1.96e-14 |                   
-       20 |   0.9698 |  2.057944e+07 |   -0.65% |  3.19e-14 |                   
-       30 |   0.9599 |  2.057799e+07 |   -0.01% |  5.19e-14 |                   
-       40 |   0.9633 |  2.057755e+07 |   -0.00% |  8.46e-14 |                   
-       50 |   0.9593 |  2.058317e+07 |   +0.03% |  1.38e-13 |                   
-       60 |   0.9540 |  2.059110e+07 |   +0.04% |  2.24e-13 |                   
-       70 |   0.9469 |  2.058783e+07 |   -0.02% |  3.65e-13 |                   
-       80 |   0.9434 |  2.057912e+07 |   -0.04% |  5.94e-13 |                   
-       90 |   0.9420 |  2.057424e+07 |   -0.02% |  9.68e-13 |                   
-      100 |   0.9403 |  2.057919e+07 |   +0.02% |  1.58e-12 |                   
-      110 |   0.9379 |  2.060211e+07 |   +0.11% |  2.56e-12 |                   
-      120 |   0.9313 |  2.067075e+07 |   +0.33% |  4.14e-12 |                   
-      130 |   0.9183 |  2.084982e+07 |   +0.87% |  6.63e-12 |                   
-      140 |   0.9055 |  2.113363e+07 |   +1.36% |  1.05e-11 |                   
-      150 |   0.8984 |  2.138093e+07 |   +1.17% |  1.66e-11 |                   
-      160 |   0.8882 |  2.152206e+07 |   +0.66% |  2.66e-11 |                   
-      170 |   0.8493 |  2.146856e+07 |   -0.25% |  4.32e-11 |                   
-      180 |   0.7947 |  2.132855e+07 |   -0.65% |  7.03e-11 |                   
-      190 |   0.7418 |  2.137274e+07 |   +0.21% |  1.14e-10 |                   
+Reading timing models for corner min_ff_n40C_1v95…                              
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[07:12:38] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[07:12:38] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
+[07:12:38] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_node already                  
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xb/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…       
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
+[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
