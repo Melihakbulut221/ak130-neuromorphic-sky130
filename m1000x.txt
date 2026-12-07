@@ -1,46 +1,46 @@
-Mon Dec  7 02:08:14 UTC 2026
+Mon Dec  7 02:09:28 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     2030 |     856 |    9958 |            0 |    +0.1% |  -2.992 | -428.363 |  
-g_node[7].u_node/eo_ready                                                       
-     2040 |     865 |    9990 |            0 |    +0.1% |  -2.992 | -420.659 |  
-g_node[7].u_node/eo_ready                                                       
-     2050 |     869 |   10037 |            0 |    +0.1% |  -2.992 | -413.577 |  
-g_node[7].u_node/eo_ready                                                       
-     2060 |     882 |   10112 |            0 |    +0.1% |  -2.992 | -400.394 |  
-g_node[7].u_node/eo_ready                                                       
-     2070 |     895 |   10153 |            0 |    +0.1% |  -2.992 | -389.619 |  
-g_node[7].u_node/eo_ready                                                       
-     2080 |     908 |   10186 |            0 |    +0.1% |  -2.992 | -376.044 |  
-g_node[7].u_node/eo_ready                                                       
-     2090 |     912 |   10211 |            0 |    +0.1% |  -2.992 | -365.617 |  
-g_node[7].u_node/eo_ready                                                       
-     2100 |     912 |   10248 |            0 |    +0.1% |  -2.992 | -360.022 |  
-g_node[7].u_node/eo_ready                                                       
-     2110 |     921 |   10286 |            0 |    +0.1% |  -2.992 | -352.342 |  
-g_node[7].u_node/eo_ready                                                       
-     2120 |     924 |   10312 |            0 |    +0.1% |  -2.992 | -348.497 |  
-g_node[7].u_node/eo_ready                                                       
-     2130 |     925 |   10346 |            0 |    +0.1% |  -2.992 | -341.878 |  
-g_node[7].u_node/eo_ready                                                       
-     2140 |     934 |   10390 |            0 |    +0.1% |  -2.992 | -329.546 |  
-g_node[7].u_node/eo_ready                                                       
-     2150 |     940 |   10437 |            0 |    +0.1% |  -2.992 | -321.343 |  
-g_node[7].u_node/eo_ready                                                       
-     2160 |     942 |   10468 |            0 |    +0.1% |  -2.992 | -319.710 |  
-g_node[7].u_node/eo_ready                                                       
-     2170 |     949 |   10521 |            0 |    +0.1% |  -2.992 | -311.714 |  
-g_node[7].u_node/eo_ready                                                       
-     2180 |     950 |   10555 |            0 |    +0.1% |  -2.992 | -309.432 |  
-g_node[7].u_node/eo_ready                                                       
-     2190 |     952 |   10591 |            0 |    +0.1% |  -2.992 | -308.642 |  
-g_node[7].u_node/eo_ready                                                       
-     2200 |     958 |   10639 |            0 |    +0.1% |  -2.992 | -301.336 |  
-g_node[7].u_node/eo_ready                                                       
-     2210 |     962 |   10659 |            0 |    +0.1% |  -2.992 | -292.985 |  
-g_node[7].u_node/eo_ready                                                       
-     2220 |     970 |   10736 |            0 |    +0.1% |  -2.992 | -281.798 |  
-g_node[7].u_node/eo_ready                                                       
+[INFO DRT-0035]   Complete met2 (guide).                                        
+[INFO DRT-0035]   Complete via2 (guide).                                        
+[INFO DRT-0035]   Complete met3 (guide).                                        
+[INFO DRT-0035]   Complete via3 (guide).                                        
+[INFO DRT-0035]   Complete met4 (guide).                                        
+[INFO DRT-0035]   Complete via4 (guide).                                        
+[INFO DRT-0035]   Complete met5 (guide).                                        
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
+[INFO DRT-0036] licon guide region query size = 0.                              
+[INFO DRT-0036] li1 guide region query size = 142183.                           
+[INFO DRT-0036] mcon guide region query size = 0.                               
+[INFO DRT-0036] met1 guide region query size = 158002.                          
+[INFO DRT-0036] via guide region query size = 0.                                
+[INFO DRT-0036] met2 guide region query size = 114428.                          
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 53366.                           
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 35111.                           
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 3454.                            
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 1472.88  
+(MB), peak = 1472.39 (MB)                                                       
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 291722 vertical wires in 39 frboxes and 214822        
+horizontal wires in 29 frboxes.                                                 
+[INFO DRT-0186] Done with 44073 vertical wires in 39 frboxes and 49945          
+horizontal wires in 29 frboxes.                                                 
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:05:03, elapsed time = 00:01:40, memory = 3205.67  
+(MB), peak = 3458.11 (MB)                                                       
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3664.69  
+(MB), peak = 3664.23 (MB)                                                       
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 1025 violations.                                        
+    elapsed time = 00:00:31, memory = 3985.99 (MB).                             
