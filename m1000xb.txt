@@ -1,46 +1,46 @@
-Mon Dec  7 17:39:06 UTC 2026
+Mon Dec  7 17:39:50 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0036] via2 guide region query size = 0.                               
-[INFO DRT-0036] met3 guide region query size = 43485.                           
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 29583.                           
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 1129.                            
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 1536.07  
-(MB), peak = 1535.82 (MB)                                                       
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 267917 vertical wires in 39 frboxes and 202572        
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0186] Done with 24954 vertical wires in 39 frboxes and 36138          
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:04:56, elapsed time = 00:01:38, memory = 3399.31  
-(MB), peak = 3548.13 (MB)                                                       
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 3849.48  
-(MB), peak = 3849.29 (MB)                                                       
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 885 violations.                                         
-    elapsed time = 00:00:32, memory = 3837.06 (MB).                             
-    Completing 20% with 5819 violations.                                        
-    elapsed time = 00:02:10, memory = 4036.35 (MB).                             
-    Completing 30% with 6509 violations.                                        
-    elapsed time = 00:02:36, memory = 4036.35 (MB).                             
-    Completing 40% with 11577 violations.                                       
-    elapsed time = 00:04:13, memory = 4036.35 (MB).                             
-    Completing 50% with 12846 violations.                                       
-    elapsed time = 00:04:45, memory = 4036.35 (MB).                             
-    Completing 60% with 13837 violations.                                       
-    elapsed time = 00:05:13, memory = 4036.35 (MB).                             
-    Completing 70% with 18010 violations.                                       
-    elapsed time = 00:06:55, memory = 4097.73 (MB).                             
-    Completing 80% with 19061 violations.                                       
-    elapsed time = 00:07:21, memory = 4097.73 (MB).                             
+Reading timing models for corner min_ff_n40C_1v95…                              
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[17:39:14] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[17:39:14] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
+[17:39:14] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_node already                  
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xb/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…       
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
+[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
