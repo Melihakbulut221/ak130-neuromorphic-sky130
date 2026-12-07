@@ -1,300 +1,65 @@
-[INFO DRT-0267] cpu time = 00:00:26, elapsed time = 00:00:06, memory = 867.03   
-(MB), peak = 927.77 (MB)                                                        
-Total wire length = 277788 um.                                                  
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 132269 um.                                    
-Total wire length on LAYER met2 = 121204 um.                                    
-Total wire length on LAYER met3 = 16301 um.                                     
-Total wire length on LAYER met4 = 7463 um.                                      
-Total wire length on LAYER met5 = 548 um.                                       
-Total number of vias = 48324.                                                   
-Up-via summary (total 48324):                                                   
-                                                                                
-------------------------                                                        
- FR_MASTERSLICE        0                                                        
-            li1    22876                                                        
-           met1    24310                                                        
-           met2      757                                                        
-           met3      317                                                        
-           met4       64                                                        
-------------------------                                                        
-               48324                                                            
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 1st optimization iteration.                               
-    Completing 10% with 224 violations.                                         
-    elapsed time = 00:00:00, memory = 884.42 (MB).                              
-    Completing 20% with 224 violations.                                         
-    elapsed time = 00:00:00, memory = 887.16 (MB).                              
-    Completing 30% with 176 violations.                                         
-    elapsed time = 00:00:01, memory = 800.76 (MB).                              
-    Completing 40% with 176 violations.                                         
-    elapsed time = 00:00:01, memory = 804.90 (MB).                              
-    Completing 50% with 176 violations.                                         
-    elapsed time = 00:00:03, memory = 807.69 (MB).                              
-    Completing 60% with 119 violations.                                         
-    elapsed time = 00:00:03, memory = 807.69 (MB).                              
-    Completing 70% with 119 violations.                                         
-    elapsed time = 00:00:04, memory = 807.69 (MB).                              
-    Completing 80% with 74 violations.                                          
-    elapsed time = 00:00:04, memory = 807.69 (MB).                              
-    Completing 90% with 74 violations.                                          
-    elapsed time = 00:00:05, memory = 807.69 (MB).                              
-    Completing 100% with 30 violations.                                         
-    elapsed time = 00:00:06, memory = 807.69 (MB).                              
-[INFO DRT-0199]   Number of violations = 30.                                    
-Viol/Layer        met1   met2                                                   
-Short               26      4                                                   
-[INFO DRT-0267] cpu time = 00:00:25, elapsed time = 00:00:06, memory = 955.11   
-(MB), peak = 954.90 (MB)                                                        
-Total wire length = 277701 um.                                                  
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 132229 um.                                    
-Total wire length on LAYER met2 = 121155 um.                                    
-Total wire length on LAYER met3 = 16307 um.                                     
-Total wire length on LAYER met4 = 7460 um.                                      
-Total wire length on LAYER met5 = 548 um.                                       
-Total number of vias = 48320.                                                   
-Up-via summary (total 48320):                                                   
-                                                                                
-------------------------                                                        
- FR_MASTERSLICE        0                                                        
-            li1    22879                                                        
-           met1    24305                                                        
-           met2      757                                                        
-           met3      315                                                        
-           met4       64                                                        
-------------------------                                                        
-               48320                                                            
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 2nd optimization iteration.                               
-    Completing 10% with 30 violations.                                          
-    elapsed time = 00:00:00, memory = 955.11 (MB).                              
-    Completing 20% with 30 violations.                                          
-    elapsed time = 00:00:00, memory = 955.11 (MB).                              
-    Completing 30% with 30 violations.                                          
-    elapsed time = 00:00:00, memory = 955.11 (MB).                              
-    Completing 40% with 30 violations.                                          
-    elapsed time = 00:00:00, memory = 955.11 (MB).                              
-    Completing 50% with 30 violations.                                          
-    elapsed time = 00:00:00, memory = 955.11 (MB).                              
-    Completing 60% with 29 violations.                                          
-    elapsed time = 00:00:00, memory = 955.11 (MB).                              
-    Completing 70% with 29 violations.                                          
-    elapsed time = 00:00:00, memory = 955.11 (MB).                              
-    Completing 80% with 26 violations.                                          
-    elapsed time = 00:00:01, memory = 955.11 (MB).                              
-    Completing 90% with 26 violations.                                          
-    elapsed time = 00:00:01, memory = 955.11 (MB).                              
-    Completing 100% with 56 violations.                                         
-    elapsed time = 00:00:01, memory = 955.11 (MB).                              
-[INFO DRT-0199]   Number of violations = 56.                                    
-Viol/Layer        met1   met2                                                   
-Metal Spacing        2      0                                                   
-Short               50      4                                                   
-[INFO DRT-0267] cpu time = 00:00:05, elapsed time = 00:00:01, memory = 955.11   
-(MB), peak = 954.90 (MB)                                                        
-Total wire length = 277707 um.                                                  
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 132248 um.                                    
-Total wire length on LAYER met2 = 121147 um.                                    
-Total wire length on LAYER met3 = 16301 um.                                     
-Total wire length on LAYER met4 = 7460 um.                                      
-Total wire length on LAYER met5 = 548 um.                                       
-Total number of vias = 48310.                                                   
-Up-via summary (total 48310):                                                   
-                                                                                
-------------------------                                                        
- FR_MASTERSLICE        0                                                        
-            li1    22878                                                        
-           met1    24298                                                        
-           met2      755                                                        
-           met3      315                                                        
-           met4       64                                                        
-------------------------                                                        
-               48310                                                            
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 3rd guides tiles iteration.                               
-    Completing 10% with 56 violations.                                          
-    elapsed time = 00:00:00, memory = 955.93 (MB).                              
-    Completing 20% with 56 violations.                                          
-    elapsed time = 00:00:00, memory = 955.93 (MB).                              
-    Completing 30% with 56 violations.                                          
-    elapsed time = 00:00:00, memory = 955.93 (MB).                              
-    Completing 40% with 56 violations.                                          
-    elapsed time = 00:00:00, memory = 955.93 (MB).                              
-    Completing 50% with 56 violations.                                          
-    elapsed time = 00:00:00, memory = 955.93 (MB).                              
-    Completing 60% with 18 violations.                                          
-    elapsed time = 00:00:00, memory = 808.52 (MB).                              
-    Completing 70% with 18 violations.                                          
-    elapsed time = 00:00:00, memory = 808.52 (MB).                              
-    Completing 80% with 18 violations.                                          
-    elapsed time = 00:00:00, memory = 808.52 (MB).                              
-    Completing 90% with 18 violations.                                          
-    elapsed time = 00:00:00, memory = 808.52 (MB).                              
-    Completing 100% with 0 violations.                                          
-    elapsed time = 00:00:00, memory = 808.52 (MB).                              
-[INFO DRT-0199]   Number of violations = 0.                                     
-[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:00, memory = 955.89   
-(MB), peak = 955.65 (MB)                                                        
-Total wire length = 277693 um.                                                  
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 131679 um.                                    
-Total wire length on LAYER met2 = 121152 um.                                    
-Total wire length on LAYER met3 = 16850 um.                                     
-Total wire length on LAYER met4 = 7461 um.                                      
-Total wire length on LAYER met5 = 548 um.                                       
-Total number of vias = 48349.                                                   
-Up-via summary (total 48349):                                                   
-                                                                                
-------------------------                                                        
- FR_MASTERSLICE        0                                                        
-            li1    22879                                                        
-           met1    24303                                                        
-           met2      786                                                        
-           met3      317                                                        
-           met4       64                                                        
-------------------------                                                        
-               48349                                                            
-                                                                                
-                                                                                
-[INFO DRT-0198] Complete detail routing.                                        
-Total wire length = 277693 um.                                                  
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 131679 um.                                    
-Total wire length on LAYER met2 = 121152 um.                                    
-Total wire length on LAYER met3 = 16850 um.                                     
-Total wire length on LAYER met4 = 7461 um.                                      
-Total wire length on LAYER met5 = 548 um.                                       
-Total number of vias = 48349.                                                   
-Up-via summary (total 48349):                                                   
-                                                                                
-------------------------                                                        
- FR_MASTERSLICE        0                                                        
-            li1    22879                                                        
-           met1    24303                                                        
-           met2      786                                                        
-           met3      317                                                        
-           met4       64                                                        
-------------------------                                                        
-               48349                                                            
-                                                                                
-                                                                                
-[INFO DRT-0267] cpu time = 00:01:00, elapsed time = 00:00:16, memory = 955.89   
-(MB), peak = 955.65 (MB)                                                        
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 0 net violations.                                         
-[INFO ANT-0001] Found 0 pin violations.                                         
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
-.*u_sram matched with u_pmem.g256.u_sram                                        
-.*u_sram matched with u_wmem.g256.u_sram                                        
-[INFO ODB-0403] 56 connections made, 0 conflicts skipped.                       
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                     2  381425.10                        
-  Fill cell                              1058    3971.31                        
-  Tap cell                               5441    6807.78                        
-  Antenna cell                             33      82.58                        
-  Clock buffer                            161    2368.52                        
-  Timing Repair Buffer                   1724    8632.03                        
-  Inverter                                114     427.91                        
-  Clock inverter                           14     210.20                        
-  Sequential cell                         756   16090.43                        
-  Multi-Input combinational cell         4295   40027.14                        
-  Total                                 13598  460043.00                        
-Writing OpenROAD database to                                                    
-'/work/flow/splittest/runs/ci/45-openroad-detailedrouting/ak130_pico.odb'…      
-Writing netlist to                                                              
-'/work/flow/splittest/runs/ci/45-openroad-detailedrouting/ak130_pico.nl.v'…     
-Writing powered netlist to                                                      
-'/work/flow/splittest/runs/ci/45-openroad-detailedrouting/ak130_pico.pnl.v'…    
-Writing layout to                                                               
-'/work/flow/splittest/runs/ci/45-openroad-detailedrouting/ak130_pico.def'…      
-Writing timing constraints to                                                   
-'/work/flow/splittest/runs/ci/45-openroad-detailedrouting/ak130_pico.sdc'…      
-[01:00:13] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
-[01:00:13] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[01:00:13] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
-[01:00:13] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
-[01:00:13] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
-[01:00:13] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
-[01:00:13] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
-                    Checker'…                                                   
-[01:00:13] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
-[01:00:13] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
-                    Tables'…                                                    
-[01:00:13] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
-                    Extraction'…                                                
-[01:00:13] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
-[01:00:13] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
-[01:00:13] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
-[01:00:13] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
-                    (KLayout)'…                                                 
-[01:00:13] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
-[01:00:13] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[01:00:13] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
-                    Pins in The Generated Design LEF view'…                     
-[01:00:13] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
-[01:00:13] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
-[01:00:13] INFO     Skipping step 'DRC'…                       sequential.py:370
-[01:00:13] INFO     Skipping step 'Design Rule Check           sequential.py:370
-                    (KLayout)'…                                                 
-[01:00:13] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
-[01:00:13] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
-[01:00:13] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[01:00:13] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[01:00:13] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[01:00:13] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[01:00:13] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
-                    to 'False'- the step will be skipped.                       
-[01:00:13] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[01:00:13] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
-                    Checker'…                                                   
-[01:00:13] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
-                    Checker'…                                                   
-[01:00:13] INFO     Skipping step 'Max Slew Violations         sequential.py:370
-                    Checker'…                                                   
-[01:00:13] INFO     Skipping step 'Max Cap Violations          sequential.py:370
-                    Checker'…                                                   
-[01:00:13] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[01:00:13] INFO     Saving views to                                 state.py:209
-                    '/work/flow/splittest/runs/ci/final'…                       
-[01:00:13] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:04:17
-
-[01:00:13] WARNING  The following warnings were generated by the     flow.py:699
-                    flow:                                                       
-[01:00:13] WARNING  [Checker.LintWarnings] 48 Lint warnings found.   flow.py:701
-[01:00:13] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
-                    defined. Using generic fallback SDC for OpenROAD            
-                    PnR steps.                                                  
-[01:00:13] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
-                    not defined. Using generic fallback SDC for                 
-                    OpenROAD PnR steps.                                         
-[01:00:13] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
-                    'sky130_sram_1kbyte_1rw1r_32x256_8' has (57)                
-                    input pin(s) without antenna gate information.              
-                    They might not be connected to a gate. (and 1               
-                    similar warnings)                                           
-[01:00:13] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
-                    /work/flow/sramlib/sky130_sram_1kbyte_1rw1r_32x2            
-                    56_8_TT_1p8V_25C.lib line 1, library                        
-                    sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C_li            
-                    b already exists. (and 55 similar warnings)                 
-[01:00:13] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
-                    2 floating nets.                                            
-[01:00:13] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
-                    Missing route to pin _9517_/D in net _0000_.                
-                    (and 1000 similar warnings)                                 
-[01:00:13] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
-                    repair antennas on net with diodes.                         
-[01:00:13] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
-                    LEF58_ENCLOSURE with no CUTCLASS is not                     
-                    supported. Skipping for layer mcon (and 9                   
-                    similar warnings)                                           
+Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
+3.0.17: Pulling from librelane/librelane
+69899dceef2a: Pulling fs layer
+1da1f92cc7c0: Pulling fs layer
+1da1f92cc7c0: Verifying Checksum
+1da1f92cc7c0: Download complete
+69899dceef2a: Verifying Checksum
+69899dceef2a: Download complete
+69899dceef2a: Pull complete
+1da1f92cc7c0: Pull complete
+Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
+Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
+[01:03:55] INFO     Using existing run at 'ci' with the 'Classic'    flow.py:604
+                    flow.                                                       
+Traceback (most recent call last):
+  File "/nix/store/abmh7jj4bkf725p7rrrr98r9ax077v6d-python3.13-librelane-3.0.17/bin/.librelane-wrapped", line 9, in <module>
+    sys.exit(cli())
+             ~~~^^
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/click/core.py", line 1442, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/click/core.py", line 1363, in main
+    rv = self.invoke(ctx)
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/click/core.py", line 1226, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/click/core.py", line 794, in invoke
+    return callback(*args, **kwargs)
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/flows/cli.py", line 560, in pdk_resolve_wrapper
+    return f(*args, pdk_root=pdk_root, pdk=pdk, scl=scl, pad=pad, **kwargs)
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/click/decorators.py", line 34, in new_func
+    return f(get_current_context(), *args, **kwargs)
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/__main__.py", line 479, in cli
+    run(ctx, **run_kwargs)
+    ~~~^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/__main__.py", line 173, in run
+    state_out = flow.start(
+        tag=tag,
+    ...<7 lines>...
+        overwrite=overwrite,
+    )
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/flows/flow.py", line 625, in start
+    Step.load_finished(
+    ~~~~~~~~~~~~~~~~~~^
+        os.path.join(self.run_dir, entry),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.config["PDK_ROOT"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        self.Steps,
+        ^^^^^^^^^^^
+    )
+    ^
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/steps/step.py", line 875, in load_finished
+    step_object.state_out = State.loads(open(state_out_path).read())
+                            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/state/state.py", line 310, in loads
+    return Self.load(raw, validate_path=validate_path)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/state/state.py", line 297, in load
+    views = Self.__load_recursive(dict_in, validate_path)
+  File "/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/state/state.py", line 285, in __load_recursive
+    raise ValueError(
+        f"Provided path '{value}' to design format '{current_key_path}' does not exist."
+    )
+ValueError: Provided path '/work/flow/splittest/runs/ci/13-openroad-floorplan/ak130_pico.odb' to design format '.odb' does not exist.
