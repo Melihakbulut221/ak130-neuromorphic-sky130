@@ -1,46 +1,46 @@
-Mon Dec  7 01:58:10 UTC 2026
+Mon Dec  7 01:59:23 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     1500 |     704 |    8242 |            0 |    +0.1% |  -2.992 | -734.991 |  
-g_node[7].u_node/eo_ready                                                       
-     1510 |     712 |    8289 |            0 |    +0.1% |  -2.992 | -731.976 |  
-g_node[7].u_node/eo_ready                                                       
-     1520 |     716 |    8346 |            0 |    +0.1% |  -2.992 | -704.325 |  
-g_node[7].u_node/eo_ready                                                       
-     1530 |     718 |    8374 |            0 |    +0.1% |  -2.992 | -698.771 |  
-g_node[7].u_node/eo_ready                                                       
-     1540 |     718 |    8375 |            0 |    +0.1% |  -2.992 | -698.771 |  
-g_node[7].u_node/eo_ready                                                       
-     1550 |     719 |    8401 |            0 |    +0.1% |  -2.992 | -696.787 |  
-g_node[7].u_node/eo_ready                                                       
-     1560 |     720 |    8425 |            0 |    +0.1% |  -2.992 | -691.041 |  
-g_node[7].u_node/eo_ready                                                       
-     1570 |     722 |    8482 |            0 |    +0.1% |  -2.992 | -682.439 |  
-g_node[7].u_node/eo_ready                                                       
-     1580 |     725 |    8539 |            0 |    +0.1% |  -2.992 | -666.897 |  
-g_node[7].u_node/eo_ready                                                       
-     1590 |     730 |    8585 |            0 |    +0.1% |  -2.992 | -654.569 |  
-g_node[7].u_node/eo_ready                                                       
-     1600 |     734 |    8619 |            0 |    +0.1% |  -2.992 | -651.983 |  
-g_node[7].u_node/eo_ready                                                       
-     1610 |     734 |    8620 |            0 |    +0.1% |  -2.992 | -651.983 |  
-g_node[7].u_node/eo_ready                                                       
-     1620 |     737 |    8658 |            0 |    +0.1% |  -2.992 | -643.544 |  
-g_node[7].u_node/eo_ready                                                       
-     1630 |     744 |    8698 |            0 |    +0.1% |  -2.992 | -634.627 |  
-g_node[7].u_node/eo_ready                                                       
-     1640 |     744 |    8704 |            0 |    +0.1% |  -2.992 | -631.052 |  
-g_node[7].u_node/eo_ready                                                       
-     1650 |     744 |    8730 |            0 |    +0.1% |  -2.992 | -619.935 |  
-g_node[7].u_node/eo_ready                                                       
-     1660 |     749 |    8790 |            0 |    +0.1% |  -2.992 | -608.543 |  
-g_node[7].u_node/eo_ready                                                       
-     1670 |     750 |    8815 |            0 |    +0.1% |  -2.992 | -600.379 |  
-g_node[7].u_node/eo_ready                                                       
-     1680 |     753 |    8828 |            0 |    +0.1% |  -2.992 | -598.039 |  
-g_node[7].u_node/eo_ready                                                       
-     1690 |     754 |    8860 |            0 |    +0.1% |  -2.992 | -591.484 |  
-g_node[7].u_node/eo_ready                                                       
+  Inverter                                542    2051.97                        
+  Clock inverter                          134    2741.38                        
+  Sequential cell                        2202   47046.37                        
+  Multi-Input combinational cell        11264  121730.50                        
+  Total                                341620 65185726.16                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000x/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/
+ak130_1000x.odb'…                                                               
+Writing layout to                                                               
+'/work/flow/m1000x/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/
+ak130_1000x.def'…                                                               
+──────────────────────────────── Check Antennas ────────────────────────────────
+[01:58:19] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
+                    'runs/ci/43-openroad-repairantennas/2-openroad-             
+                    checkantennas'…                                             
+[01:58:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-openroad-repairantennas/2-openroad-             
+                    checkantennas/openroad-checkantennas.log'…                  
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/
+ak130_1000x.odb'…                                                               
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
