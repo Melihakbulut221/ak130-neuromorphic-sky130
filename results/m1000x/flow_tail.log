@@ -1,300 +1,300 @@
-    Completing 70% with 58348 violations.                                       
-    elapsed time = 00:12:51, memory = 4148.71 (MB).                             
-    Completing 80% with 57554 violations.                                       
-    elapsed time = 00:13:18, memory = 4148.71 (MB).                             
-    Completing 90% with 51950 violations.                                       
-    elapsed time = 00:17:00, memory = 4148.71 (MB).                             
-    Completing 100% with 50498 violations.                                      
-    elapsed time = 00:17:31, memory = 4148.71 (MB).                             
-[INFO DRT-0199]   Number of violations = 50502.                                 
-Viol/Layer        mcon   met1    via   met2   via2   met3   via3   met4   met5  
-Cut Spacing         20      0      0      0      5      0      0      0      0  
-Metal Spacing        0   2448      0   1931      0    470      0    266     12  
-Min Hole             0      1      0      0      0      0      0      0      0  
-Recheck              0      0      0      2      0      0      0      4      0  
-Short                0  29081     19  12978      4   2102      1   1153      5  
-[INFO DRT-0267] cpu time = 00:59:31, elapsed time = 00:17:34, memory = 4148.71  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28477170 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9296812 um.                                   
-Total wire length on LAYER met2 = 8404143 um.                                   
-Total wire length on LAYER met3 = 6789123 um.                                   
-Total wire length on LAYER met4 = 3658304 um.                                   
-Total wire length on LAYER met5 = 328785 um.                                    
-Total number of vias = 510940.                                                  
-Up-via summary (total 510940):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165242                                                       
-           met1    233954                                                       
-           met2     52446                                                       
-           met3     53483                                                       
-           met4      5815                                                       
--------------------------                                                       
-               510940                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 2nd optimization iteration.                               
-    Completing 10% with 50428 violations.                                       
-    elapsed time = 00:00:05, memory = 4148.71 (MB).                             
-    Completing 20% with 50539 violations.                                       
-    elapsed time = 00:03:20, memory = 4148.71 (MB).                             
-    Completing 30% with 50482 violations.                                       
-    elapsed time = 00:03:27, memory = 4148.71 (MB).                             
-    Completing 40% with 49964 violations.                                       
-    elapsed time = 00:06:40, memory = 4148.71 (MB).                             
-    Completing 50% with 49889 violations.                                       
-    elapsed time = 00:06:47, memory = 4148.71 (MB).                             
-    Completing 60% with 49827 violations.                                       
-    elapsed time = 00:06:53, memory = 4148.71 (MB).                             
-    Completing 70% with 50033 violations.                                       
-    elapsed time = 00:09:32, memory = 4148.71 (MB).                             
-    Completing 80% with 49969 violations.                                       
-    elapsed time = 00:09:36, memory = 4148.71 (MB).                             
-    Completing 90% with 49258 violations.                                       
-    elapsed time = 00:12:28, memory = 4148.71 (MB).                             
-    Completing 100% with 49198 violations.                                      
-    elapsed time = 00:12:35, memory = 4148.71 (MB).                             
-[INFO DRT-0199]   Number of violations = 49207.                                 
-Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5         
-Cut Spacing         21      0      2      0      2      0      0      0         
-Metal Spacing        0   2542      0   1895      0    448    176      1         
-Min Hole             0      1      0      0      0      0      0      0         
-Recheck              0      9      0      0      0      0      0      0         
-Short                0  27626     24  13020      5   2313   1121      1         
-[INFO DRT-0267] cpu time = 00:42:14, elapsed time = 00:12:37, memory = 4148.71  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28475939 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9295600 um.                                   
-Total wire length on LAYER met2 = 8402608 um.                                   
-Total wire length on LAYER met3 = 6789834 um.                                   
-Total wire length on LAYER met4 = 3659493 um.                                   
-Total wire length on LAYER met5 = 328403 um.                                    
-Total number of vias = 511636.                                                  
-Up-via summary (total 511636):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165256                                                       
-           met1    234150                                                       
-           met2     52592                                                       
-           met3     53809                                                       
-           met4      5829                                                       
--------------------------                                                       
-               511636                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 49036 violations.                                       
-    elapsed time = 00:00:01, memory = 4148.79 (MB).                             
-    Completing 20% with 45069 violations.                                       
-    elapsed time = 00:06:36, memory = 4148.79 (MB).                             
-    Completing 30% with 45007 violations.                                       
-    elapsed time = 00:06:37, memory = 4148.79 (MB).                             
-    Completing 40% with 41452 violations.                                       
-    elapsed time = 00:12:55, memory = 4148.79 (MB).                             
-    Completing 50% with 41252 violations.                                       
-    elapsed time = 00:13:09, memory = 4148.79 (MB).                             
-    Completing 60% with 41117 violations.                                       
-    elapsed time = 00:13:12, memory = 4148.79 (MB).                             
-    Completing 70% with 37312 violations.                                       
-    elapsed time = 00:20:48, memory = 4148.79 (MB).                             
-    Completing 80% with 37157 violations.                                       
-    elapsed time = 00:20:51, memory = 4148.79 (MB).                             
-    Completing 90% with 33314 violations.                                       
-    elapsed time = 00:27:12, memory = 4148.79 (MB).                             
-    Completing 100% with 33036 violations.                                      
-    elapsed time = 00:27:38, memory = 4148.79 (MB).                             
-[INFO DRT-0199]   Number of violations = 33036.                                 
-Viol/Layer        mcon   met1    via   met2   via2   met3   met4                
-Cut Spacing         12      0      3      0      2      0      0                
-Metal Spacing        0   1926      0   1814      0    517     73                
-Min Hole             0      1      0      0      0      0      0                
-Recheck              0      9      0      0      0      0      0                
-Short                0  16919     21   9002      6   1932    799                
-[INFO DRT-0267] cpu time = 01:23:10, elapsed time = 00:27:39, memory = 4148.79  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28479492 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9266160 um.                                   
-Total wire length on LAYER met2 = 8392267 um.                                   
-Total wire length on LAYER met3 = 6820729 um.                                   
-Total wire length on LAYER met4 = 3672320 um.                                   
-Total wire length on LAYER met5 = 328014 um.                                    
-Total number of vias = 525013.                                                  
-Up-via summary (total 525013):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165257                                                       
-           met1    240261                                                       
-           met2     58163                                                       
-           met3     55565                                                       
-           met4      5767                                                       
--------------------------                                                       
-               525013                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 4th optimization iteration.                               
-    Completing 10% with 33033 violations.                                       
-    elapsed time = 00:00:00, memory = 4148.79 (MB).                             
-    Completing 20% with 32189 violations.                                       
-    elapsed time = 00:04:44, memory = 4148.79 (MB).                             
-    Completing 30% with 32166 violations.                                       
-    elapsed time = 00:04:45, memory = 4148.79 (MB).                             
-    Completing 40% with 31000 violations.                                       
-    elapsed time = 00:11:29, memory = 4148.79 (MB).                             
-    Completing 50% with 30987 violations.                                       
-    elapsed time = 00:11:44, memory = 4148.79 (MB).                             
-    Completing 60% with 30985 violations.                                       
-    elapsed time = 00:11:44, memory = 4148.79 (MB).                             
-    Completing 70% with 29422 violations.                                       
-    elapsed time = 00:17:36, memory = 4148.79 (MB).                             
-    Completing 80% with 29419 violations.                                       
-    elapsed time = 00:18:00, memory = 4148.79 (MB).                             
-    Completing 90% with 28158 violations.                                       
-    elapsed time = 00:23:25, memory = 4148.79 (MB).                             
-    Completing 100% with 28158 violations.                                      
-    elapsed time = 00:23:35, memory = 4148.79 (MB).                             
-[INFO DRT-0199]   Number of violations = 28158.                                 
-Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5         
-Cut Spacing          5      0      4      0      2      0      0      0         
-Metal Spacing        0   1499      0   1611      0    438     56      2         
-Min Hole             0      3      0      3      0      0      0      0         
-Recheck              0      9      0      0      0      0      0      0         
-Short                0  14258     20   7813      7   1747    677      4         
-[INFO DRT-0267] cpu time = 00:57:58, elapsed time = 00:23:36, memory = 4148.79  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28480322 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9261806 um.                                   
-Total wire length on LAYER met2 = 8388871 um.                                   
-Total wire length on LAYER met3 = 6825226 um.                                   
-Total wire length on LAYER met4 = 3676228 um.                                   
-Total wire length on LAYER met5 = 328188 um.                                    
-Total number of vias = 526860.                                                  
-Up-via summary (total 526860):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165279                                                       
-           met1    241058                                                       
-           met2     58866                                                       
-           met3     55900                                                       
-           met4      5757                                                       
--------------------------                                                       
-               526860                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 5th optimization iteration.                               
-    Completing 10% with 28158 violations.                                       
-    elapsed time = 00:00:00, memory = 4148.79 (MB).                             
-    Completing 20% with 27843 violations.                                       
-    elapsed time = 00:04:14, memory = 4148.79 (MB).                             
-    Completing 30% with 27811 violations.                                       
-    elapsed time = 00:04:14, memory = 4148.79 (MB).                             
-    Completing 40% with 27287 violations.                                       
-    elapsed time = 00:10:41, memory = 4148.79 (MB).                             
-    Completing 50% with 27287 violations.                                       
-    elapsed time = 00:10:41, memory = 4148.79 (MB).                             
-    Completing 60% with 27287 violations.                                       
-    elapsed time = 00:10:41, memory = 4148.79 (MB).                             
-    Completing 70% with 26487 violations.                                       
-    elapsed time = 00:16:09, memory = 4148.79 (MB).                             
-    Completing 80% with 26485 violations.                                       
-    elapsed time = 00:16:09, memory = 4148.79 (MB).                             
-    Completing 90% with 25962 violations.                                       
-    elapsed time = 00:20:53, memory = 4148.79 (MB).                             
-    Completing 100% with 25951 violations.                                      
-    elapsed time = 00:20:53, memory = 4148.79 (MB).                             
-[INFO DRT-0199]   Number of violations = 25954.                                 
-Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5         
-Cut Spacing          6      0      4      0      2      0      0      0         
-Metal Spacing        0   1378      0   1534      0    415     56      2         
-Min Hole             0      1      0      4      0      0      0      0         
-Recheck              0     12      0      0      0      0      0      0         
-Short                0  13082     17   7187      4   1597    649      4         
-[INFO DRT-0267] cpu time = 00:50:29, elapsed time = 00:20:54, memory = 4148.79  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28480885 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9260097 um.                                   
-Total wire length on LAYER met2 = 8387676 um.                                   
-Total wire length on LAYER met3 = 6826878 um.                                   
-Total wire length on LAYER met4 = 3677877 um.                                   
-Total wire length on LAYER met5 = 328355 um.                                    
-Total number of vias = 527659.                                                  
-Up-via summary (total 527659):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165270                                                       
-           met1    241436                                                       
-           met2     59141                                                       
-           met3     56052                                                       
-           met4      5760                                                       
--------------------------                                                       
-               527659                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 6th optimization iteration.                               
-    Completing 10% with 25954 violations.                                       
-    elapsed time = 00:00:00, memory = 4148.79 (MB).                             
-    Completing 20% with 25606 violations.                                       
-    elapsed time = 00:04:41, memory = 4148.79 (MB).                             
-    Completing 30% with 25606 violations.                                       
-    elapsed time = 00:04:41, memory = 4148.79 (MB).                             
-    Completing 40% with 25271 violations.                                       
-    elapsed time = 00:10:47, memory = 4148.79 (MB).                             
-    Completing 50% with 25271 violations.                                       
-    elapsed time = 00:10:47, memory = 4148.79 (MB).                             
-    Completing 60% with 25271 violations.                                       
-    elapsed time = 00:10:47, memory = 4148.79 (MB).                             
-    Completing 70% with 25135 violations.                                       
-    elapsed time = 00:15:32, memory = 4148.79 (MB).                             
-    Completing 80% with 25135 violations.                                       
-    elapsed time = 00:15:32, memory = 4148.79 (MB).                             
-    Completing 90% with 24725 violations.                                       
-    elapsed time = 00:19:52, memory = 4148.79 (MB).                             
-    Completing 100% with 24725 violations.                                      
-    elapsed time = 00:19:52, memory = 4148.79 (MB).                             
-[INFO DRT-0199]   Number of violations = 24725.                                 
-Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5         
-Cut Spacing          5      0      3      0      2      0      0      0         
-Metal Spacing        0   1310      0   1464      0    423     58      2         
-Min Hole             0      1      0      2      0      0      0      0         
-Recheck              0      9      0      0      0      0      0      0         
-Short                0  12668     17   6640      4   1547    566      4         
-[INFO DRT-0267] cpu time = 00:47:33, elapsed time = 00:19:53, memory = 4148.79  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28481016 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9259392 um.                                   
-Total wire length on LAYER met2 = 8387154 um.                                   
-Total wire length on LAYER met3 = 6827662 um.                                   
-Total wire length on LAYER met4 = 3678382 um.                                   
-Total wire length on LAYER met5 = 328424 um.                                    
-Total number of vias = 528045.                                                  
-Up-via summary (total 528045):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165282                                                       
-           met1    241596                                                       
-           met2     59298                                                       
-           met3     56109                                                       
-           met4      5760                                                       
--------------------------                                                       
-               528045                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 7th optimization iteration.                               
-    Completing 10% with 24725 violations.                                       
-    elapsed time = 00:00:00, memory = 4148.79 (MB).                             
-    Completing 20% with 24670 violations.                                       
-    elapsed time = 00:05:03, memory = 4148.79 (MB).                             
-    Completing 30% with 24670 violations.                                       
-    elapsed time = 00:05:03, memory = 4148.79 (MB).                             
+.*u_sram.* matched with g_node\[0\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[10\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[1\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with u_ram.u_sram0                                           
+.*u_sram.* matched with u_ram.u_sram1                                           
+.*u_node matched with g_node\[0\].u_node                                        
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 488 connections made, 0 conflicts skipped.                      
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                   182 64095232.79                       
+  Fill cell                             66074  248015.37                        
+  Tap cell                             275659  344904.54                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            930   12660.89                        
+  Timing Repair Buffer                  38626  321067.93                        
+  Inverter                                542    2069.48                        
+  Clock inverter                          111    2290.95                        
+  Sequential cell                        2202   47018.84                        
+  Multi-Input combinational cell        11264  121636.66                        
+  Total                                395622 65195017.57                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…    
+Writing netlist to                                                              
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…   
+Writing powered netlist to                                                      
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'…  
+Writing layout to                                                               
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…    
+Writing timing constraints to                                                   
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…    
+────────────────────── Diodes on Ports Protection Routine ──────────────────────
+[16:51:19] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
+                    'runs/ci/42-odb-diodesonports'…                             
+[16:51:19] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
+                    'Odb.DiodesOnPorts'…                                        
+[16:51:19] INFO     Gating variable for step                   sequential.py:362
+                    'Odb.HeuristicDiodeInsertion' set to                        
+                    'False'- the step will be skipped.                          
+[16:51:19] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
+──────────────────────────────── Antenna Repair ────────────────────────────────
+[16:51:19] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas'…                       
+─────────────────────────────── Diode Insertion ────────────────────────────────
+[16:51:19] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion'…                                            
+[16:51:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion/openroad-diodeinsertion.log'…                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…    
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
+-allow_congestion                                                               
+[INFO GRT-0012] Found 9011 antenna violations.                                  
+[INFO GRT-0302] Inserted 8257 jumpers for 7166 nets.                            
+[INFO GRT-0012] Found 3236 antenna violations.                                  
+[16:53:34] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 4948 diodes.                                           
+[16:53:50] ERROR    [GRT-0183] Net net23594: heap underflow      openroad.py:312
+                    during 3D maze routing.                                     
+Error: antenna_repair.tcl, 27 GRT-0183                                          
+Classic - Stage 44 - Antenna Repair ━━━━━━━━━━━━━━━━               43/80 2:18:06
+[16:53:51] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[16:53:51] WARNING  [Checker.LintWarnings] 529 Lint warnings found.  flow.py:701
+[16:53:51] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+                    defined. Using generic fallback SDC for OpenROAD            
+                    PnR steps.                                                  
+[16:53:51] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+                    not defined. Using generic fallback SDC for                 
+                    OpenROAD PnR steps.                                         
+[16:53:51] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+                    'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
+                    input pin(s) without antenna gate information.              
+                    They might not be connected to a gate. (and 2               
+                    similar warnings)                                           
+[16:53:51] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+                    inserted between met4 and met5 at (6321.0400,               
+                    3549.8700) - (6322.6400, 3550.0400) on VPWR (and            
+                    3 similar warnings)                                         
+[16:53:51] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
+                    has a large fanout of 2547 terminals.                       
+[16:53:51] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
+                    12_8_TT_1p8V_25C.lib line 1, library                        
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
+                    b already exists. (and 87 similar warnings)                 
+[16:53:51] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+                    2 floating nets.                                            
+[16:53:51] WARNING  [OpenROAD.GlobalRouting] [GRT-0273] Disabled NDR flow.py:701
+                    (to reduce congestion) for net:                             
+                    clknet_2_1_4_clk_regs (and 3 similar warnings)              
+[16:53:51] WARNING  [OpenROAD.GlobalRouting] [GRT-0115] Global       flow.py:701
+                    routing finished with congestion. Check the                 
+                    congestion regions in the DRC Viewer. (and 2                
+                    similar warnings)                                           
+[16:53:51] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    Missing route to pin fanout19832/A in net                   
+                    _00000_. (and 1000 similar warnings)                        
+[16:53:51] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
+                    repair antennas on net with diodes.                         
+[16:53:51] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    OpenROAD.DiodeInsertion failed with the                     
+                    following errors:                                           
+                    [GRT-0183] Net net23594: heap underflow                     
+                    during 3D maze routing.                                     
+[16:53:51] ERROR    LibreLane will now quit.                     __main__.py:190
