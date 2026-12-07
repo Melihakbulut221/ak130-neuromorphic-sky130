@@ -1,46 +1,46 @@
-Mon Dec  7 17:39:50 UTC 2026
+Mon Dec  7 17:42:28 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading timing models for corner min_ff_n40C_1v95…                              
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[17:39:14] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[17:39:14] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
-[17:39:14] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
-                    C_1v95.lib line 1, library ak_node already                  
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xb/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…       
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4  
+via4   met5                                                                     
+Cut Spacing          0     11      0      0      0      0      0      2      0  
+5      0                                                                        
+Metal Spacing        0      0   2165      0    523      0   1191      0   1300  
+0     19                                                                        
+Min Hole             0      0     10      0      1      0      0      0      0  
+0      0                                                                        
+NS Metal             0      0      0      0      0      0      0      0      0  
+0      1                                                                        
+Recheck             10      0   1919      0   1176      0    885      0    601  
+0     70                                                                        
+Short                0      0  10318      9   2201     24   5830     32   1214  
+37    218                                                                       
+[INFO DRT-0267] cpu time = 00:36:16, elapsed time = 00:09:42, memory = 4138.31  
+(MB), peak = 4220.60 (MB)                                                       
+Total wire length = 28531431 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9573490 um.                                   
+Total wire length on LAYER met2 = 9281182 um.                                   
+Total wire length on LAYER met3 = 6199828 um.                                   
+Total wire length on LAYER met4 = 3132850 um.                                   
+Total wire length on LAYER met5 = 344078 um.                                    
+Total number of vias = 453294.                                                  
+Up-via summary (total 453294):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    135088                                                       
+           met1    241819                                                       
+           met2     31434                                                       
+           met3     42977                                                       
+           met4      1976                                                       
+-------------------------                                                       
+               453294                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 28631 violations.                                       
+    elapsed time = 00:00:30, memory = 4138.38 (MB).                             
