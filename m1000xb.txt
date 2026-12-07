@@ -1,27 +1,9 @@
-Mon Dec  7 07:26:27 UTC 2026
+Mon Dec  7 07:29:48 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
-[07:24:45] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
-                    C_1v95.lib line 1, library ak_node already                  
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xb/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
 + repair_timing -verbose -setup -setup_margin                                   
@@ -44,3 +26,21 @@ g_node[2].u_node/reg_wd[23]
 g_node[2].u_node/reg_wd[23]                                                     
        20 |      29 |      51 |            0 |    +0.0% |  -5.017 | -3578.118 | 
 g_node[2].u_node/reg_wd[21]                                                     
+       30 |      56 |     123 |            0 |    +0.0% |  -5.017 | -3479.479 | 
+g_node[2].u_node/reg_wd[21]                                                     
+       40 |      87 |     204 |            0 |    +0.0% |  -4.672 | -3366.590 | 
+g_node[2].u_node/reg_wd[15]                                                     
+       50 |     113 |     309 |            0 |    +0.0% |  -4.672 | -3214.391 | 
+g_node[2].u_node/reg_wd[15]                                                     
+       60 |     125 |     422 |            0 |    +0.0% |  -4.285 | -3091.871 | 
+g_node[2].u_node/reg_wd[21]                                                     
+       70 |     129 |     560 |            0 |    +0.0% |  -4.285 | -2997.695 | 
+g_node[2].u_node/reg_wd[21]                                                     
+       80 |     139 |     766 |            0 |    +0.0% |  -4.285 | -2921.136 | 
+g_node[2].u_node/reg_wd[21]                                                     
+       90 |     158 |     920 |            0 |    +0.0% |  -4.285 | -2790.004 | 
+g_node[2].u_node/reg_wd[21]                                                     
+      100 |     183 |    1031 |            0 |    +0.0% |  -3.943 | -2622.981 | 
+g_node[2].u_node/reg_wd[15]                                                     
+      110 |     191 |    1162 |            0 |    +0.0% |  -3.943 | -2573.431 | 
+g_node[2].u_node/reg_wd[15]                                                     
