@@ -1,46 +1,46 @@
-Mon Dec  7 01:27:57 UTC 2026
+Mon Dec  7 01:29:09 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    20000 |     +0.3% |    1487 |   12522 |          5095 |     13385           
-    21000 |     +0.3% |    1487 |   13314 |          5349 |     12385           
-    22000 |     +0.3% |    1487 |   13935 |          5570 |     11385           
-    23000 |     +0.3% |    1487 |   14722 |          5823 |     10385           
-    24000 |     +0.3% |    1487 |   15377 |          6045 |      9385           
-    25000 |     +0.3% |    1487 |   16098 |          6298 |      8385           
-    26000 |     +0.3% |    1487 |   16811 |          6521 |      7385           
-    27000 |     +0.3% |    1487 |   17622 |          6775 |      6385           
-    28000 |     +0.3% |    1487 |   18247 |          6997 |      5385           
-    29000 |     +0.3% |    1487 |   19059 |          7251 |      4385           
-    30000 |     +0.3% |    1487 |   19739 |          7474 |      3385           
-    31000 |     +0.4% |    1542 |   20797 |          7683 |      2385           
-    32000 |     +0.4% |    1542 |   21023 |          7789 |      1385           
-    33000 |     +0.4% |    1589 |   21274 |          7841 |       385           
-    final |     +0.4% |    1589 |   21274 |          7841 |         0           
----------------------------------------------------------------------           
-[INFO RSZ-0034] Found 5200 slew violations.                                     
-[INFO RSZ-0035] Found 525 fanout violations.                                    
-[INFO RSZ-0036] Found 4450 capacitance violations.                              
-[INFO RSZ-0039] Resized 1589 instances.                                         
-[INFO RSZ-0038] Inserted 21274 buffers in 7841 nets.                            
-[INFO RSZ-0042] Inserted 163 tie sky130_fd_sc_hd__conb_1 instances.             
-[INFO RSZ-0042] Inserted 320 tie sky130_fd_sc_hd__conb_1 instances.             
-[01:19:28] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
- VGND                                                                           
- VPWR                                                                           
-+ detailed_placement -max_displacement  2000 1000                               
-Placement Analysis                                                              
----------------------------------                                               
-total displacement    5335845.9 u                                               
-average displacement       17.6 u                                               
-max displacement          904.1 u                                               
-original HPWL        23240048.4 u                                               
-legalized HPWL       24496358.2 u                                               
-delta HPWL                    5 %                                               
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 182                                                     
+[INFO GRT-0004] Blockages: 96954                                                
+[INFO GRT-0019] Found 786 clock nets.                                           
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 12                                              
                                                                                 
-[INFO DPL-0020] Mirrored 15832 instances                                        
-[INFO DPL-0021] HPWL before          24496358.2 u                               
-[INFO DPL-0022] HPWL after           24457285.7 u                               
-[INFO DPL-0023] HPWL delta               -0.2 %                                 
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal   26783319      18346514          31.50%                  
+met2       Vertical     20497923      13658663          33.37%                  
+met3       Horizontal   14084669       9705061          31.09%                  
+met4       Vertical     10020300       6042377          39.70%                  
+met5       Horizontal    2683307       1385221          48.38%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
+[INFO GRT-0102] Start extra iteration 9/15                                      
+[INFO GRT-0102] Start extra iteration 10/15                                     
+[INFO GRT-0102] Start extra iteration 11/15                                     
+[INFO GRT-0102] Start extra iteration 12/15                                     
