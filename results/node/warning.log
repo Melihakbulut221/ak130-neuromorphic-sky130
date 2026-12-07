@@ -1030,6 +1030,7 @@
 [EST-0026] Missing route to pin _26945_/X in net _00092_.
 [EST-0026] Missing route to pin hold9584/A in net _00095_.
 [EST-0026] message limit (1000) reached. This message will no longer print.
+'GPL_CELL_PADDING' is set to 0. This step may cause overlap failures.
 [GRT-0243] Unable to repair antennas on net with diodes.
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
@@ -1041,12 +1042,11 @@
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
-[GRT-0243] Unable to repair antennas on net with diodes.
-[GRT-0243] Unable to repair antennas on net with diodes.
 Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
 'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.
 Cell 'ak_node' has (5) input pin(s) without antenna gate information. They might not be connected to a gate.
 Max Slew violations found in the following corners:
+* max_ff_n40C_1v95
 * max_ss_100C_1v60
 * max_tt_025C_1v80
 * min_ss_100C_1v60
