@@ -1,46 +1,46 @@
-Mon Dec  7 21:18:15 UTC 2026
-error.log
+Mon Dec  7 23:35:03 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 5537.67  
-(MB), peak = 5586.92 (MB)                                                       
-Total wire length = 29343572 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 13850551 um.                                  
-Total wire length on LAYER met2 = 11564819 um.                                  
-Total wire length on LAYER met3 = 2622550 um.                                   
-Total wire length on LAYER met4 = 1246453 um.                                   
-Total wire length on LAYER met5 = 59197 um.                                     
-Total number of vias = 649473.                                                  
-Up-via summary (total 649473):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    234329                                                       
-           met1    328392                                                       
-           met2     57897                                                       
-           met3     28267                                                       
-           met4       588                                                       
--------------------------                                                       
-               649473                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 60th stubborn tiles iteration.                            
-    Completing 10% with 2 violations.                                           
-    elapsed time = 00:00:02, memory = 5537.67 (MB).                             
-    Completing 20% with 2 violations.                                           
-    elapsed time = 00:00:07, memory = 5537.67 (MB).                             
-    Completing 30% with 2 violations.                                           
-    elapsed time = 00:00:11, memory = 5537.67 (MB).                             
-    Completing 40% with 2 violations.                                           
-    elapsed time = 00:00:16, memory = 5537.67 (MB).                             
-    Completing 50% with 2 violations.                                           
-    elapsed time = 00:00:23, memory = 5537.67 (MB).                             
-    Completing 60% with 2 violations.                                           
-    elapsed time = 00:00:27, memory = 5537.67 (MB).                             
-    Completing 70% with 2 violations.                                           
-    elapsed time = 00:00:33, memory = 5537.67 (MB).                             
-    Completing 80% with 2 violations.                                           
-    elapsed time = 00:00:37, memory = 5537.67 (MB).                             
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_csb1                              
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[4] 
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[31]
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[28]
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[0] 
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[30]
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[27]
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_din0[29]
+.*u_sram.* matched with ANTENNA_g_node\[0\].g_m\[0\].u_wmem.g512.u_sram_csb0    
+.*u_sram.* matched with ANTENNA_g_node\[1\].g_m\[0\].u_wmem.g512.u_sram_csb0    
+.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_csb0    
+.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_csb0    
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[0]                         
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[0]                         
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[2]                         
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[2]                         
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[3]                         
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[3]                         
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_wmask0[1]                         
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_wmask0[1]                         
+.*u_node matched with g_node\[0\].u_node                                        
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
