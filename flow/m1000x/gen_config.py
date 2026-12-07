@@ -83,6 +83,9 @@ cfg = {
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
     "GRT_ALLOW_CONGESTION": True, "GRT_OVERFLOW_ITERS": 15,
+    # a diode at every sink of a long net before routing: the violations (about 9000) sit on standard-cell pins at the
+    # end of long top-level wires, and the repair that adds diodes after routing crashes in its incremental reroute
+    "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 150,
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 0 if VAR else 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
 }
 json.dump(cfg, open(os.path.join(OUT, "config.json"), "w"), indent=1)
