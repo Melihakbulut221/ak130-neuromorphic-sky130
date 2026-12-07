@@ -1,24 +1,9 @@
-Mon Dec  7 20:03:42 UTC 2026
+Mon Dec  7 20:07:03 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-ng/ak130_1000x.odb'…                                                            
-Writing layout to                                                               
-'/work/flow/m1000x/runs/ci/43-odb-heuristicdiodeinsertion/3-openroad-globalrouti
-ng/ak130_1000x.def'…                                                            
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[20:00:45] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
-                    'runs/ci/44-openroad-repairantennas'…                       
-─────────────────────────────── Diode Insertion ────────────────────────────────
-[20:00:45] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
-                    'runs/ci/44-openroad-repairantennas/1-openroad-             
-                    diodeinsertion'…                                            
-[20:00:45] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/44-openroad-repairantennas/1-openroad-             
-                    diodeinsertion/openroad-diodeinsertion.log'…                
-Reading timing models for corner nom_tt_025C_1v80…                              
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
@@ -44,3 +29,18 @@ ite-packages/librelane/scripts/base.sdc'…
 -allow_congestion                                                               
 [INFO GRT-0012] Found 2959 antenna violations.                                  
 [INFO GRT-0302] Inserted 1593 jumpers for 1557 nets.                            
+[INFO GRT-0012] Found 1542 antenna violations.                                  
+[20:04:03] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 1686 diodes.                                           
+[INFO GRT-0012] Found 147 antenna violations.                                   
+[INFO GRT-0302] Inserted 125 jumpers for 124 nets.                              
+[INFO GRT-0012] Found 28 antenna violations.                                    
+[INFO GRT-0015] Inserted 62 diodes.                                             
+[INFO GRT-0012] Found 15 antenna violations.                                    
+[INFO GRT-0302] Inserted 12 jumpers for 12 nets.                                
+[INFO GRT-0012] Found 3 antenna violations.                                     
+[INFO GRT-0015] Inserted 3 diodes.                                              
+[INFO GRT-0012] Found 4 antenna violations.                                     
+[INFO GRT-0302] Inserted 4 jumpers for 4 nets.                                  
+[INFO GRT-0012] Found 0 antenna violations.                                     
