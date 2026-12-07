@@ -1,46 +1,46 @@
-Mon Dec  7 02:41:49 UTC 2026
+Mon Dec  7 02:43:04 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
-met1.                                                                           
-[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
-met5.                                                                           
-+ global_route -congestion_iterations 15 -verbose -allow_congestion             
-[INFO GRT-0020] Min routing layer: met1                                         
-[INFO GRT-0021] Max routing layer: met5                                         
-[INFO GRT-0022] Global adjustment: 30%                                          
-[INFO GRT-0023] Grid origin: (0, 0)                                             
-[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
-[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
-[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
-[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
-[INFO GRT-0003] Macros: 182                                                     
-[INFO GRT-0004] Blockages: 96954                                                
-[INFO GRT-0019] Found 786 clock nets.                                           
-[INFO GRT-0001] Minimum degree: 2                                               
-[INFO GRT-0002] Maximum degree: 12                                              
+Total wire length = 28487942 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9304113 um.                                   
+Total wire length on LAYER met2 = 8406076 um.                                   
+Total wire length on LAYER met3 = 6787186 um.                                   
+Total wire length on LAYER met4 = 3659919 um.                                   
+Total wire length on LAYER met5 = 330646 um.                                    
+Total number of vias = 507722.                                                  
+Up-via summary (total 507722):                                                  
                                                                                 
-[INFO GRT-0053] Routing resources analysis:                                     
-          Routing      Original      Derated      Resource                      
-Layer     Direction    Resources     Resources    Reduction (%)                 
----------------------------------------------------------------                 
-li1        Vertical            0             0          0.00%                   
-met1       Horizontal   26783315      18346512          31.50%                  
-met2       Vertical     20497923      13658663          33.37%                  
-met3       Horizontal   14084669       9705061          31.09%                  
-met4       Vertical     10020300       6042377          39.70%                  
-met5       Horizontal    2683307       1385221          48.38%                  
----------------------------------------------------------------                 
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    165270                                                       
+           met1    233478                                                       
+           met2     49995                                                       
+           met3     52875                                                       
+           met4      6104                                                       
+-------------------------                                                       
+               507722                                                           
                                                                                 
-[INFO GRT-0101] Running extra iterations to remove overflow.                    
-[INFO GRT-0102] Start extra iteration 1/15                                      
-[INFO GRT-0102] Start extra iteration 2/15                                      
-[INFO GRT-0102] Start extra iteration 3/15                                      
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 78786 violations.                                       
+    elapsed time = 00:00:31, memory = 4125.16 (MB).                             
+    Completing 20% with 73068 violations.                                       
+    elapsed time = 00:03:45, memory = 4147.58 (MB).                             
+    Completing 30% with 72504 violations.                                       
+    elapsed time = 00:04:12, memory = 4147.58 (MB).                             
+    Completing 40% with 67713 violations.                                       
+    elapsed time = 00:07:52, memory = 4148.71 (MB).                             
+    Completing 50% with 66058 violations.                                       
+    elapsed time = 00:08:29, memory = 4148.71 (MB).                             
+    Completing 60% with 64981 violations.                                       
+    elapsed time = 00:09:00, memory = 4148.71 (MB).                             
+    Completing 70% with 58348 violations.                                       
+    elapsed time = 00:12:51, memory = 4148.71 (MB).                             
+    Completing 80% with 57554 violations.                                       
+    elapsed time = 00:13:18, memory = 4148.71 (MB).                             
+    Completing 90% with 51950 violations.                                       
+    elapsed time = 00:17:00, memory = 4148.71 (MB).                             
