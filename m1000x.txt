@@ -1,46 +1,46 @@
-Mon Dec  7 01:59:23 UTC 2026
+Mon Dec  7 02:01:31 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-  Inverter                                542    2051.97                        
-  Clock inverter                          134    2741.38                        
-  Sequential cell                        2202   47046.37                        
-  Multi-Input combinational cell        11264  121730.50                        
-  Total                                341620 65185726.16                       
-Writing OpenROAD database to                                                    
-'/work/flow/m1000x/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/
-ak130_1000x.odb'…                                                               
-Writing layout to                                                               
-'/work/flow/m1000x/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/
-ak130_1000x.def'…                                                               
-──────────────────────────────── Check Antennas ────────────────────────────────
-[01:58:19] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
-                    'runs/ci/43-openroad-repairantennas/2-openroad-             
-                    checkantennas'…                                             
-[01:58:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-openroad-repairantennas/2-openroad-             
-                    checkantennas/openroad-checkantennas.log'…                  
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
-Reading OpenROAD database at                                                    
-'/work/flow/m1000x/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion/
-ak130_1000x.odb'…                                                               
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
+     1680 |     753 |    8828 |            0 |    +0.1% |  -2.992 | -598.039 |  
+g_node[7].u_node/eo_ready                                                       
+     1690 |     754 |    8860 |            0 |    +0.1% |  -2.992 | -591.484 |  
+g_node[7].u_node/eo_ready                                                       
+     1700 |     754 |    8872 |            0 |    +0.1% |  -2.992 | -591.484 |  
+g_node[7].u_node/eo_ready                                                       
+     1710 |     757 |    8890 |            0 |    +0.1% |  -2.992 | -588.193 |  
+g_node[7].u_node/eo_ready                                                       
+     1720 |     758 |    8919 |            0 |    +0.1% |  -2.992 | -584.149 |  
+g_node[7].u_node/eo_ready                                                       
+     1730 |     761 |    8968 |            0 |    +0.1% |  -2.992 | -579.378 |  
+g_node[7].u_node/eo_ready                                                       
+     1740 |     766 |    9012 |            0 |    +0.1% |  -2.992 | -574.855 |  
+g_node[7].u_node/eo_ready                                                       
+     1750 |     767 |    9063 |            0 |    +0.1% |  -2.992 | -574.531 |  
+g_node[7].u_node/eo_ready                                                       
+     1760 |     769 |    9075 |            0 |    +0.1% |  -2.992 | -574.293 |  
+g_node[7].u_node/eo_ready                                                       
+     1770 |     771 |    9081 |            0 |    +0.1% |  -2.992 | -573.986 |  
+g_node[7].u_node/eo_ready                                                       
+     1780 |     771 |    9108 |            0 |    +0.1% |  -2.992 | -573.986 |  
+g_node[7].u_node/eo_ready                                                       
+     1790 |     777 |    9155 |            0 |    +0.1% |  -2.992 | -555.917 |  
+g_node[7].u_node/eo_ready                                                       
+     1800 |     777 |    9158 |            0 |    +0.1% |  -2.992 | -554.237 |  
+g_node[7].u_node/eo_ready                                                       
+     1810 |     778 |    9229 |            0 |    +0.1% |  -2.992 | -547.263 |  
+g_node[7].u_node/eo_ready                                                       
+     1820 |     778 |    9229 |            0 |    +0.1% |  -2.992 | -547.263 |  
+g_node[7].u_node/eo_ready                                                       
+     1830 |     781 |    9255 |            0 |    +0.1% |  -2.992 | -544.772 |  
+g_node[7].u_node/eo_ready                                                       
+     1840 |     781 |    9279 |            0 |    +0.1% |  -2.992 | -540.963 |  
+g_node[7].u_node/eo_ready                                                       
+     1850 |     785 |    9307 |            0 |    +0.1% |  -2.992 | -534.471 |  
+g_node[7].u_node/eo_ready                                                       
+     1860 |     785 |    9307 |            0 |    +0.1% |  -2.992 | -534.471 |  
+g_node[7].u_node/eo_ready                                                       
+     1870 |     788 |    9351 |            0 |    +0.1% |  -2.992 | -532.443 |  
+g_node[7].u_node/eo_ready                                                       
