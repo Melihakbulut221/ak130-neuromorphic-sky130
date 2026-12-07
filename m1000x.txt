@@ -1,46 +1,46 @@
-Mon Dec  7 07:59:39 UTC 2026
+Mon Dec  7 08:03:01 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     6460 |     531 |    3534 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6470 |     531 |    3574 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6480 |     531 |    3614 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6490 |     531 |    3654 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6500 |     531 |    3694 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6510 |     531 |    3734 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6520 |     531 |    3773 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6530 |     531 |    3816 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6540 |     531 |    3856 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6550 |     531 |    3894 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6560 |     531 |    3934 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6570 |     531 |    3974 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6580 |     531 |    4014 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6590 |     531 |    4054 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6600 |     531 |    4093 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6610 |     531 |    4133 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6620 |     531 |    4168 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6630 |     531 |    4204 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6640 |     531 |    4237 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
-     6650 |     531 |    4270 |            0 |    +0.1% |  -0.383 |  -0.758 |   
-u_ram.u_sram0/csb1                                                              
+  Sequential cell                        2202   46963.79                        
+  Multi-Input combinational cell        11264  121386.42                        
+  Total                                396695 65198881.27                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000x/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.odb'…   
+Writing netlist to                                                              
+'/work/flow/m1000x/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.nl.v'…  
+Writing powered netlist to                                                      
+'/work/flow/m1000x/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.pnl.v'… 
+Writing layout to                                                               
+'/work/flow/m1000x/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.def'…   
+Writing timing constraints to                                                   
+'/work/flow/m1000x/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.sdc'…   
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[08:02:45] VERBOSE  Running 'OpenROAD.STAMidPNR-2' at               step.py:1138
+                    'runs/ci/38-openroad-stamidpnr-2'…                          
+[08:02:45] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/38-openroad-stamidpnr-2/openroad-stami             
+                    dpnr-2.log'…                                                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.odb'…   
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
