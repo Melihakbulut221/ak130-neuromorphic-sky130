@@ -1,46 +1,46 @@
-Mon Dec  7 18:39:42 UTC 2026
+Mon Dec  7 18:43:04 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     6980 |     503 |    5388 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     6990 |     503 |    5401 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7000 |     503 |    5420 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7010 |     503 |    5430 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7020 |     503 |    5438 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7030 |     503 |    5451 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7040 |     503 |    5460 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7050 |     503 |    5467 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7060 |     503 |    5477 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7070 |     503 |    5486 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7080 |     503 |    5493 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7090 |     503 |    5503 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7100 |     503 |    5510 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7110 |     503 |    5516 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7120 |     503 |    5524 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7130 |     503 |    5529 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7140 |     503 |    5538 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7150 |     503 |    5544 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7160 |     503 |    5550 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
-     7170 |     503 |    5556 |            0 |    +0.1% |  -0.752 |  -1.502 |   
-_23260_/SET_B                                                                   
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 15 -verbose -allow_congestion             
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 182                                                     
+[INFO GRT-0004] Blockages: 96959                                                
+[INFO GRT-0019] Found 785 clock nets.                                           
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 12                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal   26273964      17952723          31.67%                  
+met2       Vertical     20431326      13610498          33.38%                  
+met3       Horizontal   14065039       9687294          31.13%                  
+met4       Vertical      9997219       6028231          39.70%                  
+met5       Horizontal    2668493       1382527          48.19%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
