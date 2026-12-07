@@ -1,46 +1,46 @@
-Mon Dec  7 03:06:35 UTC 2026
+Mon Dec  7 03:08:41 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:12:28, memory = 4148.71 (MB).                             
-    Completing 100% with 49198 violations.                                      
-    elapsed time = 00:12:35, memory = 4148.71 (MB).                             
-[INFO DRT-0199]   Number of violations = 49207.                                 
-Viol/Layer        mcon   met1    via   met2   via2   met3   met4   met5         
-Cut Spacing         21      0      2      0      2      0      0      0         
-Metal Spacing        0   2542      0   1895      0    448    176      1         
-Min Hole             0      1      0      0      0      0      0      0         
-Recheck              0      9      0      0      0      0      0      0         
-Short                0  27626     24  13020      5   2313   1121      1         
-[INFO DRT-0267] cpu time = 00:42:14, elapsed time = 00:12:37, memory = 4148.71  
-(MB), peak = 4188.75 (MB)                                                       
-Total wire length = 28475939 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9295600 um.                                   
-Total wire length on LAYER met2 = 8402608 um.                                   
-Total wire length on LAYER met3 = 6789834 um.                                   
-Total wire length on LAYER met4 = 3659493 um.                                   
-Total wire length on LAYER met5 = 328403 um.                                    
-Total number of vias = 511636.                                                  
-Up-via summary (total 511636):                                                  
+[INFO GRT-0102] Start extra iteration 3/15                                      
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
+[INFO GRT-0102] Start extra iteration 9/15                                      
+[INFO GRT-0102] Start extra iteration 10/15                                     
+[INFO GRT-0102] Start extra iteration 11/15                                     
+[INFO GRT-0102] Start extra iteration 12/15                                     
+[INFO GRT-0102] Start extra iteration 13/15                                     
+[INFO GRT-0102] Start extra iteration 14/15                                     
+[INFO GRT-0102] Start extra iteration 15/15                                     
+[INFO GRT-0197] Via related to pin nodes: 291705                                
+[INFO GRT-0198] Via related Steiner nodes: 5542                                 
+[INFO GRT-0199] Via filling finished.                                           
+[INFO GRT-0111] Final number of vias: 525267                                    
+[INFO GRT-0112] Final usage 3D: 5901055                                         
                                                                                 
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    165256                                                       
-           met1    234150                                                       
-           met2     52592                                                       
-           met3     53809                                                       
-           met4      5829                                                       
--------------------------                                                       
-               511636                                                           
+[INFO GRT-0096] Final congestion report:                                        
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
+Overflow                                                                        
+--------------------------------------------------------------------------------
+-------                                                                         
+li1                  0             0            0.00%             0 /  0 /  0   
+met1          18346512       1424363            7.76%             4 /  2 / 57   
+met2          13658663       1335921            9.78%             0 /  4 / 68   
+met3           9705061       1035926           10.67%             8 /  1 / 41356
+met4           6042377        466240            7.72%             0 /  7 / 6740 
+met5           1385221         62804            4.53%             5 /  0 / 3309 
+--------------------------------------------------------------------------------
+-------                                                                         
+Total         49137834       4325254            8.80%            17 / 14 / 51530
                                                                                 
-                                                                                
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 49036 violations.                                       
-    elapsed time = 00:00:01, memory = 4148.79 (MB).                             
-    Completing 20% with 45069 violations.                                       
-    elapsed time = 00:06:36, memory = 4148.79 (MB).                             
-    Completing 30% with 45007 violations.                                       
-    elapsed time = 00:06:37, memory = 4148.79 (MB).                             
+[INFO GRT-0018] Total wirelength: 31692617 um                                   
+[INFO GRT-0014] Routed nets: 75362                                              
+[03:08:34] WARNING  [GRT-0115] Global routing finished with      openroad.py:314
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
+[INFO GRT-0303] Global routing runtime = 00:20:39                               
