@@ -1,46 +1,46 @@
-Mon Dec  7 18:22:52 UTC 2026
+Mon Dec  7 18:23:33 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Total wire length = 28504039 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9541804 um.                                   
-Total wire length on LAYER met2 = 9283512 um.                                   
-Total wire length on LAYER met3 = 6205718 um.                                   
-Total wire length on LAYER met4 = 3130414 um.                                   
-Total wire length on LAYER met5 = 342589 um.                                    
-Total number of vias = 456043.                                                  
-Up-via summary (total 456043):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    135110                                                       
-           met1    241253                                                       
-           met2     35028                                                       
-           met3     42837                                                       
-           met4      1815                                                       
--------------------------                                                       
-               456043                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 62nd stubborn tiles iteration.                            
-    Completing 10% with 7 violations.                                           
-    elapsed time = 00:00:29, memory = 4296.61 (MB).                             
-    Completing 20% with 7 violations.                                           
-    elapsed time = 00:01:05, memory = 4296.61 (MB).                             
-    Completing 30% with 7 violations.                                           
-    elapsed time = 00:01:48, memory = 4296.61 (MB).                             
-    Completing 40% with 7 violations.                                           
-    elapsed time = 00:02:22, memory = 4296.61 (MB).                             
-    Completing 50% with 7 violations.                                           
-    elapsed time = 00:02:47, memory = 4296.61 (MB).                             
-    Completing 60% with 7 violations.                                           
-    elapsed time = 00:03:09, memory = 4296.61 (MB).                             
-    Completing 70% with 7 violations.                                           
-    elapsed time = 00:03:32, memory = 4296.61 (MB).                             
-    Completing 80% with 7 violations.                                           
-    elapsed time = 00:03:38, memory = 4296.61 (MB).                             
-    Completing 90% with 7 violations.                                           
-    elapsed time = 00:03:49, memory = 4296.61 (MB).                             
+     1510 |     408 |    5288 |            0 |    +0.1% |  -6.081 | -156.915 |  
+_23260_/SET_B                                                                   
+     1520 |     408 |    5305 |            0 |    +0.1% |  -6.081 | -154.906 |  
+_23260_/SET_B                                                                   
+     1530 |     408 |    5312 |            0 |    +0.1% |  -6.081 | -154.906 |  
+_23260_/SET_B                                                                   
+     1540 |     408 |    5323 |            0 |    +0.1% |  -6.081 | -152.518 |  
+_23260_/SET_B                                                                   
+     1550 |     408 |    5325 |            0 |    +0.1% |  -6.081 | -152.518 |  
+_23260_/SET_B                                                                   
+     1560 |     410 |    5336 |            0 |    +0.1% |  -6.081 | -150.493 |  
+_23260_/SET_B                                                                   
+     1570 |     412 |    5351 |            0 |    +0.1% |  -6.081 | -144.611 |  
+_23260_/SET_B                                                                   
+     1580 |     415 |    5385 |            0 |    +0.1% |  -6.081 | -141.288 |  
+_23260_/SET_B                                                                   
+     1590 |     417 |    5401 |            0 |    +0.1% |  -6.081 | -139.482 |  
+_23260_/SET_B                                                                   
+     1600 |     420 |    5423 |            0 |    +0.1% |  -6.081 | -137.379 |  
+_23260_/SET_B                                                                   
+     1610 |     422 |    5453 |            0 |    +0.1% |  -6.081 | -131.024 |  
+_23260_/SET_B                                                                   
+     1620 |     424 |    5467 |            0 |    +0.1% |  -6.081 | -129.312 |  
+_23260_/SET_B                                                                   
+     1630 |     424 |    5478 |            0 |    +0.1% |  -6.081 | -125.204 |  
+_23260_/SET_B                                                                   
+     1640 |     426 |    5489 |            0 |    +0.1% |  -6.081 | -123.738 |  
+_23260_/SET_B                                                                   
+     1650 |     426 |    5499 |            0 |    +0.1% |  -6.081 | -123.738 |  
+_23260_/SET_B                                                                   
+     1660 |     428 |    5517 |            0 |    +0.1% |  -6.081 | -121.574 |  
+_23260_/SET_B                                                                   
+     1670 |     430 |    5528 |            0 |    +0.1% |  -6.081 | -120.096 |  
+_23260_/SET_B                                                                   
+     1680 |     435 |    5557 |            0 |    +0.1% |  -6.081 | -113.623 |  
+_23260_/SET_B                                                                   
+     1690 |     445 |    5594 |            0 |    +0.1% |  -6.081 | -106.886 |  
+_23260_/SET_B                                                                   
+     1700 |     455 |    5629 |            0 |    +0.1% |  -6.081 | -100.111 |  
+_23260_/SET_B                                                                   
