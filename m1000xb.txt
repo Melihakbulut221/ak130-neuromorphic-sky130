@@ -1,46 +1,46 @@
-Mon Dec  7 20:27:52 UTC 2026
+Mon Dec  7 20:31:14 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 221065.                          
-[INFO DRT-0036] via guide region query size = 0.                                
-[INFO DRT-0036] met2 guide region query size = 164067.                          
-[INFO DRT-0036] via2 guide region query size = 0.                               
-[INFO DRT-0036] met3 guide region query size = 47925.                           
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 21361.                           
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 551.                             
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 1784.62  
-(MB), peak = 1784.27 (MB)                                                       
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 356369 vertical wires in 39 frboxes and 269541        
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0186] Done with 33165 vertical wires in 39 frboxes and 48376          
-horizontal wires in 29 frboxes.                                                 
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:03:55, elapsed time = 00:01:17, memory = 3705.33  
-(MB), peak = 3826.43 (MB)                                                       
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 4174.56  
-(MB), peak = 4174.35 (MB)                                                       
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 732 violations.                                         
-    elapsed time = 00:00:19, memory = 4362.97 (MB).                             
-    Completing 20% with 6919 violations.                                        
-    elapsed time = 00:01:34, memory = 4573.84 (MB).                             
-    Completing 30% with 7479 violations.                                        
-    elapsed time = 00:01:52, memory = 4573.84 (MB).                             
-    Completing 40% with 13625 violations.                                       
-    elapsed time = 00:03:06, memory = 4603.24 (MB).                             
-    Completing 50% with 14134 violations.                                       
-    elapsed time = 00:03:26, memory = 4603.24 (MB).                             
-    Completing 60% with 14702 violations.                                       
-    elapsed time = 00:03:43, memory = 4573.84 (MB).                             
+    elapsed time = 00:07:08, memory = 4639.88 (MB).                             
+[INFO DRT-0199]   Number of violations = 33589.                                 
+Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4  
+via4   met5                                                                     
+Cut Spacing          0     19      0      0      0      0      0      3      0  
+6      0                                                                        
+Metal Spacing        0      0   3214      0    823      0    722      0   1661  
+0     15                                                                        
+Min Hole             0      0      9      0      1      0      0      0      0  
+0      0                                                                        
+NS Metal             0      0      0      0      0      0      0      0      0  
+0      1                                                                        
+Recheck             50      0   2982      0   1710      0    880      0   1480  
+0      5                                                                        
+Short                0      1  15595     14   3204     20    760     21    334  
+26     33                                                                       
+[INFO DRT-0267] cpu time = 00:27:03, elapsed time = 00:07:11, memory = 4639.94  
+(MB), peak = 4693.01 (MB)                                                       
+Total wire length = 29381553 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 13900242 um.                                  
+Total wire length on LAYER met2 = 11570639 um.                                  
+Total wire length on LAYER met3 = 2604451 um.                                   
+Total wire length on LAYER met4 = 1245629 um.                                   
+Total wire length on LAYER met5 = 60590 um.                                     
+Total number of vias = 646030.                                                  
+Up-via summary (total 646030):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    233589                                                       
+           met1    329291                                                       
+           met2     53979                                                       
+           met3     28415                                                       
+           met4       756                                                       
+-------------------------                                                       
+               646030                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
