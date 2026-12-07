@@ -1,46 +1,46 @@
-Mon Dec  7 17:56:38 UTC 2026
+Mon Dec  7 17:59:18 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 5399 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -7.708 | -3503.053 | 
-_23260_/SET_B                                                                   
-       10 |       7 |      23 |            0 |    +0.0% |  -6.081 | -3468.257 | 
-_23260_/SET_B                                                                   
-       20 |      21 |      50 |            0 |    +0.0% |  -6.081 | -3386.033 | 
-_23260_/SET_B                                                                   
-       30 |      63 |     115 |            0 |    +0.0% |  -6.081 | -3228.729 | 
-_23260_/SET_B                                                                   
-       40 |     111 |     199 |            0 |    +0.0% |  -6.081 | -3059.906 | 
-_23260_/SET_B                                                                   
-       50 |     130 |     284 |            0 |    +0.0% |  -6.081 | -2892.291 | 
-_23260_/SET_B                                                                   
-       60 |     144 |     388 |            0 |    +0.0% |  -6.081 | -2786.763 | 
-_23260_/SET_B                                                                   
-       70 |     172 |     499 |            0 |    +0.0% |  -6.081 | -2650.426 | 
-_23260_/SET_B                                                                   
-       80 |     193 |     607 |            0 |    +0.0% |  -6.081 | -2529.413 | 
-_23260_/SET_B                                                                   
-       90 |     208 |     748 |            0 |    +0.0% |  -6.081 | -2430.967 | 
-_23260_/SET_B                                                                   
-      100 |     217 |     868 |            0 |    +0.0% |  -6.081 | -2379.770 | 
-_23260_/SET_B                                                                   
-      110 |     223 |     945 |            0 |    +0.0% |  -6.081 | -2360.454 | 
-_23260_/SET_B                                                                   
-      120 |     234 |    1020 |            0 |    +0.0% |  -6.081 | -2337.834 | 
-_23260_/SET_B                                                                   
-      130 |     239 |    1087 |            0 |    +0.0% |  -6.081 | -2319.014 | 
-_23260_/SET_B                                                                   
-      140 |     239 |    1180 |            0 |    +0.0% |  -6.081 | -2268.809 | 
-_23260_/SET_B                                                                   
-      150 |     253 |    1269 |            0 |    +0.0% |  -6.081 | -2216.572 | 
-_23260_/SET_B                                                                   
+    Completing 80% with 221 violations.                                         
+    elapsed time = 00:00:18, memory = 4184.58 (MB).                             
+    Completing 90% with 211 violations.                                         
+    elapsed time = 00:00:28, memory = 4184.58 (MB).                             
+    Completing 100% with 211 violations.                                        
+    elapsed time = 00:00:28, memory = 4184.58 (MB).                             
+[INFO DRT-0199]   Number of violations = 211.                                   
+Viol/Layer        met1   met2   met3   met4   met5                              
+Metal Spacing       12     18      0      9      3                              
+Short               71     53     18     20      7                              
+[INFO DRT-0267] cpu time = 00:00:42, elapsed time = 00:00:28, memory = 4184.58  
+(MB), peak = 4220.60 (MB)                                                       
+Total wire length = 28503768 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9541740 um.                                   
+Total wire length on LAYER met2 = 9283528 um.                                   
+Total wire length on LAYER met3 = 6205788 um.                                   
+Total wire length on LAYER met4 = 3130365 um.                                   
+Total wire length on LAYER met5 = 342345 um.                                    
+Total number of vias = 456002.                                                  
+Up-via summary (total 456002):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    135110                                                       
+           met1    241232                                                       
+           met2     35027                                                       
+           met3     42814                                                       
+           met4      1819                                                       
+-------------------------                                                       
+               456002                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 7th optimization iteration.                               
+    Completing 10% with 211 violations.                                         
+    elapsed time = 00:00:00, memory = 4184.58 (MB).                             
+    Completing 20% with 208 violations.                                         
+    elapsed time = 00:00:02, memory = 4184.58 (MB).                             
+    Completing 30% with 208 violations.                                         
+    elapsed time = 00:00:02, memory = 4184.58 (MB).                             
