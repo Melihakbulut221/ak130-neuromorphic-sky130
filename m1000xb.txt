@@ -1,10 +1,9 @@
-Mon Dec  7 09:57:40 UTC 2026
+Mon Dec  7 10:01:02 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-           met4      1830                                                       
 -------------------------                                                       
                463762                                                           
                                                                                 
@@ -44,3 +43,4 @@ Up-via summary (total 463762):
 [INFO ANT-0001] Found 8149 pin violations.                                      
 [INFO] Running antenna repair iteration 1…                                      
 + repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
+[INFO GRT-0012] Found 8953 antenna violations.                                  
