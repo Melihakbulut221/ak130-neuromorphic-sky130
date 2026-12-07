@@ -1,0 +1,33 @@
+{
+ "die_um": [
+  13200.0,
+  9900.0
+ ],
+ "blocks": {
+  "Clock tree / buffers": {
+   "cells": 48458,
+   "area_um2": 442574.5,
+   "color": "#bcbd22"
+  },
+  "RISC-V CPU": {
+   "cells": 4603,
+   "area_um2": 59250.6,
+   "color": "#d62728"
+  },
+  "Registers / glue": {
+   "cells": 400,
+   "area_um2": 1501.4,
+   "color": "#7f7f7f"
+  },
+  "SPI port": {
+   "cells": 245,
+   "area_um2": 3359.5,
+   "color": "#8c564b"
+  },
+  "SRAM macro": {
+   "cells": 162,
+   "area_um2": 46095232.8,
+   "color": "#f2e6c8"
+  }
+ }
+}

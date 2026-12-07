@@ -1,300 +1,300 @@
-[INFO DRT-0195] Start 53rd stubborn tiles iteration.                            
-    Completing 10% with 4 violations.                                           
-    elapsed time = 00:00:02, memory = 4325.80 (MB).                             
-    Completing 20% with 4 violations.                                           
-    elapsed time = 00:00:06, memory = 4325.80 (MB).                             
-    Completing 30% with 4 violations.                                           
-    elapsed time = 00:00:10, memory = 4325.80 (MB).                             
-    Completing 40% with 4 violations.                                           
-    elapsed time = 00:00:13, memory = 4325.80 (MB).                             
-    Completing 50% with 4 violations.                                           
-    elapsed time = 00:00:19, memory = 4325.80 (MB).                             
-    Completing 60% with 4 violations.                                           
-    elapsed time = 00:00:21, memory = 4325.80 (MB).                             
-    Completing 70% with 4 violations.                                           
-    elapsed time = 00:00:26, memory = 4325.80 (MB).                             
-    Completing 80% with 4 violations.                                           
-    elapsed time = 00:00:30, memory = 4325.80 (MB).                             
-    Completing 90% with 4 violations.                                           
-    elapsed time = 00:00:35, memory = 4325.80 (MB).                             
-    Completing 100% with 4 violations.                                          
-    elapsed time = 00:00:41, memory = 4325.80 (MB).                             
-[INFO DRT-0199]   Number of violations = 4.                                     
-Viol/Layer        met5                                                          
-Short                4                                                          
-[INFO DRT-0267] cpu time = 00:02:39, elapsed time = 00:00:41, memory = 4325.80  
-(MB), peak = 4394.65 (MB)                                                       
-Total wire length = 28650595 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9567388 um.                                   
-Total wire length on LAYER met2 = 9369093 um.                                   
-Total wire length on LAYER met3 = 6261119 um.                                   
-Total wire length on LAYER met4 = 3114381 um.                                   
-Total wire length on LAYER met5 = 338612 um.                                    
-Total number of vias = 463762.                                                  
-Up-via summary (total 463762):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    137550                                                       
-           met1    244741                                                       
-           met2     36118                                                       
-           met3     43523                                                       
-           met4      1830                                                       
--------------------------                                                       
-               463762                                                           
-                                                                                
-                                                                                
-[INFO DRT-0200] Skipping iteration 54                                           
-[INFO DRT-0200] Skipping iteration 55                                           
-[INFO DRT-0200] Skipping iteration 56                                           
-[INFO DRT-0195] Start 57th optimization iteration.                              
-    Completing 10% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 20% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 30% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 40% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 50% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 60% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 70% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 80% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 90% with 4 violations.                                           
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-    Completing 100% with 4 violations.                                          
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-[INFO DRT-0199]   Number of violations = 4.                                     
-Viol/Layer        met5                                                          
-Short                4                                                          
-[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:00, memory = 4325.80  
-(MB), peak = 4394.65 (MB)                                                       
-Total wire length = 28650595 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9567388 um.                                   
-Total wire length on LAYER met2 = 9369093 um.                                   
-Total wire length on LAYER met3 = 6261119 um.                                   
-Total wire length on LAYER met4 = 3114381 um.                                   
-Total wire length on LAYER met5 = 338612 um.                                    
-Total number of vias = 463762.                                                  
-Up-via summary (total 463762):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    137550                                                       
-           met1    244741                                                       
-           met2     36118                                                       
-           met3     43523                                                       
-           met4      1830                                                       
--------------------------                                                       
-               463762                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 58th guides tiles iteration.                              
-    Completing 100% with 4 violations.                                          
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-[INFO DRT-0199]   Number of violations = 4.                                     
-Viol/Layer        met5                                                          
-Short                4                                                          
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 4325.80  
-(MB), peak = 4394.65 (MB)                                                       
-Total wire length = 28650593 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9567388 um.                                   
-Total wire length on LAYER met2 = 9369093 um.                                   
-Total wire length on LAYER met3 = 6261119 um.                                   
-Total wire length on LAYER met4 = 3114381 um.                                   
-Total wire length on LAYER met5 = 338610 um.                                    
-Total number of vias = 463762.                                                  
-Up-via summary (total 463762):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    137550                                                       
-           met1    244741                                                       
-           met2     36118                                                       
-           met3     43523                                                       
-           met4      1830                                                       
--------------------------                                                       
-               463762                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 59th guides tiles iteration.                              
-    Completing 100% with 4 violations.                                          
-    elapsed time = 00:00:00, memory = 4325.80 (MB).                             
-[INFO DRT-0199]   Number of violations = 4.                                     
-Viol/Layer        met5                                                          
-Short                4                                                          
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 4325.80  
-(MB), peak = 4394.65 (MB)                                                       
-Total wire length = 28650593 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9567388 um.                                   
-Total wire length on LAYER met2 = 9369093 um.                                   
-Total wire length on LAYER met3 = 6261119 um.                                   
-Total wire length on LAYER met4 = 3114381 um.                                   
-Total wire length on LAYER met5 = 338610 um.                                    
-Total number of vias = 463762.                                                  
-Up-via summary (total 463762):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    137550                                                       
-           met1    244741                                                       
-           met2     36118                                                       
-           met3     43523                                                       
-           met4      1830                                                       
--------------------------                                                       
-               463762                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 60th stubborn tiles iteration.                            
-    Completing 10% with 4 violations.                                           
-    elapsed time = 00:00:03, memory = 4325.80 (MB).                             
-    Completing 20% with 4 violations.                                           
-    elapsed time = 00:00:11, memory = 4325.80 (MB).                             
-    Completing 30% with 4 violations.                                           
-    elapsed time = 00:00:17, memory = 4325.80 (MB).                             
-    Completing 40% with 4 violations.                                           
-    elapsed time = 00:00:23, memory = 4325.80 (MB).                             
-    Completing 50% with 4 violations.                                           
-    elapsed time = 00:00:34, memory = 4325.80 (MB).                             
-    Completing 60% with 4 violations.                                           
-    elapsed time = 00:00:36, memory = 4325.80 (MB).                             
-    Completing 70% with 4 violations.                                           
-    elapsed time = 00:00:41, memory = 4325.80 (MB).                             
-    Completing 80% with 4 violations.                                           
-    elapsed time = 00:00:48, memory = 4325.80 (MB).                             
-    Completing 90% with 4 violations.                                           
-    elapsed time = 00:00:57, memory = 4325.80 (MB).                             
-    Completing 100% with 4 violations.                                          
-    elapsed time = 00:01:07, memory = 4325.80 (MB).                             
-[INFO DRT-0199]   Number of violations = 4.                                     
-Viol/Layer        met5                                                          
-Short                4                                                          
-[INFO DRT-0267] cpu time = 00:04:17, elapsed time = 00:01:08, memory = 4325.80  
-(MB), peak = 4394.65 (MB)                                                       
-Total wire length = 28650552 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9567388 um.                                   
-Total wire length on LAYER met2 = 9369093 um.                                   
-Total wire length on LAYER met3 = 6261119 um.                                   
-Total wire length on LAYER met4 = 3114381 um.                                   
-Total wire length on LAYER met5 = 338569 um.                                    
-Total number of vias = 463762.                                                  
-Up-via summary (total 463762):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    137550                                                       
-           met1    244741                                                       
-           met2     36118                                                       
-           met3     43523                                                       
-           met4      1830                                                       
--------------------------                                                       
-               463762                                                           
-                                                                                
-                                                                                
-[INFO DRT-0200] Skipping iteration 61                                           
-[INFO DRT-0200] Skipping iteration 62                                           
-[INFO DRT-0200] Skipping iteration 63                                           
-[INFO DRT-0200] Skipping iteration 64                                           
-[INFO DRT-0198] Complete detail routing.                                        
-Total wire length = 28650552 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9567388 um.                                   
-Total wire length on LAYER met2 = 9369093 um.                                   
-Total wire length on LAYER met3 = 6261119 um.                                   
-Total wire length on LAYER met4 = 3114381 um.                                   
-Total wire length on LAYER met5 = 338569 um.                                    
-Total number of vias = 463762.                                                  
-Up-via summary (total 463762):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    137550                                                       
-           met1    244741                                                       
-           met2     36118                                                       
-           met3     43523                                                       
-           met4      1830                                                       
--------------------------                                                       
-               463762                                                           
-                                                                                
-                                                                                
-[INFO DRT-0267] cpu time = 01:37:27, elapsed time = 00:27:56, memory = 4325.86  
-(MB), peak = 4394.65 (MB)                                                       
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 7767 net violations.                                      
-[INFO ANT-0001] Found 8149 pin violations.                                      
-[INFO] Running antenna repair iteration 1…                                      
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
-[INFO GRT-0012] Found 8953 antenna violations.                                  
-[10:01:24] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 23287 diodes.                                          
-[10:02:12] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
-                    congestion) for net: clknet_2_2_4_clk_regs                  
-[10:02:14] ERROR    [GRT-0183] Net net24310: heap underflow      openroad.py:312
-                    during 3D maze routing.                                     
-Error: drt.tcl, 122 GRT-0183                                                    
-Classic - Stage 47 - Detailed Routing ━━━━━━━━━━━━━━━━             46/80 2:54:45
-[10:02:18] WARNING  The following warnings were generated by the     flow.py:699
+.*u_sram.* matched with g_node\[0\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[0\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[10\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[10\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[11\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[12\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[13\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[14\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[15\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[16\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[17\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[18\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[0\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[0\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[1\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[1\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[2\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[2\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[3\].u_pmem.g512.u_sram                
+.*u_sram.* matched with g_node\[19\].g_m\[3\].u_wmem.g512.u_sram                
+.*u_sram.* matched with g_node\[1\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[1\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[2\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[3\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[4\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[5\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[6\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[7\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[8\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[0\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[1\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[2\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_pmem.g512.u_sram                 
+.*u_sram.* matched with g_node\[9\].g_m\[3\].u_wmem.g512.u_sram                 
+.*u_sram.* matched with u_ram.u_sram0                                           
+.*u_sram.* matched with u_ram.u_sram1                                           
+.*u_node matched with g_node\[0\].u_node                                        
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                   182 64095232.79                       
+  Fill cell                             66074  248015.37                        
+  Tap cell                             275659  344904.54                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            930   12660.89                        
+  Timing Repair Buffer                  38625  320920.29                        
+  Inverter                                542    2074.49                        
+  Clock inverter                          111    2290.95                        
+  Sequential cell                        2202   47018.84                        
+  Multi-Input combinational cell        11264  121600.37                        
+  Total                                395621 65194838.65                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xb/runs/ci/44-openroad-detailedrouting/ak130_1000x.odb'…       
+Writing netlist to                                                              
+'/work/flow/m1000xb/runs/ci/44-openroad-detailedrouting/ak130_1000x.nl.v'…      
+Writing powered netlist to                                                      
+'/work/flow/m1000xb/runs/ci/44-openroad-detailedrouting/ak130_1000x.pnl.v'…     
+Writing layout to                                                               
+'/work/flow/m1000xb/runs/ci/44-openroad-detailedrouting/ak130_1000x.def'…       
+Writing timing constraints to                                                   
+'/work/flow/m1000xb/runs/ci/44-openroad-detailedrouting/ak130_1000x.sdc'…       
+[18:23:08] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
+[18:23:08] INFO     Skipping step 'Check Antennas'…            sequential.py:370
+[18:23:08] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
+[18:23:08] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
+[18:23:08] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
+[18:23:08] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
+[18:23:08] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
+                    Checker'…                                                   
+[18:23:08] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
+[18:23:08] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
+                    Tables'…                                                    
+[18:23:08] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
+                    Extraction'…                                                
+[18:23:08] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
+[18:23:08] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
+[18:23:08] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
+[18:23:08] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
+                    (KLayout)'…                                                 
+[18:23:08] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
+[18:23:08] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[18:23:08] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+                    Pins in The Generated Design LEF view'…                     
+[18:23:08] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[18:23:08] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
+[18:23:08] INFO     Skipping step 'DRC'…                       sequential.py:370
+[18:23:08] INFO     Skipping step 'Design Rule Check           sequential.py:370
+                    (KLayout)'…                                                 
+[18:23:08] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[18:23:08] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[18:23:08] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[18:23:08] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[18:23:08] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[18:23:08] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[18:23:08] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[18:23:08] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[18:23:08] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+                    Checker'…                                                   
+[18:23:08] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+                    Checker'…                                                   
+[18:23:08] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+                    Checker'…                                                   
+[18:23:08] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+                    Checker'…                                                   
+[18:23:08] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[18:23:08] INFO     Saving views to                                 state.py:209
+                    '/work/flow/m1000xb/runs/ci/final'…                         
+[18:23:09] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 3:47:52
+
+[18:23:09] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[10:02:18] WARNING  [Checker.LintWarnings] 529 Lint warnings found.  flow.py:701
-[10:02:18] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
+[18:23:09] WARNING  [Checker.LintWarnings] 529 Lint warnings found.  flow.py:701
+[18:23:09] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
                     defined. Using generic fallback SDC for OpenROAD            
                     PnR steps.                                                  
-[10:02:18] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
+[18:23:09] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
                     not defined. Using generic fallback SDC for                 
                     OpenROAD PnR steps.                                         
-[10:02:18] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
+[18:23:09] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
                     'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
                     input pin(s) without antenna gate information.              
                     They might not be connected to a gate. (and 2               
                     similar warnings)                                           
-[10:02:18] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
+[18:23:09] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
                     inserted between met4 and met5 at (6321.0400,               
                     3549.8700) - (6322.6400, 3550.0400) on VPWR (and            
                     3 similar warnings)                                         
-[10:02:18] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
+[18:23:09] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
                     has a large fanout of 2547 terminals.                       
-[10:02:18] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
+[18:23:09] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
                     12_8_TT_1p8V_25C.lib line 1, library                        
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
                     b already exists. (and 87 similar warnings)                 
-[10:02:18] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
+[18:23:09] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
                     2 floating nets.                                            
-[10:02:18] WARNING  [OpenROAD.GlobalRouting] [GRT-0273] Disabled NDR flow.py:701
+[18:23:09] WARNING  [OpenROAD.GlobalRouting] [GRT-0273] Disabled NDR flow.py:701
                     (to reduce congestion) for net:                             
-                    clknet_2_1_4_clk_regs (and 5 similar warnings)              
-[10:02:18] WARNING  [OpenROAD.GlobalRouting] [GRT-0115] Global       flow.py:701
+                    clknet_2_1_4_clk_regs (and 2 similar warnings)              
+[18:23:09] WARNING  [OpenROAD.GlobalRouting] [GRT-0115] Global       flow.py:701
                     routing finished with congestion. Check the                 
                     congestion regions in the DRC Viewer. (and 2                
                     similar warnings)                                           
-[10:02:18] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
-                    Missing route to pin fanout19768/A in net                   
+[18:23:09] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
+                    Missing route to pin fanout19832/A in net                   
                     _00000_. (and 1000 similar warnings)                        
-[10:02:18] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+[18:23:09] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
                     LEF58_ENCLOSURE with no CUTCLASS is not                     
                     supported. Skipping for layer mcon (and 9                   
                     similar warnings)                                           
-[10:02:18] WARNING  [OpenROAD.DetailedRouting] [DRT-0418] Term       flow.py:701
+[18:23:09] WARNING  [OpenROAD.DetailedRouting] [DRT-0418] Term       flow.py:701
                     g_node[16\].u_node/busy has no pins on routing              
                     grid (and 679 similar warnings)                             
-[10:02:18] WARNING  [OpenROAD.DetailedRouting] [GRT-0243] Unable to  flow.py:701
-                    repair antennas on net with diodes.                         
-[10:02:18] ERROR    The following error was encountered while    __main__.py:189
-                    running the flow:                                           
-                    OpenROAD.DetailedRouting failed with the                    
-                    following errors:                                           
-                    [GRT-0183] Net net24310: heap underflow                     
-                    during 3D maze routing.                                     
-[10:02:18] ERROR    LibreLane will now quit.                     __main__.py:190
