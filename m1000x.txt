@@ -1,46 +1,46 @@
-Mon Dec  7 02:38:27 UTC 2026
+Mon Dec  7 02:39:42 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     8640 |    1065 |    5362 |            0 |    +0.2% |  -0.930 |  -2.900 |   
-_22771_/D                                                                       
-     8640 |    1065 |    5362 |            0 |    +0.2% |  -0.930 |  -2.900 |   
-_22771_/D                                                                       
-     8650 |    1065 |    5456 |            0 |    +0.2% |  -0.070 |  -0.191 |   
-_22756_/D                                                                       
-     8660 |    1065 |    5528 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8670 |    1065 |    5592 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8680 |    1065 |    5629 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8690 |    1065 |    5654 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8700 |    1065 |    5674 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8710 |    1065 |    5694 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8720 |    1065 |    5718 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8730 |    1065 |    5738 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8740 |    1065 |    5755 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8750 |    1065 |    5768 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8760 |    1065 |    5781 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8770 |    1065 |    5791 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8780 |    1065 |    5799 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-     8790 |    1065 |    5810 |            0 |    +0.2% |  -0.070 |  -0.070 |   
-_22756_/D                                                                       
-    final |    1065 |    5840 |            0 |    +0.2% |   0.300 |   0.000 |   
-_22604_/D                                                                       
---------------------------------------------------------------------------------
-------                                                                          
-[INFO RSZ-0032] Inserted 5840 hold buffers.                                     
-+ detailed_placement -max_displacement  2000 1000                               
+[INFO DRT-0267] cpu time = 01:01:16, elapsed time = 00:17:15, memory = 4125.10  
+(MB), peak = 4155.53 (MB)                                                       
+Total wire length = 28487942 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9304113 um.                                   
+Total wire length on LAYER met2 = 8406076 um.                                   
+Total wire length on LAYER met3 = 6787186 um.                                   
+Total wire length on LAYER met4 = 3659919 um.                                   
+Total wire length on LAYER met5 = 330646 um.                                    
+Total number of vias = 507722.                                                  
+Up-via summary (total 507722):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    165270                                                       
+           met1    233478                                                       
+           met2     49995                                                       
+           met3     52875                                                       
+           met4      6104                                                       
+-------------------------                                                       
+               507722                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 78786 violations.                                       
+    elapsed time = 00:00:31, memory = 4125.16 (MB).                             
+    Completing 20% with 73068 violations.                                       
+    elapsed time = 00:03:45, memory = 4147.58 (MB).                             
+    Completing 30% with 72504 violations.                                       
+    elapsed time = 00:04:12, memory = 4147.58 (MB).                             
+    Completing 40% with 67713 violations.                                       
+    elapsed time = 00:07:52, memory = 4148.71 (MB).                             
+    Completing 50% with 66058 violations.                                       
+    elapsed time = 00:08:29, memory = 4148.71 (MB).                             
+    Completing 60% with 64981 violations.                                       
+    elapsed time = 00:09:00, memory = 4148.71 (MB).                             
+    Completing 70% with 58348 violations.                                       
+    elapsed time = 00:12:51, memory = 4148.71 (MB).                             
+    Completing 80% with 57554 violations.                                       
+    elapsed time = 00:13:18, memory = 4148.71 (MB).                             
