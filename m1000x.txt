@@ -1,13 +1,9 @@
-Mon Dec  7 20:33:56 UTC 2026
+Mon Dec  7 20:37:18 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Recheck             78      0   2495      0   1115      0    561      0    775  
-0     10                                                                        
-Short                0      3  39839     88  18303     24   3613     23   1156  
-20     20                                                                       
 [INFO DRT-0267] cpu time = 00:44:50, elapsed time = 00:12:13, memory = 4717.86  
 (MB), peak = 4730.91 (MB)                                                       
 Total wire length = 28224175 um.                                                
@@ -44,3 +40,7 @@ Up-via summary (total 637501):
     elapsed time = 00:06:10, memory = 4717.92 (MB).                             
     Completing 60% with 61837 violations.                                       
     elapsed time = 00:06:37, memory = 4717.92 (MB).                             
+    Completing 70% with 56244 violations.                                       
+    elapsed time = 00:08:56, memory = 4717.92 (MB).                             
+    Completing 80% with 55541 violations.                                       
+    elapsed time = 00:09:17, memory = 4717.92 (MB).                             
