@@ -1,46 +1,46 @@
-Mon Dec  7 17:08:48 UTC 2026
+Mon Dec  7 17:12:10 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
+                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
+                    in net _00068_.                                             
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
+                    net _00068_.                                                
+[17:11:12] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
+                    in net _00068_.                                             
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
+                    net _00068_.                                                
+[17:11:12] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
+                    in net _00068_.                                             
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
+                    net _00068_.                                                
+[17:11:12] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
+                    in net _00068_.                                             
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
+                    net _00068_.                                                
+[17:11:12] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
+                    in net _00068_.                                             
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
+                    net _00068_.                                                
+[17:11:12] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
+                    in net _00068_.                                             
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
+                    net _00068_.                                                
+[17:11:12] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[11\].g_m[1\].u_pmem.g512.u_sram/csb0                 
+                    in net _00068_.                                             
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10118_/Y in openroad.py:314
+                    net _00068_.                                                
+[17:11:12] WARNING  [EST-0026] Missing route to pin _10117_/Y in openroad.py:314
+                    net _00069_.                                                
+[17:11:12] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
+                    This message will no longer print.                          
 [INFO GRT-0102] Start extra iteration 4/15                                      
 [INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
-[INFO GRT-0102] Start extra iteration 15/15                                     
-[INFO GRT-0197] Via related to pin nodes: 261941                                
-[INFO GRT-0198] Via related Steiner nodes: 5424                                 
-[INFO GRT-0199] Via filling finished.                                           
-[INFO GRT-0111] Final number of vias: 494925                                    
-[INFO GRT-0112] Final usage 3D: 5617987                                         
-                                                                                
-[INFO GRT-0096] Final congestion report:                                        
-Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
-Overflow                                                                        
---------------------------------------------------------------------------------
--------                                                                         
-li1                  0             0            0.00%             0 /  0 /  0   
-met1          17952723       1377052            7.67%             4 /  1 / 154  
-met2          13610498       1339948            9.84%             1 /  5 / 361  
-met3           9687294        908966            9.38%             9 /  1 / 47908
-met4           6028231        456616            7.57%             0 /  6 / 8496 
-met5           1382527         50630            3.66%             5 /  0 / 5237 
---------------------------------------------------------------------------------
--------                                                                         
-Total         48661273       4133212            8.49%            19 / 13 / 62156
-                                                                                
-[INFO GRT-0018] Total wirelength: 30367638 um                                   
-[INFO GRT-0014] Routed nets: 66930                                              
-[17:07:41] WARNING  [GRT-0115] Global routing finished with      openroad.py:314
-                    congestion. Check the congestion regions in                 
-                    the DRC Viewer.                                             
-[INFO GRT-0303] Global routing runtime = 00:43:00                               
-+ repair_design -verbose -max_wire_length 0.0 -slew_margin 40.0 -cap_margin 30.0
