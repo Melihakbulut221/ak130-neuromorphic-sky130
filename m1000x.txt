@@ -1,16 +1,9 @@
-Mon Dec  7 08:40:01 UTC 2026
+Mon Dec  7 08:43:22 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-          Routing      Original      Derated      Resource                      
-Layer     Direction    Resources     Resources    Reduction (%)                 
----------------------------------------------------------------                 
-li1        Vertical            0             0          0.00%                   
-met1       Horizontal   26274344      17953115          31.67%                  
-met2       Vertical     20431326      13610498          33.38%                  
-met3       Horizontal   14064605       9686860          31.13%                  
 met4       Vertical      9998112       6029429          39.69%                  
 met5       Horizontal    2669714       1382957          48.20%                  
 ---------------------------------------------------------------                 
@@ -44,3 +37,10 @@ met5       Horizontal    2669714       1382957          48.20%
 [INFO GRT-0102] Start extra iteration 10/15                                     
 [INFO GRT-0102] Start extra iteration 11/15                                     
 [INFO GRT-0102] Start extra iteration 12/15                                     
+[INFO GRT-0102] Start extra iteration 13/15                                     
+[INFO GRT-0102] Start extra iteration 14/15                                     
+[08:40:40] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
+                    congestion) for net: clknet_2_2_4_clk_regs                  
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
