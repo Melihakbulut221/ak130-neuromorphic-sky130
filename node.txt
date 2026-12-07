@@ -1,46 +1,46 @@
-Mon Dec  7 13:55:36 UTC 2026
+Mon Dec  7 13:58:57 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[13:54:43] INFO     Starting STA for the min_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[13:54:43] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/min_ff_n40C_1v9             
-                    5/sta.log'…                                                 
-[13:54:43] INFO     Starting STA for the max_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[13:54:43] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/max_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[13:54:43] INFO     Starting STA for the max_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[13:54:43] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/max_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[13:55:14] INFO     Finished STA for the min_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[13:55:14] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/min_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
-[13:55:14] INFO     Finished STA for the min_ff_n40C_1v95 timing openroad.py:764
-                    corner.                                                     
-[13:55:14] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/min_ff_n40C_1v9             
-                    5/filter_unannotated.log'…                                  
-[13:55:15] INFO     Finished STA for the max_tt_025C_1v80 timing openroad.py:764
-                    corner.                                                     
-[13:55:15] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/max_tt_025C_1v8             
-                    0/filter_unannotated.log'…                                  
-[13:55:15] INFO     Finished STA for the max_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[13:55:15] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/max_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
-[13:55:16] INFO     Starting STA for the max_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[13:55:16] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/max_ff_n40C_1v9             
-                    5/sta.log'…                                                 
+    30000 uses                                                                  
+    35000 uses                                                                  
+    40000 uses                                                                  
+    45000 uses                                                                  
+    50000 uses                                                                  
+    55000 uses                                                                  
+    60000 uses                                                                  
+    65000 uses                                                                  
+    70000 uses                                                                  
+    75000 uses                                                                  
+    80000 uses                                                                  
+    85000 uses                                                                  
+    90000 uses                                                                  
+    95000 uses                                                                  
+    100000 uses                                                                 
+    105000 uses                                                                 
+    110000 uses                                                                 
+    115000 uses                                                                 
+    120000 uses                                                                 
+    125000 uses                                                                 
+    130000 uses                                                                 
+    135000 uses                                                                 
+    140000 uses                                                                 
+    145000 uses                                                                 
+    150000 uses                                                                 
+    155000 uses                                                                 
+    160000 uses                                                                 
+    165000 uses                                                                 
+    170000 uses                                                                 
+    175000 uses                                                                 
+    180000 uses                                                                 
+    185000 uses                                                                 
+    190000 uses                                                                 
+    195000 uses                                                                 
+    200000 uses                                                                 
+CIF file read error: Warning:  Cell ak_node boundary was redefined.             
+[INFO] Loading ak_node                                                          
+                                                                                
+DRC style is now "drc(full)"                                                    
+Loading DRC CIF style.                                                          
