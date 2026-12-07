@@ -1,13 +1,9 @@
-Mon Dec  7 04:00:20 UTC 2026
+Mon Dec  7 04:03:42 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Metal Spacing        0   1499      0   1611      0    438     56      2         
-Min Hole             0      3      0      3      0      0      0      0         
-Recheck              0      9      0      0      0      0      0      0         
-Short                0  14258     20   7813      7   1747    677      4         
 [INFO DRT-0267] cpu time = 00:57:58, elapsed time = 00:23:36, memory = 4148.79  
 (MB), peak = 4188.75 (MB)                                                       
 Total wire length = 28480322 um.                                                
@@ -44,3 +40,7 @@ Up-via summary (total 526860):
     elapsed time = 00:10:41, memory = 4148.79 (MB).                             
     Completing 60% with 27287 violations.                                       
     elapsed time = 00:10:41, memory = 4148.79 (MB).                             
+    Completing 70% with 26487 violations.                                       
+    elapsed time = 00:16:09, memory = 4148.79 (MB).                             
+    Completing 80% with 26485 violations.                                       
+    elapsed time = 00:16:09, memory = 4148.79 (MB).                             
