@@ -1,46 +1,46 @@
-Mon Dec  7 13:18:36 UTC 2026
+Mon Dec  7 13:21:58 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    default via: M3M4_PR                                                        
-  Layer via4                                                                    
-    default via: M4M5_PR                                                        
-[INFO DRT-0162] Library cell analysis.                                          
-[INFO DRT-0163] Instance analysis.                                              
-[INFO DRT-0164] Number of unique instances = 201.                               
-[INFO DRT-0168] Init region query.                                              
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 1031552.                          
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 138634.                          
-[INFO DRT-0033] via shape region query size = 10880.                            
-[INFO DRT-0033] met2 shape region query size = 6698.                            
-[INFO DRT-0033] via2 shape region query size = 8704.                            
-[INFO DRT-0033] met3 shape region query size = 7080.                            
-[INFO DRT-0033] via3 shape region query size = 8704.                            
-[INFO DRT-0033] met4 shape region query size = 2192.                            
-[INFO DRT-0033] via4 shape region query size = 0.                               
-[INFO DRT-0033] met5 shape region query size = 0.                               
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0078]   Complete 1618 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 201 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
+[INFO DRT-0036] via guide region query size = 0.                                
+[INFO DRT-0036] met2 guide region query size = 40758.                           
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 2411.                            
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 582.                             
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 0.                               
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 466.73   
+(MB), peak = 466.17 (MB)                                                        
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 134824 vertical wires in 2 frboxes and 81506          
+horizontal wires in 5 frboxes.                                                  
+[INFO DRT-0186] Done with 14190 vertical wires in 2 frboxes and 22257 horizontal
+wires in 5 frboxes.                                                             
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:00:18, elapsed time = 00:00:07, memory = 955.54   
+(MB), peak = 955.17 (MB)                                                        
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 955.54   
+(MB), peak = 955.17 (MB)                                                        
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 0 violations.                                           
+    elapsed time = 00:00:18, memory = 1108.18 (MB).                             
+    Completing 20% with 0 violations.                                           
+    elapsed time = 00:00:35, memory = 1270.76 (MB).                             
+    Completing 30% with 3402 violations.                                        
+    elapsed time = 00:00:56, memory = 1474.59 (MB).                             
+    Completing 40% with 3402 violations.                                        
+    elapsed time = 00:01:18, memory = 1487.77 (MB).                             
+    Completing 50% with 3402 violations.                                        
+    elapsed time = 00:01:36, memory = 1528.96 (MB).                             
+    Completing 60% with 6871 violations.                                        
+    elapsed time = 00:02:04, memory = 1594.02 (MB).                             
+    Completing 70% with 6871 violations.                                        
+    elapsed time = 00:02:27, memory = 1594.02 (MB).                             
