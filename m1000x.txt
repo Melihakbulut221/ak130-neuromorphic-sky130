@@ -1,46 +1,46 @@
-Mon Dec  7 01:54:48 UTC 2026
+Mon Dec  7 01:56:02 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     1270 |     670 |    7419 |            0 |    +0.1% |  -3.163 | -1054.041 | 
-g_node[2].u_node/eo_ready                                                       
-     1280 |     670 |    7447 |            0 |    +0.1% |  -3.163 | -1049.052 | 
-g_node[2].u_node/eo_ready                                                       
-     1290 |     673 |    7517 |            0 |    +0.1% |  -2.992 | -1010.881 | 
-g_node[7].u_node/eo_ready                                                       
-     1300 |     675 |    7559 |            0 |    +0.1% |  -2.992 | -992.386 |  
-g_node[7].u_node/eo_ready                                                       
-     1310 |     676 |    7589 |            0 |    +0.1% |  -2.992 | -987.375 |  
-g_node[7].u_node/eo_ready                                                       
-     1320 |     681 |    7634 |            0 |    +0.1% |  -2.992 | -972.294 |  
-g_node[7].u_node/eo_ready                                                       
-     1330 |     681 |    7689 |            0 |    +0.1% |  -2.992 | -970.562 |  
-g_node[7].u_node/eo_ready                                                       
-     1340 |     683 |    7707 |            0 |    +0.1% |  -2.992 | -958.665 |  
-g_node[7].u_node/eo_ready                                                       
-     1350 |     684 |    7753 |            0 |    +0.1% |  -2.992 | -920.685 |  
-g_node[7].u_node/eo_ready                                                       
-     1360 |     684 |    7778 |            0 |    +0.1% |  -2.992 | -908.284 |  
-g_node[7].u_node/eo_ready                                                       
-     1370 |     685 |    7828 |            0 |    +0.1% |  -2.992 | -879.960 |  
-g_node[7].u_node/eo_ready                                                       
-     1380 |     686 |    7858 |            0 |    +0.1% |  -2.992 | -877.110 |  
-g_node[7].u_node/eo_ready                                                       
-     1390 |     688 |    7885 |            0 |    +0.1% |  -2.992 | -864.866 |  
-g_node[7].u_node/eo_ready                                                       
-     1400 |     688 |    7909 |            0 |    +0.1% |  -2.992 | -850.194 |  
-g_node[7].u_node/eo_ready                                                       
-     1410 |     688 |    7949 |            0 |    +0.1% |  -2.992 | -839.510 |  
-g_node[7].u_node/eo_ready                                                       
-     1420 |     688 |    7971 |            0 |    +0.1% |  -2.992 | -813.657 |  
-g_node[7].u_node/eo_ready                                                       
-     1430 |     690 |    8024 |            0 |    +0.1% |  -2.992 | -801.344 |  
-g_node[7].u_node/eo_ready                                                       
-     1440 |     691 |    8047 |            0 |    +0.1% |  -2.992 | -783.892 |  
-g_node[7].u_node/eo_ready                                                       
-     1450 |     693 |    8119 |            0 |    +0.1% |  -2.992 | -766.139 |  
-g_node[7].u_node/eo_ready                                                       
-     1460 |     693 |    8142 |            0 |    +0.1% |  -2.992 | -756.593 |  
-g_node[7].u_node/eo_ready                                                       
+[01:50:45] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas'…                       
+─────────────────────────────── Diode Insertion ────────────────────────────────
+[01:50:45] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion'…                                            
+[01:50:45] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion/openroad-diodeinsertion.log'…                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000x/macro/ak_node__nom_tt_025C_1v80.lib'…                        
+Reading OpenROAD database at                                                    
+'/work/flow/m1000x/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…    
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
+-allow_congestion                                                               
+[INFO GRT-0012] Found 8644 antenna violations.                                  
+[INFO GRT-0302] Inserted 10606 jumpers for 8118 nets.                           
+[INFO GRT-0012] Found 3174 antenna violations.                                  
+[01:54:13] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 9185 diodes.                                           
+[INFO GRT-0012] Found 1367 antenna violations.                                  
+[INFO GRT-0302] Inserted 1315 jumpers for 1099 nets.                            
