@@ -1,46 +1,46 @@
-Mon Dec  7 18:29:31 UTC 2026
-final
+Mon Dec  7 18:30:16 UTC 2026
+error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with u_ram.u_sram0                                           
-.*u_sram.* matched with u_ram.u_sram1                                           
-.*u_node matched with g_node\[0\].u_node                                        
-.*u_node matched with g_node\[10\].u_node                                       
-.*u_node matched with g_node\[11\].u_node                                       
-.*u_node matched with g_node\[12\].u_node                                       
-.*u_node matched with g_node\[13\].u_node                                       
-.*u_node matched with g_node\[14\].u_node                                       
-.*u_node matched with g_node\[15\].u_node                                       
-.*u_node matched with g_node\[16\].u_node                                       
-.*u_node matched with g_node\[17\].u_node                                       
-.*u_node matched with g_node\[18\].u_node                                       
-.*u_node matched with g_node\[19\].u_node                                       
-.*u_node matched with g_node\[1\].u_node                                        
-.*u_node matched with g_node\[2\].u_node                                        
-.*u_node matched with g_node\[3\].u_node                                        
-.*u_node matched with g_node\[4\].u_node                                        
-.*u_node matched with g_node\[5\].u_node                                        
-.*u_node matched with g_node\[6\].u_node                                        
-.*u_node matched with g_node\[7\].u_node                                        
-.*u_node matched with g_node\[8\].u_node                                        
-.*u_node matched with g_node\[9\].u_node                                        
-[INFO ODB-0403] 19507776 connections made, 0 conflicts skipped.                 
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                   182 64095232.79                       
-  Fill cell                           4943018 17893025.83                       
-  Tap cell                             275659  344904.54                        
-  Buffer                                   32     120.12                        
-  Clock buffer                            930   12660.89                        
-  Timing Repair Buffer                  38625  320920.29                        
-  Inverter                                542    2074.49                        
-  Clock inverter                          111    2290.95                        
-  Sequential cell                        2202   47018.84                        
-  Multi-Input combinational cell        11264  121600.37                        
-  Total                               5272565 82839849.11                       
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xb/runs/ci/52-openroad-fillinsertion/ak130_1000x.odb'…         
-Writing netlist to                                                              
-'/work/flow/m1000xb/runs/ci/52-openroad-fillinsertion/ak130_1000x.nl.v'…        
+     2230 |     497 |    6869 |            0 |    +0.1% |  -6.081 | -25.697 |   
+_23260_/SET_B                                                                   
+     2240 |     498 |    6894 |            0 |    +0.1% |  -6.081 | -24.956 |   
+_23260_/SET_B                                                                   
+     2250 |     498 |    6911 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2260 |     498 |    6935 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2270 |     498 |    6951 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2280 |     498 |    6980 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2290 |     498 |    6998 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2300 |     498 |    7011 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2310 |     498 |    7029 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2320 |     498 |    7043 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2330 |     498 |    7067 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2340 |     498 |    7084 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2350 |     498 |    7095 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2360 |     498 |    7110 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2370 |     498 |    7120 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2380 |     498 |    7136 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2390 |     498 |    7146 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2400 |     498 |    7163 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2410 |     498 |    7177 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
+     2420 |     498 |    7186 |            0 |    +0.1% |  -6.081 | -23.453 |   
+_23260_/SET_B                                                                   
