@@ -1,46 +1,46 @@
-Mon Dec  7 17:55:56 UTC 2026
+Mon Dec  7 17:56:38 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Cut Spacing          6      0      0      0      0      0      0                
-Metal Spacing        0    680      0    144     23     51     13                
-Recheck              0      6      0      1      0      0      0                
-Short                0   4420      2    515     72     92     23                
-[INFO DRT-0267] cpu time = 00:14:53, elapsed time = 00:04:02, memory = 4184.51  
-(MB), peak = 4220.60 (MB)                                                       
-Total wire length = 28503489 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9556867 um.                                   
-Total wire length on LAYER met2 = 9283352 um.                                   
-Total wire length on LAYER met3 = 6191956 um.                                   
-Total wire length on LAYER met4 = 3129088 um.                                   
-Total wire length on LAYER met5 = 342224 um.                                    
-Total number of vias = 451669.                                                  
-Up-via summary (total 451669):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    135112                                                       
-           met1    239387                                                       
-           met2     32762                                                       
-           met3     42589                                                       
-           met4      1819                                                       
--------------------------                                                       
-               451669                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 6019 violations.                                        
-    elapsed time = 00:00:00, memory = 4184.58 (MB).                             
-    Completing 20% with 4725 violations.                                        
-    elapsed time = 00:00:59, memory = 4184.58 (MB).                             
-    Completing 30% with 4694 violations.                                        
-    elapsed time = 00:01:00, memory = 4184.58 (MB).                             
-    Completing 40% with 3606 violations.                                        
-    elapsed time = 00:01:49, memory = 4184.58 (MB).                             
-    Completing 50% with 3542 violations.                                        
-    elapsed time = 00:01:49, memory = 4184.58 (MB).                             
-    Completing 60% with 3503 violations.                                        
-    elapsed time = 00:01:50, memory = 4184.58 (MB).                             
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 5399 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -7.708 | -3503.053 | 
+_23260_/SET_B                                                                   
+       10 |       7 |      23 |            0 |    +0.0% |  -6.081 | -3468.257 | 
+_23260_/SET_B                                                                   
+       20 |      21 |      50 |            0 |    +0.0% |  -6.081 | -3386.033 | 
+_23260_/SET_B                                                                   
+       30 |      63 |     115 |            0 |    +0.0% |  -6.081 | -3228.729 | 
+_23260_/SET_B                                                                   
+       40 |     111 |     199 |            0 |    +0.0% |  -6.081 | -3059.906 | 
+_23260_/SET_B                                                                   
+       50 |     130 |     284 |            0 |    +0.0% |  -6.081 | -2892.291 | 
+_23260_/SET_B                                                                   
+       60 |     144 |     388 |            0 |    +0.0% |  -6.081 | -2786.763 | 
+_23260_/SET_B                                                                   
+       70 |     172 |     499 |            0 |    +0.0% |  -6.081 | -2650.426 | 
+_23260_/SET_B                                                                   
+       80 |     193 |     607 |            0 |    +0.0% |  -6.081 | -2529.413 | 
+_23260_/SET_B                                                                   
+       90 |     208 |     748 |            0 |    +0.0% |  -6.081 | -2430.967 | 
+_23260_/SET_B                                                                   
+      100 |     217 |     868 |            0 |    +0.0% |  -6.081 | -2379.770 | 
+_23260_/SET_B                                                                   
+      110 |     223 |     945 |            0 |    +0.0% |  -6.081 | -2360.454 | 
+_23260_/SET_B                                                                   
+      120 |     234 |    1020 |            0 |    +0.0% |  -6.081 | -2337.834 | 
+_23260_/SET_B                                                                   
+      130 |     239 |    1087 |            0 |    +0.0% |  -6.081 | -2319.014 | 
+_23260_/SET_B                                                                   
+      140 |     239 |    1180 |            0 |    +0.0% |  -6.081 | -2268.809 | 
+_23260_/SET_B                                                                   
+      150 |     253 |    1269 |            0 |    +0.0% |  -6.081 | -2216.572 | 
+_23260_/SET_B                                                                   
