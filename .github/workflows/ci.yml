@@ -10,6 +10,7 @@ on:
         default: ""
 permissions:
   contents: write
+  actions: read
 jobs:
   sim:
     runs-on: ubuntu-24.04
@@ -73,6 +74,8 @@ jobs:
           key: pdk-sky130A-librelane-3.0.17
       - name: librelane
         run: |
+          # "state_run" names an earlier run whose packed routing state the second job uses: nothing to do here
+          if [ -f flow/${{ matrix.chip }}/state_run ]; then echo "state comes from run $(cat flow/${{ matrix.chip }}/state_run)"; exit 0; fi
           mkdir -p ~/pdk
           flow/prepare_sram.sh
           if [ -x flow/${{ matrix.chip }}/prepare.sh ]; then flow/${{ matrix.chip }}/prepare.sh; fi
@@ -95,7 +98,7 @@ jobs:
       - name: pack state for the second job
         id: pack
         run: |
-          if [ -f flow/${{ matrix.chip }}/split ]; then
+          if [ -f flow/${{ matrix.chip }}/split ] && [ ! -f flow/${{ matrix.chip }}/state_run ]; then
             python3 flow/pack_state.py flow/${{ matrix.chip }}/runs/ci /tmp/state-${{ matrix.chip }}.tar && echo "split=1" >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/upload-artifact@v4
@@ -177,12 +180,16 @@ jobs:
           path: ~/pdk
           key: pdk-sky130A-librelane-3.0.17
       - id: go
-        run: if [ -f flow/${{ matrix.chip }}/split ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
+        run: |
+          if [ -f flow/${{ matrix.chip }}/split ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
+          echo "run=$(cat flow/${{ matrix.chip }}/state_run 2>/dev/null || echo ${{ github.run_id }})" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         if: steps.go.outputs.go == '1'
         with:
           name: state-${{ matrix.chip }}
           path: /tmp/state
+          run-id: ${{ steps.go.outputs.run }}
+          github-token: ${{ github.token }}
       - name: librelane, second part
         if: steps.go.outputs.go == '1'
         run: |
@@ -190,6 +197,7 @@ jobs:
           flow/prepare_sram.sh
           if [ -x flow/${{ matrix.chip }}/prepare.sh ]; then flow/${{ matrix.chip }}/prepare.sh; fi
           tar -I zstd -xf /tmp/state/state-${{ matrix.chip }}.tar && rm -f /tmp/state/*.tar
+          python3 flow/pack_state.py --touch flow/${{ matrix.chip }}/runs/ci
           ls flow/${{ matrix.chip }}/runs/ci | tail -4
           ( git config user.name "ak130-ci"; git config user.email "ci@users.noreply.github.com"
             while sleep 200; do

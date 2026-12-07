@@ -2,8 +2,27 @@
 Keeps every small file (logs, reports, state and config json) and the design views that the newest state_out.json
 names; the views of older steps are dropped."""
 import glob, json, os, subprocess, sys
-run, out = sys.argv[1], sys.argv[2]
+TOUCH = sys.argv[1] == "--touch"       # second job: flow/pack_state.py --touch <run dir>
+run, out = (sys.argv[2], None) if TOUCH else (sys.argv[1], sys.argv[2])
 root = os.path.abspath(os.path.join(run, "..", "..", "..", ".."))        # the repository (mounted as /work in the container)
+if TOUCH:
+    # LibreLane reloads every finished step and insists that each view it names exists; the views of the older steps
+    # were not packed, so empty files stand in for them (only the newest state is read by the steps that follow)
+    n = 0
+    def touch(v):
+        global n
+        if isinstance(v, dict):
+            for x in v.values(): touch(x)
+        elif isinstance(v, list):
+            for x in v: touch(x)
+        elif isinstance(v, str) and "/runs/" in v:
+            p = v.replace("/work/", root + "/", 1) if v.startswith("/work/") else v
+            if not os.path.exists(p):
+                os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "w").close(); n += 1
+    for f in glob.glob(os.path.join(run, "[0-9]*", "state_*.json")):
+        touch(json.load(open(f)))
+    print("placeholders:", n)
+    sys.exit(0)
 states = sorted(glob.glob(os.path.join(run, "[0-9]*", "state_out.json")), key=lambda p: int(os.path.basename(os.path.dirname(p)).split("-")[0]))
 keep = set()
 def walk(v):
