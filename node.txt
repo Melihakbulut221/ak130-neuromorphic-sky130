@@ -1,46 +1,46 @@
-Mon Dec  7 14:02:19 UTC 2026
+Mon Dec  7 14:05:41 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    30000 uses                                                                  
-    35000 uses                                                                  
-    40000 uses                                                                  
-    45000 uses                                                                  
-    50000 uses                                                                  
-    55000 uses                                                                  
-    60000 uses                                                                  
-    65000 uses                                                                  
-    70000 uses                                                                  
-    75000 uses                                                                  
-    80000 uses                                                                  
-    85000 uses                                                                  
-    90000 uses                                                                  
-    95000 uses                                                                  
-    100000 uses                                                                 
-    105000 uses                                                                 
-    110000 uses                                                                 
-    115000 uses                                                                 
-    120000 uses                                                                 
-    125000 uses                                                                 
-    130000 uses                                                                 
-    135000 uses                                                                 
-    140000 uses                                                                 
-    145000 uses                                                                 
-    150000 uses                                                                 
-    155000 uses                                                                 
-    160000 uses                                                                 
-    165000 uses                                                                 
-    170000 uses                                                                 
-    175000 uses                                                                 
-    180000 uses                                                                 
-    185000 uses                                                                 
-    190000 uses                                                                 
-    195000 uses                                                                 
-    200000 uses                                                                 
-CIF file read error: Warning:  Cell ak_node boundary was redefined.             
-[INFO] Loading ak_node                                                          
-                                                                                
-DRC style is now "drc(full)"                                                    
-Loading DRC CIF style.                                                          
+END: 86/20 (rpm)                                                                
+START: 74/20 (rdl)                                                              
+"width" in: sky130A_mr.drc:529                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 913.00M                                            
+"output" in: sky130A_mr.drc:529                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 913.00M                                            
+"space" in: sky130A_mr.drc:530                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 913.00M                                            
+"output" in: sky130A_mr.drc:530                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 913.00M                                            
+"output" in: sky130A_mr.drc:531                                                 
+    Polygons (raw): 0 (flat)  0 (hierarchical)                                  
+    Elapsed: 0.010s  Memory: 913.00M                                            
+END: 74/20 (rdl)                                                                
+START: 79/20 (urpm)                                                             
+"width" in: sky130A_mr.drc:536                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 913.00M                                            
+"output" in: sky130A_mr.drc:536                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 913.00M                                            
+"space" in: sky130A_mr.drc:540                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.010s  Memory: 913.00M                                            
+"output" in: sky130A_mr.drc:540                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.020s  Memory: 913.00M                                            
+END: 79/20 (urpm)                                                               
+START: 95/20 (npc)                                                              
+"width" in: sky130A_mr.drc:548                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 2.080s  Memory: 916.00M                                            
+"output" in: sky130A_mr.drc:548                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.040s  Memory: 916.00M                                            
+"space" in: sky130A_mr.drc:549                                                  
