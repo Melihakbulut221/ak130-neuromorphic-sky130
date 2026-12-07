@@ -1,46 +1,46 @@
-Mon Dec  7 01:44:44 UTC 2026
+Mon Dec  7 01:45:57 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-      520 |     423 |    3525 |            0 |    +0.0% |  -3.163 | -3372.616 | 
-g_node[2].u_node/eo_ready                                                       
-      530 |     430 |    3571 |            0 |    +0.0% |  -3.163 | -3331.077 | 
-g_node[2].u_node/eo_ready                                                       
-      540 |     438 |    3625 |            0 |    +0.0% |  -3.163 | -3281.057 | 
-g_node[2].u_node/eo_ready                                                       
-      550 |     440 |    3671 |            0 |    +0.0% |  -3.163 | -3259.138 | 
-g_node[2].u_node/eo_ready                                                       
-      560 |     441 |    3733 |            0 |    +0.0% |  -3.163 | -3230.880 | 
-g_node[2].u_node/eo_ready                                                       
-      570 |     442 |    3800 |            0 |    +0.0% |  -3.163 | -3186.331 | 
-g_node[2].u_node/eo_ready                                                       
-      580 |     446 |    3854 |            0 |    +0.0% |  -3.163 | -3149.706 | 
-g_node[2].u_node/eo_ready                                                       
-      590 |     450 |    3911 |            0 |    +0.0% |  -3.163 | -3115.024 | 
-g_node[2].u_node/eo_ready                                                       
-      600 |     461 |    4005 |            0 |    +0.0% |  -3.163 | -3050.205 | 
-g_node[2].u_node/eo_ready                                                       
-      610 |     463 |    4046 |            0 |    +0.0% |  -3.163 | -3034.390 | 
-g_node[2].u_node/eo_ready                                                       
-      620 |     467 |    4081 |            0 |    +0.0% |  -3.163 | -2991.131 | 
-g_node[2].u_node/eo_ready                                                       
-      630 |     471 |    4119 |            0 |    +0.0% |  -3.163 | -2958.640 | 
-g_node[2].u_node/eo_ready                                                       
-      640 |     473 |    4166 |            0 |    +0.0% |  -3.163 | -2915.418 | 
-g_node[2].u_node/eo_ready                                                       
-      650 |     477 |    4237 |            0 |    +0.0% |  -3.163 | -2877.970 | 
-g_node[2].u_node/eo_ready                                                       
-      660 |     482 |    4291 |            0 |    +0.0% |  -3.163 | -2827.885 | 
-g_node[2].u_node/eo_ready                                                       
-      670 |     490 |    4318 |            0 |    +0.0% |  -3.163 | -2803.964 | 
-g_node[2].u_node/eo_ready                                                       
-      680 |     497 |    4390 |            0 |    +0.0% |  -3.163 | -2763.990 | 
-g_node[2].u_node/eo_ready                                                       
-      690 |     502 |    4449 |            0 |    +0.0% |  -3.163 | -2729.520 | 
-g_node[2].u_node/eo_ready                                                       
-      700 |     507 |    4520 |            0 |    +0.0% |  -3.163 | -2683.318 | 
-g_node[2].u_node/eo_ready                                                       
-      710 |     512 |    4586 |            0 |    +0.0% |  -3.163 | -2634.388 | 
-g_node[2].u_node/eo_ready                                                       
+[01:42:54] WARNING  [EST-0026] Missing route to pin _10124_/Y in openroad.py:314
+                    net _00056_.                                                
+[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb0                 
+                    in net _00056_.                                             
+[01:42:54] WARNING  [EST-0026] Missing route to pin _10124_/Y in openroad.py:314
+                    net _00056_.                                                
+[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
+                    in net _00057_.                                             
+[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
+                    net _00057_.                                                
+[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
+                    in net _00057_.                                             
+[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
+                    net _00057_.                                                
+[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
+                    in net _00057_.                                             
+[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
+                    net _00057_.                                                
+[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
+                    in net _00057_.                                             
+[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
+                    net _00057_.                                                
+[01:42:54] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_pmem.g512.u_sram/csb1                 
+                    in net _00057_.                                             
+[01:42:54] WARNING  [EST-0026] Missing route to pin _10123_/Y in openroad.py:314
+                    net _00057_.                                                
+[01:42:54] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
+                    This message will no longer print.                          
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
+[INFO GRT-0102] Start extra iteration 9/15                                      
