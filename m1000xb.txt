@@ -1,24 +1,22 @@
-Tue Dec  8 06:44:22 UTC 2026
+Tue Dec  8 06:47:44 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[06:44:15] VERBOSE  Running 'OpenROAD.DetailedPlacement' at         step.py:1138
-                    'runs/ci/34-openroad-detailedplacement'…                    
-[06:44:15] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/34-openroad-detailedplacement/openroad             
-                    -detailedplacement.log'…                                    
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xb/macro/ak_node__nom_tt_025C_1v80.lib'…                       
+[06:46:34] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
+[06:46:34] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_node already                  
+                    exists.                                                     
 Reading OpenROAD database at                                                    
-'/work/flow/m1000xb/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.odb'…   
+'/work/flow/m1000xb/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
@@ -30,17 +28,19 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
-+ detailed_placement -max_displacement  2000 1000                               
-Placement Analysis                                                              
----------------------------------                                               
-total displacement          0.0 u                                               
-average displacement        0.0 u                                               
-max displacement            0.0 u                                               
-original HPWL        24233634.1 u                                               
-legalized HPWL       24276913.6 u                                               
-delta HPWL                    0 %                                               
-                                                                                
-[INFO DPL-0020] Mirrored 12922 instances                                        
-[INFO DPL-0021] HPWL before          24276913.6 u                               
-[INFO DPL-0022] HPWL after           24233633.4 u                               
-[INFO DPL-0023] HPWL delta               -0.2 %                                 
++ repair_timing -verbose -setup -setup_margin                                   
+0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
+50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0098] No setup violations found                                       
++ repair_timing -verbose -hold -setup_margin                                    
+0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 4004 endpoints with hold violations.                      
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -7.449 | -6939.582 | 
+_23239_/D                                                                       
