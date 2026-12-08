@@ -1,28 +1,33 @@
-Tue Dec  8 01:58:24 UTC 2026
+Tue Dec  8 02:01:46 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    125000 uses                                                                 
-    130000 uses                                                                 
-    135000 uses                                                                 
-    140000 uses                                                                 
-    145000 uses                                                                 
-    150000 uses                                                                 
-    155000 uses                                                                 
-    160000 uses                                                                 
-    165000 uses                                                                 
-    170000 uses                                                                 
-    175000 uses                                                                 
-    180000 uses                                                                 
-    185000 uses                                                                 
-    190000 uses                                                                 
-    195000 uses                                                                 
-    200000 uses                                                                 
-Cell (REFRESHLAYOUT?) couldn't be read                                          
-No such file or directory                                                       
-Creating new cell                                                               
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef.                                    
+This action cannot be undone.                                                   
+LEF read: Processed 582 lines.                                                  
+> lef read                                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef                                     
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef.                                    
+This action cannot be undone.                                                   
+LEF read: Processed 56536 lines.                                                
+> lef read                                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef                
+Reading LEF data from file                                                      
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef.               
+This action cannot be undone.                                                   
+LEF read: Processed 1117 lines.                                                 
+> lef read /work/flow/m1000xb/macro/ak_node.lef                                 
+Reading LEF data from file /work/flow/m1000xb/macro/ak_node.lef.                
+This action cannot be undone.                                                   
+LEF read: Processed 8003 lines.                                                 
 > def read /work/flow/m1000xb/runs/ci/54-odb-cellfrequencytables/ak130_1000x.def
 -noblockage                                                                     
 Reading DEF data from file                                                      
@@ -35,12 +40,7 @@ This action cannot be undone.
   Processed 2 special nets total.                                               
   Processed 72240 nets total.                                                   
 DEF read: Processed 7127938 lines.                                              
-[INFO] Ignoring 'VPWR VGND'                                                     
-[INFO] Writing abstract LEF…                                                    
-[INFO] Not specifiying -pinonly (nets connected to pins on the same layer are   
-declared as part of the pin)…                                                   
-Generating LEF output                                                           
-/work/flow/m1000xb/runs/ci/61-magic-writelef/ak130_1000x.lef for cell           
-ak130_1000x:                                                                    
-Diagnostic:  Write LEF header for cell ak130_1000x                              
-Diagnostic:  Writing LEF output for cell ak130_1000x                            
+[INFO] Loading ak130_1000x                                                      
+                                                                                
+DRC style is now "drc(full)"                                                    
+Loading DRC CIF style.                                                          
