@@ -1,17 +1,9 @@
-Tue Dec  8 09:32:11 UTC 2026
+Tue Dec  8 09:35:32 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4  
-via4   met5                                                                     
-Cut Spacing          0     21      0      9      0     18      0     54      0  
-57      0                                                                       
-Metal Spacing        0      0   3622      0   1161      0    817      0   1902  
-0    184                                                                        
-Min Hole             0      0     12      0      2      0      0      0      0  
-0      0                                                                        
 Recheck             74      0   2913      0   2106      0   1402      0   1084  
 0     29                                                                        
 Short                0      1  20035    104   5384    196   2654    190   2434  
@@ -44,3 +36,11 @@ Up-via summary (total 713702):
     elapsed time = 00:00:23, memory = 5071.98 (MB).                             
     Completing 20% with 40539 violations.                                       
     elapsed time = 00:02:03, memory = 5071.98 (MB).                             
+    Completing 30% with 39870 violations.                                       
+    elapsed time = 00:02:25, memory = 5071.98 (MB).                             
+    Completing 40% with 33957 violations.                                       
+    elapsed time = 00:04:14, memory = 5071.98 (MB).                             
+    Completing 50% with 33195 violations.                                       
+    elapsed time = 00:04:41, memory = 5071.98 (MB).                             
+    Completing 60% with 32390 violations.                                       
+    elapsed time = 00:05:04, memory = 5071.98 (MB).                             
