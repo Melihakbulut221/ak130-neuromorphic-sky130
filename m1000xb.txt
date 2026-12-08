@@ -1,46 +1,46 @@
-Tue Dec  8 09:01:58 UTC 2026
+Tue Dec  8 09:05:19 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Cell type report:                       Count       Area                        
-  Macro                                   182 64095232.79                       
-  Fill cell                             66074  248015.37                        
-  Tap cell                             275659  344904.54                        
-  Buffer                                   32     120.12                        
-  Clock buffer                           1332   20220.64                        
-  Timing Repair Buffer                  54269  426704.24                        
-  Inverter                                542    2065.73                        
-  Clock inverter                          112    2222.13                        
-  Sequential cell                        2202   46968.80                        
-  Multi-Input combinational cell        11264  121556.58                        
-  Total                                411668 65308010.94                       
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Writing netlist to                                                              
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'… 
-Writing layout to                                                               
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…   
-Writing timing constraints to                                                   
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…   
-────────────────────── Diodes on Ports Protection Routine ──────────────────────
-[08:49:08] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
-                    'runs/ci/42-odb-diodesonports'…                             
-[08:49:08] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-────────────────────── Heuristic Diode Insertion Routine ───────────────────────
-[08:49:08] VERBOSE  Running 'Odb.HeuristicDiodeInsertion' at        step.py:1138
-                    'runs/ci/43-odb-heuristicdiodeinsertion'…                   
-──────────────────────────── Fuzzy Diode Placement ─────────────────────────────
-[08:49:08] VERBOSE  Running 'Odb.FuzzyDiodePlacement' at            step.py:1138
-                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
-                    uzzydiodeplacement'…                                        
-[08:49:08] WARNING  'GPL_CELL_PADDING' is set to 0. This step may     odb.py:884
-                    cause overlap failures.                                     
-[08:49:08] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
-                    uzzydiodeplacement/odb-fuzzydiodeplacement.log'             
-                    …                                                           
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 15 -verbose -allow_congestion             
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 182                                                     
+[INFO GRT-0004] Blockages: 96964                                                
+[INFO GRT-0019] Found 1181 clock nets.                                          
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 24                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal   26273951      17952706          31.67%                  
+met2       Vertical     20431326      13610498          33.38%                  
+met3       Horizontal   14065039       9687294          31.13%                  
+met4       Vertical      9997219       6028231          39.70%                  
+met5       Horizontal    2668493       1382527          48.19%                  
+---------------------------------------------------------------                 
+                                                                                
