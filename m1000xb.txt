@@ -1,46 +1,46 @@
-Tue Dec  8 05:27:10 UTC 2026
+Tue Dec  8 05:30:32 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4bb_4'                     
-Circuit sky130_fd_sc_hd__or4bb_4 contains 20 device instances.                  
-  Class: sky130_fd_pr__nfet_01v8 instances:  10                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:  10                             
-Circuit contains 15 nets.                                                       
-                                                                                
-Circuit sky130_fd_sc_hd__or4bb_4 contains no devices.                           
-                                                                                
-Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and4bb_4'                    
-Circuit sky130_fd_sc_hd__and4bb_4 contains 0 device instances.                  
-Circuit contains 0 nets, and 9 disconnected pins.                               
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and4bb_4'                    
-Circuit sky130_fd_sc_hd__and4bb_4 contains 20 device instances.                 
-  Class: sky130_fd_pr__nfet_01v8 instances:  10                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:  10                             
-Circuit contains 15 nets.                                                       
-                                                                                
-Circuit sky130_fd_sc_hd__and4bb_4 contains no devices.                          
-                                                                                
-Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand4_2'                     
-Circuit sky130_fd_sc_hd__nand4_2 contains 0 device instances.                   
-Circuit contains 0 nets, and 9 disconnected pins.                               
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand4_2'                     
-Circuit sky130_fd_sc_hd__nand4_2 contains 16 device instances.                  
-  Class: sky130_fd_pr__nfet_01v8 instances:   8                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8                             
-Circuit contains 12 nets.                                                       
-                                                                                
-Circuit sky130_fd_sc_hd__nand4_2 contains no devices.                           
-                                                                                
-Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor2_1'                      
-Circuit sky130_fd_sc_hd__nor2_1 contains 0 device instances.                    
-Circuit contains 0 nets, and 7 disconnected pins.                               
-Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor2_1'                      
-Circuit sky130_fd_sc_hd__nor2_1 contains 4 device instances.                    
-  Class: sky130_fd_pr__nfet_01v8 instances:   2                                 
-  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2                             
-Circuit contains 8 nets.                                                        
-                                                                                
-Circuit sky130_fd_sc_hd__nor2_1 contains no devices.                            
+  Class: sky130_fd_sc_hd__a311oi_2 instances:   2                               
+  Class: sky130_fd_sc_hd__a221o_2 instances: 757                                
+  Class: sky130_fd_sc_hd__a221o_4 instances:  76                                
+  Class: sky130_fd_sc_hd__a211o_2 instances: 226                                
+  Class: sky130_fd_sc_hd__a211o_4 instances:  22                                
+  Class: sky130_fd_sc_hd__o2111a_2 instances:  10                               
+  Class: sky130_fd_sc_hd__or3b_2 instances:  34                                 
+  Class: sky130_fd_sc_hd__or3b_4 instances:   5                                 
+  Class: sky130_fd_sc_hd__or4bb_2 instances:   3                                
+  Class: sky130_fd_sc_hd__nor3_2 instances:  34                                 
+  Class: sky130_fd_sc_hd__or4bb_4 instances:   1                                
+  Class: sky130_fd_sc_hd__nor3_4 instances:   5                                 
+  Class: sky130_fd_sc_hd__a32o_2 instances:  55                                 
+  Class: sky130_fd_sc_hd__o41a_2 instances:  10                                 
+  Class: sky130_fd_sc_hd__a22o_2 instances: 781                                 
+  Class: sky130_fd_sc_hd__a22o_4 instances: 137                                 
+  Class: sky130_fd_sc_hd__o31a_2 instances:  23                                 
+  Class: sky130_fd_sc_hd__o2bb2a_2 instances:  13                               
+  Class: sky130_fd_sc_hd__o21a_2 instances: 237                                 
+  Class: sky130_fd_sc_hd__o21a_4 instances:  99                                 
+  Class: sky130_fd_sc_hd__o311a_2 instances:  15                                
+  Class: sky130_fd_sc_hd__o22ai_2 instances:   2                                
+  Class: sky130_fd_sc_hd__a22oi_2 instances:  13                                
+  Class: sky130_fd_sc_hd__and4b_2 instances:  11                                
+  Class: sky130_fd_sc_hd__o21ai_2 instances: 108                                
+  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances: 275659                       
+  Class: sky130_fd_sc_hd__a21oi_2 instances: 176                                
+  Class: sky130_fd_sc_hd__a21oi_4 instances:   8                                
+  Class: sky130_fd_sc_hd__a311o_2 instances:  11                                
+  Class: sky130_fd_sc_hd__fill_1 instances: 245082                              
+  Class: sky130_fd_sc_hd__fill_2 instances: 45914                               
+  Class: sky130_fd_sc_hd__o211ai_2 instances:  13                               
+  Class: sky130_fd_sc_hd__clkinv_16 instances:  51                              
+  Class: sky130_fd_sc_hd__and4bb_2 instances:  11                               
+  Class: sky130_fd_sc_hd__and4bb_4 instances:   2                               
+  Class: sky130_fd_sc_hd__nor2_1 instances:   1                                 
+  Class: sky130_fd_sc_hd__nor2_2 instances: 324                                 
+  Class: sky130_fd_sc_hd__nor2_4 instances:  52                                 
+Circuit contains 72980 nets.                                                    
+Contents of circuit 2:  Circuit: 'ak130_1000x'                                  
