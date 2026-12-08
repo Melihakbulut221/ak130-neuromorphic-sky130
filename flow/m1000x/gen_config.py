@@ -82,6 +82,9 @@ cfg = {
     "PL_RESIZER_HOLD_SLACK_MARGIN": 0.3, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.2,
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+    # repeaters on long wires: the first complete sign-off had 52743 slew violations at the slow corner, clock wires with
+    # 1 ns edges, 12 ns of clock latency and hold slack of -5 ns after extraction (it was positive before routing)
+    "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
     "GRT_ALLOW_CONGESTION": True, "GRT_OVERFLOW_ITERS": 15,
     # a diode at every sink of a long net before routing: the violations (about 9000) sit on standard-cell pins at the
     # end of long top-level wires, and the repair that adds diodes after routing crashes in its incremental reroute
