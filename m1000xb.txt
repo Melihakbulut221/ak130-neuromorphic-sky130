@@ -1,18 +1,9 @@
-Tue Dec  8 01:21:27 UTC 2026
+Tue Dec  8 01:24:48 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    80000 uses                                                                  
-    85000 uses                                                                  
-    90000 uses                                                                  
-    95000 uses                                                                  
-    100000 uses                                                                 
-    105000 uses                                                                 
-    110000 uses                                                                 
-    115000 uses                                                                 
-    120000 uses                                                                 
     125000 uses                                                                 
     130000 uses                                                                 
     135000 uses                                                                 
@@ -44,3 +35,12 @@ This action cannot be undone.
   Processed 2 special nets total.                                               
   Processed 72240 nets total.                                                   
 DEF read: Processed 7127938 lines.                                              
+[INFO] Ignoring 'VPWR VGND'                                                     
+[INFO] Writing abstract LEF…                                                    
+[INFO] Not specifiying -pinonly (nets connected to pins on the same layer are   
+declared as part of the pin)…                                                   
+Generating LEF output                                                           
+/work/flow/m1000xb/runs/ci/61-magic-writelef/ak130_1000x.lef for cell           
+ak130_1000x:                                                                    
+Diagnostic:  Write LEF header for cell ak130_1000x                              
+Diagnostic:  Writing LEF output for cell ak130_1000x                            
