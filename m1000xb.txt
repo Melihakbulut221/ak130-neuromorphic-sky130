@@ -1,18 +1,9 @@
-Tue Dec  8 01:14:44 UTC 2026
+Tue Dec  8 01:18:05 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__or3b_4 from                         
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__a22o_4 from                         
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__o221a_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__o22a_4 from                         
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__or4b_4 from                         
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__nand4_4 from                        
@@ -44,3 +35,12 @@ $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
    Copying output for cell sky130_fd_sc_hd__dfstp_2 from                        
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Generating output for cell ak130_1000x                                       
+[INFO] GDS Write Complete                                                       
+────────────────────────── GDSII Stream Out (KLayout) ──────────────────────────
+[01:17:53] VERBOSE  Running 'KLayout.StreamOut' at                  step.py:1138
+                    'runs/ci/59-klayout-streamout'…                             
+[01:17:53] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/59-klayout-streamout/klayout-streamout             
+                    .log'…                                                      
+Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=5337488,    
+cell=, file=ak130_1000x.def)                                                    
