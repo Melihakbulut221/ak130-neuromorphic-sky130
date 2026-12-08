@@ -1,13 +1,35 @@
-Tue Dec  8 23:43:14 UTC 2026
+Tue Dec  8 23:46:36 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 357336 connections made, 0 conflicts skipped.                   
+Updating metrics…                                                               
 Cell type report:                       Count       Area                        
   Macro                                   182 64095232.79                       
   Fill cell                             97304  365240.29                        
   Tap cell                             339361  424608.48                        
+  Antenna cell                          89334  223549.40                        
   Buffer                                   32     120.12                        
   Clock buffer                           1160   17102.65                        
   Timing Repair Buffer                  42972  378947.19                        
@@ -15,32 +37,10 @@ Cell type report:                       Count       Area
   Clock inverter                          148    2645.04                        
   Sequential cell                        2202   47021.35                        
   Multi-Input combinational cell        11264  121561.59                        
-  Total                                495167 65454538.97                       
+  Total                                584501 65678088.37                       
 Writing OpenROAD database to                                                    
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
+'/work/flow/m1000xb/runs/ci/43-odb-heuristicdiodeinsertion/2-openroad-detailedpl
+acement/ak130_1000x.odb'…                                                       
 Writing netlist to                                                              
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'… 
-Writing layout to                                                               
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…   
-Writing timing constraints to                                                   
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…   
-────────────────────── Diodes on Ports Protection Routine ──────────────────────
-[23:08:16] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
-                    'runs/ci/42-odb-diodesonports'…                             
-[23:08:16] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-────────────────────── Heuristic Diode Insertion Routine ───────────────────────
-[23:08:16] VERBOSE  Running 'Odb.HeuristicDiodeInsertion' at        step.py:1138
-                    'runs/ci/43-odb-heuristicdiodeinsertion'…                   
-──────────────────────────── Fuzzy Diode Placement ─────────────────────────────
-[23:08:16] VERBOSE  Running 'Odb.FuzzyDiodePlacement' at            step.py:1138
-                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
-                    uzzydiodeplacement'…                                        
-[23:08:16] WARNING  'GPL_CELL_PADDING' is set to 0. This step may     odb.py:884
-                    cause overlap failures.                                     
-[23:08:16] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
-                    uzzydiodeplacement/odb-fuzzydiodeplacement.log'             
-                    …                                                           
+'/work/flow/m1000xb/runs/ci/43-odb-heuristicdiodeinsertion/2-openroad-detailedpl
+acement/ak130_1000x.nl.v'…                                                      
