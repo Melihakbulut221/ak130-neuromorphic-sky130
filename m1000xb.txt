@@ -1,46 +1,46 @@
-Tue Dec  8 10:12:28 UTC 2026
+Tue Dec  8 10:15:49 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:03:57, memory = 5035.05 (MB).                             
-    Completing 90% with 6517 violations.                                        
-    elapsed time = 00:04:57, memory = 5035.05 (MB).                             
-    Completing 100% with 6494 violations.                                       
-    elapsed time = 00:05:01, memory = 5035.05 (MB).                             
-[INFO DRT-0199]   Number of violations = 6494.                                  
+    Completing 70% with 6243 violations.                                        
+    elapsed time = 00:04:48, memory = 5035.05 (MB).                             
+    Completing 80% with 6243 violations.                                        
+    elapsed time = 00:04:48, memory = 5035.05 (MB).                             
+    Completing 90% with 6129 violations.                                        
+    elapsed time = 00:06:14, memory = 5035.05 (MB).                             
+    Completing 100% with 6129 violations.                                       
+    elapsed time = 00:06:25, memory = 5035.05 (MB).                             
+[INFO DRT-0199]   Number of violations = 6129.                                  
 Viol/Layer        mcon   met1    via   met2   met3   met4   via4   met5         
-Cut Spacing          1      0      0      0      0      0      4      0         
-Metal Spacing        0    269      0    251     41     45      0    453         
-Short                0   2607      4   1208    300    389      1    921         
-[INFO DRT-0267] cpu time = 00:11:06, elapsed time = 00:05:02, memory = 5035.05  
+Cut Spacing          1      0      1      0      0      0      3      0         
+Metal Spacing        0    242      0    188     40     40      0    467         
+Min Hole             0      1      0      0      0      0      0      0         
+Short                0   2409      3   1132    305    392      2    903         
+[INFO DRT-0267] cpu time = 00:11:22, elapsed time = 00:06:26, memory = 5035.05  
 (MB), peak = 5101.64 (MB)                                                       
-Total wire length = 29247043 um.                                                
+Total wire length = 29247325 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 13778786 um.                                  
-Total wire length on LAYER met2 = 11488902 um.                                  
-Total wire length on LAYER met3 = 2567858 um.                                   
-Total wire length on LAYER met4 = 1315572 um.                                   
-Total wire length on LAYER met5 = 95922 um.                                     
-Total number of vias = 718556.                                                  
-Up-via summary (total 718556):                                                  
+Total wire length on LAYER met1 = 13778553 um.                                  
+Total wire length on LAYER met2 = 11488740 um.                                  
+Total wire length on LAYER met3 = 2568279 um.                                   
+Total wire length on LAYER met4 = 1315812 um.                                   
+Total wire length on LAYER met5 = 95939 um.                                     
+Total number of vias = 718631.                                                  
+Up-via summary (total 718631):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
-            li1    279385                                                       
-           met1    347721                                                       
-           met2     61466                                                       
-           met3     29098                                                       
-           met4       886                                                       
+            li1    279377                                                       
+           met1    347743                                                       
+           met2     61538                                                       
+           met3     29089                                                       
+           met4       884                                                       
 -------------------------                                                       
-               718556                                                           
+               718631                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 7th optimization iteration.                               
-    Completing 10% with 6494 violations.                                        
+[INFO DRT-0195] Start 8th optimization iteration.                               
+    Completing 10% with 6129 violations.                                        
     elapsed time = 00:00:00, memory = 5035.05 (MB).                             
-    Completing 20% with 6352 violations.                                        
-    elapsed time = 00:01:28, memory = 5035.05 (MB).                             
-    Completing 30% with 6352 violations.                                        
-    elapsed time = 00:01:28, memory = 5035.05 (MB).                             
