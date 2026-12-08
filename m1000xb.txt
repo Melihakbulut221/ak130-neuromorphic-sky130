@@ -1,46 +1,46 @@
-Tue Dec  8 19:58:17 UTC 2026
+Tue Dec  8 20:01:39 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    Sub-region size: 197.0559 X 162.8191                                        
-[INFO CTS-0034]     Segment length (rounded): 82.                               
- Level 5                                                                        
-    Direction: Horizontal                                                       
-    Sinks per sub-region: 12                                                    
-    Sub-region size: 98.5279 X 162.8191                                         
-[INFO CTS-0034]     Segment length (rounded): 50.                               
- Level 6                                                                        
-    Direction: Vertical                                                         
-    Sinks per sub-region: 6                                                     
-    Sub-region size: 98.5279 X 81.4096                                          
-[INFO CTS-0034]     Segment length (rounded): 40.                               
-[INFO CTS-0032]  Stop criterion found. Max number of sinks is 10.               
-[INFO CTS-0035]  Number of sinks covered: 359.                                  
-[INFO CTS-0018]     Created 185 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 20.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 20.            
-[INFO CTS-0015]     Created 185 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 4:86, 5:10,     
-6:6..                                                                           
-[INFO CTS-0017]     Max level of the clock tree: 4.                             
-[INFO CTS-0018]     Created 506 clock buffers.                                  
-[INFO CTS-0012]     Minimum number of buffers in the clock path: 21.            
-[INFO CTS-0013]     Maximum number of buffers in the clock path: 22.            
-[INFO CTS-0015]     Created 506 clock nets.                                     
-[INFO CTS-0016]     Fanout distribution for the current clock = 1:5, 2:11, 3:5, 
-4:16, 5:27, 6:36, 7:56, 8:78, 9:69, 10:17, 11:11, 12:8..                        
-[INFO CTS-0017]     Max level of the clock tree: 6.                             
-[INFO CTS-0098] Clock net "clk"                                                 
-[INFO CTS-0099]  Sinks 344                                                      
-[INFO CTS-0100]  Leaf buffers 86                                                
-[INFO CTS-0101]  Average sink wire length 22099.02 um                           
-[INFO CTS-0102]  Path depth 20 - 20                                             
-[INFO CTS-0207]  Dummy loads inserted 56                                        
-[INFO CTS-0098] Clock net "clk_regs"                                            
-[INFO CTS-0099]  Sinks 2443                                                     
-[INFO CTS-0100]  Leaf buffers 279                                               
-[INFO CTS-0101]  Average sink wire length 9254.73 um                            
-[INFO CTS-0102]  Path depth 21 - 22                                             
-[INFO CTS-0207]  Dummy loads inserted 241                                       
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
+[20:00:50] WARNING  [STA-1140]                                   openroad.py:314
+                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
+                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
+                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
+                    5.lib line 1, library                                       
+                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
+                    exists.                                                     
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+[20:00:50] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
+                    32x512_8_TT_1p8V_25C.lib line 1, library                    
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
+                    C_lib already exists.                                       
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
+[20:00:50] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_node already                  
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xb/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_timing -verbose -setup -setup_margin                                   
+0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
+50.0                                                                            
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
