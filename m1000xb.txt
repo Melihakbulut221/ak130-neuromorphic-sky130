@@ -1,4 +1,4 @@
-Tue Dec  8 04:16:38 UTC 2026
+Tue Dec  8 04:19:59 UTC 2026
 final
 flow.log
 resolved.json
@@ -31,16 +31,16 @@ Warning:  Ports "VPWR" and "VGND" are electrically shorted.
 Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
 Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
 Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
 exttospice finished.                                                            
+──────────────── Spice Extraction-based Illegal Overlap Checker ────────────────
+[04:16:50] VERBOSE  Running 'Checker.IllegalOverlap' at             step.py:1138
+                    'runs/ci/67-checker-illegaloverlap'…                        
+[04:16:50] INFO     Check for Magic Illegal Overlap errors clear. checker.py:131
+────────────────────────────────── Netgen LVS ──────────────────────────────────
+[04:16:50] VERBOSE  Running 'Netgen.LVS' at                         step.py:1138
+                    'runs/ci/68-netgen-lvs'…                                    
+[04:16:50] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/68-netgen-lvs/netgen-lvs.log'…                     
+Netgen 1.5.316 compiled on Tue Feb 10 11:09:08 UTC 2026                         
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'    
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'    
