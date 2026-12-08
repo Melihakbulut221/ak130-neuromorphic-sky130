@@ -1,46 +1,46 @@
-Tue Dec  8 17:30:37 UTC 2026
+Tue Dec  8 17:33:59 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Cell type report:                       Count       Area                        
-  Macro                                   182 64095232.79                       
-  Fill cell                             97304  365240.29                        
-  Tap cell                             339361  424608.48                        
-  Buffer                                   32     120.12                        
-  Clock buffer                           1160   17102.65                        
-  Timing Repair Buffer                  42974  379044.78                        
-  Inverter                                542    2059.48                        
-  Clock inverter                          148    2645.04                        
-  Sequential cell                        2202   47013.84                        
-  Multi-Input combinational cell        11264  121510.29                        
-  Total                                495169 65454577.76                       
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Writing netlist to                                                              
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'… 
-Writing layout to                                                               
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…   
-Writing timing constraints to                                                   
-'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…   
-────────────────────── Diodes on Ports Protection Routine ──────────────────────
-[16:55:34] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
-                    'runs/ci/42-odb-diodesonports'…                             
-[16:55:34] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-────────────────────── Heuristic Diode Insertion Routine ───────────────────────
-[16:55:34] VERBOSE  Running 'Odb.HeuristicDiodeInsertion' at        step.py:1138
-                    'runs/ci/43-odb-heuristicdiodeinsertion'…                   
-──────────────────────────── Fuzzy Diode Placement ─────────────────────────────
-[16:55:34] VERBOSE  Running 'Odb.FuzzyDiodePlacement' at            step.py:1138
-                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
-                    uzzydiodeplacement'…                                        
-[16:55:34] WARNING  'GPL_CELL_PADDING' is set to 0. This step may     odb.py:884
-                    cause overlap failures.                                     
-[16:55:34] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
-                    uzzydiodeplacement/odb-fuzzydiodeplacement.log'             
-                    …                                                           
+[17:33:56] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-odb-heuristicdiodeinsertion/3-openr             
+                    oad-globalrouting/openroad-globalrouting.log'…              
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000xb/macro/ak_node__nom_tt_025C_1v80.lib'…                       
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xb/runs/ci/43-odb-heuristicdiodeinsertion/2-openroad-detailedpl
+acement/ak130_1000x.odb'…                                                       
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to 
+met1.                                                                           
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 15 -verbose -allow_congestion             
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
