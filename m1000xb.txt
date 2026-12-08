@@ -1,46 +1,46 @@
-Tue Dec  8 19:34:46 UTC 2026
+Tue Dec  8 19:38:08 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_node matched with g_node\[10\].u_node                                       
-.*u_node matched with g_node\[11\].u_node                                       
-.*u_node matched with g_node\[12\].u_node                                       
-.*u_node matched with g_node\[13\].u_node                                       
-.*u_node matched with g_node\[14\].u_node                                       
-.*u_node matched with g_node\[15\].u_node                                       
-.*u_node matched with g_node\[16\].u_node                                       
-.*u_node matched with g_node\[17\].u_node                                       
-.*u_node matched with g_node\[18\].u_node                                       
-.*u_node matched with g_node\[19\].u_node                                       
-.*u_node matched with g_node\[1\].u_node                                        
-.*u_node matched with g_node\[2\].u_node                                        
-.*u_node matched with g_node\[3\].u_node                                        
-.*u_node matched with g_node\[4\].u_node                                        
-.*u_node matched with g_node\[5\].u_node                                        
-.*u_node matched with g_node\[6\].u_node                                        
-.*u_node matched with g_node\[7\].u_node                                        
-.*u_node matched with g_node\[8\].u_node                                        
-.*u_node matched with g_node\[9\].u_node                                        
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                   182 64095232.79                       
-  Fill cell                             97304  365240.29                        
-  Tap cell                             339361  424608.48                        
-  Buffer                                   32     120.12                        
-  Inverter                                542    2034.45                        
-  Sequential cell                        2202   46847.43                        
-  Multi-Input combinational cell        11264  114163.24                        
-  Total                                450887 65048246.80                       
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
-Writing netlist to                                                              
-'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
-Writing powered netlist to                                                      
-'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
-Writing layout to                                                               
-'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
-Writing timing constraints to                                                   
-'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
+[INFO GPL-0030] Number of bins:                1048576                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.9011 |  2.042366e+07 |   +0.00% |  3.84e-15 |                   
+       10 |   0.8764 |  2.076483e+07 |   +1.67% |  5.64e-15 |                   
+       20 |   0.8894 |  2.081686e+07 |   +0.25% |  9.12e-15 |                   
+       30 |   0.9018 |  2.083054e+07 |   +0.07% |  1.48e-14 |                   
+       40 |   0.9070 |  2.083350e+07 |   +0.01% |  2.42e-14 |                   
+       50 |   0.9053 |  2.083988e+07 |   +0.03% |  3.93e-14 |                   
+       60 |   0.9055 |  2.084980e+07 |   +0.05% |  6.40e-14 |                   
+       70 |   0.9056 |  2.085799e+07 |   +0.04% |  1.04e-13 |                   
+       80 |   0.9049 |  2.086294e+07 |   +0.02% |  1.69e-13 |                   
+       90 |   0.9039 |  2.086550e+07 |   +0.01% |  2.76e-13 |                   
+      100 |   0.9024 |  2.086703e+07 |   +0.01% |  4.49e-13 |                   
+      110 |   0.9021 |  2.086937e+07 |   +0.01% |  7.32e-13 |                   
+      120 |   0.9020 |  2.087564e+07 |   +0.03% |  1.19e-12 |                   
+      130 |   0.9016 |  2.089454e+07 |   +0.09% |  1.94e-12 |                   
+      140 |   0.8995 |  2.093575e+07 |   +0.20% |  3.14e-12 |                   
+      150 |   0.8937 |  2.104261e+07 |   +0.51% |  5.06e-12 |                   
+      160 |   0.8826 |  2.120739e+07 |   +0.78% |  8.10e-12 |                   
+      170 |   0.8761 |  2.132354e+07 |   +0.55% |  1.30e-11 |                   
+      180 |   0.8258 |  2.139600e+07 |   +0.34% |  2.10e-11 |                   
+      190 |   0.7735 |  2.136763e+07 |   -0.13% |  3.42e-11 |                   
+      200 |   0.7228 |  2.137139e+07 |   +0.02% |  5.55e-11 |                   
+      210 |   0.6685 |  2.134964e+07 |   -0.10% |  9.04e-11 |                   
+      220 |   0.6161 |  2.132383e+07 |   -0.12% |  1.47e-10 |                   
+[INFO GPL-0038] Routability snapshot saved at iter = 225                        
+      224 |   0.5961 |  2.132632e+07 |          |           |                   
+      230 |   0.5689 |  2.132006e+07 |   -0.02% |  2.40e-10 |                   
+      240 |   0.5252 |  2.133570e+07 |   +0.07% |  3.89e-10 |                   
+      250 |   0.4727 |  2.136166e+07 |   +0.12% |  6.32e-10 |                   
+      260 |   0.4067 |  2.139678e+07 |   +0.16% |  1.03e-09 |                   
+      270 |   0.3568 |  2.133798e+07 |   -0.27% |  1.67e-09 |                   
+      280 |   0.3364 |  2.114462e+07 |   -0.91% |  2.53e-09 |                   
+      290 |   0.3047 |  2.096378e+07 |   -0.86% |  3.73e-09 |                   
+[INFO GPL-0040] Routability iteration: 1                                        
+[19:38:07] WARNING  [GRT-0281] Net clk has a large fanout of     openroad.py:314
+                    2547 terminals.                                             
