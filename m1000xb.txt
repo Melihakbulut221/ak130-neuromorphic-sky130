@@ -1,39 +1,9 @@
-Tue Dec  8 20:05:00 UTC 2026
+Tue Dec  8 20:08:22 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xb/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 4377 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -3.246 | -837.673 |  
-g_node[0].u_node/reg_wd[12]                                                     
        10 |      38 |      63 |            0 |    +0.0% |  -2.904 | -808.366 |  
 g_node[0].u_node/reg_wd[26]                                                     
        20 |      81 |     130 |            0 |    +0.0% |  -2.650 | -782.245 |  
@@ -44,3 +14,33 @@ g_node[0].u_node/reg_wd[5]
 g_node[0].u_node/p1_rdata[0]                                                    
        50 |     136 |     331 |            0 |    +0.0% |  -2.115 | -707.432 |  
 g_node[0].u_node/reg_wd[7]                                                      
+       60 |     145 |     402 |            0 |    +0.0% |  -2.023 | -675.876 |  
+g_node[0].u_node/ei_data[19]                                                    
+       70 |     151 |     479 |            0 |    +0.0% |  -1.949 | -650.522 |  
+g_node[0].u_node/p3_rdata[0]                                                    
+       80 |     153 |     561 |            0 |    +0.0% |  -1.915 | -624.994 |  
+g_node[14].u_node/eo_ready                                                      
+       90 |     156 |     646 |            0 |    +0.0% |  -1.915 | -602.270 |  
+g_node[14].u_node/eo_ready                                                      
+      100 |     160 |     709 |            0 |    +0.0% |  -1.753 | -593.313 |  
+g_node[0].u_node/ei_data[20]                                                    
+      110 |     162 |     760 |            0 |    +0.0% |  -1.674 | -585.618 |  
+_23260_/SET_B                                                                   
+      120 |     165 |     811 |            0 |    +0.0% |  -1.674 | -576.778 |  
+_23260_/SET_B                                                                   
+      130 |     168 |     925 |            0 |    +0.0% |  -1.674 | -562.816 |  
+_23260_/SET_B                                                                   
+      140 |     171 |     992 |            0 |    +0.0% |  -1.674 | -552.696 |  
+_23260_/SET_B                                                                   
+      150 |     171 |    1042 |            0 |    +0.0% |  -1.674 | -543.906 |  
+_23260_/SET_B                                                                   
+      160 |     171 |    1101 |            0 |    +0.0% |  -1.674 | -537.122 |  
+_23260_/SET_B                                                                   
+      170 |     173 |    1192 |            0 |    +0.0% |  -1.674 | -527.978 |  
+_23260_/SET_B                                                                   
+      180 |     174 |    1248 |            0 |    +0.0% |  -1.674 | -515.323 |  
+_23260_/SET_B                                                                   
+      190 |     174 |    1281 |            0 |    +0.0% |  -1.674 | -506.662 |  
+_23260_/SET_B                                                                   
+      200 |     174 |    1318 |            0 |    +0.0% |  -1.674 | -498.791 |  
+_23260_/SET_B                                                                   
