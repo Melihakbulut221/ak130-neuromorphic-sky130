@@ -1,10 +1,9 @@
-Tue Dec  8 13:38:53 UTC 2026
+Tue Dec  8 13:42:14 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
 [13:30:30] WARNING  [STA-1140]                                   openroad.py:314
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
@@ -44,3 +43,4 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
      3000 |     +0.1% |     230 |    2057 |           833 |     30385           
      4000 |     +0.1% |     261 |    2413 |           895 |     29385           
      5000 |     +0.1% |     350 |    3198 |          1038 |     28385           
+     6000 |     +0.1% |     583 |    5374 |          1284 |     27385           
