@@ -1,46 +1,46 @@
-Tue Dec  8 06:10:51 UTC 2026
+Tue Dec  8 06:14:13 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-  Class: sky130_fd_sc_hd__a211o_4 instances:  22                                
-  Class: sky130_fd_sc_hd__o2111a_2 instances:  10                               
-  Class: sky130_fd_sc_hd__or3b_2 instances:  34                                 
-  Class: sky130_fd_sc_hd__or3b_4 instances:   5                                 
-  Class: sky130_fd_sc_hd__or4bb_2 instances:   3                                
-  Class: sky130_fd_sc_hd__nor3_2 instances:  34                                 
-  Class: sky130_fd_sc_hd__or4bb_4 instances:   1                                
-  Class: sky130_fd_sc_hd__nor3_4 instances:   5                                 
-  Class: sky130_fd_sc_hd__a32o_2 instances:  55                                 
-  Class: sky130_fd_sc_hd__o41a_2 instances:  10                                 
-  Class: sky130_fd_sc_hd__a22o_2 instances: 781                                 
-  Class: sky130_fd_sc_hd__a22o_4 instances: 137                                 
-  Class: sky130_fd_sc_hd__o31a_2 instances:  23                                 
-  Class: sky130_fd_sc_hd__o2bb2a_2 instances:  13                               
-  Class: sky130_fd_sc_hd__o21a_2 instances: 237                                 
-  Class: sky130_fd_sc_hd__o21a_4 instances:  99                                 
-  Class: sky130_fd_sc_hd__o311a_2 instances:  15                                
-  Class: sky130_fd_sc_hd__o22ai_2 instances:   2                                
-  Class: sky130_fd_sc_hd__a22oi_2 instances:  13                                
-  Class: sky130_fd_sc_hd__and4b_2 instances:  11                                
-  Class: sky130_fd_sc_hd__tapvpwrvgnd_1 instances:   1                          
-  Class: sky130_fd_sc_hd__o21ai_2 instances: 108                                
-  Class: sky130_fd_sc_hd__a21oi_2 instances: 176                                
-  Class: sky130_fd_sc_hd__a21oi_4 instances:   8                                
-  Class: sky130_fd_sc_hd__a311o_2 instances:  11                                
-  Class: sky130_fd_sc_hd__fill_1 instances:   1                                 
-  Class: sky130_fd_sc_hd__fill_2 instances:   1                                 
-  Class: sky130_fd_sc_hd__o211ai_2 instances:  13                               
-  Class: sky130_fd_sc_hd__clkinv_16 instances:  51                              
-  Class: sky130_fd_sc_hd__and4bb_2 instances:  11                               
-  Class: sky130_fd_sc_hd__and4bb_4 instances:   2                               
-  Class: sky130_fd_sc_hd__nor2_1 instances:   1                                 
-  Class: sky130_fd_sc_hd__nor2_2 instances: 324                                 
-  Class: sky130_fd_sc_hd__nor2_4 instances:  52                                 
-Circuit contains 72982 nets.                                                    
-                                                                                
-Circuit 1 contains 85980 devices, Circuit 2 contains 85980 devices.             
-Circuit 1 contains 72980 nets,    Circuit 2 contains 72982 nets. *** MISMATCH   
-***                                                                             
-                                                                                
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[06:11:52] WARNING  [Checker.MaxCapViolations] Max Cap violations    flow.py:701
+                    found in the following corners:                             
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[06:11:52] WARNING  [Misc.ReportManufacturability]                   flow.py:701
+                    klayout__drc_error__count not reported.                     
+                    KLayout.DRC may have been skipped.                          
+[06:11:52] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    One or more deferred errors were                            
+                    encountered:                                                
+                    2 Routing DRC errors found.                                 
+                    Hold violations found in the following                      
+                    corners:                                                    
+                    * max_ff_n40C_1v95                                          
+                    * max_ss_100C_1v60                                          
+                    * max_tt_025C_1v80                                          
+                    * min_ff_n40C_1v95                                          
+                    * min_ss_100C_1v60                                          
+                    * min_tt_025C_1v80                                          
+                    * nom_ff_n40C_1v95                                          
+                    * nom_ss_100C_1v60                                          
+                    * nom_tt_025C_1v80                                          
+[06:11:52] ERROR    LibreLane will now quit.                     __main__.py:190
