@@ -1,39 +1,9 @@
-Tue Dec  8 06:47:44 UTC 2026
+Tue Dec  8 06:51:05 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[06:46:34] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000xb/macro/ak_node__nom_ff_n40C_1v95.lib'…                       
-[06:46:34] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xb/macro/ak_node__nom_ff_n40                
-                    C_1v95.lib line 1, library ak_node already                  
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xb/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
 + repair_timing -verbose -hold -setup_margin                                    
 0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.3     
 -max_buffer_percent 50.0                                                        
@@ -43,4 +13,34 @@ Endpoint
 --------------------------------------------------------------------------------
 ------                                                                          
         0 |       0 |       0 |            0 |    +0.0% |  -7.449 | -6939.582 | 
+_23239_/D                                                                       
+       10 |       0 |      36 |            0 |    +0.0% |  -6.962 | -6930.926 | 
+_23240_/D                                                                       
+       20 |       1 |      70 |            0 |    +0.0% |  -6.400 | -6892.655 | 
+_23239_/D                                                                       
+       30 |       2 |     127 |            0 |    +0.0% |  -6.400 | -6788.199 | 
+_23239_/D                                                                       
+       40 |       4 |     201 |            0 |    +0.0% |  -6.400 | -6660.930 | 
+_23239_/D                                                                       
+       50 |       5 |     264 |            0 |    +0.0% |  -6.400 | -6632.671 | 
+_23239_/D                                                                       
+       60 |       5 |     312 |            0 |    +0.0% |  -6.400 | -6607.963 | 
+_23239_/D                                                                       
+       70 |       5 |     350 |            0 |    +0.0% |  -6.400 | -6600.759 | 
+_23239_/D                                                                       
+       80 |       5 |     404 |            0 |    +0.0% |  -6.400 | -6545.258 | 
+_23239_/D                                                                       
+       90 |       5 |     490 |            0 |    +0.0% |  -6.400 | -6461.810 | 
+_23239_/D                                                                       
+      100 |       5 |     545 |            0 |    +0.0% |  -6.400 | -6435.614 | 
+_23239_/D                                                                       
+      110 |       5 |     594 |            0 |    +0.0% |  -6.400 | -6421.466 | 
+_23239_/D                                                                       
+      120 |       5 |     720 |            0 |    +0.0% |  -6.400 | -6267.935 | 
+_23239_/D                                                                       
+      130 |       5 |     787 |            0 |    +0.0% |  -6.400 | -5987.917 | 
+_23239_/D                                                                       
+      140 |       5 |     853 |            0 |    +0.0% |  -6.400 | -5919.517 | 
+_23239_/D                                                                       
+      150 |       5 |    1003 |            0 |    +0.0% |  -6.400 | -5732.109 | 
 _23239_/D                                                                       
