@@ -1,46 +1,46 @@
-Tue Dec  8 05:00:18 UTC 2026
+Tue Dec  8 05:03:39 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_40_12.spice'...               
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_60_12.spice'...               
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_80_12.spice'...               
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_12.spice'...                   
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_2.spice'...                    
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_4.spice'...                    
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_8.spice'...                    
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice'...                            
-Call to undefined subcircuit sky130_fd_pr__res_generic_po                       
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_pr__special_nfet_01v8                    
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_pr__diode_pw2nd_05v5                     
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_pr__special_pfet_01v8_hvt                
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_sc_hd__nand2_2                           
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_sc_hd__nor2_2                            
-Creating placeholder cell definition.                                           
-Reading Verilog netlist file                                                    
-'/work/flow/m1000xb/runs/ci/53-openroad-fillinsertion/ak130_1000x.pnl.v'...     
-Warning:  A case-insensitive file has been read and so the      verilog file    
-must be treated case-insensitive to match.                                      
+No property nrs found for device sky130_fd_pr__pfet_01v8_hvt                    
+No property area found for device sky130_fd_pr__pfet_01v8_hvt                   
+No property perim found for device sky130_fd_pr__pfet_01v8_hvt                  
+No property topography found for device sky130_fd_pr__pfet_01v8_hvt             
+Model sky130_fd_pr__special_nfet_01v8 pin 1 == 3                                
+No property as found for device sky130_fd_pr__special_nfet_01v8                 
+No property ad found for device sky130_fd_pr__special_nfet_01v8                 
+No property ps found for device sky130_fd_pr__special_nfet_01v8                 
+No property pd found for device sky130_fd_pr__special_nfet_01v8                 
+No property mult found for device sky130_fd_pr__special_nfet_01v8               
+No property sa found for device sky130_fd_pr__special_nfet_01v8                 
+No property sb found for device sky130_fd_pr__special_nfet_01v8                 
+No property sd found for device sky130_fd_pr__special_nfet_01v8                 
+No property nf found for device sky130_fd_pr__special_nfet_01v8                 
+No property nrd found for device sky130_fd_pr__special_nfet_01v8                
+No property nrs found for device sky130_fd_pr__special_nfet_01v8                
+No property area found for device sky130_fd_pr__special_nfet_01v8               
+No property perim found for device sky130_fd_pr__special_nfet_01v8              
+No property topography found for device sky130_fd_pr__special_nfet_01v8         
+Model sky130_fd_pr__special_pfet_01v8_hvt pin 1 == 3                            
+No property as found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property ad found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property ps found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property pd found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property mult found for device sky130_fd_pr__special_pfet_01v8_hvt           
+No property sa found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property sb found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property sd found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property nf found for device sky130_fd_pr__special_pfet_01v8_hvt             
+No property nrd found for device sky130_fd_pr__special_pfet_01v8_hvt            
+No property nrs found for device sky130_fd_pr__special_pfet_01v8_hvt            
+No property area found for device sky130_fd_pr__special_pfet_01v8_hvt           
+No property perim found for device sky130_fd_pr__special_pfet_01v8_hvt          
+No property topography found for device sky130_fd_pr__special_pfet_01v8_hvt     
+No property value found for device sky130_fd_pr__diode_pw2nd_05v5               
+No property mult found for device sky130_fd_pr__diode_pw2nd_05v5                
+Comparison output logged to file                                                
+/work/flow/m1000xb/runs/ci/68-netgen-lvs/reports/lvs.netgen.rpt                 
+Logging to file                                                                 
+"/work/flow/m1000xb/runs/ci/68-netgen-lvs/reports/lvs.netgen.rpt" enabled       
