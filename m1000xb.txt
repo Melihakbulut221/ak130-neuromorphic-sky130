@@ -1,12 +1,9 @@
-Tue Dec  8 22:36:06 UTC 2026
+Tue Dec  8 22:39:27 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-+ repair_design -verbose -max_wire_length 1500.0 -slew_margin 40.0 -cap_margin  
-30.0                                                                            
-[22:20:35] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
                     increases wire delays.                                      
 Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
 ---------------------------------------------------------------------           
@@ -44,3 +41,6 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     31000 |     +0.0% |     772 |    2931 |          7623 |     41821           
     32000 |     +0.0% |     823 |    3072 |          7978 |     40821           
     33000 |     +0.1% |     865 |    3216 |          8251 |     39821           
+    34000 |     +0.1% |     917 |    3367 |          8468 |     38821           
+    35000 |     +0.1% |     979 |    3478 |          8660 |     37821           
+    36000 |     +0.1% |    1000 |    3570 |          8833 |     36821           
