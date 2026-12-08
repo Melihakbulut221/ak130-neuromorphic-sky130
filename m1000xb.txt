@@ -1,46 +1,46 @@
-Tue Dec  8 23:06:19 UTC 2026
+Tue Dec  8 23:09:40 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
-[22:55:42] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
-                    congestion) for net: clknet_2_2_4_clk_regs                  
-[INFO GRT-0102] Start extra iteration 1/15                                      
-[INFO GRT-0102] Start extra iteration 2/15                                      
-[INFO GRT-0102] Start extra iteration 3/15                                      
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
-[23:01:15] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
-                    congestion) for net: clknet_0_clk                           
-[INFO GRT-0102] Start extra iteration 1/15                                      
-[INFO GRT-0102] Start extra iteration 2/15                                      
-[INFO GRT-0102] Start extra iteration 3/15                                      
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
+Cell type report:                       Count       Area                        
+  Macro                                   182 64095232.79                       
+  Fill cell                             97304  365240.29                        
+  Tap cell                             339361  424608.48                        
+  Buffer                                   32     120.12                        
+  Clock buffer                           1160   17102.65                        
+  Timing Repair Buffer                  42972  378947.19                        
+  Inverter                                542    2059.48                        
+  Clock inverter                          148    2645.04                        
+  Sequential cell                        2202   47021.35                        
+  Multi-Input combinational cell        11264  121561.59                        
+  Total                                495167 65454538.97                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
+Writing netlist to                                                              
+'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…  
+Writing powered netlist to                                                      
+'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'… 
+Writing layout to                                                               
+'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…   
+Writing timing constraints to                                                   
+'/work/flow/m1000xb/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…   
+────────────────────── Diodes on Ports Protection Routine ──────────────────────
+[23:08:16] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
+                    'runs/ci/42-odb-diodesonports'…                             
+[23:08:16] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
+                    'Odb.DiodesOnPorts'…                                        
+────────────────────── Heuristic Diode Insertion Routine ───────────────────────
+[23:08:16] VERBOSE  Running 'Odb.HeuristicDiodeInsertion' at        step.py:1138
+                    'runs/ci/43-odb-heuristicdiodeinsertion'…                   
+──────────────────────────── Fuzzy Diode Placement ─────────────────────────────
+[23:08:16] VERBOSE  Running 'Odb.FuzzyDiodePlacement' at            step.py:1138
+                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
+                    uzzydiodeplacement'…                                        
+[23:08:16] WARNING  'GPL_CELL_PADDING' is set to 0. This step may     odb.py:884
+                    cause overlap failures.                                     
+[23:08:16] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
+                    uzzydiodeplacement/odb-fuzzydiodeplacement.log'             
+                    …                                                           
