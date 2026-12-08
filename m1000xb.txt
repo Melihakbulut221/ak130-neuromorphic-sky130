@@ -1,46 +1,46 @@
-Tue Dec  8 18:54:34 UTC 2026
+Tue Dec  8 18:57:56 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
-[INFO GRT-0102] Start extra iteration 15/15                                     
-[INFO GRT-0197] Via related to pin nodes: 455659                                
-[INFO GRT-0198] Via related Steiner nodes: 10904                                
-[INFO GRT-0199] Via filling finished.                                           
-[INFO GRT-0111] Final number of vias: 725181                                    
-[INFO GRT-0112] Final usage 3D: 6537466                                         
-                                                                                
-[INFO GRT-0096] Final congestion report:                                        
-Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
-Overflow                                                                        
+[INFO RSZ-0094] Found 3 endpoints with setup violations.                        
+[INFO RSZ-0099] Repairing 3 out of 3 (100.00%) violating endpoints...           
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   
+|   TNS      |  Viol  | Worst                                                   
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          
+|            | Endpts | Endpt                                                   
 --------------------------------------------------------------------------------
--------                                                                         
-li1                  0             0            0.00%             0 /  0 /  0   
-met1          17535069       2044374           11.66%             4 /  1 / 645  
-met2          13561325       1695971           12.51%             1 /  7 / 1808 
-met3           9666857        401472            4.15%             5 /  1 / 369  
-met4           6028216        207362            3.44%             1 /  4 / 877  
-met5           1382527         12744            0.92%             1 /  1 / 26   
+------------------------------                                                  
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -2.272 
+|       -2.3 |      3 | busy                                                    
+       10 |       4 |       5 |        0 |      0 |     0 |    -0.0% |   -0.420 
+|       -0.4 |      3 | busy                                                    
+       15 |       7 |       7 |        0 |      0 |     0 |    -0.0% |    0.016 
+|        0.0 |      1 | _22737_/D                                               
+       17 |       7 |       8 |        0 |      0 |     0 |    -0.0% |    0.114 
+|        0.0 |      0 | _22737_/D                                               
+       18 |       7 |       8 |        0 |      0 |     0 |    -0.0% |    0.114 
+|        0.0 |      0 | _22737_/D                                               
+    final |       7 |       8 |        0 |      0 |     0 |    -0.0% |    0.114 
+|        0.0 |      0 | _22737_/D                                               
 --------------------------------------------------------------------------------
--------                                                                         
-Total         48173994       4361923            9.05%            12 / 14 / 3725 
-                                                                                
-[INFO GRT-0018] Total wirelength: 32358902 um                                   
-[INFO GRT-0014] Routed nets: 71627                                              
-[18:52:26] WARNING  [GRT-0115] Global routing finished with      openroad.py:314
-                    congestion. Check the congestion regions in                 
-                    the DRC Viewer.                                             
-[INFO GRT-0303] Global routing runtime = 01:02:44                               
-+ repair_timing -verbose -setup -setup_margin                                   
-0.025000000000000001387778780781445675529539585113525390625 -max_buffer_percent 
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
+------------------------------                                                  
+[INFO RSZ-0059] Removed 7 buffers.                                              
+[INFO RSZ-0051] Resized 8 instances: 8 up, 0 up match, 0 down, 0 VT             
++ repair_timing -verbose -hold -setup_margin                                    
+0.025000000000000001387778780781445675529539585113525390625 -hold_margin 0.2    
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 171 endpoints with hold violations.                       
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -1.358 | -11.262 |   
+_22771_/D                                                                       
+       10 |       0 |      50 |            0 |    +0.0% |  -0.415 |  -9.887 |   
+_22523_/D                                                                       
+       20 |       0 |      40 |            0 |    +0.0% |  -0.321 |  -6.653 |   
+_22785_/D                                                                       
+       30 |       0 |       8 |            0 |    +0.0% |  -0.278 |  -3.312 |   
+_23214_/D                                                                       
