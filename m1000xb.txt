@@ -1,14 +1,46 @@
-Tue Dec  8 00:20:48 UTC 2026
+Tue Dec  8 00:24:10 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
-3.0.17: Pulling from librelane/librelane
-69899dceef2a: Pulling fs layer
-1da1f92cc7c0: Pulling fs layer
-1da1f92cc7c0: Verifying Checksum
-1da1f92cc7c0: Download complete
-69899dceef2a: Verifying Checksum
-69899dceef2a: Download complete
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 19312696 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                   182 64095232.79                       
+  Fill cell                           4894248 17700308.50                       
+  Tap cell                             275659  344904.54                        
+  Antenna cell                          76962  192589.71                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            930   12660.89                        
+  Timing Repair Buffer                  38630  321020.38                        
+  Inverter                                542    2074.49                        
+  Clock inverter                          111    2290.95                        
+  Sequential cell                        2202   47021.35                        
+  Multi-Input combinational cell        11264  121625.40                        
+  Total                               5300762 82839849.11                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xb/runs/ci/53-openroad-fillinsertion/ak130_1000x.odb'…         
+Writing netlist to                                                              
+'/work/flow/m1000xb/runs/ci/53-openroad-fillinsertion/ak130_1000x.nl.v'…        
+Writing powered netlist to                                                      
+'/work/flow/m1000xb/runs/ci/53-openroad-fillinsertion/ak130_1000x.pnl.v'…       
