@@ -174,6 +174,13 @@ jobs:
     steps:
       - name: free disk
         run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL; df -h / | tail -1
+      - name: swap
+        # sign-off of the 130 mm2 chip was killed for memory (exit 137) on the 16 GB runner
+        run: |
+          free -g | sed -n 2,3p; df -h / /mnt | tail -2
+          F=/swap_big; [ "$(df --output=avail /mnt | tail -1)" -gt 50000000 ] && F=/mnt/swap_big
+          sudo fallocate -l 40G $F && sudo chmod 600 $F && sudo mkswap $F > /dev/null && sudo swapon $F
+          free -g | sed -n 2,3p
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
         with:
