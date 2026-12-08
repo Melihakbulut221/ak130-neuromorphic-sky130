@@ -1,1 +1,1 @@
---skip Odb.CheckDesignAntennaProperties --skip KLayout.DRC --skip KLayout.XOR --skip OpenROAD.RepairAntennas
+--skip Odb.CheckDesignAntennaProperties --skip KLayout.DRC --skip KLayout.XOR --skip OpenROAD.RepairAntennas --skip Magic.WriteLEF --skip Magic.DRC

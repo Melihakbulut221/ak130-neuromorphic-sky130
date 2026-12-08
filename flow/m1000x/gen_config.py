@@ -42,6 +42,26 @@ for k in range(COLS * ROWS):
             obs.append([xs, lo, xs + SW, s0])                            # below and above the SRAM
             obs.append([xs, s0 + SH, xs + SW, hi])
             obs.append([xs + SW, lo, xb, hi] if xs == xa else [xa, lo, xs, hi])   # between the SRAM and the strip
+# channels of rows across the tile array, for repeaters on the long clock and data wires between the tiles (the first
+# complete sign-off had 52743 slew violations, 12 ns of clock latency and -5 ns hold): a 100 um column in the west margin
+# of every tile (wider than the 90 um strap pitch, so it always holds a power strap) and the top row band of every tile
+# carried across the node and the margins
+def cut(rects, h):
+    out = []
+    for r in rects:
+        if r[0] >= h[2] or r[2] <= h[0] or r[1] >= h[3] or r[3] <= h[1]:
+            out.append(r); continue
+        if r[1] < h[1]: out.append([r[0], r[1], r[2], h[1]])
+        if r[3] > h[3]: out.append([r[0], h[3], r[2], r[3]])
+        y0, y1 = max(r[1], h[1]), min(r[3], h[3])
+        if r[0] < h[0]: out.append([r[0], y0, h[0], y1])
+        if r[2] > h[2]: out.append([h[2], y0, r[2], y1])
+    return out
+for k in range(COLS * ROWS):
+    x, y = X0 + TW * (k % COLS), Y0 + TH * (k // COLS)
+    ytop = (y + 70 + SP * 3 + SH + y + TH) / 2
+    obs = cut(obs, [x + 10, y, x + 110, y + TH])
+    obs = cut(obs, [x, ytop - HB, x + TW, ytop + HB])
 CX0, CX1, BAND = 4200, 8400, 120               # CPU block in the bottom strip; a row band under the tile array
 obs += [[0, 0, CX0, Y0 - BAND], [CX1, 0, DIE[2], Y0 - BAND],
         [0, Y0, X0, Y0 + ROWS * TH], [DIE[2] - X0, Y0, DIE[2], Y0 + ROWS * TH]]
@@ -85,6 +105,7 @@ cfg = {
     # repeaters on long wires: the first complete sign-off had 52743 slew violations at the slow corner, clock wires with
     # 1 ns edges, 12 ns of clock latency and hold slack of -5 ns after extraction (it was positive before routing)
     "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
+    "RUN_POST_GRT_RESIZER_TIMING": True,
     "GRT_ALLOW_CONGESTION": True, "GRT_OVERFLOW_ITERS": 15,
     # a diode at every sink of a long net before routing: the violations (about 9000) sit on standard-cell pins at the
     # end of long top-level wires, and the repair that adds diodes after routing crashes in its incremental reroute

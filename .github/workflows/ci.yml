@@ -188,7 +188,8 @@ jobs:
           key: pdk-sky130A-librelane-3.0.17
       - id: go
         run: |
-          if [ -f flow/${{ matrix.chip }}/split ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
+          # "state2_run": the second part already ran in that run; only the third job works
+          if [ -f flow/${{ matrix.chip }}/split ] && [ ! -f flow/${{ matrix.chip }}/state2_run ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
           echo "run=$(cat flow/${{ matrix.chip }}/state_run 2>/dev/null || echo ${{ github.run_id }})" >> "$GITHUB_OUTPUT"
       - uses: actions/download-artifact@v4
         if: steps.go.outputs.go == '1'
@@ -214,9 +215,136 @@ jobs:
               git add ${{ matrix.chip }}.txt && git -c user.name=ak130-ci -c user.email=ci@users.noreply.github.com commit -qm "progress ${{ matrix.chip }}" && git push -q origin progress
               cd "$GITHUB_WORKSPACE"
             done ) > /dev/null 2>&1 &
+          # a chip with a "split2" file stops there too; job flow3 continues from "split2_from"
+          SPLIT2=""; [ -f flow/${{ matrix.chip }}/split2 ] && SPLIT2="--to $(cat flow/${{ matrix.chip }}/split2)"
           docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.chip }} \
             ghcr.io/librelane/librelane:3.0.17 \
-            librelane --pdk-root /pdk --pdk sky130A --run-tag ci --from $(cat flow/${{ matrix.chip }}/split_from) $(cat flow/${{ matrix.chip }}/args flow/${{ matrix.chip }}/args2 2>/dev/null) config.json > flow.log 2>&1 || echo "FLOW FAILED"
+            librelane --pdk-root /pdk --pdk sky130A --run-tag ci --from $(cat flow/${{ matrix.chip }}/split_from) $SPLIT2 $(cat flow/${{ matrix.chip }}/args flow/${{ matrix.chip }}/args2 2>/dev/null) config.json > flow.log 2>&1 || echo "FLOW FAILED"
+          tail -120 flow.log
+          sudo chown -R $USER flow ~/pdk
+      - name: pack state for the third job
+        id: pack2
+        if: steps.go.outputs.go == '1'
+        run: |
+          if [ -f flow/${{ matrix.chip }}/split2 ]; then
+            python3 flow/pack_state.py flow/${{ matrix.chip }}/runs/ci /tmp/state2-${{ matrix.chip }}.tar && echo "split=1" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.pack2.outputs.split == '1'
+        with:
+          name: state2-${{ matrix.chip }}
+          path: /tmp/state2-${{ matrix.chip }}.tar
+          retention-days: 3
+          compression-level: 0
+      - name: summary
+        if: always() && steps.go.outputs.go == '1'
+        run: |
+          python3 flow/summary.py flow/${{ matrix.chip }}/runs/ci results/${{ matrix.chip }} || true
+          D=$(python3 -c "import json;print(json.load(open('flow/${{ matrix.chip }}/config.json'))['DESIGN_NAME'])")
+          python3 flow/draw_layout.py flow/${{ matrix.chip }}/runs/ci $D $(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1) results/${{ matrix.chip }}/layout.svg || true
+          # views kept in results/<chip>/macro: the words in flow/<chip>/export (lef nl pnl lib gds; empty = all).
+          # A block that is used as a macro one level up needs all of them; the big chip keeps only its netlist.
+          if [ -f flow/${{ matrix.chip }}/export ] && [ -f flow/${{ matrix.chip }}/runs/ci/final/nl/$D.nl.v ]; then
+            F=flow/${{ matrix.chip }}/runs/ci/final; O=results/${{ matrix.chip }}/macro; mkdir -p $O
+            W=$(cat flow/${{ matrix.chip }}/export); [ -z "$W" ] && W="lef nl pnl lib gds"
+            for w in $W; do case $w in
+              lef) cp $F/lef/$D.lef $O/;; nl) gzip -9 -c $F/nl/$D.nl.v > $O/$D.nl.v.gz;; pnl) cp $F/pnl/$D.pnl.v $O/;;
+              lib) cp $F/lib/nom_*/$D*.lib $O/;; gds) gzip -9 -c $F/gds/$D.gds > $O/$D.gds.gz;; esac; done
+            [ -f flow/${{ matrix.chip }}/keepnl ] && gunzip -f $O/$D.nl.v.gz
+            ls -la $O
+          fi
+          ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/ || true
+          ls ~/pdk/ciel/sky130/versions/*/sky130A/libs.ref/sky130_sram_macros/* 2>/dev/null | head -40 || true
+      - uses: actions/download-artifact@v4
+        if: always() && steps.go.outputs.go == '1'
+        continue-on-error: true
+        with:
+          name: build
+          path: build
+      - name: gate-level simulation
+        if: always() && steps.go.outputs.go == '1'
+        run: |
+          sudo apt-get install -y -qq iverilog > /dev/null
+          mkdir -p results/${{ matrix.chip }}
+          flow/gls.sh ${{ matrix.chip }} 2>&1 | tee results/${{ matrix.chip }}/gls.log || true
+      - name: publish results
+        if: always() && steps.go.outputs.go == '1'
+        run: |
+          git config user.name "ak130-ci"; git config user.email "ci@users.noreply.github.com"
+          tail -300 flow.log > results/${{ matrix.chip }}/flow_tail.log || true
+          rm -rf /tmp/res && cp -r results/${{ matrix.chip }} /tmp/res
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            rm -rf results/${{ matrix.chip }} && mkdir -p results && cp -r /tmp/res results/${{ matrix.chip }}
+            git add -f results/${{ matrix.chip }}
+            git commit -qm "results: ${{ matrix.chip }} (run ${{ github.run_id }})" || break
+            git push -q origin HEAD:main && break
+            sleep $((i * 7))
+          done
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.go.outputs.go == '1'
+        with:
+          name: flow2-${{ matrix.chip }}
+          path: |
+            flow/${{ matrix.chip }}/runs/ci/final
+            flow/${{ matrix.chip }}/runs/ci/*.log
+            flow/${{ matrix.chip }}/runs/ci/**/*.rpt
+          retention-days: 14
+  flow3:
+    needs: [plan, flow, flow2]
+    if: always() && needs.plan.outputs.chips != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 358
+    strategy:
+      fail-fast: false
+      matrix:
+        chip: ${{ fromJson(needs.plan.outputs.chips) }}
+    steps:
+      - name: free disk
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL; df -h / | tail -1
+      - name: swap
+        # sign-off of the 130 mm2 chip was killed for memory (exit 137) on the 16 GB runner
+        run: |
+          free -g | sed -n 2,3p; df -h / /mnt | tail -2
+          F=/swap_big; [ "$(df --output=avail /mnt | tail -1)" -gt 50000000 ] && F=/mnt/swap_big
+          sudo fallocate -l 40G $F && sudo chmod 600 $F && sudo mkswap $F > /dev/null && sudo swapon $F
+          free -g | sed -n 2,3p
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/pdk
+          key: pdk-sky130A-librelane-3.0.17
+      - id: go
+        run: |
+          if [ -f flow/${{ matrix.chip }}/split2 ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
+          echo "run=$(cat flow/${{ matrix.chip }}/state2_run 2>/dev/null || echo ${{ github.run_id }})" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        if: steps.go.outputs.go == '1'
+        with:
+          name: state2-${{ matrix.chip }}
+          path: /tmp/state
+          run-id: ${{ steps.go.outputs.run }}
+          github-token: ${{ github.token }}
+      - name: librelane, third part
+        if: steps.go.outputs.go == '1'
+        run: |
+          mkdir -p ~/pdk
+          flow/prepare_sram.sh
+          if [ -x flow/${{ matrix.chip }}/prepare.sh ]; then flow/${{ matrix.chip }}/prepare.sh; fi
+          tar -I zstd -xf /tmp/state/state2-${{ matrix.chip }}.tar && rm -f /tmp/state/*.tar
+          python3 flow/pack_state.py --touch flow/${{ matrix.chip }}/runs/ci
+          ls flow/${{ matrix.chip }}/runs/ci | tail -4
+          ( git config user.name "ak130-ci"; git config user.email "ci@users.noreply.github.com"
+            while sleep 200; do
+              mkdir -p /tmp/prog && cd /tmp/prog && { [ -d .git ] || git clone -q --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" . ; }
+              { git fetch -q origin progress && git checkout -q -B progress FETCH_HEAD; } || git checkout -q -B progress
+              { date -u; ls "$GITHUB_WORKSPACE/flow/${{ matrix.chip }}/runs/ci" 2>/dev/null | tail -5; tail -40 "$GITHUB_WORKSPACE/flow.log"; } > ${{ matrix.chip }}.txt 2>&1
+              git add ${{ matrix.chip }}.txt && git -c user.name=ak130-ci -c user.email=ci@users.noreply.github.com commit -qm "progress ${{ matrix.chip }}" && git push -q origin progress
+              cd "$GITHUB_WORKSPACE"
+            done ) > /dev/null 2>&1 &
+          docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/${{ matrix.chip }} \
+            ghcr.io/librelane/librelane:3.0.17 \
+            librelane --pdk-root /pdk --pdk sky130A --run-tag ci --from $(cat flow/${{ matrix.chip }}/split2_from) $(cat flow/${{ matrix.chip }}/args flow/${{ matrix.chip }}/args3 2>/dev/null) config.json > flow.log 2>&1 || echo "FLOW FAILED"
           tail -120 flow.log
           sudo chown -R $USER flow ~/pdk
       - name: summary
@@ -267,7 +395,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always() && steps.go.outputs.go == '1'
         with:
-          name: flow2-${{ matrix.chip }}
+          name: flow3-${{ matrix.chip }}
           path: |
             flow/${{ matrix.chip }}/runs/ci/final
             flow/${{ matrix.chip }}/runs/ci/*.log
