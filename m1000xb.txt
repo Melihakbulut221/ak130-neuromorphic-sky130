@@ -1,13 +1,9 @@
-Tue Dec  8 22:32:44 UTC 2026
+Tue Dec  8 22:36:06 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[22:20:10] WARNING  [GRT-0115] Global routing finished with      openroad.py:314
-                    congestion. Check the congestion regions in                 
-                    the DRC Viewer.                                             
-[INFO GRT-0303] Global routing runtime = 01:05:49                               
 + repair_design -verbose -max_wire_length 1500.0 -slew_margin 40.0 -cap_margin  
 30.0                                                                            
 [22:20:35] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
@@ -44,3 +40,7 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     27000 |     +0.0% |     605 |    2566 |          6032 |     45821           
     28000 |     +0.0% |     647 |    2654 |          6455 |     44821           
     29000 |     +0.0% |     695 |    2716 |          6870 |     43821           
+    30000 |     +0.0% |     734 |    2801 |          7267 |     42821           
+    31000 |     +0.0% |     772 |    2931 |          7623 |     41821           
+    32000 |     +0.0% |     823 |    3072 |          7978 |     40821           
+    33000 |     +0.1% |     865 |    3216 |          8251 |     39821           
