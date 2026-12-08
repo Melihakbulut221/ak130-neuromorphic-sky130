@@ -1,10 +1,9 @@
-Tue Dec  8 00:27:38 UTC 2026
+Tue Dec  8 00:31:01 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                                  Cells by SCL                                  
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ SCL                                               ┃ Count                    ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━┩
@@ -44,3 +43,4 @@ warning.log
                     'runs/ci/55-openroad-rcx/max/rcx.log'…                      
 [00:25:30] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[00:30:02] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
