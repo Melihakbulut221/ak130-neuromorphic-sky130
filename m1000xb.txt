@@ -1,46 +1,46 @@
-Tue Dec  8 19:18:04 UTC 2026
+Tue Dec  8 19:34:46 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[19:02:18] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
-                    This message will no longer print.                          
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
-[19:08:50] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
-                    congestion) for net: clknet_2_2_4_clk_regs                  
-[INFO GRT-0102] Start extra iteration 1/15                                      
-[INFO GRT-0102] Start extra iteration 2/15                                      
-[INFO GRT-0102] Start extra iteration 3/15                                      
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
-[INFO GRT-0102] Start extra iteration 10/15                                     
-[INFO GRT-0102] Start extra iteration 11/15                                     
-[INFO GRT-0102] Start extra iteration 12/15                                     
-[INFO GRT-0102] Start extra iteration 13/15                                     
-[INFO GRT-0102] Start extra iteration 14/15                                     
-[19:15:04] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
-                    congestion) for net: clknet_0_clk                           
-[INFO GRT-0102] Start extra iteration 1/15                                      
-[INFO GRT-0102] Start extra iteration 2/15                                      
-[INFO GRT-0102] Start extra iteration 3/15                                      
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                   182 64095232.79                       
+  Fill cell                             97304  365240.29                        
+  Tap cell                             339361  424608.48                        
+  Buffer                                   32     120.12                        
+  Inverter                                542    2034.45                        
+  Sequential cell                        2202   46847.43                        
+  Multi-Input combinational cell        11264  114163.24                        
+  Total                                450887 65048246.80                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
+Writing netlist to                                                              
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
+Writing powered netlist to                                                      
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
+Writing layout to                                                               
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
+Writing timing constraints to                                                   
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
