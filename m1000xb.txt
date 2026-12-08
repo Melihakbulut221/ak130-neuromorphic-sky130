@@ -1,46 +1,46 @@
-Tue Dec  8 01:18:05 UTC 2026
+Tue Dec  8 01:21:27 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-   Copying output for cell sky130_fd_sc_hd__or4b_4 from                         
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__nand4_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__a211o_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__and3b_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__a22oi_2 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__a221oi_4 from                       
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__a221oi_2 from                       
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__and4_4 from                         
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__nor3b_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__o2111ai_4 from                      
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__nand3_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__or4bb_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__and4bb_4 from                       
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__dfstp_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__dfstp_2 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Generating output for cell ak130_1000x                                       
-[INFO] GDS Write Complete                                                       
-────────────────────────── GDSII Stream Out (KLayout) ──────────────────────────
-[01:17:53] VERBOSE  Running 'KLayout.StreamOut' at                  step.py:1138
-                    'runs/ci/59-klayout-streamout'…                             
-[01:17:53] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/59-klayout-streamout/klayout-streamout             
-                    .log'…                                                      
-Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=5337488,    
-cell=, file=ak130_1000x.def)                                                    
+    80000 uses                                                                  
+    85000 uses                                                                  
+    90000 uses                                                                  
+    95000 uses                                                                  
+    100000 uses                                                                 
+    105000 uses                                                                 
+    110000 uses                                                                 
+    115000 uses                                                                 
+    120000 uses                                                                 
+    125000 uses                                                                 
+    130000 uses                                                                 
+    135000 uses                                                                 
+    140000 uses                                                                 
+    145000 uses                                                                 
+    150000 uses                                                                 
+    155000 uses                                                                 
+    160000 uses                                                                 
+    165000 uses                                                                 
+    170000 uses                                                                 
+    175000 uses                                                                 
+    180000 uses                                                                 
+    185000 uses                                                                 
+    190000 uses                                                                 
+    195000 uses                                                                 
+    200000 uses                                                                 
+Cell (REFRESHLAYOUT?) couldn't be read                                          
+No such file or directory                                                       
+Creating new cell                                                               
+> def read /work/flow/m1000xb/runs/ci/54-odb-cellfrequencytables/ak130_1000x.def
+-noblockage                                                                     
+Reading DEF data from file                                                      
+/work/flow/m1000xb/runs/ci/54-odb-cellfrequencytables/ak130_1000x.def.          
+This action cannot be undone.                                                   
+  Processed 5 vias total.                                                       
+  Processed 2 non-default rules total.                                          
+  Processed 5300762 subcell instances total.                                    
+  Processed 79 pins total.                                                      
+  Processed 2 special nets total.                                               
+  Processed 72240 nets total.                                                   
+DEF read: Processed 7127938 lines.                                              
