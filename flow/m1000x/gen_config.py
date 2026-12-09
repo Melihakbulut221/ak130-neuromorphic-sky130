@@ -99,13 +99,17 @@ cfg = {
     "MAGIC_EXT_ABSTRACT_CELLS": ["sky130_sram_.*", "ak_node"],
     "ERROR_ON_MAGIC_DRC": False, "ERROR_ON_KLAYOUT_DRC": False, "ERROR_ON_LVS_ERROR": False, "MAGIC_DRC_USE_GDS": False,
     "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout", "ERROR_ON_XOR_ERROR": False,
-    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.3, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.2,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4,
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
     # repeaters on long wires: the first complete sign-off had 52743 slew violations at the slow corner, clock wires with
     # 1 ns edges, 12 ns of clock latency and hold slack of -5 ns after extraction (it was positive before routing)
     "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
     "RUN_POST_GRT_RESIZER_TIMING": True,
+    # no top-level wires over the nodes: met1-met4 are already taken by the node macro and met5 carries the power
+    # straps, so a wire that crossed a node north-south could only jog on met5 across VPWR/VGND (run 48255491473: 37
+    # route DRC, most of them shorts to the straps over node 7 next to the clock root)
+    "ROUTING_OBSTRUCTIONS": [["met5", v["location"][0], v["location"][1], v["location"][0] + NW, v["location"][1] + NH] for v in node.values()],
     "GRT_ALLOW_CONGESTION": True, "GRT_OVERFLOW_ITERS": 15,
     # a diode at every sink of a long net before routing: the violations (about 9000) sit on standard-cell pins at the
     # end of long top-level wires, and the repair that adds diodes after routing crashes in its incremental reroute
