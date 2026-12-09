@@ -1,46 +1,46 @@
-Wed Dec  9 22:48:36 UTC 2026
+Wed Dec  9 22:51:58 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    28000 |     +0.0% |     640 |    2591 |          6177 |     49278           
-    29000 |     +0.0% |     671 |    2683 |          6621 |     48278           
-    30000 |     +0.0% |     707 |    2782 |          6831 |     47278           
-    31000 |     +0.0% |     757 |    2912 |          7237 |     46278           
-    32000 |     +0.0% |     810 |    2988 |          7631 |     45278           
-    33000 |     +0.0% |     846 |    3082 |          7993 |     44278           
-    34000 |     +0.1% |     894 |    3223 |          8251 |     43278           
-    35000 |     +0.1% |     931 |    3368 |          8505 |     42278           
-    36000 |     +0.1% |     964 |    3475 |          8657 |     41278           
-    37000 |     +0.1% |    1013 |    3574 |          8806 |     40278           
-    38000 |     +0.1% |    1055 |    3641 |          8907 |     39278           
-    39000 |     +0.1% |    1092 |    3656 |          9033 |     38278           
-    40000 |     +0.1% |    1103 |    3759 |          9140 |     37278           
-    41000 |     +0.1% |    1132 |    3764 |          9180 |     36278           
-    42000 |     +0.1% |    1141 |    3849 |          9277 |     35278           
-    43000 |     +0.1% |    1144 |    3854 |          9283 |     34278           
-    44000 |     +0.1% |    1184 |    3907 |          9363 |     33278           
-    45000 |     +0.1% |    1204 |    4068 |          9512 |     32278           
-    46000 |     +0.1% |    1204 |    4068 |          9513 |     31278           
-    47000 |     +0.1% |    1224 |    4071 |          9602 |     30278           
-    48000 |     +0.1% |    1250 |    4168 |          9697 |     29278           
-    49000 |     +0.1% |    1257 |    4208 |          9769 |     28278           
-    50000 |     +0.1% |    1257 |    4208 |          9769 |     27278           
-    51000 |     +0.1% |    1263 |    4217 |          9895 |     26278           
-    52000 |     +0.1% |    1296 |    4280 |         10054 |     25278           
-    53000 |     +0.1% |    1306 |    4342 |         10127 |     24278           
-    54000 |     +0.1% |    1312 |    4350 |         10141 |     23278           
-    55000 |     +0.1% |    1314 |    4356 |         10152 |     22278           
-    56000 |     +0.1% |    1314 |    4368 |         10380 |     21278           
-    57000 |     +0.1% |    1314 |    4393 |         10663 |     20278           
-    58000 |     +0.1% |    1342 |    4480 |         10781 |     19278           
-    59000 |     +0.1% |    1350 |    4525 |         10869 |     18278           
-    60000 |     +0.1% |    1352 |    4528 |         10930 |     17278           
-    61000 |     +0.1% |    1352 |    4550 |         11109 |     16278           
-    62000 |     +0.1% |    1370 |    4556 |         11177 |     15278           
-    63000 |     +0.1% |    1371 |    4560 |         11187 |     14278           
-    64000 |     +0.1% |    1380 |    4625 |         11256 |     13278           
-    65000 |     +0.1% |    1386 |    4656 |         11400 |     12278           
-    66000 |     +0.1% |    1386 |    4656 |         11557 |     11278           
-    67000 |     +0.1% |    1390 |    4673 |         11628 |     10278           
+                    in net _00059_.                                             
+[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
+                    net _00059_.                                                
+[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
+                    in net _00059_.                                             
+[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
+                    net _00059_.                                                
+[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
+                    in net _00059_.                                             
+[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
+                    net _00059_.                                                
+[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
+                    in net _00059_.                                             
+[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
+                    net _00059_.                                                
+[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
+                    in net _00059_.                                             
+[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
+                    net _00059_.                                                
+[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
+                    in net _00059_.                                             
+[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
+                    net _00059_.                                                
+[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
+                    in net _00059_.                                             
+[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
+                    net _00059_.                                                
+[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
+                    g_node[10\].g_m[3\].u_pmem.g512.u_sram/csb0                 
+                    in net _00060_.                                             
+[22:50:55] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
+                    This message will no longer print.                          
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
