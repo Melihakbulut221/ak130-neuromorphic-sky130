@@ -1,13 +1,9 @@
-Wed Dec  9 01:12:16 UTC 2026
+Wed Dec  9 01:15:38 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                    congestion. Check the congestion regions in                 
-                    the DRC Viewer.                                             
-[INFO GRT-0303] Global routing runtime = 01:01:29                               
-+ repair_timing -verbose -setup -setup_margin                                   
 0.025000000000000001387778780781445675529539585113525390625 -max_buffer_percent 
 50.0                                                                            
 [INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
@@ -44,3 +40,7 @@ _23260_/SET_B
 _22387_/D                                                                       
        20 |       0 |       5 |            0 |    +0.0% |  -1.100 | -41.257 |   
 _22117_/D                                                                       
+       30 |       0 |      17 |            0 |    +0.0% |  -1.025 | -34.416 |   
+_22524_/D                                                                       
+       40 |       0 |     161 |            0 |    +0.0% |  -1.025 | -29.232 |   
+_22524_/D                                                                       
