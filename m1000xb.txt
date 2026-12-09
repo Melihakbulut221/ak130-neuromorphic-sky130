@@ -1,4 +1,4 @@
-Wed Dec  9 17:44:39 UTC 2026
+Wed Dec  9 17:48:00 UTC 2026
 final
 flow.log
 resolved.json
@@ -26,21 +26,21 @@ Warning:  Ports "VPWR" and "VGND" are electrically shorted.
 Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
 Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
 Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
-Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
 freeMagic called with NULL argument.                                            
 ak130_1000x: 5 errors                                                           
 Total of 5 errors (check feedback entries).                                     
 Warning:  Ports "VPWR" and "VGND" are electrically shorted.                     
 exttospice finished.                                                            
+──────────────── Spice Extraction-based Illegal Overlap Checker ────────────────
+[17:45:02] VERBOSE  Running 'Checker.IllegalOverlap' at             step.py:1138
+                    'runs/ci/66-checker-illegaloverlap'…                        
+[17:45:02] ERROR    5 Magic Illegal Overlap errors found. -       checker.py:124
+                    deferred                                                    
+────────────────────────────────── Netgen LVS ──────────────────────────────────
+[17:45:02] VERBOSE  Running 'Netgen.LVS' at                         step.py:1138
+                    'runs/ci/67-netgen-lvs'…                                    
+[17:45:02] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/67-netgen-lvs/netgen-lvs.log'…                     
+Netgen 1.5.316 compiled on Tue Feb 10 11:09:08 UTC 2026                         
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'    
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'    
