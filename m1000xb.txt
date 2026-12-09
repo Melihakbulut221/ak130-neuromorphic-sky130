@@ -1,46 +1,46 @@
-Wed Dec  9 07:43:05 UTC 2026
+Wed Dec  9 08:09:54 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:00:42, memory = 5150.72 (MB).                             
-[INFO DRT-0199]   Number of violations = 26.                                    
-Viol/Layer        met1   met5                                                   
-Short                9     17                                                   
-[INFO DRT-0267] cpu time = 00:00:44, elapsed time = 00:00:42, memory = 5150.72  
-(MB), peak = 6218.69 (MB)                                                       
-Total wire length = 30135697 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 14227518 um.                                  
-Total wire length on LAYER met2 = 11789459 um.                                  
-Total wire length on LAYER met3 = 2663565 um.                                   
-Total wire length on LAYER met4 = 1361690 um.                                   
-Total wire length on LAYER met5 = 93463 um.                                     
-Total number of vias = 695144.                                                  
-Up-via summary (total 695144):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    263958                                                       
-           met1    340755                                                       
-           met2     60142                                                       
-           met3     29583                                                       
-           met4       706                                                       
--------------------------                                                       
-               695144                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 48th stubborn tiles iteration.                            
-    Completing 10% with 26 violations.                                          
-    elapsed time = 00:00:14, memory = 5150.72 (MB).                             
-    Completing 20% with 26 violations.                                          
-    elapsed time = 00:00:20, memory = 5150.72 (MB).                             
-    Completing 30% with 26 violations.                                          
-    elapsed time = 00:00:29, memory = 5150.72 (MB).                             
-    Completing 40% with 26 violations.                                          
-    elapsed time = 00:00:38, memory = 5150.72 (MB).                             
-    Completing 50% with 26 violations.                                          
-    elapsed time = 00:00:46, memory = 5150.72 (MB).                             
-    Completing 60% with 26 violations.                                          
-    elapsed time = 00:03:54, memory = 5150.72 (MB).                             
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
+[INFO DRT-0033] licon shape region query size = 0.                              
+[INFO DRT-0033] li1 shape region query size = 3785728.                          
+[INFO DRT-0033] mcon shape region query size = 0.                               
+[INFO DRT-0033] met1 shape region query size = 1341199.                         
+[INFO DRT-0033] via shape region query size = 459280.                           
+[INFO DRT-0033] met2 shape region query size = 284366.                          
+[INFO DRT-0033] via2 shape region query size = 367424.                          
+[INFO DRT-0033] met3 shape region query size = 309299.                          
+[INFO DRT-0033] via3 shape region query size = 367424.                          
+[INFO DRT-0033] met4 shape region query size = 149908.                          
+[INFO DRT-0033] via4 shape region query size = 13308.                           
+[INFO DRT-0033] met5 shape region query size = 13784.                           
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0076]   Complete 4000 pins.                                           
+[INFO DRT-0076]   Complete 5000 pins.                                           
+[INFO DRT-0076]   Complete 6000 pins.                                           
+[INFO DRT-0076]   Complete 7000 pins.                                           
+[INFO DRT-0076]   Complete 8000 pins.                                           
+[INFO DRT-0076]   Complete 9000 pins.                                           
+[INFO DRT-0076]   Complete 10000 pins.                                          
+[INFO DRT-0076]   Complete 20000 pins.                                          
+[INFO DRT-0078]   Complete 27038 pins.                                          
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0079]   Complete 300 unique inst patterns.                            
+[INFO DRT-0079]   Complete 400 unique inst patterns.                            
+[INFO DRT-0081]   Complete 442 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
