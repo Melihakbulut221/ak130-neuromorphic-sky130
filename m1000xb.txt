@@ -1,46 +1,46 @@
-Wed Dec  9 13:35:23 UTC 2026
+Wed Dec  9 13:38:45 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+[13:35:26] WARNING  [STA-1648]                                   openroad.py:314
                     /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6735206, net                   
-                    ANTENNA_g_node[2\].g_m[3\].u_wmem.g512.u_sra                
-                    m_din0[20\] not found.                                      
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
-                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6735783, net                   
-                    ANTENNA_g_node[4\].g_m[1\].u_wmem.g512.u_sra                
-                    m_addr0[2\] not found.                                      
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
-                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6738061, net                   
-                    ANTENNA_g_node[8\].g_m[0\].u_wmem.g512.u_sra                
-                    m_addr0[7\] not found.                                      
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
-                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6745418, net                   
-                    ANTENNA_g_node[2\].u_node_w0_rdata[27\] not                 
+                    om/ak130_1000x.nom.spef line 7114529,                       
+                    instance                                                    
+                    ANTENNA_g_node[10\].u_node_w0_raddr[7\] not                 
                     found.                                                      
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+[13:35:26] WARNING  [STA-1648]                                   openroad.py:314
                     /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6749089, net                   
-                    ANTENNA_g_node[2\].u_node_mem_wd[25\] not                   
-                    found.                                                      
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    om/ak130_1000x.nom.spef line 7114531,                       
+                    instance                                                    
+                    ANTENNA_g_node[10\].g_m[0\].u_wmem.g512.u_sr                
+                    am_addr1[7\] not found.                                     
+[13:35:26] WARNING  [STA-1648]                                   openroad.py:314
                     /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6749598, net                   
-                    ANTENNA_g_node[2\].u_node_mem_wd[17\] not                   
+                    om/ak130_1000x.nom.spef line 7114570,                       
+                    instance                                                    
+                    ANTENNA_g_node[10\].u_node_w0_raddr[8\] not                 
                     found.                                                      
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+[13:35:26] WARNING  [STA-1648]                                   openroad.py:314
                     /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6749802, net                   
-                    ANTENNA_g_node[2\].u_node_reg_addr[0\] not                  
-                    found.                                                      
-[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    om/ak130_1000x.nom.spef line 7114572,                       
+                    instance                                                    
+                    ANTENNA_g_node[10\].g_m[0\].u_wmem.g512.u_sr                
+                    am_addr1[8\] not found.                                     
+[13:35:26] WARNING  [STA-1648]                                   openroad.py:314
                     /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 6750121, net                   
-                    ANTENNA_g_node[2\].u_node_mem_wd[17\] not                   
-                    found.                                                      
+                    om/ak130_1000x.nom.spef line 7114607,                       
+                    instance                                                    
+                    ANTENNA_g_node[10\].g_m[0\].u_wmem.g512.u_sr                
+                    am_dout1[0\] not found.                                     
+[13:35:26] WARNING  [STA-1648]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 7114633,                       
+                    instance                                                    
+                    ANTENNA_g_node[10\].g_m[0\].u_wmem.g512.u_sr                
+                    am_dout1[10\] not found.                                    
+[13:35:26] WARNING  [STA-1648] message limit (1000) reached.     openroad.py:314
+                    This message will no longer print.                          
+[INFO] Using voltage extracted from lib (1.8000000000V) for power nets and 0V   
+for ground nets…                                                                
