@@ -1,14 +1,9 @@
-Wed Dec  9 13:21:55 UTC 2026
+Wed Dec  9 13:25:17 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[12:58:05] INFO     Finished STA for the nom_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[12:58:05] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
 [12:58:54] INFO     Starting STA for the min_ss_100C_1v60 timing openroad.py:749
                     corner…                                                     
 [12:58:54] VERBOSE  Logging subprocess to                           step.py:1338
@@ -44,3 +39,8 @@ warning.log
 [13:20:09] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-stapostpnr/max_ss_100C_1v6             
                     0/sta.log'…                                                 
+[13:24:47] INFO     Finished STA for the max_ss_100C_1v60 timing openroad.py:764
+                    corner.                                                     
+[13:24:47] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/57-openroad-stapostpnr/max_ss_100C_1v6             
+                    0/filter_unannotated.log'…                                  
