@@ -1,18 +1,9 @@
-Wed Dec  9 01:29:05 UTC 2026
+Wed Dec  9 01:32:26 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                    net _00036_.                                                
-[01:25:11] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    ANTENNA__10168__Y/DIODE in net _00036_.                     
-[01:25:11] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    ANTENNA_g_node[0\].g_m[1\].u_pmem.g512.u_sra                
-                    m_csb0/DIODE in net _00036_.                                
-[01:25:11] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[0\].g_m[1\].u_pmem.g512.u_sram/csb0                  
-                    in net _00036_.                                             
 [01:25:11] WARNING  [EST-0026] Missing route to pin _10168_/Y in openroad.py:314
                     net _00036_.                                                
 [01:25:11] WARNING  [EST-0026] Missing route to pin              openroad.py:314
@@ -44,3 +35,12 @@ warning.log
 [INFO GRT-0102] Start extra iteration 8/15                                      
 [INFO GRT-0102] Start extra iteration 9/15                                      
 [INFO GRT-0102] Start extra iteration 10/15                                     
+[INFO GRT-0102] Start extra iteration 11/15                                     
+[INFO GRT-0102] Start extra iteration 12/15                                     
+[INFO GRT-0102] Start extra iteration 13/15                                     
+[INFO GRT-0102] Start extra iteration 14/15                                     
+[01:31:43] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
+                    congestion) for net: clknet_2_2_4_clk_regs                  
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
