@@ -1,46 +1,46 @@
-Wed Dec  9 18:25:00 UTC 2026
-final
+Wed Dec  9 18:56:42 UTC 2026
+error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_40_12.spice'...               
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_60_12.spice'...               
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_80_12.spice'...               
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_12.spice'...                   
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_2.spice'...                    
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_4.spice'...                    
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_8.spice'...                    
-Reading SPICE netlist file                                                      
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice'...                            
-Call to undefined subcircuit sky130_fd_pr__res_generic_po                       
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_pr__special_nfet_01v8                    
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_pr__diode_pw2nd_05v5                     
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_pr__special_pfet_01v8_hvt                
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_sc_hd__nand2_2                           
-Creating placeholder cell definition.                                           
-Call to undefined subcircuit sky130_fd_sc_hd__nor2_2                            
-Creating placeholder cell definition.                                           
-Reading Verilog netlist file                                                    
-'/work/flow/m1000xb/runs/ci/54-openroad-fillinsertion/ak130_1000x.pnl.v'...     
-Warning:  A case-insensitive file has been read and so the      verilog file    
-must be treated case-insensitive to match.                                      
+.*u_node matched with g_node\[10\].u_node                                       
+.*u_node matched with g_node\[11\].u_node                                       
+.*u_node matched with g_node\[12\].u_node                                       
+.*u_node matched with g_node\[13\].u_node                                       
+.*u_node matched with g_node\[14\].u_node                                       
+.*u_node matched with g_node\[15\].u_node                                       
+.*u_node matched with g_node\[16\].u_node                                       
+.*u_node matched with g_node\[17\].u_node                                       
+.*u_node matched with g_node\[18\].u_node                                       
+.*u_node matched with g_node\[19\].u_node                                       
+.*u_node matched with g_node\[1\].u_node                                        
+.*u_node matched with g_node\[2\].u_node                                        
+.*u_node matched with g_node\[3\].u_node                                        
+.*u_node matched with g_node\[4\].u_node                                        
+.*u_node matched with g_node\[5\].u_node                                        
+.*u_node matched with g_node\[6\].u_node                                        
+.*u_node matched with g_node\[7\].u_node                                        
+.*u_node matched with g_node\[8\].u_node                                        
+.*u_node matched with g_node\[9\].u_node                                        
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                   182 64095232.79                       
+  Fill cell                             97304  365240.29                        
+  Tap cell                             339361  424608.48                        
+  Buffer                                   32     120.12                        
+  Inverter                                542    2034.45                        
+  Sequential cell                        2202   46847.43                        
+  Multi-Input combinational cell        11264  114163.24                        
+  Total                                450887 65048246.80                       
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
+Writing netlist to                                                              
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
+Writing powered netlist to                                                      
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
+Writing layout to                                                               
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
+Writing timing constraints to                                                   
+'/work/flow/m1000xb/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
