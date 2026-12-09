@@ -1,21 +1,9 @@
-Wed Dec  9 23:02:02 UTC 2026
+Wed Dec  9 23:05:24 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
-                    in net _00059_.                                             
-[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
-                    net _00059_.                                                
-[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[10\].g_m[2\].u_wmem.g512.u_sram/csb1                 
-                    in net _00059_.                                             
-[22:50:55] WARNING  [EST-0026] Missing route to pin _10035_/Y in openroad.py:314
-                    net _00059_.                                                
-[22:50:55] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    g_node[10\].g_m[3\].u_pmem.g512.u_sram/csb0                 
-                    in net _00060_.                                             
 [22:50:55] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
                     This message will no longer print.                          
 [INFO GRT-0102] Start extra iteration 4/15                                      
@@ -44,3 +32,15 @@ warning.log
 [INFO GRT-0102] Start extra iteration 11/15                                     
 [INFO GRT-0102] Start extra iteration 12/15                                     
 [INFO GRT-0102] Start extra iteration 13/15                                     
+[INFO GRT-0102] Start extra iteration 14/15                                     
+[23:02:41] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
+                    congestion) for net: net23208                               
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
+[INFO GRT-0102] Start extra iteration 9/15                                      
