@@ -1,15 +1,9 @@
-Wed Dec  9 01:15:38 UTC 2026
+Wed Dec  9 01:18:59 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-0.025000000000000001387778780781445675529539585113525390625 -max_buffer_percent 
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0094] Found 1 endpoints with setup violations.                        
-[INFO RSZ-0099] Repairing 1 out of 1 (100.00%) violating endpoints...           
    Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   
 |   TNS      |  Viol  | Worst                                                   
           | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          
@@ -43,4 +37,10 @@ _22117_/D
        30 |       0 |      17 |            0 |    +0.0% |  -1.025 | -34.416 |   
 _22524_/D                                                                       
        40 |       0 |     161 |            0 |    +0.0% |  -1.025 | -29.232 |   
+_22524_/D                                                                       
+       50 |       1 |     288 |            0 |    +0.0% |  -1.025 | -22.853 |   
+_22524_/D                                                                       
+       60 |       1 |     380 |            0 |    +0.0% |  -1.025 | -20.206 |   
+_22524_/D                                                                       
+       70 |       1 |       4 |            0 |    +0.0% |  -1.025 | -17.315 |   
 _22524_/D                                                                       
