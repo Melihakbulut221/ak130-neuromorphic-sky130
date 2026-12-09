@@ -1,46 +1,46 @@
-Wed Dec  9 06:15:46 UTC 2026
+Wed Dec  9 06:19:07 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Metal Spacing        0      2      2      2                                     
-Short               15      3      6     16                                     
-[INFO DRT-0267] cpu time = 00:00:13, elapsed time = 00:00:11, memory = 5150.72  
+    elapsed time = 00:00:00, memory = 5150.72 (MB).                             
+    Completing 70% with 37 violations.                                          
+    elapsed time = 00:00:14, memory = 5150.72 (MB).                             
+    Completing 100% with 37 violations.                                         
+    elapsed time = 00:00:27, memory = 5150.72 (MB).                             
+[INFO DRT-0199]   Number of violations = 37.                                    
+Viol/Layer        met1   met2   met4   via4   met5                              
+Cut Spacing          0      0      0      1      0                              
+Metal Spacing        2      0      1      0      0                              
+Short                7      2      5      0     19                              
+[INFO DRT-0267] cpu time = 00:00:28, elapsed time = 00:00:27, memory = 5150.72  
 (MB), peak = 6218.69 (MB)                                                       
-Total wire length = 30135555 um.                                                
+Total wire length = 30135592 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 14227507 um.                                  
-Total wire length on LAYER met2 = 11789454 um.                                  
-Total wire length on LAYER met3 = 2663562 um.                                   
-Total wire length on LAYER met4 = 1361659 um.                                   
-Total wire length on LAYER met5 = 93372 um.                                     
+Total wire length on LAYER met1 = 14227502 um.                                  
+Total wire length on LAYER met2 = 11789445 um.                                  
+Total wire length on LAYER met3 = 2663564 um.                                   
+Total wire length on LAYER met4 = 1361656 um.                                   
+Total wire length on LAYER met5 = 93422 um.                                     
 Total number of vias = 695140.                                                  
 Up-via summary (total 695140):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
             li1    263959                                                       
-           met1    340750                                                       
-           met2     60142                                                       
+           met1    340754                                                       
+           met2     60140                                                       
            met3     29579                                                       
-           met4       710                                                       
+           met4       708                                                       
 -------------------------                                                       
                695140                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 39th stubborn tiles iteration.                            
-    Completing 10% with 46 violations.                                          
-    elapsed time = 00:00:10, memory = 5150.72 (MB).                             
-    Completing 20% with 46 violations.                                          
-    elapsed time = 00:00:20, memory = 5150.72 (MB).                             
-    Completing 30% with 46 violations.                                          
-    elapsed time = 00:00:36, memory = 5150.72 (MB).                             
-    Completing 40% with 46 violations.                                          
-    elapsed time = 00:01:26, memory = 5150.72 (MB).                             
-    Completing 50% with 46 violations.                                          
-    elapsed time = 00:04:35, memory = 5150.72 (MB).                             
-    Completing 60% with 38 violations.                                          
-    elapsed time = 00:05:17, memory = 5150.72 (MB).                             
-    Completing 70% with 38 violations.                                          
-    elapsed time = 00:05:25, memory = 5150.72 (MB).                             
+[INFO DRT-0195] Start 43rd stubborn tiles iteration.                            
+    Completing 10% with 37 violations.                                          
+    elapsed time = 00:00:09, memory = 5150.72 (MB).                             
+    Completing 20% with 37 violations.                                          
+    elapsed time = 00:00:19, memory = 5150.72 (MB).                             
+    Completing 30% with 37 violations.                                          
+    elapsed time = 00:00:33, memory = 5150.72 (MB).                             
