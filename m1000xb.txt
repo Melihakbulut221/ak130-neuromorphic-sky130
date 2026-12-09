@@ -1,30 +1,30 @@
-Wed Dec  9 10:27:36 UTC 2026
+Wed Dec  9 10:30:57 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:05:37, memory = 5047.64 (MB).                             
-    Completing 80% with 258 violations.                                         
-    elapsed time = 00:07:03, memory = 5047.64 (MB).                             
-    Completing 90% with 258 violations.                                         
-    elapsed time = 00:07:03, memory = 5047.64 (MB).                             
-    Completing 100% with 258 violations.                                        
-    elapsed time = 00:07:08, memory = 5047.64 (MB).                             
-[INFO DRT-0199]   Number of violations = 258.                                   
+    elapsed time = 00:05:32, memory = 5047.64 (MB).                             
+    Completing 80% with 257 violations.                                         
+    elapsed time = 00:06:01, memory = 5047.64 (MB).                             
+    Completing 90% with 257 violations.                                         
+    elapsed time = 00:06:01, memory = 5047.64 (MB).                             
+    Completing 100% with 257 violations.                                        
+    elapsed time = 00:06:05, memory = 5047.64 (MB).                             
+[INFO DRT-0199]   Number of violations = 257.                                   
 Viol/Layer        met1   met2   met3   met4   via4   met5                       
 Cut Spacing          0      0      0      0      1      0                       
-Metal Spacing       15     37      0     19      0      7                       
-Short               85     47      1     40      0      6                       
-[INFO DRT-0267] cpu time = 00:07:38, elapsed time = 00:07:08, memory = 5047.64  
+Metal Spacing       15     37      0     16      0      7                       
+Short               85     47      1     42      0      6                       
+[INFO DRT-0267] cpu time = 00:06:30, elapsed time = 00:06:05, memory = 5047.64  
 (MB), peak = 5892.42 (MB)                                                       
-Total wire length = 30134998 um.                                                
+Total wire length = 30134993 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
 Total wire length on LAYER met1 = 14227899 um.                                  
 Total wire length on LAYER met2 = 11789756 um.                                  
-Total wire length on LAYER met3 = 2662840 um.                                   
+Total wire length on LAYER met3 = 2662844 um.                                   
 Total wire length on LAYER met4 = 1361320 um.                                   
-Total wire length on LAYER met5 = 93180 um.                                     
+Total wire length on LAYER met5 = 93171 um.                                     
 Total number of vias = 695075.                                                  
 Up-via summary (total 695075):                                                  
                                                                                 
@@ -39,8 +39,8 @@ Up-via summary (total 695075):
                695075                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 21st optimization iteration.                              
-    Completing 10% with 258 violations.                                         
+[INFO DRT-0195] Start 22nd optimization iteration.                              
+    Completing 10% with 257 violations.                                         
     elapsed time = 00:00:00, memory = 5047.64 (MB).                             
-    Completing 20% with 258 violations.                                         
+    Completing 20% with 257 violations.                                         
     elapsed time = 00:00:00, memory = 5047.64 (MB).                             
