@@ -1,12 +1,9 @@
-Wed Dec  9 22:35:09 UTC 2026
+Wed Dec  9 22:38:31 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0303] Global routing runtime = 01:26:41                               
-+ repair_design -verbose -max_wire_length 1500.0 -slew_margin 40.0 -cap_margin  
-30.0                                                                            
 [22:20:35] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
                     increases wire delays.                                      
 Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
@@ -44,3 +41,6 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     30000 |     +0.0% |     707 |    2782 |          6831 |     47278           
     31000 |     +0.0% |     757 |    2912 |          7237 |     46278           
     32000 |     +0.0% |     810 |    2988 |          7631 |     45278           
+    33000 |     +0.0% |     846 |    3082 |          7993 |     44278           
+    34000 |     +0.1% |     894 |    3223 |          8251 |     43278           
+    35000 |     +0.1% |     931 |    3368 |          8505 |     42278           
