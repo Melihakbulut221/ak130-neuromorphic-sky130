@@ -1,19 +1,9 @@
-Wed Dec  9 13:05:05 UTC 2026
+Wed Dec  9 13:08:27 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[12:34:51] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-rcx/max/rcx.log'…                      
-[12:34:51] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-rcx/min/rcx.log'…                      
-[12:46:30] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-[12:47:17] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[12:48:15] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[12:48:15] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/57-openroad-stapostpnr'…                           
 [12:48:15] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
                     corner…                                                     
 [12:48:15] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
@@ -44,3 +34,13 @@ warning.log
 [12:58:54] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-stapostpnr/min_ss_100C_1v6             
                     0/sta.log'…                                                 
+[13:06:30] INFO     Finished STA for the min_ss_100C_1v60 timing openroad.py:764
+                    corner.                                                     
+[13:06:30] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/57-openroad-stapostpnr/min_ss_100C_1v6             
+                    0/filter_unannotated.log'…                                  
+[13:07:09] INFO     Starting STA for the min_ff_n40C_1v95 timing openroad.py:749
+                    corner…                                                     
+[13:07:09] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/57-openroad-stapostpnr/min_ff_n40C_1v9             
+                    5/sta.log'…                                                 
