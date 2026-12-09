@@ -1,14 +1,9 @@
-Wed Dec  9 12:58:22 UTC 2026
+Wed Dec  9 13:01:43 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[12:34:51] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xb/runs/ci/56-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[12:34:51] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-rcx/nom/rcx.log'…                      
 [12:34:51] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/56-openroad-rcx/max/rcx.log'…                      
 [12:34:51] VERBOSE  Logging subprocess to                           step.py:1338
@@ -44,3 +39,8 @@ warning.log
 [12:58:05] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-stapostpnr/nom_ss_100C_1v6             
                     0/filter_unannotated.log'…                                  
+[12:58:54] INFO     Starting STA for the min_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[12:58:54] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/57-openroad-stapostpnr/min_ss_100C_1v6             
+                    0/sta.log'…                                                 
