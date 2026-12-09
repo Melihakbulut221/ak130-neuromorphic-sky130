@@ -1,46 +1,46 @@
-Wed Dec  9 12:31:25 UTC 2026
+Wed Dec  9 12:34:47 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[14]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[10]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[0] 
-.*u_sram.* matched with ANTENNA_g_node\[7\].g_m\[0\].u_wmem.g512.u_sram_din0[30]
-.*u_sram.* matched with ANTENNA_g_node\[7\].g_m\[0\].u_wmem.g512.u_sram_din0[29]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[4] 
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[1] 
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[15]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[4] 
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[1] 
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[15]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[5] 
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[31]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[30]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[28]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[1\].u_wmem.g512.u_sram_din0[27]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[5] 
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[31]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[30]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[29]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[28]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[0\].u_wmem.g512.u_sram_din0[27]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[3\].u_wmem.g512.u_sram_csb1    
-.*u_sram.* matched with ANTENNA_g_node\[3\].g_m\[3\].u_pmem.g512.u_sram_addr1[1]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[3\].u_wmem.g512.u_sram_addr1[0]
-.*u_sram.* matched with ANTENNA_g_node\[2\].g_m\[2\].u_wmem.g512.u_sram_addr1[1]
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[12\].g_m\[3\].u_wmem.g512.u_sram_addr1[1]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[12\].g_m\[3\].u_wmem.g512.u_sram_addr1[0]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[12\].g_m\[2\].u_wmem.g512.u_sram_addr1[1]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[12\].g_m\[2\].u_wmem.g512.u_sram_addr1[0]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[12\].g_m\[0\].u_wmem.g512.u_sram_addr1[7]                       
-.*u_sram.* matched with ANTENNA_g_node\[7\].g_m\[3\].u_wmem.g512.u_sram_addr1[1]
-.*u_sram.* matched with ANTENNA_g_node\[7\].g_m\[3\].u_wmem.g512.u_sram_addr1[0]
-.*u_sram.* matched with ANTENNA_g_node\[7\].g_m\[2\].u_wmem.g512.u_sram_addr1[1]
-.*u_sram.* matched with ANTENNA_g_node\[7\].g_m\[2\].u_wmem.g512.u_sram_addr1[0]
+│ sky130_fd_sc_hd__o2bb2a                                    │ 13              │
+│ sky130_fd_sc_hd__o311a                                     │ 15              │
+│ sky130_fd_sc_hd__o311ai                                    │ 2               │
+│ sky130_fd_sc_hd__o31a                                      │ 23              │
+│ sky130_fd_sc_hd__o31ai                                     │ 7               │
+│ sky130_fd_sc_hd__o32a                                      │ 18              │
+│ sky130_fd_sc_hd__o32ai                                     │ 1               │
+│ sky130_fd_sc_hd__o41a                                      │ 10              │
+│ sky130_fd_sc_hd__or2                                       │ 774             │
+│ sky130_fd_sc_hd__or3                                       │ 89              │
+│ sky130_fd_sc_hd__or3b                                      │ 39              │
+│ sky130_fd_sc_hd__or4                                       │ 246             │
+│ sky130_fd_sc_hd__or4b                                      │ 17              │
+│ sky130_fd_sc_hd__or4bb                                     │ 4               │
+│ sky130_fd_sc_hd__tapvpwrvgnd                               │ 339361          │
+│ sky130_fd_sc_hd__xnor2                                     │ 42              │
+│ sky130_fd_sc_hd__xor2                                      │ 49              │
+└────────────────────────────────────────────────────────────┴─────────────────┘
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                               ┃ Count                    ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                   │ 6646818                  │
+└───────────────────────────────────────────────────┴──────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 833           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8482          │
+│ sky130_fd_sc_hd__buf_2                                       │ 7976          │
+│ sky130_fd_sc_hd__buf_4                                       │ 3116          │
+│ sky130_fd_sc_hd__buf_6                                       │ 122           │
+│ sky130_fd_sc_hd__buf_8                                       │ 1246          │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 743           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 296           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 17005         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 4335          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 1368          │
+└──────────────────────────────────────────────────────────────┴───────────────┘
