@@ -1,46 +1,46 @@
-Wed Dec  9 14:05:38 UTC 2026
+Wed Dec  9 14:09:00 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-file; ignoring.                                                                 
-LEF read: Processed 801 lines.                                                  
-> lef read                                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef                                     
-Reading LEF data from file                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef.                                    
-This action cannot be undone.                                                   
-LEF read: Processed 582 lines.                                                  
-> lef read                                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef                                     
-Reading LEF data from file                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef.                                    
-This action cannot be undone.                                                   
-LEF read: Processed 56536 lines.                                                
-> lef read                                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef                
-Reading LEF data from file                                                      
-/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
-ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef.               
-This action cannot be undone.                                                   
-LEF read: Processed 1117 lines.                                                 
-> lef read /work/flow/m1000xb/macro/ak_node.lef                                 
-Reading LEF data from file /work/flow/m1000xb/macro/ak_node.lef.                
-This action cannot be undone.                                                   
-LEF read: Processed 8003 lines.                                                 
-> def read /work/flow/m1000xb/runs/ci/55-odb-cellfrequencytables/ak130_1000x.def
--noblockage                                                                     
-Reading DEF data from file                                                      
-/work/flow/m1000xb/runs/ci/55-odb-cellfrequencytables/ak130_1000x.def.          
-This action cannot be undone.                                                   
-  Processed 5 vias total.                                                       
-  Processed 2 non-default rules total.                                          
-  Processed 6647000 subcell instances total.                                    
-  Processed 79 pins total.                                                      
-  Processed 2 special nets total.                                               
+Cell sky130_fd_sc_hd__sedfxtp_2 port order was modified.                        
+Annotating cell sky130_fd_sc_hd__sedfxtp_4                                      
+Cell sky130_fd_sc_hd__sedfxtp_4 port order was modified.                        
+Annotating cell sky130_fd_sc_hd__tap_1                                          
+Cell sky130_fd_sc_hd__tap_1 port order was modified.                            
+Annotating cell sky130_fd_sc_hd__tap_2                                          
+Cell sky130_fd_sc_hd__tap_2 port order was modified.                            
+Annotating cell sky130_fd_sc_hd__tapvgnd2_1                                     
+Cell sky130_fd_sc_hd__tapvgnd2_1 port order was modified.                       
+Annotating cell sky130_fd_sc_hd__tapvgnd_1                                      
+Cell sky130_fd_sc_hd__tapvgnd_1 port order was modified.                        
+Annotating cell sky130_fd_sc_hd__tapvpwrvgnd_1                                  
+Cell sky130_fd_sc_hd__tapvpwrvgnd_1 port order was modified.                    
+Annotating cell sky130_fd_sc_hd__xnor2_1                                        
+Cell sky130_fd_sc_hd__xnor2_1 port order was modified.                          
+Annotating cell sky130_fd_sc_hd__xnor2_2                                        
+Cell sky130_fd_sc_hd__xnor2_2 port order was modified.                          
+Annotating cell sky130_fd_sc_hd__xnor2_4                                        
+Cell sky130_fd_sc_hd__xnor2_4 port order was modified.                          
+Annotating cell sky130_fd_sc_hd__xnor3_1                                        
+Cell sky130_fd_sc_hd__xnor3_1 port order was modified.                          
+Annotating cell sky130_fd_sc_hd__xnor3_2                                        
+Cell sky130_fd_sc_hd__xnor3_2 port order was modified.                          
+Annotating cell sky130_fd_sc_hd__xnor3_4                                        
+Cell sky130_fd_sc_hd__xnor3_4 port order was modified.                          
+Annotating cell sky130_fd_sc_hd__xor2_1                                         
+Cell sky130_fd_sc_hd__xor2_1 port order was modified.                           
+Annotating cell sky130_fd_sc_hd__xor2_2                                         
+Cell sky130_fd_sc_hd__xor2_2 port order was modified.                           
+Annotating cell sky130_fd_sc_hd__xor2_4                                         
+Cell sky130_fd_sc_hd__xor2_4 port order was modified.                           
+Annotating cell sky130_fd_sc_hd__xor3_1                                         
+Cell sky130_fd_sc_hd__xor3_1 port order was modified.                           
+Annotating cell sky130_fd_sc_hd__xor3_2                                         
+Cell sky130_fd_sc_hd__xor3_2 port order was modified.                           
+Annotating cell sky130_fd_sc_hd__xor3_4                                         
+Cell sky130_fd_sc_hd__xor3_4 port order was modified.                           
+sky130_sram_2kbyte_1rw1r_32x512_8 matched with the expression 'sky130_sram_.*'  
+ak_node matched with the expression 'ak_node'                                   
+Processing ak130_1000x                                                          
