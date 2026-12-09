@@ -1,46 +1,46 @@
-Wed Dec  9 13:32:01 UTC 2026
+Wed Dec  9 13:35:23 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[13:07:09] INFO     Starting STA for the min_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[13:07:09] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/min_ff_n40C_1v9             
-                    5/sta.log'…                                                 
-[13:11:44] INFO     Finished STA for the min_ff_n40C_1v95 timing openroad.py:764
-                    corner.                                                     
-[13:11:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/min_ff_n40C_1v9             
-                    5/filter_unannotated.log'…                                  
-[13:12:18] INFO     Starting STA for the max_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[13:12:18] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/max_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[13:19:33] INFO     Finished STA for the max_tt_025C_1v80 timing openroad.py:764
-                    corner.                                                     
-[13:19:33] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/max_tt_025C_1v8             
-                    0/filter_unannotated.log'…                                  
-[13:20:09] INFO     Starting STA for the max_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[13:20:09] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/max_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[13:24:47] INFO     Finished STA for the max_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[13:24:47] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/max_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
-[13:25:21] INFO     Starting STA for the max_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[13:25:21] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/max_ff_n40C_1v9             
-                    5/sta.log'…                                                 
-[13:31:14] INFO     Finished STA for the max_ff_n40C_1v95 timing openroad.py:764
-                    corner.                                                     
-[13:31:14] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-stapostpnr/max_ff_n40C_1v9             
-                    5/filter_unannotated.log'…                                  
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6735206, net                   
+                    ANTENNA_g_node[2\].g_m[3\].u_wmem.g512.u_sra                
+                    m_din0[20\] not found.                                      
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6735783, net                   
+                    ANTENNA_g_node[4\].g_m[1\].u_wmem.g512.u_sra                
+                    m_addr0[2\] not found.                                      
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6738061, net                   
+                    ANTENNA_g_node[8\].g_m[0\].u_wmem.g512.u_sra                
+                    m_addr0[7\] not found.                                      
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6745418, net                   
+                    ANTENNA_g_node[2\].u_node_w0_rdata[27\] not                 
+                    found.                                                      
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6749089, net                   
+                    ANTENNA_g_node[2\].u_node_mem_wd[25\] not                   
+                    found.                                                      
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6749598, net                   
+                    ANTENNA_g_node[2\].u_node_mem_wd[17\] not                   
+                    found.                                                      
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6749802, net                   
+                    ANTENNA_g_node[2\].u_node_reg_addr[0\] not                  
+                    found.                                                      
+[13:35:23] WARNING  [STA-1650]                                   openroad.py:314
+                    /work/flow/m1000xb/runs/ci/56-openroad-rcx/n                
+                    om/ak130_1000x.nom.spef line 6750121, net                   
+                    ANTENNA_g_node[2\].u_node_mem_wd[17\] not                   
+                    found.                                                      
