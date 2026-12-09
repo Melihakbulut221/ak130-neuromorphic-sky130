@@ -110,6 +110,9 @@ cfg = {
     # a diode at every sink of a long net before routing: the violations (about 9000) sit on standard-cell pins at the
     # end of long top-level wires, and the repair that adds diodes after routing crashes in its incremental reroute
     "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 150,
+    # detailed routing reached 27 violations after ~5 h and 44 passes, then hit the 6 h job limit (run 48141202014):
+    # stop after 40 passes, the rest shows up as route DRC
+    **({"DRT_OPT_ITERS": 40} if VAR else {}),
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 0 if VAR else 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
 }
 json.dump(cfg, open(os.path.join(OUT, "config.json"), "w"), indent=1)
