@@ -1,1 +1,22 @@
-files in the extraction step that mention "illegal overlap": 0
+files in the extraction step that mention "illegal overlap": 2
+
+== feedback.txt: 5
+5	feedback add "Illegal overlap between obsm# and via# (types do not connect)" medium
+--- around the first one
+box 1295328 985542 1295386 985601
+feedback add "Illegal overlap between obsm4 and via4 (types do not connect)" medium
+box 1295328 986902 1295386 987001
+feedback add "Illegal overlap between obsm4 and via4 (types do not connect)" medium
+box 1295328 985740 1295386 985778
+feedback add "Illegal overlap between obsm4 and via4 (types do not connect)" medium
+box 1295328 985599 1295386 985740
+feedback add "Illegal overlap between obsm4 and via4 (types do not connect)" medium
+box 1295328 986999 1295386 987138
+feedback add "Illegal overlap between obsm4 and via4 (types do not connect)" medium
+
+
+== feedback.xml: 1
+1	<report#database><cells><cell><name>ak#_#x</name></cell></cells><categories><category><name>obsm#via#ILLEGAL_OVERLAP</name><description>Illegal overlap between obsm# and via# (types do not connect)</d
+--- around the first one
+<?xml version='1.0' encoding='utf8'?>
+<report-database><cells><cell><name>ak130_1000x</name></cell></cells><categories><category><name>obsm4-via4.ILLEGAL_OVERLAP</name><description>Illegal overlap between obsm4 and via4 (types do not connect)</description></category></categories><items><item><cell>ak130_1000x</cell><category>'obsm4-via4
