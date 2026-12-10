@@ -22,3 +22,4 @@ ls $D
 grep -E "GRT-0096" -A 12 $D/*.log || tail -30 /tmp/flow.log
 R=$(ls $D/*congestion* 2>/dev/null | head -1)
 [ -n "$R" ] && python3 tools/grt_map.py "$R" flow/$CHIP/config.json || echo "no congestion report"
+[ -f $D/after_grt.guide ] && python3 tools/guide_map.py $D/after_grt.guide flow/$CHIP/config.json
