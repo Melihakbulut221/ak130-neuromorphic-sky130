@@ -1,46 +1,46 @@
-Thu Dec 10 17:19:05 UTC 2026
-error.log
+Thu Dec 10 17:20:59 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-      310 |     194 |    1320 |            0 |    +0.0% |  -0.500 |  -9.043 |   
-g_node[7].u_tile/sel                                                            
-      320 |     195 |    1346 |            0 |    +0.0% |  -0.500 |  -8.377 |   
-g_node[7].u_tile/sel                                                            
-      330 |     195 |    1382 |            0 |    +0.0% |  -0.500 |  -7.521 |   
-g_node[7].u_tile/sel                                                            
-      340 |     195 |    1414 |            0 |    +0.0% |  -0.500 |  -7.196 |   
-g_node[7].u_tile/sel                                                            
-      350 |     199 |    1458 |            0 |    +0.0% |  -0.500 |  -6.631 |   
-g_node[7].u_tile/sel                                                            
-      360 |     201 |    1493 |            0 |    +0.0% |  -0.500 |  -5.860 |   
-g_node[7].u_tile/sel                                                            
-      370 |     203 |    1519 |            0 |    +0.0% |  -0.476 |  -5.415 |   
-g_node[7].u_tile/sel                                                            
-      380 |     206 |    1544 |            0 |    +0.0% |  -0.260 |  -4.478 |   
-g_node[7].u_tile/sel                                                            
-      390 |     211 |    1589 |            0 |    +0.0% |  -0.260 |  -4.113 |   
-g_node[7].u_tile/sel                                                            
-      400 |     213 |    1619 |            0 |    +0.0% |  -0.260 |  -3.483 |   
-g_node[7].u_tile/sel                                                            
-      410 |     213 |    1642 |            0 |    +0.0% |  -0.260 |  -3.350 |   
-g_node[7].u_tile/sel                                                            
-      420 |     215 |    1657 |            0 |    +0.0% |  -0.260 |  -3.186 |   
-g_node[7].u_tile/sel                                                            
-      430 |     215 |    1681 |            0 |    +0.0% |  -0.260 |  -2.849 |   
-g_node[7].u_tile/sel                                                            
-      440 |     215 |    1702 |            0 |    +0.0% |  -0.260 |  -2.731 |   
-g_node[7].u_tile/sel                                                            
-      450 |     216 |    1728 |            0 |    +0.0% |  -0.260 |  -2.479 |   
-g_node[7].u_tile/sel                                                            
-      460 |     216 |    1766 |            0 |    +0.0% |  -0.260 |  -2.133 |   
-g_node[7].u_tile/sel                                                            
-      470 |     217 |    1797 |            0 |    +0.0% |  -0.260 |  -1.819 |   
-g_node[7].u_tile/sel                                                            
-      480 |     217 |    1824 |            0 |    +0.0% |  -0.260 |  -1.695 |   
-g_node[7].u_tile/sel                                                            
-      490 |     217 |    1848 |            0 |    +0.0% |  -0.260 |  -1.533 |   
-g_node[7].u_tile/sel                                                            
-      500 |     218 |    1870 |            0 |    +0.0% |  -0.260 |  -1.442 |   
-g_node[7].u_tile/sel                                                            
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009802                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 784           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8972          │
+│ sky130_fd_sc_hd__buf_2                                       │ 311           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3270          │
+│ sky130_fd_sc_hd__buf_6                                       │ 136           │
+│ sky130_fd_sc_hd__buf_8                                       │ 416           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 621           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 454           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16239         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5670          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 382           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[16:59:17] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[16:59:17] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
