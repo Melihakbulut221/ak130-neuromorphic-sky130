@@ -1,46 +1,46 @@
-Wed Dec  9 23:59:07 UTC 2026
+Thu Dec 10 00:02:28 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[18]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[19]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[20]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[21]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[22]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[23]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[24]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[25]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[26]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[27]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[28]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[29]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[30]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_dout1[31]                      
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_addr1[0]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_addr1[1]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_addr1[2]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_addr1[3]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_addr1[4]                       
-.*u_sram.* matched with                                                         
-ANTENNA_g_node\[16\].g_m\[0\].u_pmem.g512.u_sram_addr1[5]                       
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
+met5.                                                                           
++ global_route -congestion_iterations 15 -verbose -allow_congestion             
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
+[INFO GRT-0022] Global adjustment: 30%                                          
+[INFO GRT-0023] Grid origin: (0, 0)                                             
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
+[INFO GRT-0003] Macros: 182                                                     
+[INFO GRT-0004] Blockages: 96974                                                
+[INFO GRT-0019] Found 1046 clock nets.                                          
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 24                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal   25728650      17535231          31.85%                  
+met2       Vertical     20363780      13561325          33.40%                  
+met3       Horizontal   14042865       9666857          31.16%                  
+met4       Vertical      9997194       6028216          39.70%                  
+met5       Horizontal    2623802       1359904          48.17%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/15                                      
+[INFO GRT-0102] Start extra iteration 2/15                                      
+[INFO GRT-0102] Start extra iteration 3/15                                      
+[INFO GRT-0102] Start extra iteration 4/15                                      
+[INFO GRT-0102] Start extra iteration 5/15                                      
+[INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
