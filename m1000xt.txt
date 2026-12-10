@@ -1,46 +1,46 @@
-Thu Dec 10 20:16:21 UTC 2026
+Thu Dec 10 20:19:13 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /min/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
-[19:10:22] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-[19:18:17] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[19:18:18] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[19:18:19] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/56-openroad-stapostpnr'…                           
-[19:18:19] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
+[INFO DRT-0028]   Complete met2.                                                
+[INFO DRT-0028]   Complete via2.                                                
+[INFO DRT-0028]   Complete met3.                                                
+[INFO DRT-0028]   Complete via3.                                                
+[INFO DRT-0028]   Complete met4.                                                
+[INFO DRT-0028]   Complete via4.                                                
+[INFO DRT-0028]   Complete met5.                                                
+[INFO DRT-0178] Init guide query.                                               
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).                              
+[INFO DRT-0035]   Complete licon (guide).                                       
+[INFO DRT-0035]   Complete li1 (guide).                                         
+[INFO DRT-0035]   Complete mcon (guide).                                        
+[INFO DRT-0035]   Complete met1 (guide).                                        
+[INFO DRT-0035]   Complete via (guide).                                         
+[INFO DRT-0035]   Complete met2 (guide).                                        
+[INFO DRT-0035]   Complete via2 (guide).                                        
+[INFO DRT-0035]   Complete met3 (guide).                                        
+[INFO DRT-0035]   Complete via3 (guide).                                        
+[INFO DRT-0035]   Complete met4 (guide).                                        
+[INFO DRT-0035]   Complete via4 (guide).                                        
+[INFO DRT-0035]   Complete met5 (guide).                                        
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
+[INFO DRT-0036] licon guide region query size = 0.                              
+[INFO DRT-0036] li1 guide region query size = 114123.                           
+[INFO DRT-0036] mcon guide region query size = 0.                               
+[INFO DRT-0036] met1 guide region query size = 120338.                          
+[INFO DRT-0036] via guide region query size = 0.                                
+[INFO DRT-0036] met2 guide region query size = 81491.                           
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 19425.                           
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 7252.                            
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 1158.                            
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 11133.70 
+(MB), peak = 11269.47 (MB)                                                      
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
