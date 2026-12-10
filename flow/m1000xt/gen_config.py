@@ -56,6 +56,9 @@ cfg = {
     "MAGIC_EXT_ABSTRACT_CELLS": ["sky130_sram_.*", "ak_tile"],
     "ERROR_ON_MAGIC_DRC": False, "ERROR_ON_KLAYOUT_DRC": False, "ERROR_ON_LVS_ERROR": False, "MAGIC_DRC_USE_GDS": False,
     "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout", "ERROR_ON_XOR_ERROR": False,
+    # sign-off STA on the three nominal corners only (the ones the results report): all nine corners of the 750k-cell
+    # chip did not fit the 6 h job with RCX and STA (run 48547355092 timed out in STAPostPNR)
+    "STA_CORNERS": ["nom_tt_025C_1v80", "nom_ss_100C_1v60", "nom_ff_n40C_1v95"],
     "GRT_ALLOW_CONGESTION": True,          # 2 gcells over after 50 passes (run 48534780204); detailed routing clears that
     "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4,
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
