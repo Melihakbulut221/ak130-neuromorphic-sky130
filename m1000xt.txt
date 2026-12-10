@@ -1,46 +1,46 @@
-Thu Dec 10 17:05:38 UTC 2026
-error.log
+Thu Dec 10 17:07:29 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Buffer                                   55     235.23                        
-  Inverter                                144     540.52                        
-  Sequential cell                        2122   45145.80                        
-  Multi-Input combinational cell         9222   94819.69                        
-  Total                                708578 104883343.12                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
-[INFO PSM-0040] All shapes on net VPWR are connected.                           
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009802                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 784           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8972          │
+│ sky130_fd_sc_hd__buf_2                                       │ 311           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3270          │
+│ sky130_fd_sc_hd__buf_6                                       │ 136           │
+│ sky130_fd_sc_hd__buf_8                                       │ 416           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 621           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 454           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16239         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5670          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 382           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[16:59:17] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[16:59:17] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
