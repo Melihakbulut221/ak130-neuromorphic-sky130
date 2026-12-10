@@ -1,20 +1,9 @@
-Thu Dec 10 02:43:30 UTC 2026
+Thu Dec 10 02:46:51 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[02:32:07] WARNING  [EST-0026] Missing route to pin              openroad.py:314
-                    ANTENNA_g_node[0\].g_m[2\].u_pmem.g512.u_sra                
-                    m_csb0/DIODE in net _00040_.                                
-[02:32:07] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
-                    This message will no longer print.                          
-[INFO GRT-0102] Start extra iteration 4/15                                      
-[INFO GRT-0102] Start extra iteration 5/15                                      
-[INFO GRT-0102] Start extra iteration 6/15                                      
-[INFO GRT-0102] Start extra iteration 7/15                                      
-[INFO GRT-0102] Start extra iteration 8/15                                      
-[INFO GRT-0102] Start extra iteration 9/15                                      
 [INFO GRT-0102] Start extra iteration 10/15                                     
 [INFO GRT-0102] Start extra iteration 11/15                                     
 [INFO GRT-0102] Start extra iteration 12/15                                     
@@ -44,3 +33,14 @@ warning.log
 [INFO GRT-0102] Start extra iteration 4/15                                      
 [INFO GRT-0102] Start extra iteration 5/15                                      
 [INFO GRT-0102] Start extra iteration 6/15                                      
+[INFO GRT-0102] Start extra iteration 7/15                                      
+[INFO GRT-0102] Start extra iteration 8/15                                      
+[INFO GRT-0102] Start extra iteration 9/15                                      
+[INFO GRT-0102] Start extra iteration 10/15                                     
+[INFO GRT-0102] Start extra iteration 11/15                                     
+[INFO GRT-0102] Start extra iteration 12/15                                     
+[INFO GRT-0102] Start extra iteration 13/15                                     
+[INFO GRT-0102] Start extra iteration 14/15                                     
+[02:46:50] WARNING  [GRT-0273] Disabled NDR (to reduce           openroad.py:314
+                    congestion) for net: clknet_2_3_4_clk_regs                  
+[INFO GRT-0102] Start extra iteration 1/15                                      
