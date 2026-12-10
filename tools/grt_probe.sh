@@ -6,7 +6,7 @@ RUN=$1; CHIP=$2; IT=${3:-3}
 gh run download "$RUN" -n "state-$CHIP" -D /tmp/st
 tar -I zstd -xf /tmp/st/state-$CHIP.tar
 python3 flow/pack_state.py --touch flow/$CHIP/runs/ci
-( cd flow/$CHIP && [ -x prepare.sh ] && ./prepare.sh ) > /tmp/prep.log 2>&1 || { tail -20 /tmp/prep.log; exit 1; }
+( sh flow/prepare_sram.sh; cd flow/$CHIP && [ -x prepare.sh ] && ./prepare.sh ) > /tmp/prep.log 2>&1 || { tail -20 /tmp/prep.log; exit 1; }
 python3 - "$CHIP" "$IT" <<'EOF'
 import json, sys
 p = "flow/%s/config.json" % sys.argv[1]
