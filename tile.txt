@@ -1,46 +1,46 @@
-Thu Dec 10 05:29:59 UTC 2026
+Thu Dec 10 05:33:21 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
+Metal Spacing        0    157     46      5      0                              
+Min Hole             0      1      0      0      0                              
+Recheck              0    196    156     29      0                              
+Short                0   1012    576     57      3                              
+[INFO DRT-0267] cpu time = 00:04:05, elapsed time = 00:01:04, memory = 2836.30  
+(MB), peak = 2835.93 (MB)                                                       
+Total wire length = 2093260 um.                                                 
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 941310 um.                                    
+Total wire length on LAYER met2 = 873255 um.                                    
+Total wire length on LAYER met3 = 209188 um.                                    
+Total wire length on LAYER met4 = 69506 um.                                     
+Total wire length on LAYER met5 = 0 um.                                         
+Total number of vias = 294559.                                                  
+Up-via summary (total 294559):                                                  
+                                                                                
 -------------------------                                                       
-               294253                                                           
+ FR_MASTERSLICE         0                                                       
+            li1    139824                                                       
+           met1    145932                                                       
+           met2      7121                                                       
+           met3      1682                                                       
+           met4         0                                                       
+-------------------------                                                       
+               294559                                                           
                                                                                 
                                                                                 
-[INFO DRT-0267] cpu time = 00:52:18, elapsed time = 00:14:05, memory = 2173.55  
-(MB), peak = 2319.74 (MB)                                                       
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 75 net violations.                                        
-[INFO ANT-0001] Found 75 pin violations.                                        
-[INFO] Running antenna repair iteration 1…                                      
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20                     
-[INFO GRT-0012] Found 126 antenna violations.                                   
-[05:27:06] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 152 diodes.                                            
-+ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/tile/runs/ci/45-openroad-detailedrouting/drt-run-1/ak_tile.drc       
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0078]   Complete 2680 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 210 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 2239 violations.                                        
+    elapsed time = 00:00:01, memory = 2836.30 (MB).                             
+    Completing 20% with 2239 violations.                                        
+    elapsed time = 00:00:08, memory = 2842.87 (MB).                             
+    Completing 30% with 1843 violations.                                        
+    elapsed time = 00:00:14, memory = 2805.91 (MB).                             
+    Completing 40% with 1843 violations.                                        
+    elapsed time = 00:00:17, memory = 2805.91 (MB).                             
+    Completing 50% with 1843 violations.                                        
+    elapsed time = 00:00:29, memory = 2839.02 (MB).                             
+    Completing 60% with 1434 violations.                                        
+    elapsed time = 00:00:31, memory = 2868.37 (MB).                             
