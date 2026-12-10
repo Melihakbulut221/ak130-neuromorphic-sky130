@@ -1,46 +1,46 @@
-Thu Dec 10 11:39:37 UTC 2026
+Thu Dec 10 11:42:59 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-      217 |   0.5973 |  1.220201e+07 |          |           |                   
-      220 |   0.5893 |  1.220041e+07 |   -0.12% |  4.34e-11 |                   
-      230 |   0.5347 |  1.220580e+07 |   +0.04% |  7.06e-11 |                   
-      240 |   0.4813 |  1.221446e+07 |   +0.07% |  1.15e-10 |                   
-      250 |   0.4139 |  1.220659e+07 |   -0.06% |  1.87e-10 |                   
-      260 |   0.3599 |  1.217355e+07 |   -0.27% |  3.05e-10 |                   
-      270 |   0.3053 |  1.218982e+07 |   +0.13% |  4.61e-10 |                   
-[INFO GPL-0040] Routability iteration: 1                                        
-[11:39:31] WARNING  [GRT-0281] Net clk has a large fanout of     openroad.py:314
-                    2147 terminals.                                             
-[INFO GPL-0041] Total routing overflow: 23466.1111                              
-[INFO GPL-0042] Number of overflowed tiles: 2062826 (61.33%)                    
-[INFO GPL-0043] Average top 0.5% routing congestion: 1.1636                     
-[INFO GPL-0044] Average top 1.0% routing congestion: 1.1219                     
-[INFO GPL-0045] Average top 2.0% routing congestion: 1.0888                     
-[INFO GPL-0046] Average top 5.0% routing congestion: 1.0564                     
-[INFO GPL-0047] Routability iteration weighted routing congestion: 1.1427       
-[INFO GPL-0048] Routing congestion (1.1427) lower than previous minimum (1e+30).
-Updating minimum.                                                               
-[INFO GPL-0051] Inflated area:               13375.000 um^2 (+8.38%)            
-[INFO GPL-0052] Placement target density:       0.2000                          
-[INFO GPL-0076] Removing fillers, count: Before: 113459, After: 113287 (-0.15%) 
-[INFO GPL-0077] Filler area (um^2)     : Before: 8821325.678, After: 8807911.992
-(-0.15%)                                                                        
-[INFO GPL-0078] Removed fillers count: 172, area removed: 13372.769 um^2.       
-Remaining area to be compensated by modifying density: 2.231 um^2               
-[INFO GPL-0058] White space area:           44904794.758 um^2 (+0.00%)          
-[INFO GPL-0059] Movable instances area:     8980959.068 um^2 (+0.00%)           
-[INFO GPL-0060] Total filler area:          8807911.992 um^2 (-0.15%)           
-[INFO GPL-0061] Total non-inflated area:    8980920.381 um^2 (-0.00%)           
-[INFO GPL-0062] Total inflated area:        8994295.381 um^2 (-0.00%)           
-[INFO GPL-0063] New Target Density:             0.2000                          
-[INFO GPL-0087] Routability end iteration: increase inflation and revert back to
-snapshot.                                                                       
-Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
----------------------------------------------------------------                 
-      280 |   0.5055 |  1.219984e+07 |   +0.08% |  4.96e-11 |                   
-      290 |   0.4575 |  1.219943e+07 |   -0.00% |  7.31e-11 |                   
-      300 |   0.4291 |  1.219904e+07 |   -0.00% |  1.08e-10 |                   
-      310 |   0.3732 |  1.217363e+07 |   -0.21% |  1.58e-10 |                   
+Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+'/work/flow/m1000xt/macro/ak_tile__nom_ff_n40C_1v95.lib'…                       
+[11:41:13] WARNING  [STA-1140]                                   openroad.py:314
+                    /work/flow/m1000xt/macro/ak_tile__nom_ff_n40                
+                    C_1v95.lib line 1, library ak_tile already                  
+                    exists.                                                     
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xt/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…       
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
+[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
++ repair_design -verbose -max_wire_length 1500.0 -slew_margin 20.0 -cap_margin  
+20.0                                                                            
+[11:41:21] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
+                    increases wire delays.                                      
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |     12968           
+     1000 |     +0.0% |     150 |     421 |           157 |     11968           
+     2000 |     +0.0% |     150 |    1957 |           669 |     10968           
+     3000 |     +0.0% |     186 |    2489 |           734 |      9968           
+     4000 |     +0.0% |     248 |    2706 |           816 |      8968           
+     5000 |     +0.1% |     443 |    5315 |          1071 |      7968           
+     6000 |     +0.1% |     579 |    5933 |          1241 |      6968           
+     7000 |     +0.1% |     716 |    6470 |          1413 |      5968           
+     8000 |     +0.1% |     773 |    6813 |          1501 |      4968           
+     9000 |     +0.1% |     831 |    8183 |          1682 |      3968           
+    10000 |     +0.2% |     945 |   11009 |          1823 |      2968           
+    11000 |     +0.2% |     972 |   14529 |          2436 |      1968           
+    12000 |     +0.2% |    1010 |   14798 |          2536 |       968           
