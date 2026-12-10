@@ -1,46 +1,46 @@
-Thu Dec 10 06:27:11 UTC 2026
+Thu Dec 10 06:30:32 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Annotating cell sky130_fd_sc_hd__sedfxtp_2                                      
-Cell sky130_fd_sc_hd__sedfxtp_2 port order was modified.                        
-Annotating cell sky130_fd_sc_hd__sedfxtp_4                                      
-Cell sky130_fd_sc_hd__sedfxtp_4 port order was modified.                        
-Annotating cell sky130_fd_sc_hd__tap_1                                          
-Cell sky130_fd_sc_hd__tap_1 port order was modified.                            
-Annotating cell sky130_fd_sc_hd__tap_2                                          
-Cell sky130_fd_sc_hd__tap_2 port order was modified.                            
-Annotating cell sky130_fd_sc_hd__tapvgnd2_1                                     
-Cell sky130_fd_sc_hd__tapvgnd2_1 port order was modified.                       
-Annotating cell sky130_fd_sc_hd__tapvgnd_1                                      
-Cell sky130_fd_sc_hd__tapvgnd_1 port order was modified.                        
-Annotating cell sky130_fd_sc_hd__tapvpwrvgnd_1                                  
-Cell sky130_fd_sc_hd__tapvpwrvgnd_1 port order was modified.                    
-Annotating cell sky130_fd_sc_hd__xnor2_1                                        
-Cell sky130_fd_sc_hd__xnor2_1 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor2_2                                        
-Cell sky130_fd_sc_hd__xnor2_2 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor2_4                                        
-Cell sky130_fd_sc_hd__xnor2_4 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor3_1                                        
-Cell sky130_fd_sc_hd__xnor3_1 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor3_2                                        
-Cell sky130_fd_sc_hd__xnor3_2 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor3_4                                        
-Cell sky130_fd_sc_hd__xnor3_4 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xor2_1                                         
-Cell sky130_fd_sc_hd__xor2_1 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor2_2                                         
-Cell sky130_fd_sc_hd__xor2_2 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor2_4                                         
-Cell sky130_fd_sc_hd__xor2_4 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor3_1                                         
-Cell sky130_fd_sc_hd__xor3_1 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor3_2                                         
-Cell sky130_fd_sc_hd__xor3_2 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor3_4                                         
-Cell sky130_fd_sc_hd__xor3_4 port order was modified.                           
-sky130_sram_2kbyte_1rw1r_32x512_8 matched with the expression 'sky130_sram_.*'  
-Processing ak_tile                                                              
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand4_2'                     
+Circuit sky130_fd_sc_hd__nand4_2 contains 16 device instances.                  
+  Class: sky130_fd_pr__nfet_01v8 instances:   8                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8                             
+Circuit contains 12 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__nand4_2 contains no devices.                           
+                                                                                
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or4b_2'                      
+Circuit sky130_fd_sc_hd__or4b_2 contains 0 device instances.                    
+Circuit contains 0 nets, and 9 disconnected pins.                               
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4b_2'                      
+Circuit sky130_fd_sc_hd__or4b_2 contains 14 device instances.                   
+  Class: sky130_fd_pr__nfet_01v8 instances:   7                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7                             
+Circuit contains 14 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__or4b_2 contains no devices.                            
+                                                                                
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a221oi_2'                    
+Circuit sky130_fd_sc_hd__a221oi_2 contains 0 device instances.                  
+Circuit contains 0 nets, and 10 disconnected pins.                              
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a221oi_2'                    
+Circuit sky130_fd_sc_hd__a221oi_2 contains 20 device instances.                 
+  Class: sky130_fd_pr__nfet_01v8 instances:  10                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  10                             
+Circuit contains 14 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__a221oi_2 contains no devices.                          
+                                                                                
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__xor2_4'                      
+Circuit sky130_fd_sc_hd__xor2_4 contains 0 device instances.                    
+Circuit contains 0 nets, and 7 disconnected pins.                               
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__xor2_4'                      
+Circuit sky130_fd_sc_hd__xor2_4 contains 40 device instances.                   
+  Class: sky130_fd_pr__nfet_01v8 instances:  20                                 
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  20                             
+Circuit contains 11 nets.                                                       
+                                                                                
+Circuit sky130_fd_sc_hd__xor2_4 contains no devices.                            
