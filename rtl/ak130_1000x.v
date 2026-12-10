@@ -1,5 +1,5 @@
 // AK130-1000X: the AKD1000 counterpart at full processor count.
-// 80 neural processors in 20 nodes of four (ak_node.v), a RISC-V CPU (PicoRV32)
+// 80 neural processors in 20 tiles (ak_tile.v: a node of four, ak_node.v, with its memories), a RISC-V CPU (PicoRV32)
 // and an event router between the nodes: every node input (and the chip's
 // event output) picks one source - the host or any node - and a source with
 // several listeners is broadcast. Every node keeps its own local mesh and
@@ -213,35 +213,17 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
             assign kv[j] = (|(mine & sv)) & (&(kr | ~oth));
             assign kd[23*j +: 23] = dsel;
         end
+        // a tile is a node with its eight memories (ak_tile.v), hardened once and placed 20 times
         for (k = 0; k < NODES; k = k + 1) begin : g_node
-            wire [3:0]   w_we, w_re, p_we, p_re;
-            wire [35:0]  w_waddr, w_raddr;
-            wire [127:0] w_wdata, w_rdata;
-            wire [39:0]  p_waddr, p_raddr;
-            wire [63:0]  p_wdata, p_rdata;
-            wire         nsel = init_all | (bus_node == k);
-            ak_node u_node (
+            wire nsel = init_all | (bus_node == k);
+            ak_tile u_tile (
                 .clk(clk), .rst(rst), .sel(nsel),
                 .mem_we(mem_we), .mem_np(mem_np), .mem_wa(mem_wa), .mem_wd(mem_wd),
                 .reg_we(n_reg_we), .reg_addr(n_addr), .reg_wd(reg_wdata), .reg_rd(nrd_all[32*k +: 32]),
                 .ei_valid(kv[k]), .ei_ready(kr[k]), .ei_data(kd[23*k +: 23]),
                 .eo_valid(sv[k+1]), .eo_ready(sr[k+1]), .eo_data(sd[23*(k+1) +: 23]),
-                .busy(nbusy[k]), .fdone(nfdone[k]),
-                .w0_we(w_we[0]), .w0_waddr(w_waddr[0 +: 9]), .w0_wdata(w_wdata[0 +: 32]), .w0_re(w_re[0]), .w0_raddr(w_raddr[0 +: 9]), .w0_rdata(w_rdata[0 +: 32]),
-                .p0_we(p_we[0]), .p0_waddr(p_waddr[0 +: 10]), .p0_wdata(p_wdata[0 +: 16]), .p0_re(p_re[0]), .p0_raddr(p_raddr[0 +: 10]), .p0_rdata(p_rdata[0 +: 16]),
-                .w1_we(w_we[1]), .w1_waddr(w_waddr[9 +: 9]), .w1_wdata(w_wdata[32 +: 32]), .w1_re(w_re[1]), .w1_raddr(w_raddr[9 +: 9]), .w1_rdata(w_rdata[32 +: 32]),
-                .p1_we(p_we[1]), .p1_waddr(p_waddr[10 +: 10]), .p1_wdata(p_wdata[16 +: 16]), .p1_re(p_re[1]), .p1_raddr(p_raddr[10 +: 10]), .p1_rdata(p_rdata[16 +: 16]),
-                .w2_we(w_we[2]), .w2_waddr(w_waddr[18 +: 9]), .w2_wdata(w_wdata[64 +: 32]), .w2_re(w_re[2]), .w2_raddr(w_raddr[18 +: 9]), .w2_rdata(w_rdata[64 +: 32]),
-                .p2_we(p_we[2]), .p2_waddr(p_waddr[20 +: 10]), .p2_wdata(p_wdata[32 +: 16]), .p2_re(p_re[2]), .p2_raddr(p_raddr[20 +: 10]), .p2_rdata(p_rdata[32 +: 16]),
-                .w3_we(w_we[3]), .w3_waddr(w_waddr[27 +: 9]), .w3_wdata(w_wdata[96 +: 32]), .w3_re(w_re[3]), .w3_raddr(w_raddr[27 +: 9]), .w3_rdata(w_rdata[96 +: 32]),
-                .p3_we(p_we[3]), .p3_waddr(p_waddr[30 +: 10]), .p3_wdata(p_wdata[48 +: 16]), .p3_re(p_re[3]), .p3_raddr(p_raddr[30 +: 10]), .p3_rdata(p_rdata[48 +: 16])
+                .busy(nbusy[k]), .fdone(nfdone[k])
             );
-            for (i = 0; i < 4; i = i + 1) begin : g_m
-                ak_wmem #(.AW(9)) u_wmem (.clk(clk), .we(w_we[i]), .waddr(w_waddr[9*i +: 9]), .wdata(w_wdata[32*i +: 32]),
-                                .re(w_re[i]), .raddr(w_raddr[9*i +: 9]), .rdata(w_rdata[32*i +: 32]));
-                ak_pmem #(.AW(9)) u_pmem (.clk(clk), .we(p_we[i]), .waddr(p_waddr[10*i +: 10]), .wdata(p_wdata[16*i +: 16]),
-                                .re(p_re[i]), .raddr(p_raddr[10*i +: 10]), .rdata(p_rdata[16*i +: 16]));
-            end
         end
     endgenerate
 

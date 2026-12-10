@@ -1,0 +1,417 @@
+{
+ "DESIGN_NAME": "ak130_1000x",
+ "VERILOG_FILES": [
+  "dir::../../rtl/ak130_1000x.v",
+  "dir::picorv32.v",
+  "dir::../../rtl/ak_spi.v",
+  "dir::../../rtl/ak_mem.v",
+  "dir::../../rtl/ak_ram.v"
+ ],
+ "VERILOG_DEFINES": [
+  "AK_SRAM_MACRO"
+ ],
+ "CLOCK_PORT": "clk",
+ "CLOCK_PERIOD": 50,
+ "FP_SIZING": "absolute",
+ "DIE_AREA": [
+  0,
+  0,
+  13200,
+  10300
+ ],
+ "CORE_AREA": [
+  5.52,
+  10.88,
+  13194.18,
+  10200.0
+ ],
+ "FP_OBSTRUCTIONS": [
+  [
+   0,
+   0,
+   4200,
+   881.28
+  ],
+  [
+   8400,
+   0,
+   13200,
+   881.28
+  ]
+ ],
+ "FP_PDN_VPITCH": 90,
+ "PL_TARGET_DENSITY_PCT": 20,
+ "PL_MAX_DISPLACEMENT_X": 2000,
+ "PL_MAX_DISPLACEMENT_Y": 1000,
+ "MACROS": {
+  "sky130_sram_2kbyte_1rw1r_32x512_8": {
+   "gds": [
+    "pdk_dir::libs.ref/sky130_sram_macros/gds/sky130_sram_2kbyte_1rw1r_32x512_8.gds"
+   ],
+   "lef": [
+    "pdk_dir::libs.ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef"
+   ],
+   "lib": {
+    "*": [
+     "dir::../sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib"
+    ]
+   },
+   "instances": {
+    "u_ram.u_sram0": {
+     "location": [
+      5200,
+      300
+     ],
+     "orientation": "N"
+    },
+    "u_ram.u_sram1": {
+     "location": [
+      6300,
+      300
+     ],
+     "orientation": "N"
+    }
+   },
+   "vh": [
+    "dir::../sram_bb.v"
+   ]
+  },
+  "ak_tile": {
+   "gds": [
+    "dir::macro/ak_tile.gds"
+   ],
+   "lef": [
+    "dir::macro/ak_tile.lef"
+   ],
+   "lib": {
+    "*_tt_025C_1v80": [
+     "dir::macro/ak_tile__nom_tt_025C_1v80.lib"
+    ],
+    "*_ss_100C_1v60": [
+     "dir::macro/ak_tile__nom_ss_100C_1v60.lib"
+    ],
+    "*_ff_n40C_1v95": [
+     "dir::macro/ak_tile__nom_ff_n40C_1v95.lib"
+    ]
+   },
+   "instances": {
+    "g_node[0].u_tile": {
+     "location": [
+      200,
+      1075
+     ],
+     "orientation": "N"
+    },
+    "g_node[1].u_tile": {
+     "location": [
+      2800,
+      1075
+     ],
+     "orientation": "N"
+    },
+    "g_node[2].u_tile": {
+     "location": [
+      5400,
+      1075
+     ],
+     "orientation": "N"
+    },
+    "g_node[3].u_tile": {
+     "location": [
+      8000,
+      1075
+     ],
+     "orientation": "N"
+    },
+    "g_node[4].u_tile": {
+     "location": [
+      10600,
+      1075
+     ],
+     "orientation": "N"
+    },
+    "g_node[5].u_tile": {
+     "location": [
+      200,
+      3375
+     ],
+     "orientation": "N"
+    },
+    "g_node[6].u_tile": {
+     "location": [
+      2800,
+      3375
+     ],
+     "orientation": "N"
+    },
+    "g_node[7].u_tile": {
+     "location": [
+      5400,
+      3375
+     ],
+     "orientation": "N"
+    },
+    "g_node[8].u_tile": {
+     "location": [
+      8000,
+      3375
+     ],
+     "orientation": "N"
+    },
+    "g_node[9].u_tile": {
+     "location": [
+      10600,
+      3375
+     ],
+     "orientation": "N"
+    },
+    "g_node[10].u_tile": {
+     "location": [
+      200,
+      5675
+     ],
+     "orientation": "N"
+    },
+    "g_node[11].u_tile": {
+     "location": [
+      2800,
+      5675
+     ],
+     "orientation": "N"
+    },
+    "g_node[12].u_tile": {
+     "location": [
+      5400,
+      5675
+     ],
+     "orientation": "N"
+    },
+    "g_node[13].u_tile": {
+     "location": [
+      8000,
+      5675
+     ],
+     "orientation": "N"
+    },
+    "g_node[14].u_tile": {
+     "location": [
+      10600,
+      5675
+     ],
+     "orientation": "N"
+    },
+    "g_node[15].u_tile": {
+     "location": [
+      200,
+      7975
+     ],
+     "orientation": "N"
+    },
+    "g_node[16].u_tile": {
+     "location": [
+      2800,
+      7975
+     ],
+     "orientation": "N"
+    },
+    "g_node[17].u_tile": {
+     "location": [
+      5400,
+      7975
+     ],
+     "orientation": "N"
+    },
+    "g_node[18].u_tile": {
+     "location": [
+      8000,
+      7975
+     ],
+     "orientation": "N"
+    },
+    "g_node[19].u_tile": {
+     "location": [
+      10600,
+      7975
+     ],
+     "orientation": "N"
+    }
+   },
+   "vh": [
+    "dir::tile_bb.v"
+   ]
+  }
+ },
+ "PDN_MACRO_CONNECTIONS": [
+  ".*u_sram.* VPWR VGND vccd1 vssd1",
+  ".*u_tile VPWR VGND VPWR VGND"
+ ],
+ "MAGIC_EXT_ABSTRACT_CELLS": [
+  "sky130_sram_.*",
+  "ak_tile"
+ ],
+ "ERROR_ON_MAGIC_DRC": false,
+ "ERROR_ON_KLAYOUT_DRC": false,
+ "ERROR_ON_LVS_ERROR": false,
+ "MAGIC_DRC_USE_GDS": false,
+ "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout",
+ "ERROR_ON_XOR_ERROR": false,
+ "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4,
+ "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4,
+ "EXTRA_EXCLUDED_CELLS": [
+  "sky130_fd_sc_hd__clkdlybuf4s*",
+  "sky130_fd_sc_hd__dlygate4sd*",
+  "sky130_fd_sc_hd__dlymetal6s*"
+ ],
+ "RUN_POST_GRT_DESIGN_REPAIR": true,
+ "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40,
+ "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+ "CTS_CLK_MAX_WIRE_LENGTH": 1000,
+ "DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
+ "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
+ "ROUTING_OBSTRUCTIONS": [
+  [
+   "met5",
+   200,
+   1075,
+   2600,
+   3225
+  ],
+  [
+   "met5",
+   2800,
+   1075,
+   5200,
+   3225
+  ],
+  [
+   "met5",
+   5400,
+   1075,
+   7800,
+   3225
+  ],
+  [
+   "met5",
+   8000,
+   1075,
+   10400,
+   3225
+  ],
+  [
+   "met5",
+   10600,
+   1075,
+   13000,
+   3225
+  ],
+  [
+   "met5",
+   200,
+   3375,
+   2600,
+   5525
+  ],
+  [
+   "met5",
+   2800,
+   3375,
+   5200,
+   5525
+  ],
+  [
+   "met5",
+   5400,
+   3375,
+   7800,
+   5525
+  ],
+  [
+   "met5",
+   8000,
+   3375,
+   10400,
+   5525
+  ],
+  [
+   "met5",
+   10600,
+   3375,
+   13000,
+   5525
+  ],
+  [
+   "met5",
+   200,
+   5675,
+   2600,
+   7825
+  ],
+  [
+   "met5",
+   2800,
+   5675,
+   5200,
+   7825
+  ],
+  [
+   "met5",
+   5400,
+   5675,
+   7800,
+   7825
+  ],
+  [
+   "met5",
+   8000,
+   5675,
+   10400,
+   7825
+  ],
+  [
+   "met5",
+   10600,
+   5675,
+   13000,
+   7825
+  ],
+  [
+   "met5",
+   200,
+   7975,
+   2600,
+   10125
+  ],
+  [
+   "met5",
+   2800,
+   7975,
+   5200,
+   10125
+  ],
+  [
+   "met5",
+   5400,
+   7975,
+   7800,
+   10125
+  ],
+  [
+   "met5",
+   8000,
+   7975,
+   10400,
+   10125
+  ],
+  [
+   "met5",
+   10600,
+   7975,
+   13000,
+   10125
+  ]
+ ],
+ "GRT_ANTENNA_REPAIR_ITERS": 10,
+ "GRT_ANTENNA_REPAIR_MARGIN": 20,
+ "DRT_ANTENNA_REPAIR_ITERS": 5,
+ "DRT_ANTENNA_REPAIR_MARGIN": 20
+}

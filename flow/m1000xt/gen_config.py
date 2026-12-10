@@ -1,0 +1,76 @@
+"""Writes flow/m1000xt/config.json and tile_bb.v: AK130-1000X built from 20 hardened tiles (ak_tile: a node with its
+eight SRAMs, flow/tile) in a 5 x 4 grid above a strip for the CPU, its memory and the event router.
+
+The earlier top level (flow/m1000x, m1000xb) placed the 20 node macros and 160 SRAMs side by side and routed every
+SRAM bus at the top: global routing overflowed by 50-65 thousand on every run, detours left ~7700 antenna violations
+and detailed routing alone took 4.5 h.  Here the SRAM buses stay inside the tiles; the top level only carries the
+shared register/memory bus, the event mesh, the clock and the CPU.
+
+Standard-cell rows sit in the channels between the tiles (rows under the tiles are cut by the floorplan) and in a
+block for the CPU; the rest of the bottom strip is kept free of rows (filler insertion ran out of memory with rows
+over a whole 130 mm2 die)."""
+import json, math, os, re
+HERE = os.path.dirname(os.path.abspath(__file__))
+COLS, ROWS = 5, 4
+TW, TH = 2600, 2300                   # tile pitch
+NW, NH = 2400, 2150                   # tile size (flow/tile DIE_AREA)
+GX, GY = (TW - NW) // 2, (TH - NH) // 2   # tile offset in its cell: channels of 200 um (x) and 150 um (y)
+X0, Y0 = 100, 1000
+DIE = [0, 0, X0 * 2 + COLS * TW, Y0 + ROWS * TH + 100]
+SR = "sky130_sram_2kbyte_1rw1r_32x512_8"
+
+tile = {}
+for k in range(COLS * ROWS):
+    x, y = X0 + TW * (k % COLS) + GX, Y0 + TH * (k // COLS) + GY
+    tile[f"g_node[{k}].u_tile"] = {"location": [x, y], "orientation": "N"}
+
+CX0, CX1, BAND = 4200, 8400, 120      # CPU block in the bottom strip; a row band under the tile array
+obs = [[0, 0, CX0, Y0 - BAND], [CX1, 0, DIE[2], Y0 - BAND]]
+CORE = [5.52, 10.88, DIE[2] - 5.82, 10.88 + 2.72 * int((Y0 + ROWS * TH - 10.88) / 2.72)]
+R0, RH = 10.88, 2.72                  # snap the obstruction edges to the row grid
+for o in obs:
+    o[1] = max(0, round(R0 + RH * math.floor((o[1] - R0) / RH + 1e-6), 2))
+    o[3] = min(DIE[3], round(R0 + RH * math.ceil((o[3] - R0) / RH - 1e-6), 2))
+sram = {"u_ram.u_sram0": {"location": [5200, 300], "orientation": "N"},
+        "u_ram.u_sram1": {"location": [6300, 300], "orientation": "N"}}
+
+cfg = {
+    "DESIGN_NAME": "ak130_1000x",
+    "VERILOG_FILES": ["dir::../../rtl/ak130_1000x.v", "dir::picorv32.v", "dir::../../rtl/ak_spi.v", "dir::../../rtl/ak_mem.v", "dir::../../rtl/ak_ram.v"],
+    "VERILOG_DEFINES": ["AK_SRAM_MACRO"],
+    "CLOCK_PORT": "clk", "CLOCK_PERIOD": 50,
+    "FP_SIZING": "absolute", "DIE_AREA": DIE, "CORE_AREA": CORE,
+    "FP_OBSTRUCTIONS": obs,
+    "FP_PDN_VPITCH": 90,
+    "PL_TARGET_DENSITY_PCT": 20,
+    "PL_MAX_DISPLACEMENT_X": 2000, "PL_MAX_DISPLACEMENT_Y": 1000,
+    "MACROS": {
+        SR: {"gds": [f"pdk_dir::libs.ref/sky130_sram_macros/gds/{SR}.gds"], "lef": [f"pdk_dir::libs.ref/sky130_sram_macros/lef/{SR}.lef"],
+             "lib": {"*": [f"dir::../sramlib/{SR}_TT_1p8V_25C.lib"]}, "instances": sram, "vh": ["dir::../sram_bb.v"]},
+        "ak_tile": {"gds": ["dir::macro/ak_tile.gds"], "lef": ["dir::macro/ak_tile.lef"],
+                    "lib": {"*_tt_025C_1v80": ["dir::macro/ak_tile__nom_tt_025C_1v80.lib"], "*_ss_100C_1v60": ["dir::macro/ak_tile__nom_ss_100C_1v60.lib"],
+                            "*_ff_n40C_1v95": ["dir::macro/ak_tile__nom_ff_n40C_1v95.lib"]},
+                    "instances": tile, "vh": ["dir::tile_bb.v"]},
+    },
+    "PDN_MACRO_CONNECTIONS": [".*u_sram.* VPWR VGND vccd1 vssd1", ".*u_tile VPWR VGND VPWR VGND"],
+    "MAGIC_EXT_ABSTRACT_CELLS": ["sky130_sram_.*", "ak_tile"],
+    "ERROR_ON_MAGIC_DRC": False, "ERROR_ON_KLAYOUT_DRC": False, "ERROR_ON_LVS_ERROR": False, "MAGIC_DRC_USE_GDS": False,
+    "PRIMARY_GDSII_STREAMOUT_TOOL": "klayout", "ERROR_ON_XOR_ERROR": False,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4,
+    "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
+    "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
+    # repeaters on the long wires between the tiles (without them the first sign-off had 52743 slew violations)
+    "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
+    # signals stay in the channels: over a tile met1-met4 are taken and met5 holds the tile's and the top's power straps
+    "ROUTING_OBSTRUCTIONS": [["met5", v["location"][0], v["location"][1], v["location"][0] + NW, v["location"][1] + NH] for v in tile.values()],
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+}
+json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
+# black-box header of the tile macro (lint and synthesis)
+src = open(os.path.join(HERE, "..", "..", "rtl", "ak_tile.v")).read()
+ports = re.search(r"module ak_tile \((.*?)\);", src, re.S).group(1)
+open(os.path.join(HERE, "tile_bb.v"), "w").write("// generated by gen_config.py from rtl/ak_tile.v\n(* blackbox *)\nmodule ak_tile (\n`ifdef USE_POWER_PINS\n    inout VPWR,\n    inout VGND,\n`endif"
+                                                  + ports.rstrip() + "\n);\nendmodule\n")
+area = lambda r: (r[2] - r[0]) * (r[3] - r[1])
+rows = (CORE[2] - CORE[0]) * (CORE[3] - CORE[1]) - sum(area(o) for o in obs) - len(tile) * NW * NH - len(sram) * 684 * 417
+print("die", DIE, "mm2 %.1f" % (DIE[2] * DIE[3] * 1e-6), "tiles", len(tile), "row area mm2 %.1f" % (rows * 1e-6))
