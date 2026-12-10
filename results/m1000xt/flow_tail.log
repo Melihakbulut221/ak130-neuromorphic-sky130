@@ -1,46 +1,120 @@
-[12:21:19] INFO     Skipping step 'Add Obstructions'…          sequential.py:370
-[12:21:19] INFO     Skipping step 'Global Placement Skip IO'…  sequential.py:370
-[12:21:19] INFO     Skipping step 'I/O Placement'…             sequential.py:370
-[12:21:19] INFO     Skipping step 'Custom I/O Placement'…      sequential.py:370
-[12:21:19] INFO     Skipping step 'Apply DEF Template'…        sequential.py:370
-[12:21:19] INFO     Skipping step 'Global Placement'…          sequential.py:370
-[12:21:19] INFO     Skipping step 'Write Verilog Header'…      sequential.py:370
-[12:21:19] INFO     Skipping step 'Power Grid Violation        sequential.py:370
+Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
+3.0.17: Pulling from librelane/librelane
+69899dceef2a: Pulling fs layer
+1da1f92cc7c0: Pulling fs layer
+1da1f92cc7c0: Verifying Checksum
+1da1f92cc7c0: Download complete
+69899dceef2a: Verifying Checksum
+69899dceef2a: Download complete
+69899dceef2a: Pull complete
+1da1f92cc7c0: Pull complete
+Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
+Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
+[12:28:47] INFO     Loading the design configuration file has      config.py:740
+                    generated the following warnings:                           
+[12:28:47] WARNING  The configuration variable 'FP_PDN_VPITCH' is  config.py:744
+                    deprecated. Please check the docs for the                   
+                    usage on the replacement variable                           
+                    'PDN_VPITCH'.                                               
+[12:28:47] INFO     Using existing run at 'ci' with the 'Classic'    flow.py:604
+                    flow.                                                       
+[12:28:47] VERBOSE  Using state at                                   flow.py:643
+                    '/work/flow/m1000xt/runs/ci/38-openroad-stamidpn            
+                    r-2/state_out.json'.                                        
+[12:28:47] INFO     Starting…                                  sequential.py:339
+[12:28:47] INFO     Skipping step 'Verilator Lint'…            sequential.py:370
+[12:28:47] INFO     Skipping step 'Lint Timing Error Checker'… sequential.py:370
+[12:28:47] INFO     Skipping step 'Lint Errors Checker'…       sequential.py:370
+[12:28:47] INFO     Skipping step 'Lint Warnings Checker'…     sequential.py:370
+[12:28:47] INFO     Skipping step 'Generate JSON Header'…      sequential.py:370
+[12:28:47] INFO     Skipping step 'Synthesis'…                 sequential.py:370
+[12:28:47] INFO     Skipping step 'Unmapped Cells Checker'…    sequential.py:370
+[12:28:47] INFO     Skipping step 'Yosys Synth Checks'…        sequential.py:370
+[12:28:47] INFO     Skipping step 'Netlist Assign Statement    sequential.py:370
                     Checker'…                                                   
-[12:21:19] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[12:21:20] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
+[12:28:47] INFO     Skipping step 'Check SDC Files'…           sequential.py:370
+[12:28:47] INFO     Skipping step 'Check Macro Instances'…     sequential.py:370
+[12:28:47] INFO     Skipping step 'STA (Pre-PnR)'…             sequential.py:370
+[12:28:47] INFO     Skipping step 'Floorplan Init'…            sequential.py:370
+[12:28:47] INFO     Skipping step 'Dump RC Values'…            sequential.py:370
+[12:28:47] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+                    Macros Pins in Their LEF Views'…                            
+[12:28:47] INFO     Skipping step 'Set Power Connections'…     sequential.py:370
+[12:28:47] INFO     Skipping step 'Manual Macro Placement'…    sequential.py:370
+[12:28:47] INFO     Skipping step 'Cut Rows'…                  sequential.py:370
+[12:28:47] INFO     Skipping step 'Tap/Decap Insertion'…       sequential.py:370
+[12:28:47] INFO     Skipping step 'Add PDN obstructions'…      sequential.py:370
+[12:28:47] INFO     Skipping step 'Generate PDN'…              sequential.py:370
+[12:28:47] INFO     Skipping step 'Remove PDN obstructions'…   sequential.py:370
+[12:28:47] INFO     Skipping step 'Add Obstructions'…          sequential.py:370
+[12:28:47] INFO     Skipping step 'Global Placement Skip IO'…  sequential.py:370
+[12:28:47] INFO     Skipping step 'I/O Placement'…             sequential.py:370
+[12:28:47] INFO     Skipping step 'Custom I/O Placement'…      sequential.py:370
+[12:28:47] INFO     Skipping step 'Apply DEF Template'…        sequential.py:370
+[12:28:47] INFO     Skipping step 'Global Placement'…          sequential.py:370
+[12:28:47] INFO     Skipping step 'Write Verilog Header'…      sequential.py:370
+[12:28:47] INFO     Skipping step 'Power Grid Violation        sequential.py:370
+                    Checker'…                                                   
+[12:28:47] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:28:47] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
                     Placement)'…                                                
-[12:21:20] INFO     Skipping step 'Manual Global Placement'…   sequential.py:370
-[12:21:20] INFO     Skipping step 'Detailed Placement'…        sequential.py:370
-[12:21:20] INFO     Skipping step 'Clock Tree Synthesis'…      sequential.py:370
-[12:21:20] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[12:21:20] INFO     Skipping step 'Resizer Timing              sequential.py:370
+[12:28:47] INFO     Skipping step 'Manual Global Placement'…   sequential.py:370
+[12:28:47] INFO     Skipping step 'Detailed Placement'…        sequential.py:370
+[12:28:47] INFO     Skipping step 'Clock Tree Synthesis'…      sequential.py:370
+[12:28:47] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:28:47] INFO     Skipping step 'Resizer Timing              sequential.py:370
                     Optimizations (Post-Clock Tree                              
                     Synthesis)'…                                                
-[12:21:20] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[12:21:20] INFO     Skipping step 'Global Routing'…            sequential.py:370
-[12:21:20] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[12:21:20] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
+[12:28:47] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:28:47] INFO     Skipping step 'Global Routing'…            sequential.py:370
+[12:28:47] INFO     Skipping step 'Check Antennas'…            sequential.py:370
+[12:28:48] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
                     Routing)'…                                                  
-[12:21:20] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
-[12:21:20] INFO     Gating variable for step                   sequential.py:362
+[12:28:48] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
+[12:28:48] INFO     Gating variable for step                   sequential.py:362
                     'Odb.HeuristicDiodeInsertion' set to                        
                     'False'- the step will be skipped.                          
-[12:21:20] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-[12:21:20] INFO     Skipping step 'Antenna Repair'…            sequential.py:370
-[12:21:20] INFO     Gating variable for step                   sequential.py:362
+[12:28:48] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
+[12:28:48] INFO     Skipping step 'Antenna Repair'…            sequential.py:370
+[12:28:48] INFO     Gating variable for step                   sequential.py:362
                     'OpenROAD.ResizerTimingPostGRT' set to                      
                     'False'- the step will be skipped.                          
-[12:21:20] INFO     Skipping step 'Resizer Timing              sequential.py:370
+[12:28:48] INFO     Skipping step 'Resizer Timing              sequential.py:370
                     Optimizations (Post-Global Routing)'…                       
-[12:21:20] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-─────────────────────────────── Detailed Routing ───────────────────────────────
-[12:21:20] VERBOSE  Running 'OpenROAD.DetailedRouting' at           step.py:1138
-                    'runs/ci/40-openroad-detailedrouting'…                      
-[12:21:20] INFO     Running TritonRoute with 4 threads…         openroad.py:2004
-[12:21:20] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/40-openroad-detailedrouting/openroad-d             
-                    etailedrouting.log'…                                        
+[12:28:48] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:28:48] INFO     Skipping step 'Detailed Routing'…          sequential.py:370
+───────────────────────────── Remove Obstructions ──────────────────────────────
+[12:28:48] VERBOSE  Running 'Odb.RemoveRoutingObstructions' at      step.py:1138
+                    'runs/ci/41-odb-removeroutingobstructions'…                 
+[12:28:48] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/41-odb-removeroutingobstructions/odb-r             
+                    emoveroutingobstructions.log'…                              
+Removing obstruction on met5 at [350000, 1150000, 2750000, 3300000] (DBU)…      
+Removing obstruction on met5 at [3250000, 1150000, 5650000, 3300000] (DBU)…     
+Removing obstruction on met5 at [6150000, 1150000, 8550000, 3300000] (DBU)…     
+Removing obstruction on met5 at [9050000, 1150000, 11450000, 3300000] (DBU)…    
+Removing obstruction on met5 at [11950000, 1150000, 14350000, 3300000] (DBU)…   
+Removing obstruction on met5 at [350000, 3600000, 2750000, 5750000] (DBU)…      
+Removing obstruction on met5 at [3250000, 3600000, 5650000, 5750000] (DBU)…     
+Removing obstruction on met5 at [6150000, 3600000, 8550000, 5750000] (DBU)…     
+Removing obstruction on met5 at [9050000, 3600000, 11450000, 5750000] (DBU)…    
+Removing obstruction on met5 at [11950000, 3600000, 14350000, 5750000] (DBU)…   
+Removing obstruction on met5 at [350000, 6050000, 2750000, 8200000] (DBU)…      
+Removing obstruction on met5 at [3250000, 6050000, 5650000, 8200000] (DBU)…     
+Removing obstruction on met5 at [6150000, 6050000, 8550000, 8200000] (DBU)…     
+Removing obstruction on met5 at [9050000, 6050000, 11450000, 8200000] (DBU)…    
+Removing obstruction on met5 at [11950000, 6050000, 14350000, 8200000] (DBU)…   
+Removing obstruction on met5 at [350000, 8500000, 2750000, 10650000] (DBU)…     
+Removing obstruction on met5 at [3250000, 8500000, 5650000, 10650000] (DBU)…    
+Removing obstruction on met5 at [6150000, 8500000, 8550000, 10650000] (DBU)…    
+Removing obstruction on met5 at [9050000, 8500000, 11450000, 10650000] (DBU)…   
+Removing obstruction on met5 at [11950000, 8500000, 14350000, 10650000] (DBU)…  
+──────────────────────────────── Check Antennas ────────────────────────────────
+[12:28:53] VERBOSE  Running 'OpenROAD.CheckAntennas-1' at           step.py:1138
+                    'runs/ci/42-openroad-checkantennas-1'…                      
+[12:28:53] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/42-openroad-checkantennas-1/openroad-c             
+                    heckantennas-1.log'…                                        
 Reading timing models for corner nom_tt_025C_1v80…                              
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
@@ -50,7 +124,7 @@ Reading timing library for the 'nom_tt_025C_1v80' corner at
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
 Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/37-openroad-resizertimingpostcts/ak130_1000x.odb'…  
+'/work/flow/m1000xt/runs/ci/41-odb-removeroutingobstructions/ak130_1000x.odb'…  
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
@@ -62,239 +136,15 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
-[INFO ORD-0030] Using 4 thread(s).                                              
-+ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/m1000xt/runs/ci/40-openroad-detailedrouting/drt-run-0/ak130_1000x.drc
-[INFO DRT-0149] Reading tech and libs.                                          
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer mcon                   
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer mcon                   
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via                    
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via                    
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via2                   
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via2                   
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via3                   
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via3                   
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via4                   
-[12:21:21] WARNING  [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS  openroad.py:314
-                    is not supported. Skipping for layer via4                   
-                                                                                
-Units:                1000                                                      
-Number of layers:     13                                                        
-Number of macros:     447                                                       
-Number of vias:       30                                                        
-Number of viarulegen: 25                                                        
-                                                                                
-[INFO DRT-0150] Reading design.                                                 
-                                                                                
-Design:                   ak130_1000x                                           
-Die area:                 ( 0 0 ) ( 14700000 10900000 )                         
-Number of track patterns: 12                                                    
-Number of DEF vias:       0                                                     
-Number of components:     740617                                                
-Number of terminals:      79                                                    
-Number of snets:          2                                                     
-Number of nets:           44798                                                 
-                                                                                
-[INFO DRT-0167] List of default vias:                                           
-  Layer via                                                                     
-    default via: M1M2_PR                                                        
-  Layer via2                                                                    
-    default via: M2M3_PR                                                        
-  Layer via3                                                                    
-    default via: M3M4_PR                                                        
-  Layer via4                                                                    
-    default via: M4M5_PR                                                        
-[INFO DRT-0162] Library cell analysis.                                          
-[INFO DRT-0163] Instance analysis.                                              
-  Complete 100000 instances.                                                    
-  Complete 200000 instances.                                                    
-  Complete 300000 instances.                                                    
-  Complete 400000 instances.                                                    
-  Complete 500000 instances.                                                    
-  Complete 600000 instances.                                                    
-  Complete 700000 instances.                                                    
-[INFO DRT-0164] Number of unique instances = 451.                               
-[INFO DRT-0168] Init region query.                                              
-[INFO DRT-0018]   Complete 100000 insts.                                        
-[INFO DRT-0018]   Complete 200000 insts.                                        
-[INFO DRT-0018]   Complete 300000 insts.                                        
-[INFO DRT-0018]   Complete 400000 insts.                                        
-[INFO DRT-0018]   Complete 500000 insts.                                        
-[INFO DRT-0018]   Complete 600000 insts.                                        
-[INFO DRT-0018]   Complete 700000 insts.                                        
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 4118385.                          
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 1717039.                         
-[INFO DRT-0033] via shape region query size = 936535.                           
-[INFO DRT-0033] met2 shape region query size = 566840.                          
-[INFO DRT-0033] via2 shape region query size = 749228.                          
-[INFO DRT-0033] met3 shape region query size = 563571.                          
-[INFO DRT-0033] via3 shape region query size = 749228.                          
-[INFO DRT-0033] met4 shape region query size = 213259.                          
-[INFO DRT-0033] via4 shape region query size = 19168.                           
-[INFO DRT-0033] met5 shape region query size = 20342.                           
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0076]   Complete 4000 pins.                                           
-[INFO DRT-0076]   Complete 5000 pins.                                           
-[INFO DRT-0076]   Complete 6000 pins.                                           
-[INFO DRT-0076]   Complete 7000 pins.                                           
-[INFO DRT-0078]   Complete 7136 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0079]   Complete 300 unique inst patterns.                            
-[INFO DRT-0079]   Complete 400 unique inst patterns.                            
-[INFO DRT-0081]   Complete 429 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
-[INFO DRT-0084]   Complete 27756 groups.                                        
-#scanned instances     = 740617                                                 
-#unique  instances     = 451                                                    
-#stdCellGenAp          = 12674                                                  
-#stdCellValidPlanarAp  = 210                                                    
-#stdCellValidViaAp     = 9544                                                   
-#stdCellPinNoAp        = 0                                                      
-#stdCellPinCnt         = 111632                                                 
-#instTermValidViaApCnt = 0                                                      
-#macroGenAp            = 23599                                                  
-#macroValidPlanarAp    = 21229                                                  
-#macroValidViaAp       = 13300                                                  
-#macroNoAp             = 0                                                      
-[INFO DRT-0166] Complete pin access.                                            
-[INFO DRT-0267] cpu time = 00:10:16, elapsed time = 00:02:38, memory = 1763.56  
-(MB), peak = 1845.28 (MB)                                                       
-                                                                                
-[INFO DRT-0157] Number of guides:     0                                         
-                                                                                
-[INFO DRT-0185] Post process initialize RPin region query.                      
-                                                                                
-Generating GCell with size = 15 tracks, using layer li1 pitch  = 0.46           
-li1 V Track-Pitch = 0.46000  line-2-Via Pitch = 0.34000                         
-met1 H Track-Pitch = 0.34000  line-2-Via Pitch = 0.32500                        
-met2 V Track-Pitch = 0.46000  line-2-Via Pitch = 0.34000                        
-met3 H Track-Pitch = 0.68000  line-2-Via Pitch = 0.61000                        
-met4 V Track-Pitch = 0.92000  line-2-Via Pitch = 0.61500                        
-met5 H Track-Pitch = 3.40000  line-2-Via Pitch = 3.11000                        
-                                                                                
-initializing congestion map...                                                  
-Signal 11 received                                                              
-Stack trace:                                                                    
- 0# 0x000055CB471BDAD2 in                                                       
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 1# 0x00007F2936D319C0 in                                                       
-/nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-glibc-2.40-66/lib/libc.so.6         
- 2# drt::FlexGRCMap::getNumBlkTracks(bool, int, std::set<int, std::less<int>,   
-std::allocator<int> > const&, std::vector<std::pair<odb::Rect,                  
-drt::frBlockObject*>, std::allocator<std::pair<odb::Rect, drt::frBlockObject*> >
-> const&, int) in                                                               
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 3# drt::FlexGRCMap::init() in                                                  
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 4# drt::FlexGR::initCMap() in                                                  
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 5# drt::FlexGR::main(odb::dbDatabase*) in                                      
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 6# drt::TritonRoute::main() in                                                 
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 7# detailed_route_cmd(char const*, char const*, char const*, char const*, char 
-const*, bool, int, char const*, char const*, char const*, int, double, int,     
-bool, bool, bool, int, bool, char const*, int) in                               
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 8# 0x000055CB47CEC9BB in                                                       
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
- 9# TclNRRunCallbacks in                                                        
-/nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so            
-10# 0x00007F293C0302D3 in                                                       
-/nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so            
-11# Tcl_EvalEx in                                                               
-/nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so            
-12# Tcl_Eval in                                                                 
-/nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so            
-13# sta::sourceTclFile(char const*, bool, bool, Tcl_Interp*) in                 
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
-14# ord::tclInit(Tcl_Interp*) in                                                
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
-15# Tcl_MainEx in                                                               
-/nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-tcl-8.6.16/lib/libtcl.so            
-16# main in                                                                     
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
-17# 0x00007F2936D1A4D8 in                                                       
-/nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-glibc-2.40-66/lib/libc.so.6         
-18# __libc_start_main in                                                        
-/nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-glibc-2.40-66/lib/libc.so.6         
-19# _start in                                                                   
-/nix/store/2y36a4sr078y15ick388dncqjdzmlxga-openroad-2026-02-17/bin/openroad    
-Classic - Stage 47 - Detailed Routing ━━━━━━━━━━━━━━━━             46/80 0:02:59
-[12:24:19] WARNING  The following warnings were generated by the     flow.py:699
-                    flow:                                                       
-[12:24:19] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
-                    LEF58_ENCLOSURE with no CUTCLASS is not                     
-                    supported. Skipping for layer mcon (and 9                   
-                    similar warnings)                                           
-[12:24:19] ERROR    The flow has encountered an unexpected       __main__.py:185
-                    error:                                                      
-                    OpenROAD.DetailedRouting failed with an                     
-                    unexpected error. Please check                              
-                    'runs/ci/40-openroad-detailedrouting/openroa                
-                    d-detailedrouting.log' and unless you wrote                 
-                    the step yourself, file an issue.                           
-                    Last 10 lines:                                              
-                            10# 0x00007F293C0302D3 in                           
-                    /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-                
-                    tcl-8.6.16/lib/libtcl.so                                    
-                            11# Tcl_EvalEx in                                   
-                    /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-                
-                    tcl-8.6.16/lib/libtcl.so                                    
-                            12# Tcl_Eval in                                     
-                    /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-                
-                    tcl-8.6.16/lib/libtcl.so                                    
-                            13# sta::sourceTclFile(char const*,                 
-                    bool, bool, Tcl_Interp*) in                                 
-                    /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-                
-                    openroad-2026-02-17/bin/openroad                            
-                            14# ord::tclInit(Tcl_Interp*) in                    
-                    /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-                
-                    openroad-2026-02-17/bin/openroad                            
-                            15# Tcl_MainEx in                                   
-                    /nix/store/biz055ybc5x1vxar1dqlrjsw7w9axgc2-                
-                    tcl-8.6.16/lib/libtcl.so                                    
-                            16# main in                                         
-                    /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-                
-                    openroad-2026-02-17/bin/openroad                            
-                            17# 0x00007F2936D1A4D8 in                           
-                    /nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-                
-                    glibc-2.40-66/lib/libc.so.6                                 
-                            18# __libc_start_main in                            
-                    /nix/store/xx7cm72qy2c0643cm1ipngd87aqwkcdp-                
-                    glibc-2.40-66/lib/libc.so.6                                 
-                            19# _start in                                       
-                    /nix/store/2y36a4sr078y15ick388dncqjdzmlxga-                
-                    openroad-2026-02-17/bin/openroad                            
-                                                                                
-[12:24:19] ERROR    LibreLane will now quit.                     __main__.py:186
+[12:28:55] ERROR    [ANT-0008] No detailed or global routing     openroad.py:312
+                    found. Run global_route or detailed_route                   
+                    first.                                                      
+Classic - Stage 49 - Check Antennas ━━━━━━━━━━━━━━━━━━             48/80 0:00:07
+[12:28:55] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    OpenROAD.CheckAntennas-1 failed with the                    
+                    following errors:                                           
+                    [ANT-0008] No detailed or global routing                    
+                    found. Run global_route or detailed_route                   
+                    first.                                                      
+[12:28:55] ERROR    LibreLane will now quit.                     __main__.py:190
