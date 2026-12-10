@@ -1,46 +1,46 @@
-Thu Dec 10 12:13:14 UTC 2026
+Thu Dec 10 12:16:35 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-met5       Horizontal    2268411       1178603          48.04%                  
----------------------------------------------------------------                 
+[INFO GRT-0102] Start extra iteration 37/50                                     
+[INFO GRT-0102] Start extra iteration 38/50                                     
+[INFO GRT-0102] Start extra iteration 39/50                                     
+[INFO GRT-0102] Start extra iteration 40/50                                     
+[INFO GRT-0102] Start extra iteration 41/50                                     
+[INFO GRT-0102] Start extra iteration 42/50                                     
+[INFO GRT-0102] Start extra iteration 43/50                                     
+[INFO GRT-0102] Start extra iteration 44/50                                     
+[INFO GRT-0102] Start extra iteration 45/50                                     
+[INFO GRT-0102] Start extra iteration 46/50                                     
+[INFO GRT-0102] Start extra iteration 47/50                                     
+[INFO GRT-0102] Start extra iteration 48/50                                     
+[INFO GRT-0102] Start extra iteration 49/50                                     
+[INFO GRT-0102] Start extra iteration 50/50                                     
+[INFO GRT-0197] Via related to pin nodes: 216501                                
+[INFO GRT-0198] Via related Steiner nodes: 4621                                 
+[INFO GRT-0199] Via filling finished.                                           
+[INFO GRT-0111] Final number of vias: 322926                                    
+[INFO GRT-0112] Final usage 3D: 3776134                                         
                                                                                 
-[INFO GRT-0101] Running extra iterations to remove overflow.                    
-[INFO GRT-0102] Start extra iteration 1/50                                      
-[INFO GRT-0102] Start extra iteration 2/50                                      
-[INFO GRT-0102] Start extra iteration 3/50                                      
-[INFO GRT-0102] Start extra iteration 4/50                                      
-[INFO GRT-0102] Start extra iteration 5/50                                      
-[INFO GRT-0102] Start extra iteration 6/50                                      
-[INFO GRT-0102] Start extra iteration 7/50                                      
-[INFO GRT-0102] Start extra iteration 8/50                                      
-[INFO GRT-0102] Start extra iteration 9/50                                      
-[INFO GRT-0102] Start extra iteration 10/50                                     
-[INFO GRT-0102] Start extra iteration 11/50                                     
-[INFO GRT-0102] Start extra iteration 12/50                                     
-[INFO GRT-0102] Start extra iteration 13/50                                     
-[INFO GRT-0102] Start extra iteration 14/50                                     
-[INFO GRT-0102] Start extra iteration 15/50                                     
-[INFO GRT-0102] Start extra iteration 16/50                                     
-[INFO GRT-0102] Start extra iteration 17/50                                     
-[INFO GRT-0102] Start extra iteration 18/50                                     
-[INFO GRT-0102] Start extra iteration 19/50                                     
-[INFO GRT-0102] Start extra iteration 20/50                                     
-[INFO GRT-0102] Start extra iteration 21/50                                     
-[INFO GRT-0102] Start extra iteration 22/50                                     
-[INFO GRT-0102] Start extra iteration 23/50                                     
-[INFO GRT-0102] Start extra iteration 24/50                                     
-[INFO GRT-0102] Start extra iteration 25/50                                     
-[INFO GRT-0102] Start extra iteration 26/50                                     
-[INFO GRT-0102] Start extra iteration 27/50                                     
-[INFO GRT-0102] Start extra iteration 28/50                                     
-[INFO GRT-0102] Start extra iteration 29/50                                     
-[INFO GRT-0102] Start extra iteration 30/50                                     
-[INFO GRT-0102] Start extra iteration 31/50                                     
-[INFO GRT-0102] Start extra iteration 32/50                                     
-[INFO GRT-0102] Start extra iteration 33/50                                     
-[INFO GRT-0102] Start extra iteration 34/50                                     
-[INFO GRT-0102] Start extra iteration 35/50                                     
-[INFO GRT-0102] Start extra iteration 36/50                                     
+[INFO GRT-0096] Final congestion report:                                        
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
+Overflow                                                                        
+--------------------------------------------------------------------------------
+-------                                                                         
+li1                  0             0            0.00%             0 /  0 /  0   
+met1          13003587       1126674            8.66%             0 /  0 /  0   
+met2          11557747       1111293            9.62%             0 /  0 /  0   
+met3           8248895        348763            4.23%             1 /  0 /  2   
+met4           5380911        200881            3.73%             0 /  0 /  0   
+met5           1178603         19745            1.68%             0 /  0 /  0   
+--------------------------------------------------------------------------------
+-------                                                                         
+Total         39369743       2807356            7.13%             1 /  0 /  2   
+                                                                                
+[INFO GRT-0018] Total wirelength: 20248822 um                                   
+[INFO GRT-0014] Routed nets: 44734                                              
+[12:16:34] ERROR    [GRT-0116] Global routing finished with      openroad.py:312
+                    congestion. Check the congestion regions in                 
+                    the DRC Viewer.                                             
