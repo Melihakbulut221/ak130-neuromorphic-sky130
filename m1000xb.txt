@@ -1,15 +1,9 @@
-Thu Dec 10 02:06:32 UTC 2026
+Thu Dec 10 02:09:54 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO RSZ-0051] Resized 15 instances: 15 up, 0 up match, 0 down, 0 VT           
-[INFO RSZ-0043] Swapped pins on 2 instances.                                    
-+ repair_timing -verbose -hold -setup_margin                                    
-0.025000000000000001387778780781445675529539585113525390625 -hold_margin 0.4    
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 888 endpoints with hold violations.                       
 Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
 Endpoint                                                                        
 --------------------------------------------------------------------------------
@@ -43,4 +37,10 @@ _22357_/D
       130 |       8 |      54 |            0 |    +0.0% |  -2.014 | -328.690 |  
 _22357_/D                                                                       
       140 |       9 |       6 |            0 |    +0.0% |  -2.014 | -320.275 |  
+_22357_/D                                                                       
+      150 |      13 |      70 |            0 |    +0.0% |  -2.014 | -306.398 |  
+_22357_/D                                                                       
+      160 |      14 |      52 |            0 |    +0.0% |  -2.014 | -256.016 |  
+_22357_/D                                                                       
+      170 |      16 |      49 |            0 |    +0.0% |  -1.928 | -224.767 |  
 _22357_/D                                                                       
