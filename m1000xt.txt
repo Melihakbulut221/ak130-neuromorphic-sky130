@@ -1,46 +1,46 @@
-Thu Dec 10 16:41:17 UTC 2026
+Thu Dec 10 16:44:39 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Total wire length = 19193737 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 7522409 um.                                   
-Total wire length on LAYER met2 = 7388171 um.                                   
-Total wire length on LAYER met3 = 2513758 um.                                   
-Total wire length on LAYER met4 = 1632147 um.                                   
-Total wire length on LAYER met5 = 137251 um.                                    
-Total number of vias = 383102.                                                  
-Up-via summary (total 383102):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    130368                                                       
-           met1    191658                                                       
-           met2     43025                                                       
-           met3     15928                                                       
-           met4      2123                                                       
--------------------------                                                       
-               383102                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 6th stubborn tiles iteration.                             
-    Completing 10% with 49 violations.                                          
-    elapsed time = 00:00:00, memory = 12243.01 (MB).                            
-    Completing 20% with 49 violations.                                          
-    elapsed time = 00:00:00, memory = 12243.01 (MB).                            
-    Completing 30% with 49 violations.                                          
-    elapsed time = 00:00:21, memory = 12243.01 (MB).                            
-    Completing 40% with 49 violations.                                          
-    elapsed time = 00:01:02, memory = 12243.01 (MB).                            
-    Completing 50% with 49 violations.                                          
-    elapsed time = 00:02:36, memory = 12369.61 (MB).                            
-    Completing 60% with 49 violations.                                          
-    elapsed time = 00:03:48, memory = 12529.51 (MB).                            
-    Completing 70% with 49 violations.                                          
-    elapsed time = 00:03:52, memory = 12546.91 (MB).                            
-    Completing 80% with 11 violations.                                          
-    elapsed time = 00:04:10, memory = 12537.84 (MB).                            
-    Completing 90% with 11 violations.                                          
-    elapsed time = 00:05:06, memory = 12537.84 (MB).                            
+[16:43:57] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[16:43:57] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+                    Pins in The Generated Design LEF view'…                     
+[16:43:57] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[16:43:57] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
+[16:43:57] INFO     Skipping step 'DRC'…                       sequential.py:370
+[16:43:57] INFO     Skipping step 'Design Rule Check           sequential.py:370
+                    (KLayout)'…                                                 
+[16:43:57] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[16:43:57] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[16:43:57] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[16:43:57] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[16:43:57] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[16:43:57] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[16:43:57] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[16:43:57] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[16:43:57] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+                    Checker'…                                                   
+[16:43:57] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+                    Checker'…                                                   
+[16:43:57] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+                    Checker'…                                                   
+[16:43:57] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+                    Checker'…                                                   
+[16:43:57] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[16:43:57] INFO     Saving views to                                 state.py:209
+                    '/work/flow/m1000xt/runs/ci/final'…                         
+[16:43:58] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 2:16:10
+
+[16:43:58] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[16:43:58] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
+[16:43:58] WARNING  [OpenROAD.DetailedRouting] [GRT-0243] Unable to  flow.py:701
+                    repair antennas on net with diodes. (and 1                  
+                    similar warnings)                                           
