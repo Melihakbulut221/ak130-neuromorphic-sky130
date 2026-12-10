@@ -1,46 +1,46 @@
-Thu Dec 10 12:23:22 UTC 2026
+Thu Dec 10 12:51:19 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 4118385.                          
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 1717039.                         
-[INFO DRT-0033] via shape region query size = 936535.                           
-[INFO DRT-0033] met2 shape region query size = 566840.                          
-[INFO DRT-0033] via2 shape region query size = 749228.                          
-[INFO DRT-0033] met3 shape region query size = 563571.                          
-[INFO DRT-0033] via3 shape region query size = 749228.                          
-[INFO DRT-0033] met4 shape region query size = 213259.                          
-[INFO DRT-0033] via4 shape region query size = 19168.                           
-[INFO DRT-0033] met5 shape region query size = 20342.                           
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0076]   Complete 4000 pins.                                           
-[INFO DRT-0076]   Complete 5000 pins.                                           
-[INFO DRT-0076]   Complete 6000 pins.                                           
-[INFO DRT-0076]   Complete 7000 pins.                                           
-[INFO DRT-0078]   Complete 7136 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0079]   Complete 300 unique inst patterns.                            
-[INFO DRT-0079]   Complete 400 unique inst patterns.                            
-[INFO DRT-0081]   Complete 429 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
+[INFO GPL-0007] Movable instances:               11543                          
+[INFO GPL-0008] Fixed instances:                697035                          
+[INFO GPL-0009] Dummy instances:                 33072                          
+[INFO GPL-0010] Number of nets:                  12889                          
+[INFO GPL-0011] Number of pins:                  51330                          
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 14700.000 10900.000 ) um         
+[INFO GPL-0013] Core BBox: (  5.520 10.880 ) ( 14693.780 10798.400 ) um         
+[INFO GPL-0016] Core area:                  158449898.515 um^2                  
+[INFO GPL-0014] Region name: top-level.                                         
+[INFO GPL-0015] Region area:                158449898.515 um^2                  
+[INFO GPL-0017] Fixed instances area:       113545103.757 um^2                  
+[INFO GPL-0018] Movable instances area:     159633.390 um^2                     
+[INFO GPL-0019] Utilization:                     0.355 %                        
+[INFO GPL-0020] Standard cells area:        159633.390 um^2                     
+[INFO GPL-0021] Large instances area:            0.000 um^2                     
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.              
+[INFO GPL-0051] Source of initial instance position counters:                   
+        Odb location = 0        Core center = 11543     Region center = 0       
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
+[INFO GPL-0023] Placement target density:       0.2000                          
+[INFO GPL-0024] Movable insts average area:     13.829 um^2                     
+[INFO GPL-0025] Ideal bin area:                 69.147 um^2                     
+[INFO GPL-0026] Ideal bin count:               2291484                          
+[INFO GPL-0027] Total bin area:             158449898.515 um^2                  
+[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
+[INFO GPL-0029] Bin size (W * H):      14.344 * 10.535 um                       
+[INFO GPL-0030] Number of bins:                1048576                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.9880 |  1.271287e+07 |   +0.00% |  1.11e-15 |                   
+       10 |   0.9593 |  1.177424e+07 |   -7.38% |  1.80e-15 |                   
+       20 |   0.9472 |  1.169366e+07 |   -0.68% |  2.93e-15 |                   
+       30 |   0.9360 |  1.170140e+07 |   +0.07% |  4.77e-15 |                   
+       40 |   0.9375 |  1.171564e+07 |   +0.12% |  7.75e-15 |                   
+       50 |   0.9375 |  1.173311e+07 |   +0.15% |  1.26e-14 |                   
+       60 |   0.9395 |  1.175094e+07 |   +0.15% |  2.05e-14 |                   
+       70 |   0.9335 |  1.176399e+07 |   +0.11% |  3.33e-14 |                   
+       80 |   0.9325 |  1.176758e+07 |   +0.03% |  5.43e-14 |                   
