@@ -1,32 +1,38 @@
-Thu Dec 10 12:54:41 UTC 2026
+Thu Dec 10 12:58:03 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…                    
-[12:54:32] WARNING  [STA-1140]                                   openroad.py:314
-                    /pdk/ciel/sky130/versions/8afc8346a57fe1ab79                
-                    34ba5a6056ea8b43078e71/sky130A/libs.ref/sky1                
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
+  Clock inverter                           67     960.92                        
+  Sequential cell                        2122   45293.44                        
+  Multi-Input combinational cell         9222  101612.45                        
+  Total                                724319 105120321.65                      
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
+Writing netlist to                                                              
+'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.nl.v'…                  
+Writing powered netlist to                                                      
+'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.pnl.v'…                 
+Writing layout to '/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.def'… 
+Writing timing constraints to                                                   
+'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.sdc'…                   
+─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
+[12:58:01] VERBOSE  Running 'OpenROAD.STAMidPNR-1' at               step.py:1138
+                    'runs/ci/36-openroad-stamidpnr-1'…                          
+[12:58:01] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/36-openroad-stamidpnr-1/openroad-stami             
+                    dpnr-1.log'…                                                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[12:54:33] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_ff_n40C_1v95.lib'…                       
-[12:54:33] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xt/macro/ak_tile__nom_ff_n40                
-                    C_1v95.lib line 1, library ak_tile already                  
-                    exists.                                                     
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
 Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…       
+'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
 Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
@@ -38,9 +44,3 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO] Setting clock transition to:                                             
 0.1499999999999999944488848768742172978818416595458984375                       
 [INFO] Setting timing derate to: 5.0%                                           
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 1500.0 -slew_margin 20.0 -cap_margin  
-20.0                                                                            
-[12:54:39] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
-                    increases wire delays.                                      
