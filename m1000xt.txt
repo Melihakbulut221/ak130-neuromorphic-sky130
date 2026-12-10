@@ -1,46 +1,46 @@
-Thu Dec 10 17:35:54 UTC 2026
-error.log
+Thu Dec 10 17:37:50 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-_20013_/D                                                                       
-     6090 |     249 |    2379 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6100 |     249 |    2389 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6110 |     249 |    2401 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6120 |     249 |    2412 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6130 |     249 |    2422 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6140 |     249 |    2434 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6150 |     249 |    2443 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6160 |     249 |    2453 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-     6170 |     249 |    2463 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
-    final |     249 |    2466 |            0 |    +0.1% |   0.342 |   0.000 |   
-_20013_/D                                                                       
---------------------------------------------------------------------------------
-------                                                                          
-[17:35:41] WARNING  [RSZ-0064] Unable to repair all hold checks  openroad.py:314
-                    within margin.                                              
-[INFO RSZ-0032] Inserted 2466 hold buffers.                                     
-+ detailed_placement -max_displacement  2000 1000                               
-Placement Analysis                                                              
----------------------------------                                               
-total displacement     160702.2 u                                               
-average displacement        0.2 u                                               
-max displacement          944.9 u                                               
-original HPWL        17483822.8 u                                               
-legalized HPWL       17634191.5 u                                               
-delta HPWL                    1 %                                               
-                                                                                
-[INFO DPL-0020] Mirrored 20569 instances                                        
-[INFO DPL-0021] HPWL before          17634191.5 u                               
-[INFO DPL-0022] HPWL after           17578546.6 u                               
-[INFO DPL-0023] HPWL delta               -0.3 %                                 
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009802                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 784           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8972          │
+│ sky130_fd_sc_hd__buf_2                                       │ 311           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3270          │
+│ sky130_fd_sc_hd__buf_6                                       │ 136           │
+│ sky130_fd_sc_hd__buf_8                                       │ 416           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 621           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 454           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16239         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5670          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 382           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[16:59:17] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[16:59:17] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
