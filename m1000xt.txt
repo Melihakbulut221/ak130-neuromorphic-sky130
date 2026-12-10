@@ -1,46 +1,46 @@
-Thu Dec 10 17:10:52 UTC 2026
-final
+Thu Dec 10 17:12:22 UTC 2026
+error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                                  Cells by SCL                                  
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ SCL                                             ┃ Count                      ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 13009802                   │
-└─────────────────────────────────────────────────┴────────────────────────────┘
-                             Buffers by Cell Master                             
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
-┃ Buffer                                                       ┃ Count         ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd__buf_1                                       │ 784           │
-│ sky130_fd_sc_hd__buf_12                                      │ 8972          │
-│ sky130_fd_sc_hd__buf_2                                       │ 311           │
-│ sky130_fd_sc_hd__buf_4                                       │ 3270          │
-│ sky130_fd_sc_hd__buf_6                                       │ 136           │
-│ sky130_fd_sc_hd__buf_8                                       │ 416           │
-│ sky130_fd_sc_hd__clkbuf_1                                    │ 621           │
-│ sky130_fd_sc_hd__clkbuf_16                                   │ 454           │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 16239         │
-│ sky130_fd_sc_hd__clkbuf_4                                    │ 5670          │
-│ sky130_fd_sc_hd__clkbuf_8                                    │ 382           │
-└──────────────────────────────────────────────────────────────┴───────────────┘
-───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[16:59:17] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
-                    'runs/ci/55-openroad-rcx'…                                  
-[16:59:17] INFO     Running RCX for corners matching nom_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /min/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+     1000 |     +0.0% |     151 |     420 |           157 |     11968           
+     2000 |     +0.0% |     151 |    1956 |           669 |     10968           
+     3000 |     +0.0% |     187 |    2486 |           734 |      9968           
+     4000 |     +0.0% |     250 |    2702 |           816 |      8968           
+     5000 |     +0.1% |     445 |    5311 |          1071 |      7968           
+     6000 |     +0.1% |     580 |    5931 |          1241 |      6968           
+     7000 |     +0.1% |     717 |    6467 |          1413 |      5968           
+     8000 |     +0.1% |     774 |    6808 |          1501 |      4968           
+     9000 |     +0.1% |     833 |    8176 |          1681 |      3968           
+    10000 |     +0.2% |     947 |   11004 |          1822 |      2968           
+    11000 |     +0.2% |     974 |   14522 |          2435 |      1968           
+    12000 |     +0.2% |    1011 |   14791 |          2533 |       968           
+    final |     +0.2% |    1057 |   15036 |          2584 |         0           
+---------------------------------------------------------------------           
+[INFO RSZ-0034] Found 2492 slew violations.                                     
+[INFO RSZ-0035] Found 412 fanout violations.                                    
+[INFO RSZ-0036] Found 1945 capacitance violations.                              
+[INFO RSZ-0037] Found 1959 long wires.                                          
+[INFO RSZ-0039] Resized 1057 instances.                                         
+[INFO RSZ-0038] Inserted 15036 buffers in 2584 nets.                            
+[INFO RSZ-0042] Inserted 3 tie sky130_fd_sc_hd__conb_1 instances.               
+[17:12:07] WARNING  [RSZ-0020] found 2 floating nets.            openroad.py:314
+ VGND                                                                           
+ VPWR                                                                           
++ detailed_placement -max_displacement  2000 1000                               
+Placement Analysis                                                              
+---------------------------------                                               
+total displacement    2420612.7 u                                               
+average displacement        3.3 u                                               
+max displacement         1102.3 u                                               
+original HPWL        15085391.6 u                                               
+legalized HPWL       17117623.6 u                                               
+delta HPWL                   13 %                                               
+                                                                                
+[INFO DPL-0020] Mirrored 11897 instances                                        
+[INFO DPL-0021] HPWL before          17117623.6 u                               
+[INFO DPL-0022] HPWL after           17072782.1 u                               
+[INFO DPL-0023] HPWL delta               -0.3 %                                 
+Setting global connections for newly added cells…                               
+[INFO] Setting global connections...                                            
