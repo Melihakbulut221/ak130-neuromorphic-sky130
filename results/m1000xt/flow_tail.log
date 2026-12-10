@@ -1,300 +1,300 @@
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 21840 connections made, 0 conflicts skipped.                    
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Buffer                                   55     291.53                        
-  Clock buffer                            560    8469.37                        
-  Timing Repair Buffer                  36767  351652.26                        
-  Inverter                                144     570.55                        
-  Clock inverter                           79    1151.10                        
-  Sequential cell                        2122   45328.47                        
-  Multi-Input combinational cell         9222  101723.81                        
-  Total                                745984 105251788.99                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'… 
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…   
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…   
-────────────────────── Diodes on Ports Protection Routine ──────────────────────
-[19:00:38] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
-                    'runs/ci/42-odb-diodesonports'…                             
-[19:00:38] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-[19:00:38] INFO     Gating variable for step                   sequential.py:362
-                    'Odb.HeuristicDiodeInsertion' set to                        
-                    'False'- the step will be skipped.                          
-[19:00:38] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[19:00:38] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
-                    'runs/ci/43-openroad-repairantennas'…                       
-─────────────────────────────── Diode Insertion ────────────────────────────────
-[19:00:38] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
-                    'runs/ci/43-openroad-repairantennas/1-openroad-             
-                    diodeinsertion'…                                            
-[19:00:38] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-openroad-repairantennas/1-openroad-             
-                    diodeinsertion/openroad-diodeinsertion.log'…                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
--allow_congestion                                                               
-[INFO GRT-0012] Found 5354 antenna violations.                                  
-[INFO GRT-0302] Inserted 5617 jumpers for 4993 nets.                            
-[INFO GRT-0012] Found 708 antenna violations.                                   
-[19:02:18] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 3317 diodes.                                           
-[INFO GRT-0012] Found 1451 antenna violations.                                  
-[INFO GRT-0302] Inserted 1307 jumpers for 1181 nets.                            
-[INFO GRT-0012] Found 404 antenna violations.                                   
-[19:03:32] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 1956 diodes.                                           
-[INFO GRT-0012] Found 56 antenna violations.                                    
-[INFO GRT-0302] Inserted 56 jumpers for 46 nets.                                
-[INFO GRT-0012] Found 14 antenna violations.                                    
-[INFO GRT-0015] Inserted 88 diodes.                                             
-[INFO GRT-0012] Found 3 antenna violations.                                     
-[INFO GRT-0302] Inserted 2 jumpers for 2 nets.                                  
-[INFO GRT-0012] Found 1 antenna violations.                                     
-[INFO GRT-0015] Inserted 1 diodes.                                              
-[INFO GRT-0012] Found 0 antenna violations.                                     
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
-.*u_sram.* matched with u_ram.u_sram0_15114                                     
-.*u_sram.* matched with u_ram.u_sram1_15115                                     
-.*u_sram.* matched with u_ram.u_sram0                                           
-.*u_sram.* matched with u_ram.u_sram1                                           
-.*u_tile matched with g_node\[0\].u_tile                                        
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 21448 connections made, 0 conflicts skipped.                    
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Antenna cell                           5362   13417.87                        
-  Buffer                                   55     291.53                        
-  Clock buffer                            560    8469.37                        
-  Timing Repair Buffer                  36767  351652.26                        
-  Inverter                                144     570.55                        
-  Clock inverter                           79    1151.10                        
-  Sequential cell                        2122   45328.47                        
-  Multi-Input combinational cell         9222  101723.81                        
-  Total                                751346 105265206.86                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.odb'…                                                              
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.def'…                                                              
-──────────────────────────────── Check Antennas ────────────────────────────────
-[19:04:13] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
-                    'runs/ci/43-openroad-repairantennas/2-openroad-             
-                    checkantennas'…                                             
-[19:04:13] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-openroad-repairantennas/2-openroad-             
-                    checkantennas/openroad-checkantennas.log'…                  
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.odb'…                                                              
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[19:04:49] INFO     Gating variable for step                   sequential.py:362
-                    'OpenROAD.ResizerTimingPostGRT' set to                      
-                    'False'- the step will be skipped.                          
-[19:04:49] INFO     Skipping step 'Resizer Timing              sequential.py:370
-                    Optimizations (Post-Global Routing)'…                       
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[19:04:49] VERBOSE  Running 'OpenROAD.STAMidPNR-3' at               step.py:1138
-                    'runs/ci/44-openroad-stamidpnr-3'…                          
-[19:04:49] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/44-openroad-stamidpnr-3/openroad-stami             
-                    dpnr-3.log'…                                                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.odb'…                                                              
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[19:05:18] INFO     Skipping step 'Detailed Routing'…          sequential.py:370
-[19:05:18] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
-[19:05:18] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[19:05:18] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
-[19:05:18] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
-[19:05:18] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
-[19:05:18] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
-[19:05:18] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
-                    Checker'…                                                   
-[19:05:18] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
-[19:05:18] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
-                    Tables'…                                                    
-[19:05:18] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
-                    Extraction'…                                                
-[19:05:18] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
-[19:05:18] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
-[19:05:18] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
-[19:05:18] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
-                    (KLayout)'…                                                 
-[19:05:18] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
-[19:05:18] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[19:05:18] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
-                    Pins in The Generated Design LEF view'…                     
-[19:05:18] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
-[19:05:18] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
-[19:05:18] INFO     Skipping step 'DRC'…                       sequential.py:370
-[19:05:18] INFO     Skipping step 'Design Rule Check           sequential.py:370
-                    (KLayout)'…                                                 
-[19:05:18] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
-[19:05:18] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
-[19:05:18] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[19:05:18] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[19:05:18] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[19:05:18] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[19:05:18] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
-                    to 'False'- the step will be skipped.                       
-[19:05:18] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[19:05:18] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
-                    Checker'…                                                   
-[19:05:18] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
-                    Checker'…                                                   
-[19:05:18] INFO     Skipping step 'Max Slew Violations         sequential.py:370
-                    Checker'…                                                   
-[19:05:18] INFO     Skipping step 'Max Cap Violations          sequential.py:370
-                    Checker'…                                                   
-[19:05:18] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[19:05:18] INFO     Saving views to                                 state.py:209
-                    '/work/flow/m1000xt/runs/ci/final'…                         
-[19:05:18] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 2:01:56
-
-[19:05:18] WARNING  The following warnings were generated by the     flow.py:699
-                    flow:                                                       
-[19:05:18] WARNING  [Checker.LintWarnings] 527 Lint warnings found.  flow.py:701
-[19:05:18] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
-                    defined. Using generic fallback SDC for OpenROAD            
-                    PnR steps.                                                  
-[19:05:18] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
-                    not defined. Using generic fallback SDC for                 
-                    OpenROAD PnR steps.                                         
-[19:05:18] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
-                    'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
-                    input pin(s) without antenna gate information.              
-                    They might not be connected to a gate. (and 2               
-                    similar warnings)                                           
-[19:05:18] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
-                    inserted between met4 and met5 at (474.3400,                
-                    10600.4500) - (475.9400, 10601.0500) on VGND                
-                    (and 482 similar warnings)                                  
-[19:05:18] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
-                    has a large fanout of 2147 terminals.                       
-[19:05:18] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
-                    12_8_TT_1p8V_25C.lib line 1, library                        
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
-                    b already exists. (and 87 similar warnings)                 
-[19:05:18] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0065] max    flow.py:701
-                    wire length less than 5977u increases wire                  
-                    delays. (and 2 similar warnings)                            
-[19:05:18] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
-                    2 floating nets.                                            
-[19:05:18] WARNING  [OpenROAD.ResizerTimingPostCTS] [RSZ-0064]       flow.py:701
-                    Unable to repair all hold checks within margin.             
-[19:05:18] WARNING  [OpenROAD.GlobalRouting] [GRT-0115] Global       flow.py:701
-                    routing finished with congestion. Check the                 
-                    congestion regions in the DRC Viewer. (and 2                
-                    similar warnings)                                           
-[19:05:18] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
-                    Missing route to pin fanout14145/A in net                   
-                    _00000_. (and 1000 similar warnings)                        
-[19:05:18] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
-                    repair antennas on net with diodes. (and 1                  
-                    similar warnings)                                           
+[16:57:50] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/54-odb-cellfrequencytables/odb-cellfre             
+                    quencytables.log'…                                          
+                                Cells by Master                                 
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Cell                                                       ┃ Count           ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ ak_tile                                                    │ 20              │
+│ sky130_fd_sc_hd__a2111o_2                                  │ 9               │
+│ sky130_fd_sc_hd__a211o_2                                   │ 172             │
+│ sky130_fd_sc_hd__a211o_4                                   │ 17              │
+│ sky130_fd_sc_hd__a211oi_2                                  │ 5               │
+│ sky130_fd_sc_hd__a211oi_4                                  │ 1               │
+│ sky130_fd_sc_hd__a21bo_2                                   │ 16              │
+│ sky130_fd_sc_hd__a21boi_2                                  │ 2               │
+│ sky130_fd_sc_hd__a21o_2                                    │ 360             │
+│ sky130_fd_sc_hd__a21o_4                                    │ 23              │
+│ sky130_fd_sc_hd__a21oi_2                                   │ 202             │
+│ sky130_fd_sc_hd__a21oi_4                                   │ 7               │
+│ sky130_fd_sc_hd__a221o_2                                   │ 646             │
+│ sky130_fd_sc_hd__a221o_4                                   │ 49              │
+│ sky130_fd_sc_hd__a221oi_4                                  │ 2               │
+│ sky130_fd_sc_hd__a22o_2                                    │ 699             │
+│ sky130_fd_sc_hd__a22o_4                                    │ 123             │
+│ sky130_fd_sc_hd__a22oi_2                                   │ 12              │
+│ sky130_fd_sc_hd__a2bb2o_2                                  │ 25              │
+│ sky130_fd_sc_hd__a311o_2                                   │ 22              │
+│ sky130_fd_sc_hd__a31o_2                                    │ 176             │
+│ sky130_fd_sc_hd__a31o_4                                    │ 11              │
+│ sky130_fd_sc_hd__a31oi_2                                   │ 4               │
+│ sky130_fd_sc_hd__a31oi_4                                   │ 1               │
+│ sky130_fd_sc_hd__a32o_2                                    │ 66              │
+│ sky130_fd_sc_hd__a41o_2                                    │ 11              │
+│ sky130_fd_sc_hd__a41o_4                                    │ 2               │
+│ sky130_fd_sc_hd__and2_2                                    │ 285             │
+│ sky130_fd_sc_hd__and2_4                                    │ 5               │
+│ sky130_fd_sc_hd__and2b_2                                   │ 71              │
+│ sky130_fd_sc_hd__and2b_4                                   │ 5               │
+│ sky130_fd_sc_hd__and3_2                                    │ 185             │
+│ sky130_fd_sc_hd__and3_4                                    │ 21              │
+│ sky130_fd_sc_hd__and3b_2                                   │ 29              │
+│ sky130_fd_sc_hd__and3b_4                                   │ 4               │
+│ sky130_fd_sc_hd__and4_2                                    │ 54              │
+│ sky130_fd_sc_hd__and4_4                                    │ 1               │
+│ sky130_fd_sc_hd__and4b_2                                   │ 14              │
+│ sky130_fd_sc_hd__and4b_4                                   │ 1               │
+│ sky130_fd_sc_hd__and4bb_2                                  │ 13              │
+│ sky130_fd_sc_hd__buf_1                                     │ 784             │
+│ sky130_fd_sc_hd__buf_12                                    │ 8972            │
+│ sky130_fd_sc_hd__buf_2                                     │ 311             │
+│ sky130_fd_sc_hd__buf_4                                     │ 3270            │
+│ sky130_fd_sc_hd__buf_6                                     │ 136             │
+│ sky130_fd_sc_hd__buf_8                                     │ 416             │
+│ sky130_fd_sc_hd__bufinv_16                                 │ 16              │
+│ sky130_fd_sc_hd__clkbuf_1                                  │ 621             │
+│ sky130_fd_sc_hd__clkbuf_16                                 │ 454             │
+│ sky130_fd_sc_hd__clkbuf_2                                  │ 16239           │
+│ sky130_fd_sc_hd__clkbuf_4                                  │ 5670            │
+│ sky130_fd_sc_hd__clkbuf_8                                  │ 382             │
+│ sky130_fd_sc_hd__clkinv_16                                 │ 5               │
+│ sky130_fd_sc_hd__clkinv_2                                  │ 17              │
+│ sky130_fd_sc_hd__clkinv_4                                  │ 8               │
+│ sky130_fd_sc_hd__clkinv_8                                  │ 1               │
+│ sky130_fd_sc_hd__clkinvlp_4                                │ 11              │
+│ sky130_fd_sc_hd__conb_1                                    │ 3               │
+│ sky130_fd_sc_hd__decap_3                                   │ 11631062        │
+│ sky130_fd_sc_hd__dfstp_2                                   │ 2               │
+│ sky130_fd_sc_hd__dfxtp_2                                   │ 2049            │
+│ sky130_fd_sc_hd__dfxtp_4                                   │ 71              │
+│ sky130_fd_sc_hd__diode_2                                   │ 7279            │
+│ sky130_fd_sc_hd__fill_1                                    │ 634962          │
+│ sky130_fd_sc_hd__fill_2                                    │ 31206           │
+│ sky130_fd_sc_hd__inv_2                                     │ 139             │
+│ sky130_fd_sc_hd__inv_4                                     │ 3               │
+│ sky130_fd_sc_hd__inv_6                                     │ 7               │
+│ sky130_fd_sc_hd__inv_8                                     │ 4               │
+│ sky130_fd_sc_hd__mux2_1                                    │ 1601            │
+│ sky130_fd_sc_hd__mux2_2                                    │ 6               │
+│ sky130_fd_sc_hd__mux2_4                                    │ 44              │
+│ sky130_fd_sc_hd__mux2_8                                    │ 116             │
+│ sky130_fd_sc_hd__mux4_2                                    │ 570             │
+│ sky130_fd_sc_hd__nand2_2                                   │ 306             │
+│ sky130_fd_sc_hd__nand2_4                                   │ 1               │
+│ sky130_fd_sc_hd__nand2_8                                   │ 3               │
+│ sky130_fd_sc_hd__nand2b_2                                  │ 28              │
+│ sky130_fd_sc_hd__nand2b_4                                  │ 3               │
+│ sky130_fd_sc_hd__nand3_2                                   │ 15              │
+│ sky130_fd_sc_hd__nand3_4                                   │ 1               │
+│ sky130_fd_sc_hd__nand3b_2                                  │ 2               │
+│ sky130_fd_sc_hd__nand4_2                                   │ 5               │
+│ sky130_fd_sc_hd__nand4_4                                   │ 3               │
+│ sky130_fd_sc_hd__nand4b_2                                  │ 2               │
+│ sky130_fd_sc_hd__nor2_1                                    │ 4               │
+│ sky130_fd_sc_hd__nor2_2                                    │ 332             │
+│ sky130_fd_sc_hd__nor2_4                                    │ 31              │
+│ sky130_fd_sc_hd__nor3_2                                    │ 31              │
+│ sky130_fd_sc_hd__nor3_4                                    │ 3               │
+│ sky130_fd_sc_hd__nor3b_2                                   │ 12              │
+│ sky130_fd_sc_hd__nor3b_4                                   │ 1               │
+│ sky130_fd_sc_hd__nor4_1                                    │ 1               │
+│ sky130_fd_sc_hd__nor4_2                                    │ 8               │
+│ sky130_fd_sc_hd__nor4_4                                    │ 35              │
+│ sky130_fd_sc_hd__nor4b_2                                   │ 6               │
+│ sky130_fd_sc_hd__nor4b_4                                   │ 3               │
+│ sky130_fd_sc_hd__o2111a_2                                  │ 4               │
+│ sky130_fd_sc_hd__o211a_1                                   │ 2               │
+│ sky130_fd_sc_hd__o211a_2                                   │ 379             │
+│ sky130_fd_sc_hd__o211a_4                                   │ 10              │
+│ sky130_fd_sc_hd__o211ai_2                                  │ 11              │
+│ sky130_fd_sc_hd__o211ai_4                                  │ 1               │
+│ sky130_fd_sc_hd__o21a_2                                    │ 221             │
+│ sky130_fd_sc_hd__o21a_4                                    │ 79              │
+│ sky130_fd_sc_hd__o21ai_2                                   │ 127             │
+│ sky130_fd_sc_hd__o21ba_2                                   │ 25              │
+│ sky130_fd_sc_hd__o21bai_2                                  │ 2               │
+│ sky130_fd_sc_hd__o21bai_4                                  │ 1               │
+│ sky130_fd_sc_hd__o221a_2                                   │ 84              │
+│ sky130_fd_sc_hd__o221a_4                                   │ 38              │
+│ sky130_fd_sc_hd__o221ai_2                                  │ 1               │
+│ sky130_fd_sc_hd__o22a_2                                    │ 140             │
+│ sky130_fd_sc_hd__o22a_4                                    │ 122             │
+│ sky130_fd_sc_hd__o22ai_2                                   │ 2               │
+│ sky130_fd_sc_hd__o2bb2a_2                                  │ 29              │
+│ sky130_fd_sc_hd__o2bb2a_4                                  │ 9               │
+│ sky130_fd_sc_hd__o311a_2                                   │ 56              │
+│ sky130_fd_sc_hd__o311ai_2                                  │ 1               │
+│ sky130_fd_sc_hd__o31a_2                                    │ 32              │
+│ sky130_fd_sc_hd__o31a_4                                    │ 1               │
+│ sky130_fd_sc_hd__o31ai_1                                   │ 1               │
+│ sky130_fd_sc_hd__o31ai_2                                   │ 7               │
+│ sky130_fd_sc_hd__o31ai_4                                   │ 2               │
+│ sky130_fd_sc_hd__o32a_2                                    │ 10              │
+│ sky130_fd_sc_hd__o32a_4                                    │ 1               │
+│ sky130_fd_sc_hd__o41a_2                                    │ 11              │
+│ sky130_fd_sc_hd__o41ai_2                                   │ 1               │
+│ sky130_fd_sc_hd__or2_2                                     │ 721             │
+│ sky130_fd_sc_hd__or2_4                                     │ 23              │
+│ sky130_fd_sc_hd__or3_2                                     │ 245             │
+│ sky130_fd_sc_hd__or3_4                                     │ 105             │
+│ sky130_fd_sc_hd__or3b_2                                    │ 28              │
+│ sky130_fd_sc_hd__or4_1                                     │ 1               │
+│ sky130_fd_sc_hd__or4_2                                     │ 49              │
+│ sky130_fd_sc_hd__or4_4                                     │ 1               │
+│ sky130_fd_sc_hd__or4b_2                                    │ 13              │
+│ sky130_fd_sc_hd__or4b_4                                    │ 3               │
+│ sky130_fd_sc_hd__or4bb_1                                   │ 1               │
+│ sky130_fd_sc_hd__or4bb_2                                   │ 3               │
+│ sky130_fd_sc_hd__tapvpwrvgnd_1                             │ 656483          │
+│ sky130_fd_sc_hd__xnor2_2                                   │ 57              │
+│ sky130_fd_sc_hd__xor2_2                                    │ 35              │
+│ sky130_sram_2kbyte_1rw1r_32x512_8                          │ 2               │
+└────────────────────────────────────────────────────────────┴─────────────────┘
+                               Cells by Function                                
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┓
+┃ Cell Function                                            ┃ Count             ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__a2111o                                  │ 9                 │
+│ sky130_fd_sc_hd__a211o                                   │ 189               │
+│ sky130_fd_sc_hd__a211oi                                  │ 6                 │
+│ sky130_fd_sc_hd__a21bo                                   │ 16                │
+│ sky130_fd_sc_hd__a21boi                                  │ 2                 │
+│ sky130_fd_sc_hd__a21o                                    │ 383               │
+│ sky130_fd_sc_hd__a21oi                                   │ 209               │
+│ sky130_fd_sc_hd__a221o                                   │ 695               │
+│ sky130_fd_sc_hd__a221oi                                  │ 2                 │
+│ sky130_fd_sc_hd__a22o                                    │ 822               │
+│ sky130_fd_sc_hd__a22oi                                   │ 12                │
+│ sky130_fd_sc_hd__a2bb2o                                  │ 25                │
+│ sky130_fd_sc_hd__a311o                                   │ 22                │
+│ sky130_fd_sc_hd__a31o                                    │ 187               │
+│ sky130_fd_sc_hd__a31oi                                   │ 5                 │
+│ sky130_fd_sc_hd__a32o                                    │ 66                │
+│ sky130_fd_sc_hd__a41o                                    │ 13                │
+│ sky130_fd_sc_hd__and2                                    │ 290               │
+│ sky130_fd_sc_hd__and2b                                   │ 76                │
+│ sky130_fd_sc_hd__and3                                    │ 206               │
+│ sky130_fd_sc_hd__and3b                                   │ 33                │
+│ sky130_fd_sc_hd__and4                                    │ 55                │
+│ sky130_fd_sc_hd__and4b                                   │ 15                │
+│ sky130_fd_sc_hd__and4bb                                  │ 13                │
+│ sky130_fd_sc_hd__buf                                     │ 13889             │
+│ sky130_fd_sc_hd__bufinv                                  │ 16                │
+│ sky130_fd_sc_hd__clkbuf                                  │ 23366             │
+│ sky130_fd_sc_hd__clkinv                                  │ 31                │
+│ sky130_fd_sc_hd__clkinvlp                                │ 11                │
+│ sky130_fd_sc_hd__conb                                    │ 3                 │
+│ sky130_fd_sc_hd__decap                                   │ 11631062          │
+│ sky130_fd_sc_hd__dfstp                                   │ 2                 │
+│ sky130_fd_sc_hd__dfxtp                                   │ 2120              │
+│ sky130_fd_sc_hd__diode                                   │ 7279              │
+│ sky130_fd_sc_hd__fill                                    │ 666168            │
+│ sky130_fd_sc_hd__inv                                     │ 153               │
+│ sky130_fd_sc_hd__mux2                                    │ 1767              │
+│ sky130_fd_sc_hd__mux4                                    │ 570               │
+│ sky130_fd_sc_hd__nand2                                   │ 310               │
+│ sky130_fd_sc_hd__nand2b                                  │ 31                │
+│ sky130_fd_sc_hd__nand3                                   │ 16                │
+│ sky130_fd_sc_hd__nand3b                                  │ 2                 │
+│ sky130_fd_sc_hd__nand4                                   │ 8                 │
+│ sky130_fd_sc_hd__nand4b                                  │ 2                 │
+│ sky130_fd_sc_hd__nor2                                    │ 367               │
+│ sky130_fd_sc_hd__nor3                                    │ 34                │
+│ sky130_fd_sc_hd__nor3b                                   │ 13                │
+│ sky130_fd_sc_hd__nor4                                    │ 44                │
+│ sky130_fd_sc_hd__nor4b                                   │ 9                 │
+│ sky130_fd_sc_hd__o2111a                                  │ 4                 │
+│ sky130_fd_sc_hd__o211a                                   │ 391               │
+│ sky130_fd_sc_hd__o211ai                                  │ 12                │
+│ sky130_fd_sc_hd__o21a                                    │ 300               │
+│ sky130_fd_sc_hd__o21ai                                   │ 127               │
+│ sky130_fd_sc_hd__o21ba                                   │ 25                │
+│ sky130_fd_sc_hd__o21bai                                  │ 3                 │
+│ sky130_fd_sc_hd__o221a                                   │ 122               │
+│ sky130_fd_sc_hd__o221ai                                  │ 1                 │
+│ sky130_fd_sc_hd__o22a                                    │ 262               │
+│ sky130_fd_sc_hd__o22ai                                   │ 2                 │
+│ sky130_fd_sc_hd__o2bb2a                                  │ 38                │
+│ sky130_fd_sc_hd__o311a                                   │ 56                │
+│ sky130_fd_sc_hd__o311ai                                  │ 1                 │
+│ sky130_fd_sc_hd__o31a                                    │ 33                │
+│ sky130_fd_sc_hd__o31ai                                   │ 10                │
+│ sky130_fd_sc_hd__o32a                                    │ 11                │
+│ sky130_fd_sc_hd__o41a                                    │ 11                │
+│ sky130_fd_sc_hd__o41ai                                   │ 1                 │
+│ sky130_fd_sc_hd__or2                                     │ 744               │
+│ sky130_fd_sc_hd__or3                                     │ 350               │
+│ sky130_fd_sc_hd__or3b                                    │ 28                │
+│ sky130_fd_sc_hd__or4                                     │ 51                │
+│ sky130_fd_sc_hd__or4b                                    │ 16                │
+│ sky130_fd_sc_hd__or4bb                                   │ 4                 │
+│ sky130_fd_sc_hd__tapvpwrvgnd                             │ 656483            │
+│ sky130_fd_sc_hd__xnor2                                   │ 57                │
+│ sky130_fd_sc_hd__xor2                                    │ 35                │
+└──────────────────────────────────────────────────────────┴───────────────────┘
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009802                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 784           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8972          │
+│ sky130_fd_sc_hd__buf_2                                       │ 311           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3270          │
+│ sky130_fd_sc_hd__buf_6                                       │ 136           │
+│ sky130_fd_sc_hd__buf_8                                       │ 416           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 621           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 454           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16239         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5670          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 382           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[16:59:17] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[16:59:17] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+[19:10:22] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
+[19:18:17] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
+[19:18:18] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
+────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
+[19:18:19] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
+                    'runs/ci/56-openroad-stapostpnr'…                           
+[19:18:19] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
+                    0/sta.log'…                                                 
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
+                    5/sta.log'…                                                 
