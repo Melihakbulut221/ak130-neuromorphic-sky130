@@ -1,46 +1,46 @@
-Thu Dec 10 19:35:53 UTC 2026
+Thu Dec 10 19:38:55 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /min/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
-[19:10:22] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-[19:18:17] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[19:18:18] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[19:18:19] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/56-openroad-stapostpnr'…                           
-[19:18:19] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
+Metal Spacing        0    611      0    454      0     90      1                
+Min Hole             0      1      0      1      0      0      0                
+Recheck              0     11      0      2      0      0      0                
+Short                0   2916      2   1198      1    147     12                
+[INFO DRT-0267] cpu time = 00:19:07, elapsed time = 00:05:49, memory = 4323.03  
+(MB), peak = 4448.32 (MB)                                                       
+Total wire length = 19530893 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7628500 um.                                   
+Total wire length on LAYER met2 = 7560979 um.                                   
+Total wire length on LAYER met3 = 2596680 um.                                   
+Total wire length on LAYER met4 = 1606849 um.                                   
+Total wire length on LAYER met5 = 137884 um.                                    
+Total number of vias = 376857.                                                  
+Up-via summary (total 376857):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    128439                                                       
+           met1    189263                                                       
+           met2     42261                                                       
+           met3     14609                                                       
+           met4      2285                                                       
+-------------------------                                                       
+               376857                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 4th optimization iteration.                               
+    Completing 10% with 5456 violations.                                        
+    elapsed time = 00:00:00, memory = 4323.03 (MB).                             
+    Completing 20% with 4835 violations.                                        
+    elapsed time = 00:00:20, memory = 4323.03 (MB).                             
+    Completing 30% with 4831 violations.                                        
+    elapsed time = 00:00:21, memory = 4323.03 (MB).                             
+    Completing 40% with 4324 violations.                                        
+    elapsed time = 00:00:54, memory = 4323.03 (MB).                             
+    Completing 50% with 4309 violations.                                        
+    elapsed time = 00:00:54, memory = 4323.03 (MB).                             
+    Completing 60% with 4291 violations.                                        
+    elapsed time = 00:00:55, memory = 4323.03 (MB).                             
