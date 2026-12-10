@@ -1,13 +1,9 @@
-Thu Dec 10 02:03:11 UTC 2026
+Thu Dec 10 02:06:32 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
---------------------------------------------------------------------------------
-------------------------------                                                  
-[INFO RSZ-0059] Removed 5 buffers.                                              
-[INFO RSZ-0040] Inserted 2 buffers.                                             
 [INFO RSZ-0051] Resized 15 instances: 15 up, 0 up match, 0 down, 0 VT           
 [INFO RSZ-0043] Swapped pins on 2 instances.                                    
 + repair_timing -verbose -hold -setup_margin                                    
@@ -43,4 +39,8 @@ _22357_/D
       110 |       3 |     289 |            0 |    +0.0% |  -2.033 | -377.462 |  
 _22357_/D                                                                       
       120 |       3 |     413 |            0 |    +0.0% |  -2.033 | -346.574 |  
+_22357_/D                                                                       
+      130 |       8 |      54 |            0 |    +0.0% |  -2.014 | -328.690 |  
+_22357_/D                                                                       
+      140 |       9 |       6 |            0 |    +0.0% |  -2.014 | -320.275 |  
 _22357_/D                                                                       
