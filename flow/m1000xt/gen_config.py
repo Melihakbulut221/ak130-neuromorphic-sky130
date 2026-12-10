@@ -62,8 +62,12 @@ cfg = {
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
     # repeaters on the long wires between the tiles (without them the first sign-off had 52743 slew violations)
     "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
-    # signals stay in the channels: over a tile met1-met4 are taken and met5 holds the tile's and the top's power straps
-    "ROUTING_OBSTRUCTIONS": [["met5", v["location"][0], v["location"][1], v["location"][0] + NW, v["location"][1] + NH] for v in tile.values()],
+    # signals stay in the channels: over a tile met1-met4 are taken and met5 holds the tile's and the top's power straps.
+    # The tile LEF's OBS stop 6-11 um short of its edges on met1, met2 and met4; run 48547355092 squeezed wires into
+    # those slivers and left 4 met4 shorts next to the east pins, so met1/met2/met4 are blocked over the whole tile
+    # too (met2 from 1 um above the south edge: the bus pins there are met2; met3 carries the east/west pins).
+    "ROUTING_OBSTRUCTIONS": [[l, v["location"][0], v["location"][1] + dy, v["location"][0] + NW, v["location"][1] + NH]
+                             for v in tile.values() for l, dy in (("met1", 0), ("met2", 1), ("met4", 0), ("met5", 0))],
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
 }
 json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
