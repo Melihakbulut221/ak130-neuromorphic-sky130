@@ -1,31 +1,9 @@
-Thu Dec 10 16:50:38 UTC 2026
+Thu Dec 10 16:54:00 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-──────────────────────── Wire Length Threshold Checker ─────────────────────────
-[16:48:57] VERBOSE  Running 'Checker.WireLength' at                 step.py:1138
-                    'runs/ci/52-checker-wirelength'…                            
-[16:48:57] WARNING  Threshold for Threshold-surpassing long wires checker.py:108
-                    is not set. The checker will be skipped.                    
-──────────────────────────────── Fill Insertion ────────────────────────────────
-[16:48:57] VERBOSE  Running 'OpenROAD.FillInsertion' at             step.py:1138
-                    'runs/ci/53-openroad-fillinsertion'…                        
-[16:48:57] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/53-openroad-fillinsertion/openroad-fil             
-                    linsertion.log'…                                            
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/49-odb-reportdisconnectedpins/ak130_1000x.odb'…     
-Reading design constraints file at                                              
 '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
 ite-packages/librelane/scripts/base.sdc'…                                       
 [INFO] Using clock clk…                                                         
@@ -44,3 +22,25 @@ Setting global connections for newly added cells…
 .*u_sram.* matched with u_ram.u_sram1_15122                                     
 .*u_sram.* matched with u_ram.u_sram0                                           
 .*u_sram.* matched with u_ram.u_sram1                                           
+.*u_tile matched with g_node\[0\].u_tile                                        
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 49026800 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
