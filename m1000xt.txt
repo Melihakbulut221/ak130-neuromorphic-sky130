@@ -1,46 +1,46 @@
-Thu Dec 10 19:12:03 UTC 2026
+Thu Dec 10 19:12:18 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0018]   Complete 700000 insts.                                        
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 4273359.                          
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 1738523.                         
-[INFO DRT-0033] via shape region query size = 936535.                           
-[INFO DRT-0033] met2 shape region query size = 566860.                          
-[INFO DRT-0033] via2 shape region query size = 749228.                          
-[INFO DRT-0033] met3 shape region query size = 563571.                          
-[INFO DRT-0033] via3 shape region query size = 749228.                          
-[INFO DRT-0033] met4 shape region query size = 213279.                          
-[INFO DRT-0033] via4 shape region query size = 19168.                           
-[INFO DRT-0033] met5 shape region query size = 20342.                           
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0076]   Complete 4000 pins.                                           
-[INFO DRT-0076]   Complete 5000 pins.                                           
-[INFO DRT-0078]   Complete 5698 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 252 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
-[INFO DRT-0082]   Complete 30000 groups.                                        
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009802                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 784           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8972          │
+│ sky130_fd_sc_hd__buf_2                                       │ 311           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3270          │
+│ sky130_fd_sc_hd__buf_6                                       │ 136           │
+│ sky130_fd_sc_hd__buf_8                                       │ 416           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 621           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 454           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16239         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5670          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 382           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[16:59:17] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[16:59:17] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+[19:10:22] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
