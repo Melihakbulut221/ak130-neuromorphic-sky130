@@ -1,0 +1,53 @@
+{
+ "die_um": [
+  2400.0,
+  2150.0
+ ],
+ "blocks": {
+  "Processor 1": {
+   "cells": 2204,
+   "area_um2": 24524.8,
+   "color": "#2ca02c"
+  },
+  "Clock tree / buffers": {
+   "cells": 38640,
+   "area_um2": 264218.4,
+   "color": "#bcbd22"
+  },
+  "Processor 0": {
+   "cells": 2254,
+   "area_um2": 25142.9,
+   "color": "#1f77b4"
+  },
+  "Processor 3": {
+   "cells": 2569,
+   "area_um2": 27905.5,
+   "color": "#9467bd"
+  },
+  "Learning": {
+   "cells": 1399,
+   "area_um2": 16988.8,
+   "color": "#e377c2"
+  },
+  "Processor 2": {
+   "cells": 2371,
+   "area_um2": 26018.7,
+   "color": "#ff7f0e"
+  },
+  "Event mesh": {
+   "cells": 4,
+   "area_um2": 52.6,
+   "color": "#17becf"
+  },
+  "SRAM macro": {
+   "cells": 8,
+   "area_um2": 2276307.8,
+   "color": "#f2e6c8"
+  },
+  "Registers / glue": {
+   "cells": 16,
+   "area_um2": 60.1,
+   "color": "#7f7f7f"
+  }
+ }
+}
