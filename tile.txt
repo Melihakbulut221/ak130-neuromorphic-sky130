@@ -1,46 +1,46 @@
-Thu Dec 10 04:52:58 UTC 2026
+Thu Dec 10 04:56:19 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    30_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v9                
-                    5.lib line 1, library                                       
-                    sky130_fd_sc_hd__ff_n40C_1v95 already                       
-                    exists.                                                     
-Reading timing library for the 'min_ff_n40C_1v95' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[04:52:21] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading OpenROAD database at                                                    
-'/work/flow/tile/runs/ci/35-openroad-cts/ak_tile.odb'…                          
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 12.5                                            
-[INFO] Setting input delay to: 12.5                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_timing -verbose -setup -setup_margin                                   
-0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent  
-50.0                                                                            
-[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
-BufferMove CloneMove SplitLoadMove                                              
-[INFO RSZ-0098] No setup violations found                                       
-+ repair_timing -verbose -hold -setup_margin                                    
-0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.5     
--max_buffer_percent 50.0                                                        
-[INFO RSZ-0046] Found 2803 endpoints with hold violations.                      
-Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
-Endpoint                                                                        
---------------------------------------------------------------------------------
-------                                                                          
-        0 |       0 |       0 |            0 |    +0.0% |  -0.029 |  -0.121 |   
-_40316_/D                                                                       
+     3040 |       1 |    9164 |            0 |    +1.8% |   0.158 |   0.000 |   
+_42100_/D                                                                       
+     3050 |       1 |    9204 |            0 |    +1.8% |   0.159 |   0.000 |   
+_42078_/D                                                                       
+     3060 |       1 |    9244 |            0 |    +1.8% |   0.161 |   0.000 |   
+_42537_/D                                                                       
+     3070 |       1 |    9284 |            0 |    +1.8% |   0.162 |   0.000 |   
+_42056_/D                                                                       
+     3080 |       1 |    9324 |            0 |    +1.8% |   0.162 |   0.000 |   
+_40510_/D                                                                       
+     3090 |       1 |    9364 |            0 |    +1.8% |   0.163 |   0.000 |   
+_42619_/D                                                                       
+     3100 |       1 |    9404 |            0 |    +1.8% |   0.164 |   0.000 |   
+_41064_/D                                                                       
+     3110 |       1 |    9449 |            0 |    +1.9% |   0.165 |   0.000 |   
+_42509_/D                                                                       
+     3120 |       1 |    9489 |            0 |    +1.9% |   0.167 |   0.000 |   
+_41061_/D                                                                       
+     3130 |       1 |    9532 |            0 |    +1.9% |   0.168 |   0.000 |   
+_42611_/D                                                                       
+     3140 |       1 |    9572 |            0 |    +1.9% |   0.170 |   0.000 |   
+_41839_/D                                                                       
+     3150 |       1 |    9612 |            0 |    +1.9% |   0.171 |   0.000 |   
+_40393_/D                                                                       
+     3160 |       1 |    9653 |            0 |    +1.9% |   0.172 |   0.000 |   
+_42034_/D                                                                       
+     3170 |       1 |    9693 |            0 |    +1.9% |   0.173 |   0.000 |   
+g_m[0].u_pmem.g512.u_sram/addr0[6]                                              
+     3180 |       1 |    9733 |            0 |    +1.9% |   0.174 |   0.000 |   
+_41099_/D                                                                       
+     3190 |       1 |    9774 |            0 |    +1.9% |   0.175 |   0.000 |   
+_42073_/D                                                                       
+     3200 |       1 |    9814 |            0 |    +1.9% |   0.176 |   0.000 |   
+_41533_/D                                                                       
+     3210 |       1 |    9854 |            0 |    +1.9% |   0.177 |   0.000 |   
+_41132_/D                                                                       
+     3220 |       1 |    9896 |            0 |    +1.9% |   0.178 |   0.000 |   
+_40452_/D                                                                       
+     3230 |       1 |    9936 |            0 |    +1.9% |   0.179 |   0.000 |   
+_42040_/D                                                                       
