@@ -1,46 +1,46 @@
-Thu Dec 10 05:46:48 UTC 2026
+Thu Dec 10 05:50:11 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 93391.                           
-[INFO DRT-0036] via guide region query size = 0.                                
-[INFO DRT-0036] met2 guide region query size = 46844.                           
-[INFO DRT-0036] via2 guide region query size = 0.                               
-[INFO DRT-0036] met3 guide region query size = 3092.                            
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 1085.                            
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 0.                               
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 2955.23  
-(MB), peak = 2985.69 (MB)                                                       
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 161010 vertical wires in 7 frboxes and 96483          
-horizontal wires in 7 frboxes.                                                  
-[INFO DRT-0186] Done with 12520 vertical wires in 7 frboxes and 26336 horizontal
-wires in 7 frboxes.                                                             
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:00:27, elapsed time = 00:00:09, memory = 2955.23  
-(MB), peak = 2985.69 (MB)                                                       
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2955.23  
-(MB), peak = 2985.69 (MB)                                                       
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 0 violations.                                           
-    elapsed time = 00:00:01, memory = 2955.23 (MB).                             
-    Completing 20% with 0 violations.                                           
-    elapsed time = 00:00:06, memory = 2955.23 (MB).                             
-    Completing 30% with 2 violations.                                           
-    elapsed time = 00:00:12, memory = 2955.23 (MB).                             
-    Completing 40% with 2 violations.                                           
-    elapsed time = 00:00:14, memory = 2955.23 (MB).                             
-    Completing 50% with 2 violations.                                           
-    elapsed time = 00:00:23, memory = 2955.23 (MB).                             
-    Completing 60% with 8 violations.                                           
-    elapsed time = 00:00:25, memory = 2955.23 (MB).                             
+                    (/work/flow/tile/runs/ci/55-openroad-rcx/no                 
+                    m/rcx.log)…                                                 
+[05:49:03] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/tile/runs/ci/55-openroad-rcx/mi                 
+                    n/rcx.log)…                                                 
+[05:49:03] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/tile/runs/ci/55-openroad-rcx/ma                 
+                    x/rcx.log)…                                                 
+[05:49:03] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[05:49:03] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[05:49:03] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+[05:49:27] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
+[05:49:27] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
+[05:49:31] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
+────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
+[05:49:31] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
+                    'runs/ci/56-openroad-stapostpnr'…                           
+[05:49:31] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[05:49:31] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[05:49:31] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
+                    corner…                                                     
+[05:49:31] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[05:49:31] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[05:49:31] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
+                    0/sta.log'…                                                 
+[05:49:31] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
+                    5/sta.log'…                                                 
+[05:49:31] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
+                    0/sta.log'…                                                 
