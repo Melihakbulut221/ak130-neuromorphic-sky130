@@ -1,46 +1,46 @@
-Thu Dec 10 20:15:51 UTC 2026
+Thu Dec 10 20:16:21 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-            li1    128443                                                       
-           met1    189689                                                       
-           met2     42689                                                       
-           met3     14871                                                       
-           met4      2303                                                       
--------------------------                                                       
-               377995                                                           
-                                                                                
-                                                                                
-[INFO DRT-0198] Complete detail routing.                                        
-Total wire length = 19531263 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 7624791 um.                                   
-Total wire length on LAYER met2 = 7557946 um.                                   
-Total wire length on LAYER met3 = 2599734 um.                                   
-Total wire length on LAYER met4 = 1610199 um.                                   
-Total wire length on LAYER met5 = 138591 um.                                    
-Total number of vias = 377995.                                                  
-Up-via summary (total 377995):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    128443                                                       
-           met1    189689                                                       
-           met2     42689                                                       
-           met3     14871                                                       
-           met4      2303                                                       
--------------------------                                                       
-               377995                                                           
-                                                                                
-                                                                                
-[INFO DRT-0267] cpu time = 02:45:27, elapsed time = 01:02:29, memory = 4445.23  
-(MB), peak = 4772.80 (MB)                                                       
-                                                                                
-[INFO DRT-0180] Post processing.                                                
-+ check_antennas                                                                
-[INFO ANT-0002] Found 525 net violations.                                       
-[INFO ANT-0001] Found 567 pin violations.                                       
-[INFO] Running antenna repair iteration 1…                                      
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+[19:10:22] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
+[19:18:17] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
+[19:18:18] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
+────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
+[19:18:19] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
+                    'runs/ci/56-openroad-stapostpnr'…                           
+[19:18:19] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
+                    corner…                                                     
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
+                    0/sta.log'…                                                 
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
+                    5/sta.log'…                                                 
