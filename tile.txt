@@ -1,18 +1,9 @@
-Thu Dec 10 06:13:44 UTC 2026
+Thu Dec 10 06:17:05 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-"separation" in: sky130A_mr.drc:873                                             
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.090s  Memory: 2184.00M                                           
-"output" in: sky130A_mr.drc:873                                                 
-    Edge pairs: 0 (flat)  0 (hierarchical)                                      
-    Elapsed: 0.100s  Memory: 2184.00M                                           
-"not_interacting" in: sky130A_mr.drc:877                                        
-    Polygons (raw): 74761 (flat)  6232 (hierarchical)                           
-    Elapsed: 0.070s  Memory: 2184.00M                                           
 "separation" in: sky130A_mr.drc:877                                             
     Edge pairs: 0 (flat)  0 (hierarchical)                                      
     Elapsed: 0.090s  Memory: 2184.00M                                           
@@ -44,3 +35,12 @@ START: 67/20 (li)
     Edge pairs: 0 (flat)  0 (hierarchical)                                      
     Elapsed: 0.120s  Memory: 2556.00M                                           
 "space" in: sky130A_mr.drc:897                                                  
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 105.560s  Memory: 2556.00M                                         
+"output" in: sky130A_mr.drc:897                                                 
+    Edge pairs: 0 (flat)  0 (hierarchical)                                      
+    Elapsed: 0.120s  Memory: 2556.00M                                           
+"-" in: sky130A_mr.drc:901                                                      
+    Polygons (raw): 5815397 (flat)  4317 (hierarchical)                         
+    Elapsed: 1.840s  Memory: 2556.00M                                           
+"enclosing" in: sky130A_mr.drc:903                                              
