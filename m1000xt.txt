@@ -1,46 +1,46 @@
-Thu Dec 10 18:39:47 UTC 2026
-error.log
+Thu Dec 10 18:41:57 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-li1                  0             0            0.00%             0 /  0 /  0   
-met1          12720246       1172794            9.22%             0 /  0 /  0   
-met2          11352842       1169228           10.30%             0 /  1 / 13   
-met3           8248895        340431            4.13%             0 /  0 /  0   
-met4           5073275        168780            3.33%             0 /  0 /  0   
-met5           1178603         15901            1.35%             0 /  0 /  0   
---------------------------------------------------------------------------------
--------                                                                         
-Total         38573861       2867134            7.43%             0 /  1 / 13   
-                                                                                
-[INFO GRT-0018] Total wirelength: 20681307 um                                   
-[INFO GRT-0014] Routed nets: 44632                                              
-[18:30:47] WARNING  [GRT-0115] Global routing finished with      openroad.py:314
-                    congestion. Check the congestion regions in                 
-                    the DRC Viewer.                                             
-[INFO GRT-0303] Global routing runtime = 00:43:47                               
-+ repair_design -verbose -max_wire_length 1500.0 -slew_margin 40.0 -cap_margin  
-30.0                                                                            
-[18:30:57] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
-                    increases wire delays.                                      
-Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
----------------------------------------------------------------------           
-        0 |     +0.0% |       0 |       0 |             0 |     44838           
-     1000 |     +0.0% |      34 |      38 |            67 |     43838           
-     2000 |     +0.0% |      77 |     188 |           181 |     42838           
-     3000 |     +0.0% |      80 |     235 |           205 |     41838           
-     4000 |     +0.0% |      98 |     395 |           289 |     40838           
-     5000 |     +0.0% |     110 |     511 |           409 |     39838           
-     6000 |     +0.0% |     131 |     561 |           481 |     38838           
-     7000 |     +0.0% |     137 |     622 |           551 |     37838           
-     8000 |     +0.0% |     142 |     694 |           627 |     36838           
-     9000 |     +0.0% |     183 |     731 |           698 |     35838           
-    10000 |     +0.0% |     204 |     833 |           787 |     34838           
-    11000 |     +0.0% |     226 |     990 |           919 |     33838           
-    12000 |     +0.0% |     254 |    1268 |          1155 |     32838           
-    13000 |     +0.0% |     301 |    1502 |          1385 |     31838           
-    14000 |     +0.0% |     334 |    1764 |          1683 |     30838           
-    15000 |     +0.0% |     365 |    2025 |          1996 |     29838           
-    16000 |     +0.0% |     409 |    2352 |          2350 |     28838           
-    17000 |     +0.0% |     434 |    2638 |          2669 |     27838           
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009802                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 784           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8972          │
+│ sky130_fd_sc_hd__buf_2                                       │ 311           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3270          │
+│ sky130_fd_sc_hd__buf_6                                       │ 136           │
+│ sky130_fd_sc_hd__buf_8                                       │ 416           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 621           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 454           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16239         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5670          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 382           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[16:59:17] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[16:59:17] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
