@@ -1,46 +1,46 @@
-Thu Dec 10 23:19:11 UTC 2026
+Thu Dec 10 23:22:32 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with u_ram.u_sram1                                           
-.*u_tile matched with g_node\[0\].u_tile                                        
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 49026984 connections made, 0 conflicts skipped.                 
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                           12297276 44531075.08                      
-  Tap cell                             656483  821391.53                        
-  Antenna cell                           6660   16665.98                        
-  Buffer                                   55     291.53                        
-  Clock buffer                            560    8469.37                        
-  Timing Repair Buffer                  36767  351652.26                        
-  Inverter                                144     570.55                        
-  Clock inverter                           79    1151.10                        
-  Sequential cell                        2122   45328.47                        
-  Multi-Input combinational cell         9222  101723.81                        
-  Total                               13009390 149647396.64                     
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/53-openroad-fillinsertion/ak130_1000x.odb'…         
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/53-openroad-fillinsertion/ak130_1000x.nl.v'…        
+│ sky130_fd_sc_hd__o2bb2a                                  │ 38                │
+│ sky130_fd_sc_hd__o311a                                   │ 56                │
+│ sky130_fd_sc_hd__o311ai                                  │ 1                 │
+│ sky130_fd_sc_hd__o31a                                    │ 33                │
+│ sky130_fd_sc_hd__o31ai                                   │ 10                │
+│ sky130_fd_sc_hd__o32a                                    │ 11                │
+│ sky130_fd_sc_hd__o41a                                    │ 11                │
+│ sky130_fd_sc_hd__o41ai                                   │ 1                 │
+│ sky130_fd_sc_hd__or2                                     │ 744               │
+│ sky130_fd_sc_hd__or3                                     │ 350               │
+│ sky130_fd_sc_hd__or3b                                    │ 28                │
+│ sky130_fd_sc_hd__or4                                     │ 51                │
+│ sky130_fd_sc_hd__or4b                                    │ 16                │
+│ sky130_fd_sc_hd__or4bb                                   │ 4                 │
+│ sky130_fd_sc_hd__tapvpwrvgnd                             │ 656483            │
+│ sky130_fd_sc_hd__xnor2                                   │ 57                │
+│ sky130_fd_sc_hd__xor2                                    │ 35                │
+└──────────────────────────────────────────────────────────┴───────────────────┘
+                                  Cells by SCL                                  
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009368                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 789           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8924          │
+│ sky130_fd_sc_hd__buf_2                                       │ 316           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3287          │
+│ sky130_fd_sc_hd__buf_6                                       │ 125           │
+│ sky130_fd_sc_hd__buf_8                                       │ 417           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 609           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 487           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16131         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5914          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 383           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
