@@ -4,147 +4,119 @@ Unable to find image 'ghcr.io/librelane/librelane:3.0.17' locally
 1da1f92cc7c0: Pulling fs layer
 1da1f92cc7c0: Verifying Checksum
 1da1f92cc7c0: Download complete
-69899dceef2a: Verifying Checksum
 69899dceef2a: Download complete
 69899dceef2a: Pull complete
 1da1f92cc7c0: Pull complete
 Digest: sha256:24640bd645ae992fa22d4a3e18fde10d728763c78fb140184f9975aa6c7d3e5e
 Status: Downloaded newer image for ghcr.io/librelane/librelane:3.0.17
-[12:28:47] INFO     Loading the design configuration file has      config.py:740
+[12:31:51] INFO     Loading the design configuration file has      config.py:740
                     generated the following warnings:                           
-[12:28:47] WARNING  The configuration variable 'FP_PDN_VPITCH' is  config.py:744
+[12:31:51] WARNING  The configuration variable 'FP_PDN_VPITCH' is  config.py:744
                     deprecated. Please check the docs for the                   
                     usage on the replacement variable                           
                     'PDN_VPITCH'.                                               
-[12:28:47] INFO     Using existing run at 'ci' with the 'Classic'    flow.py:604
+[12:31:51] INFO     Using existing run at 'ci' with the 'Classic'    flow.py:604
                     flow.                                                       
-[12:28:47] VERBOSE  Using state at                                   flow.py:643
-                    '/work/flow/m1000xt/runs/ci/38-openroad-stamidpn            
-                    r-2/state_out.json'.                                        
-[12:28:47] INFO     Starting…                                  sequential.py:339
-[12:28:47] INFO     Skipping step 'Verilator Lint'…            sequential.py:370
-[12:28:47] INFO     Skipping step 'Lint Timing Error Checker'… sequential.py:370
-[12:28:47] INFO     Skipping step 'Lint Errors Checker'…       sequential.py:370
-[12:28:47] INFO     Skipping step 'Lint Warnings Checker'…     sequential.py:370
-[12:28:47] INFO     Skipping step 'Generate JSON Header'…      sequential.py:370
-[12:28:47] INFO     Skipping step 'Synthesis'…                 sequential.py:370
-[12:28:47] INFO     Skipping step 'Unmapped Cells Checker'…    sequential.py:370
-[12:28:47] INFO     Skipping step 'Yosys Synth Checks'…        sequential.py:370
-[12:28:47] INFO     Skipping step 'Netlist Assign Statement    sequential.py:370
+[12:31:51] VERBOSE  Using state at                                   flow.py:643
+                    '/work/flow/m1000xt/runs/ci/41-odb-removerouting            
+                    obstructions/state_out.json'.                               
+[12:31:51] INFO     Starting…                                  sequential.py:339
+[12:31:51] INFO     Skipping step 'Verilator Lint'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'Lint Timing Error Checker'… sequential.py:370
+[12:31:51] INFO     Skipping step 'Lint Errors Checker'…       sequential.py:370
+[12:31:51] INFO     Skipping step 'Lint Warnings Checker'…     sequential.py:370
+[12:31:51] INFO     Skipping step 'Generate JSON Header'…      sequential.py:370
+[12:31:51] INFO     Skipping step 'Synthesis'…                 sequential.py:370
+[12:31:51] INFO     Skipping step 'Unmapped Cells Checker'…    sequential.py:370
+[12:31:51] INFO     Skipping step 'Yosys Synth Checks'…        sequential.py:370
+[12:31:51] INFO     Skipping step 'Netlist Assign Statement    sequential.py:370
                     Checker'…                                                   
-[12:28:47] INFO     Skipping step 'Check SDC Files'…           sequential.py:370
-[12:28:47] INFO     Skipping step 'Check Macro Instances'…     sequential.py:370
-[12:28:47] INFO     Skipping step 'STA (Pre-PnR)'…             sequential.py:370
-[12:28:47] INFO     Skipping step 'Floorplan Init'…            sequential.py:370
-[12:28:47] INFO     Skipping step 'Dump RC Values'…            sequential.py:370
-[12:28:47] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+[12:31:51] INFO     Skipping step 'Check SDC Files'…           sequential.py:370
+[12:31:51] INFO     Skipping step 'Check Macro Instances'…     sequential.py:370
+[12:31:51] INFO     Skipping step 'STA (Pre-PnR)'…             sequential.py:370
+[12:31:51] INFO     Skipping step 'Floorplan Init'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'Dump RC Values'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
                     Macros Pins in Their LEF Views'…                            
-[12:28:47] INFO     Skipping step 'Set Power Connections'…     sequential.py:370
-[12:28:47] INFO     Skipping step 'Manual Macro Placement'…    sequential.py:370
-[12:28:47] INFO     Skipping step 'Cut Rows'…                  sequential.py:370
-[12:28:47] INFO     Skipping step 'Tap/Decap Insertion'…       sequential.py:370
-[12:28:47] INFO     Skipping step 'Add PDN obstructions'…      sequential.py:370
-[12:28:47] INFO     Skipping step 'Generate PDN'…              sequential.py:370
-[12:28:47] INFO     Skipping step 'Remove PDN obstructions'…   sequential.py:370
-[12:28:47] INFO     Skipping step 'Add Obstructions'…          sequential.py:370
-[12:28:47] INFO     Skipping step 'Global Placement Skip IO'…  sequential.py:370
-[12:28:47] INFO     Skipping step 'I/O Placement'…             sequential.py:370
-[12:28:47] INFO     Skipping step 'Custom I/O Placement'…      sequential.py:370
-[12:28:47] INFO     Skipping step 'Apply DEF Template'…        sequential.py:370
-[12:28:47] INFO     Skipping step 'Global Placement'…          sequential.py:370
-[12:28:47] INFO     Skipping step 'Write Verilog Header'…      sequential.py:370
-[12:28:47] INFO     Skipping step 'Power Grid Violation        sequential.py:370
+[12:31:51] INFO     Skipping step 'Set Power Connections'…     sequential.py:370
+[12:31:51] INFO     Skipping step 'Manual Macro Placement'…    sequential.py:370
+[12:31:51] INFO     Skipping step 'Cut Rows'…                  sequential.py:370
+[12:31:51] INFO     Skipping step 'Tap/Decap Insertion'…       sequential.py:370
+[12:31:51] INFO     Skipping step 'Add PDN obstructions'…      sequential.py:370
+[12:31:51] INFO     Skipping step 'Generate PDN'…              sequential.py:370
+[12:31:51] INFO     Skipping step 'Remove PDN obstructions'…   sequential.py:370
+[12:31:51] INFO     Skipping step 'Add Obstructions'…          sequential.py:370
+[12:31:51] INFO     Skipping step 'Global Placement Skip IO'…  sequential.py:370
+[12:31:51] INFO     Skipping step 'I/O Placement'…             sequential.py:370
+[12:31:51] INFO     Skipping step 'Custom I/O Placement'…      sequential.py:370
+[12:31:51] INFO     Skipping step 'Apply DEF Template'…        sequential.py:370
+[12:31:51] INFO     Skipping step 'Global Placement'…          sequential.py:370
+[12:31:51] INFO     Skipping step 'Write Verilog Header'…      sequential.py:370
+[12:31:51] INFO     Skipping step 'Power Grid Violation        sequential.py:370
                     Checker'…                                                   
-[12:28:47] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[12:28:47] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
+[12:31:51] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:31:51] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
                     Placement)'…                                                
-[12:28:47] INFO     Skipping step 'Manual Global Placement'…   sequential.py:370
-[12:28:47] INFO     Skipping step 'Detailed Placement'…        sequential.py:370
-[12:28:47] INFO     Skipping step 'Clock Tree Synthesis'…      sequential.py:370
-[12:28:47] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[12:28:47] INFO     Skipping step 'Resizer Timing              sequential.py:370
+[12:31:51] INFO     Skipping step 'Manual Global Placement'…   sequential.py:370
+[12:31:51] INFO     Skipping step 'Detailed Placement'…        sequential.py:370
+[12:31:51] INFO     Skipping step 'Clock Tree Synthesis'…      sequential.py:370
+[12:31:51] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:31:51] INFO     Skipping step 'Resizer Timing              sequential.py:370
                     Optimizations (Post-Clock Tree                              
                     Synthesis)'…                                                
-[12:28:47] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[12:28:47] INFO     Skipping step 'Global Routing'…            sequential.py:370
-[12:28:47] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[12:28:48] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
+[12:31:51] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:31:51] INFO     Skipping step 'Global Routing'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'Check Antennas'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
                     Routing)'…                                                  
-[12:28:48] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
-[12:28:48] INFO     Gating variable for step                   sequential.py:362
+[12:31:51] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
+[12:31:51] INFO     Gating variable for step                   sequential.py:362
                     'Odb.HeuristicDiodeInsertion' set to                        
                     'False'- the step will be skipped.                          
-[12:28:48] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-[12:28:48] INFO     Skipping step 'Antenna Repair'…            sequential.py:370
-[12:28:48] INFO     Gating variable for step                   sequential.py:362
+[12:31:51] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
+[12:31:51] INFO     Skipping step 'Antenna Repair'…            sequential.py:370
+[12:31:51] INFO     Gating variable for step                   sequential.py:362
                     'OpenROAD.ResizerTimingPostGRT' set to                      
                     'False'- the step will be skipped.                          
-[12:28:48] INFO     Skipping step 'Resizer Timing              sequential.py:370
+[12:31:51] INFO     Skipping step 'Resizer Timing              sequential.py:370
                     Optimizations (Post-Global Routing)'…                       
-[12:28:48] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[12:28:48] INFO     Skipping step 'Detailed Routing'…          sequential.py:370
-───────────────────────────── Remove Obstructions ──────────────────────────────
-[12:28:48] VERBOSE  Running 'Odb.RemoveRoutingObstructions' at      step.py:1138
-                    'runs/ci/41-odb-removeroutingobstructions'…                 
-[12:28:48] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/41-odb-removeroutingobstructions/odb-r             
-                    emoveroutingobstructions.log'…                              
-Removing obstruction on met5 at [350000, 1150000, 2750000, 3300000] (DBU)…      
-Removing obstruction on met5 at [3250000, 1150000, 5650000, 3300000] (DBU)…     
-Removing obstruction on met5 at [6150000, 1150000, 8550000, 3300000] (DBU)…     
-Removing obstruction on met5 at [9050000, 1150000, 11450000, 3300000] (DBU)…    
-Removing obstruction on met5 at [11950000, 1150000, 14350000, 3300000] (DBU)…   
-Removing obstruction on met5 at [350000, 3600000, 2750000, 5750000] (DBU)…      
-Removing obstruction on met5 at [3250000, 3600000, 5650000, 5750000] (DBU)…     
-Removing obstruction on met5 at [6150000, 3600000, 8550000, 5750000] (DBU)…     
-Removing obstruction on met5 at [9050000, 3600000, 11450000, 5750000] (DBU)…    
-Removing obstruction on met5 at [11950000, 3600000, 14350000, 5750000] (DBU)…   
-Removing obstruction on met5 at [350000, 6050000, 2750000, 8200000] (DBU)…      
-Removing obstruction on met5 at [3250000, 6050000, 5650000, 8200000] (DBU)…     
-Removing obstruction on met5 at [6150000, 6050000, 8550000, 8200000] (DBU)…     
-Removing obstruction on met5 at [9050000, 6050000, 11450000, 8200000] (DBU)…    
-Removing obstruction on met5 at [11950000, 6050000, 14350000, 8200000] (DBU)…   
-Removing obstruction on met5 at [350000, 8500000, 2750000, 10650000] (DBU)…     
-Removing obstruction on met5 at [3250000, 8500000, 5650000, 10650000] (DBU)…    
-Removing obstruction on met5 at [6150000, 8500000, 8550000, 10650000] (DBU)…    
-Removing obstruction on met5 at [9050000, 8500000, 11450000, 10650000] (DBU)…   
-Removing obstruction on met5 at [11950000, 8500000, 14350000, 10650000] (DBU)…  
-──────────────────────────────── Check Antennas ────────────────────────────────
-[12:28:53] VERBOSE  Running 'OpenROAD.CheckAntennas-1' at           step.py:1138
-                    'runs/ci/42-openroad-checkantennas-1'…                      
-[12:28:53] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/42-openroad-checkantennas-1/openroad-c             
-                    heckantennas-1.log'…                                        
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/41-odb-removeroutingobstructions/ak130_1000x.odb'…  
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[12:28:55] ERROR    [ANT-0008] No detailed or global routing     openroad.py:312
-                    found. Run global_route or detailed_route                   
-                    first.                                                      
-Classic - Stage 49 - Check Antennas ━━━━━━━━━━━━━━━━━━             48/80 0:00:07
-[12:28:55] ERROR    The following error was encountered while    __main__.py:189
-                    running the flow:                                           
-                    OpenROAD.CheckAntennas-1 failed with the                    
-                    following errors:                                           
-                    [ANT-0008] No detailed or global routing                    
-                    found. Run global_route or detailed_route                   
-                    first.                                                      
-[12:28:55] ERROR    LibreLane will now quit.                     __main__.py:190
+[12:31:51] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
+[12:31:51] INFO     Skipping step 'Detailed Routing'…          sequential.py:370
+[12:31:51] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
+[12:31:51] INFO     Skipping step 'Check Antennas'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
+[12:31:51] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
+[12:31:51] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
+[12:31:51] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
+[12:31:51] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
+                    Checker'…                                                   
+[12:31:51] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
+                    Tables'…                                                    
+[12:31:51] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
+                    Extraction'…                                                
+[12:31:51] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
+[12:31:51] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
+[12:31:51] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
+                    (KLayout)'…                                                 
+[12:31:51] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
+[12:31:51] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[12:31:51] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+                    Pins in The Generated Design LEF view'…                     
+[12:31:51] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[12:31:51] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
+[12:31:51] INFO     Skipping step 'DRC'…                       sequential.py:370
+[12:31:51] INFO     Skipping step 'Design Rule Check           sequential.py:370
+                    (KLayout)'…                                                 
+[12:31:51] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[12:31:51] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+──────────────────────────── SPICE Model Extraction ────────────────────────────
+[12:31:51] VERBOSE  Running 'Magic.SpiceExtraction' at              step.py:1138
+                    'runs/ci/43-magic-spiceextraction'…                         
+Classic - Stage 71 - SPICE Extraction ━━━━━━━━━━━━━━━━━━━━━━━━╸    70/80 0:00:00
+[12:31:51] ERROR    The flow has encountered an unexpected       __main__.py:185
+                    error:                                                      
+                    SpiceExtraction: missing required input                     
+                    'gds'                                                       
+[12:31:51] ERROR    LibreLane will now quit.                     __main__.py:186
