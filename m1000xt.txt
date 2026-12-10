@@ -1,46 +1,46 @@
-Thu Dec 10 23:29:17 UTC 2026
+Thu Dec 10 23:32:31 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                                  Cells by SCL                                  
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ SCL                                             ┃ Count                      ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 13009368                   │
-└─────────────────────────────────────────────────┴────────────────────────────┘
-                             Buffers by Cell Master                             
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
-┃ Buffer                                                       ┃ Count         ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd__buf_1                                       │ 789           │
-│ sky130_fd_sc_hd__buf_12                                      │ 8924          │
-│ sky130_fd_sc_hd__buf_2                                       │ 316           │
-│ sky130_fd_sc_hd__buf_4                                       │ 3287          │
-│ sky130_fd_sc_hd__buf_6                                       │ 125           │
-│ sky130_fd_sc_hd__buf_8                                       │ 417           │
-│ sky130_fd_sc_hd__clkbuf_1                                    │ 609           │
-│ sky130_fd_sc_hd__clkbuf_16                                   │ 487           │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 16131         │
-│ sky130_fd_sc_hd__clkbuf_4                                    │ 5914          │
-│ sky130_fd_sc_hd__clkbuf_8                                    │ 383           │
-└──────────────────────────────────────────────────────────────┴───────────────┘
-───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[23:23:44] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
-                    'runs/ci/55-openroad-rcx'…                                  
-[23:23:44] INFO     Running RCX for corners matching nom_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[23:23:44] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /min/rcx.log)…                                              
-[23:23:44] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+                    'runs/ci/51-odb-reportwirelength'…                          
+[23:30:42] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/51-odb-reportwirelength/odb-reportwire             
+                    length.log'…                                                
+──────────────────────── Wire Length Threshold Checker ─────────────────────────
+[23:30:46] VERBOSE  Running 'Checker.WireLength' at                 step.py:1138
+                    'runs/ci/52-checker-wirelength'…                            
+[23:30:46] WARNING  Threshold for Threshold-surpassing long wires checker.py:108
+                    is not set. The checker will be skipped.                    
+──────────────────────────────── Fill Insertion ────────────────────────────────
+[23:30:46] VERBOSE  Running 'OpenROAD.FillInsertion' at             step.py:1138
+                    'runs/ci/53-openroad-fillinsertion'…                        
+[23:30:46] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/53-openroad-fillinsertion/openroad-fil             
+                    linsertion.log'…                                            
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xt/runs/ci/49-odb-reportdisconnectedpins/ak130_1000x.odb'…     
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+sky130_fd_sc_hd__decap_3 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_1        
+[INFO DPL-0001] Placed 12256746 filler instances.                               
+Setting global connections for newly added cells…                               
+[INFO] Setting global connections...                                            
