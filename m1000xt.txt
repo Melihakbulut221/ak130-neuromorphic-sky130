@@ -1,46 +1,46 @@
-Thu Dec 10 22:53:39 UTC 2026
+Thu Dec 10 22:57:01 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 7241.                            
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 1154.                            
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 12303.26 
+           met4      2264                                                       
+-------------------------                                                       
+               384822                                                           
+                                                                                
+                                                                                
+[INFO DRT-0200] Skipping iteration 61                                           
+[INFO DRT-0200] Skipping iteration 62                                           
+[INFO DRT-0200] Skipping iteration 63                                           
+[INFO DRT-0200] Skipping iteration 64                                           
+[INFO DRT-0198] Complete detail routing.                                        
+Total wire length = 19521273 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7632955 um.                                   
+Total wire length on LAYER met2 = 7538185 um.                                   
+Total wire length on LAYER met3 = 2578535 um.                                   
+Total wire length on LAYER met4 = 1629544 um.                                   
+Total wire length on LAYER met5 = 142053 um.                                    
+Total number of vias = 384822.                                                  
+Up-via summary (total 384822):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    130053                                                       
+           met1    194046                                                       
+           met2     43105                                                       
+           met3     15354                                                       
+           met4      2264                                                       
+-------------------------                                                       
+               384822                                                           
+                                                                                
+                                                                                
+[INFO DRT-0267] cpu time = 00:20:13, elapsed time = 00:05:19, memory = 12304.69 
 (MB), peak = 12753.59 (MB)                                                      
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 202904 vertical wires in 43 frboxes and 140899        
-horizontal wires in 32 frboxes.                                                 
-[INFO DRT-0186] Done with 24418 vertical wires in 43 frboxes and 35809          
-horizontal wires in 32 frboxes.                                                 
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:02:13, elapsed time = 00:00:39, memory = 12303.26 
-(MB), peak = 12753.59 (MB)                                                      
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 12303.26 
-(MB), peak = 12753.59 (MB)                                                      
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 4 violations.                                           
-    elapsed time = 00:00:12, memory = 12303.26 (MB).                            
-    Completing 20% with 37 violations.                                          
-    elapsed time = 00:00:34, memory = 12304.64 (MB).                            
-    Completing 30% with 37 violations.                                          
-    elapsed time = 00:00:42, memory = 12304.64 (MB).                            
-    Completing 40% with 131 violations.                                         
-    elapsed time = 00:01:07, memory = 12304.69 (MB).                            
-    Completing 50% with 131 violations.                                         
-    elapsed time = 00:01:18, memory = 12304.69 (MB).                            
-    Completing 60% with 131 violations.                                         
-    elapsed time = 00:01:30, memory = 12304.69 (MB).                            
-    Completing 70% with 151 violations.                                         
-    elapsed time = 00:01:53, memory = 12304.69 (MB).                            
-    Completing 80% with 151 violations.                                         
-    elapsed time = 00:02:03, memory = 12304.69 (MB).                            
-    Completing 90% with 170 violations.                                         
-    elapsed time = 00:02:27, memory = 12304.69 (MB).                            
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
+[INFO ANT-0002] Found 2 net violations.                                         
+[INFO ANT-0001] Found 2 pin violations.                                         
+[INFO] Running antenna repair iteration 5…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
