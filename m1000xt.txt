@@ -1,46 +1,46 @@
-Thu Dec 10 15:24:01 UTC 2026
+Thu Dec 10 15:27:23 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0035]   Complete met4 (guide).                                        
-[INFO DRT-0035]   Complete via4 (guide).                                        
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
-[INFO DRT-0036] licon guide region query size = 0.                              
-[INFO DRT-0036] li1 guide region query size = 114099.                           
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 117294.                          
-[INFO DRT-0036] via guide region query size = 0.                                
-[INFO DRT-0036] met2 guide region query size = 78609.                           
-[INFO DRT-0036] via2 guide region query size = 0.                               
-[INFO DRT-0036] met3 guide region query size = 19254.                           
-[INFO DRT-0036] via3 guide region query size = 0.                               
-[INFO DRT-0036] met4 guide region query size = 7205.                            
-[INFO DRT-0036] via4 guide region query size = 0.                               
-[INFO DRT-0036] met5 guide region query size = 1120.                            
-[INFO DRT-0179] Init gr pin query.                                              
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 11182.43 
-(MB), peak = 11317.90 (MB)                                                      
-[INFO DRT-0245] skipped writing guide updates to database.                      
-[INFO DRT-0185] Post process initialize RPin region query.                      
-[INFO DRT-0181] Start track assignment.                                         
-[INFO DRT-0184] Done with 199913 vertical wires in 43 frboxes and 137668        
-horizontal wires in 32 frboxes.                                                 
-[INFO DRT-0186] Done with 24316 vertical wires in 43 frboxes and 37238          
-horizontal wires in 32 frboxes.                                                 
-[INFO DRT-0182] Complete track assignment.                                      
-[INFO DRT-0267] cpu time = 00:02:10, elapsed time = 00:00:38, memory = 11433.18 
-(MB), peak = 11433.01 (MB)                                                      
-[INFO DRT-0187] Start routing data preparation.                                 
-[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 11931.06 
-(MB), peak = 11931.00 (MB)                                                      
-[INFO DRT-0194] Start detail routing.                                           
-[INFO DRT-0195] Start 0th optimization iteration.                               
-    Completing 10% with 431 violations.                                         
-    elapsed time = 00:00:11, memory = 12099.21 (MB).                            
-    Completing 20% with 8344 violations.                                        
-    elapsed time = 00:00:55, memory = 12208.15 (MB).                            
-    Completing 30% with 8623 violations.                                        
-    elapsed time = 00:01:03, memory = 12208.15 (MB).                            
+    elapsed time = 00:03:45, memory = 12300.16 (MB).                            
+    Completing 100% with 25615 violations.                                      
+    elapsed time = 00:03:56, memory = 12300.16 (MB).                            
+[INFO DRT-0199]   Number of violations = 29869.                                 
+Viol/Layer        mcon   met1    via   met2   via2   met3   via3   met4   met5  
+Cut Spacing          2      0      1      0      0      0      0      0      0  
+Metal Spacing        0    607      0    796      0    193      0     40      0  
+Min Hole             0      3      0      0      0      0      0      0      0  
+Recheck              0   1453      0   2097      0    371      0    323     10  
+Short                1   9936      8  11711      1   1368      1    935     12  
+[INFO DRT-0267] cpu time = 00:14:23, elapsed time = 00:03:56, memory = 12300.16 
+(MB), peak = 12320.61 (MB)                                                      
+Total wire length = 19194156 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7538221 um.                                   
+Total wire length on LAYER met2 = 7406873 um.                                   
+Total wire length on LAYER met3 = 2497966 um.                                   
+Total wire length on LAYER met4 = 1613979 um.                                   
+Total wire length on LAYER met5 = 137115 um.                                    
+Total number of vias = 375723.                                                  
+Up-via summary (total 375723):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    130105                                                       
+           met1    188301                                                       
+           met2     40432                                                       
+           met3     14751                                                       
+           met4      2134                                                       
+-------------------------                                                       
+               375723                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 29690 violations.                                       
+    elapsed time = 00:00:09, memory = 12300.16 (MB).                            
+    Completing 20% with 25917 violations.                                       
+    elapsed time = 00:00:39, memory = 12300.16 (MB).                            
+    Completing 30% with 25779 violations.                                       
+    elapsed time = 00:00:46, memory = 12300.16 (MB).                            
