@@ -49,6 +49,9 @@ def main():
     for c in ("pico", "m1500", "m1000", "pico_chip"):       # layout renders written by CI
         shutil.copy(os.path.join(K.ROOT, "results", c, "layout.png"), os.path.join(FILM, "assets", c + ".png"))
         shutil.copy(os.path.join(K.ROOT, "results", c, "layout.svg"), os.path.join(FILM, "assets", c + ".svg"))
+    shutil.copy(os.path.join(K.ROOT, "results", "node", "layout.svg"), os.path.join(FILM, "assets", "node.svg"))
+    if S1.XK:
+        shutil.copy(os.path.join(K.ROOT, "results", S1.XK, "layout.svg"), os.path.join(FILM, "assets", "x.svg"))
     narration(tm, os.path.join(FILM, "assets", "narration.wav"))
 
     total = tm.total + TAIL
@@ -81,7 +84,7 @@ def main():
             js.append(f'K.to("#sec{i}",{secs[i + 1][1] - 0.25:.3f},{{"opacity":0}},0.25,"power2.in");')
     # step rail: the six design steps, the current one lit
     rail_names = ["idea", "chips", "core", "verify", "layout", "results"]
-    rail_keys = [("title", "akida"), ("family",), ("core", "mesh", "learn"), ("verify",), ("flow", "layouts", "chip"), ("power", "caveats", "outro")]
+    rail_keys = [("title", "akida"), ("family",), ("core", "mesh", "learn"), ("verify",), ("flow", "layouts", "chip", "scale"), ("power", "caveats", "outro")]
     rx = [1150 + 128 * i for i in range(6)]
     rail = [K.P(f"M{rx[0]} 44 H{rx[-1]}", K.LINE, 3)]
     for i, (x, nm) in enumerate(zip(rx, rail_names)):

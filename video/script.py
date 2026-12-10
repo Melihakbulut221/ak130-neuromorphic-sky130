@@ -9,11 +9,21 @@ area = lambda c: M[c]["design__die__area"] * 1e-6
 N = dict(c_pico=cells("pico"), c_1500=cells("m1500"), c_1000=cells("m1000"), a_pico=area("pico"), a_1500=area("m1500"), a_1000=area("m1000"),
          a_chip=area("pico_chip"), hold_buf=int(M["m1000"]["design__instance__count__hold_buffer"]))
 k = lambda n: f"{round(n / 1000):d},000" if n >= 20000 else f"{round(n, -2):,}"
+# the 80-processor chip: results/m1000x (first floorplan) or results/m1000xb (wider channels), whichever closed
+XK = next((c for c in ("m1000x", "m1000xb") if os.path.exists(os.path.join(ROOT, "results", c, "metrics_all.json"))
+           and json.load(open(os.path.join(ROOT, "results", c, "metrics_all.json"))).get("route__drc_errors") == 0), None)
+MX = json.load(open(os.path.join(ROOT, "results", XK, "metrics_all.json"))) if XK else {}
+MN = json.load(open(os.path.join(ROOT, "results", "node", "metrics_all.json")))
+M["node"] = MN
+if XK:
+    M["x"] = MX
+XW, XH = (MX["design__die__bbox"].split()[2:4] if XK else ("0", "0"))
+XW, XH = float(XW) / 1000, float(XH) / 1000
 
 FULL = [
     ("title", "Intro",
      "BrainChip's Akida chips run neural networks on events instead of frames. Can that idea be built on an open 130 nm process? "
-     "I designed three chips on SkyWater SKY130 to find out, from Verilog all the way to layout. "
+     "I designed three chips on SkyWater SKY130 to find out, from Verilog all the way to layout, and then scaled the largest one to 80 neural processors. "
      "They are not copies. Only public information went in, and everything that is not published, I designed from scratch."),
     ("akida", "The idea",
      "The Akida idea is simple. A pixel that is zero sends nothing. Only non-zero activations travel through the chip, as small event words. "
@@ -56,6 +66,14 @@ FULL = [
      "A core is not a chip. So the smallest one also got a pad ring: 8 signal pads, 8 power pads, corners and a core power ring. "
      "The open flow did not place these pads out of the box, so a script puts every cell in position. "
      "The result is 1.9 by 1.2 mm, and the test bench passes on the final netlist, driven through the pads."),
+    ("scale", "80 processors",
+     "One step was left. The AKD1000 has 80 neural processors, arranged as 20 nodes of four. AK130-1000X uses the same arrangement. "
+     f"A node, with four processors and their event mesh, is laid out once as a block of {k(int(MN['design__instance__count__stdcell']))} cells. "
+     "Then it is placed 20 times, each copy between its eight memories. "
+     f"That gives 80 processors and 162 memory macros on a die of {XW:.1f} by {XH:.1f} mm. "
+     "Between the nodes, events travel on a grid: each node listens to the host or to a neighbour. "
+     "My first version let every node listen to every other node. Those wires did not fit into the channels between the memories, and the router gave up. "
+     "In simulation, all 80 processors run together, and every result matches the model."),
     ("power", "Time and energy",
      "How fast is it? On the small chip, a handwritten digit takes 62 microseconds after the last event, and about 0.18 microjoules. "
      "MNIST on four processors takes 4.4 milliseconds. "
@@ -64,16 +82,16 @@ FULL = [
     ("caveats", "Caveats",
      "So what is this, and what is it not? Nothing was fabricated. Every number comes from simulation and layout tools. "
      "Only the smallest chip has a pad ring. The memory and pad models exist for the typical corner only. "
-     "And these chips have four processors, not 80. They are a scaled-down functional counterpart, not a competitor."),
+     f"And 80 processors at 130 nm need a die of {XW * XH:.0f} mm². These chips are a functional counterpart, not a competitor."),
     ("outro", "Wrap-up",
      "Still, the answer is yes. Event-based neural processors, an event mesh, on-chip learning and a RISC-V system all fit on an open 130 nm process, "
-     "with open tools, from Verilog to layout."),
+     "even 80 processors on one die, with open tools, from Verilog to layout."),
 ]
 
 SHORT = [
     ("title", "Intro",
      "BrainChip's Akida chips run neural networks on events instead of frames. Can that idea be built on an open 130 nm process? "
-     "I designed three chips on SkyWater SKY130 to find out. Only public information went in."),
+     "I designed three chips on SkyWater SKY130 to find out, then scaled the largest to 80 processors. Only public information went in."),
     ("family", "Three chips",
      "AK130-Pico has one neural processor. AK130-1500 has four processors on an event mesh. "
      "AK130-1000 adds a RISC-V CPU and on-chip learning."),
@@ -89,6 +107,9 @@ SHORT = [
      "All three are clean, and timing is met at 20 MHz in every corner."),
     ("chip", "A full chip",
      "The smallest one also got a pad ring: 16 pads on 1.9 by 1.2 mm. The test bench passes through the pads."),
+    ("scale", "80 processors",
+     "The AKD1000 has 80 neural processors in 20 nodes. AK130-1000X follows it: one node of four processors is laid out once and placed 20 times. "
+     f"80 processors and 162 memories on {XW:.1f} by {XH:.1f} mm."),
     ("caveats", "Caveats",
      "Nothing was fabricated. Every number comes from simulation and layout tools. And without clock gating, power barely depends on activity."),
     ("outro", "Wrap-up",

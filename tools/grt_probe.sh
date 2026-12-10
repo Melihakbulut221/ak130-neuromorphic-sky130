@@ -15,9 +15,9 @@ json.dump(c, open(p, "w"), indent=1)
 EOF
 docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/$CHIP ghcr.io/librelane/librelane:3.0.17 \
   librelane --pdk-root /pdk --pdk sky130A --run-tag ci --from OpenROAD.GlobalRouting --to OpenROAD.GlobalRouting \
-  $(cat flow/$CHIP/args 2>/dev/null) config.json > /tmp/flow.log 2>&1 || echo "FLOW FAILED"
+  $(cat flow/$CHIP/args 2>/dev/null) config.json > /tmp/flow.log 2>&1 || { echo "FLOW FAILED"; grep -vE "Skipping|Gating|will be skipped" /tmp/flow.log | tail -40; }
 sudo chown -R $USER flow
-D=$(ls -d flow/$CHIP/runs/ci/*-openroad-globalrouting* | tail -1)
+D=$(ls -td flow/$CHIP/runs/ci/*-openroad-globalrouting* | head -1)
 ls $D
 grep -E "GRT-0096" -A 12 $D/*.log || tail -30 /tmp/flow.log
 R=$(ls $D/*congestion* 2>/dev/null | head -1)

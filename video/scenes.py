@@ -4,7 +4,7 @@ import random
 
 from kit import (AMBER, BLUE, CYAN, DIMC, GREEN, INK, LINE, MONO, MUTED, ORANGE, PANEL, PANEL2, PINK, RED, VIOLET, YELLOW,
                  G, P, R, Scene, Tx, tri)
-from script import M, N
+from script import M, MN, MX, N, XH, XK, XW
 
 IMG = "border-radius:8px;box-shadow:0 0 0 2px #25324D, 0 24px 50px #000A;background:#fff;"
 
@@ -14,6 +14,12 @@ VB = {"pico": (1250, 1000, 459), "m1500": (1250, 1000, 833), "m1000": (1218, 889
 
 def block(sc, name, key, x, y, w):
     """Block-coloured layout (results/<chip>/layout.svg), cropped to the die; returns its height."""
+    if key not in VB:                       # read the drawing size from the svg that CI wrote
+        import os, re
+        from kit import ROOT
+        h = open(os.path.join(ROOT, "results", XK if key == "x" else key, "layout.svg")).read(600)
+        VB[key] = (float(re.search(r'viewBox="0 0 (\S+) ', h).group(1)), float(re.search(r'<rect x="0" y="0" width="(\S+?)"', h).group(1)),
+                   float(re.search(r'<rect x="0" y="0" width="\S+" height="(\S+?)"', h).group(1)))
     vw, dw, dh = VB[key]
     k = w / dw
     sc.html(f'<div id="{sc.n(name)}" class="abs" style="left:{x}px;top:{y}px;width:{w:.0f}px;height:{dh * k:.0f}px;overflow:hidden;'
@@ -396,6 +402,47 @@ def s_chip(tm, t0, t1):
     return sc
 
 
+def s_scale(tm, t0, t1):
+    sc = Scene("s10b", t0, t1)
+    t = tm.s("scale", 0)
+    sc.title("AK130-1000X: 80 processors", t, sub="20 nodes × 4 processors · the node is laid out once and placed 20 times")
+    tn = at(tm, "scale", "laid out once", 0.2)
+    sc.div("nl", 80, 262, "one node", size=30, color=VIOLET, weight=800, font=MONO)
+    hn = block(sc, "nb", "node", 80, 310, 232)
+    sc.div("nc", 80, 310 + hn + 14, f"{int(MN['design__instance__count__stdcell']):,} cells", size=24, color=INK, weight=700, font=MONO)
+    sc.div("nd", 80, 310 + hn + 46, "4 processors · 0.6 × 1.5 mm", size=20, color=MUTED, weight=500)
+    sc.fin(["nl", "nb", "nc", "nd"], tn, y=24, st=0.08)
+    tx = at(tm, "scale", "placed 20 times", 0.32)
+    sc.div("xl", 380, 262, "AK130-1000X", size=30, color=ORANGE, weight=800, font=MONO)
+    if XK:
+        block(sc, "xb", "x", 380, 310, 860)
+    else:
+        sc.div("xb", 380, 310, "", style="width:860px;height:600px;")
+    sc.fin(["xl", "xb"], tx, y=30, d=0.8)
+    stat(sc, "s1", 1310, 280, 80, "neural processors", "20 nodes of four, as in the AKD1000", at(tm, "scale", "20 nodes", 0.08), col=AMBER, size=84)
+    stat(sc, "s2", 1310, 500, 162, "SRAM macros", "8 per node + 2 for the CPU", at(tm, "scale", "162 mem", 0.45), col=CYAN, size=64)
+    sc.div("dm", 1600, 500, f"{XW:.1f} × {XH:.1f}", size=64, color=ORANGE, weight=800, font=MONO, style="letter-spacing:-0.03em;")
+    sc.div("du", 1600, 569, "mm die", size=24, color=ORANGE, weight=700)
+    sc.div("dl", 1600, 601, f"{XW * XH:.0f} mm² at 130 nm", size=21, color=MUTED, weight=500)
+    sc.fin(["dm", "du", "dl"], at(tm, "scale", "on a die", 0.5, shift=0.2), y=18, st=0.06)
+    chip(sc, "g1", 1310, 720, "node grid: listen to the host or a neighbour", color=INK, size=22, border=VIOLET)
+    sc.fin("g1", at(tm, "scale", "on a grid", 0.6), y=14)
+    chip(sc, "g2", 1310, 780, "✗ full crossbar: wires did not fit the channels", color=RED, size=22, border=RED)
+    sc.fin("g2", at(tm, "scale", "My first version", 0.7), y=14)
+    chip(sc, "g3", 1310, 840, "✓ 80 processors in simulation = model", color=GREEN, size=22, border=GREEN)
+    sc.fin("g3", at(tm, "scale", "In simulation", 0.86), y=14)
+    if XK:
+        ok = [("routing DRC 0", MX.get("route__drc_errors") == 0), ("LVS match", MX.get("design__lvs_error__count") == 0),
+              ("antenna 0", MX.get("antenna__violating__nets") == 0),
+              ("timing met · 20 MHz", MX.get("timing__setup__ws", -1) >= 0 and MX.get("timing__hold__ws", -1) >= 0)]
+        x = 380
+        for i, (lab, good) in enumerate(ok):
+            chip(sc, f"k{i}", x, 966 if False else 940, ("✓ " if good else "✗ ") + lab, color=GREEN if good else RED, size=21, border=GREEN if good else RED)
+            sc.fin(f"k{i}", tx + 1.4 + 0.25 * i, y=12, d=0.4)
+            x += 60 + 13 * len(lab) + 40
+    return sc
+
+
 def s_power(tm, t0, t1):
     sc = Scene("s11", t0, t1)
     t = tm.s("power", 0)
@@ -429,7 +476,7 @@ def s_caveats(tm, t0, t1):
     rows(sc, "caveats", tm, [("Nothing fabricated", "every number comes from simulation and layout tools", "Nothing was fabricated", RED),
                              ("Pad ring on the smallest chip only", "the two larger ones are laid out as cores", "Only the smallest", ORANGE),
                              ("Typical-corner models for SRAM and pads", "slow-corner slew violations remain; Magic DRC flags the abstract macros", "typical corner", AMBER),
-                             ("4 processors, not 80", "a scaled-down functional counterpart, not a competitor", "four processors", VIOLET)])
+                             (f"80 processors need {XW * XH:.0f} mm² at 130 nm", "a functional counterpart, not a competitor · no affiliation with BrainChip", "80 processors", VIOLET)])
     return sc
 
 

@@ -33,7 +33,7 @@ sys.path.insert(0, HERE)
 from script import FULL, SHORT  # noqa: E402,F401
 
 SAY = [
-    (r"\bSKY130\b", "sky one thirty"), (r"\bAK130-1500\b", "A K one thirty, fifteen hundred"), (r"\bAK130-1000\b", "A K one thirty, one thousand"),
+    (r"\bSKY130\b", "sky one thirty"), (r"\bAK130-1500\b", "A K one thirty, fifteen hundred"), (r"\bAK130-1000X\b", "A K one thirty, one thousand X"), (r"\bAK130-1000\b", "A K one thirty, one thousand"),
     (r"\bAK130-Pico\b", "A K one thirty pico"), (r"\bAKD1000\b", "A K D one thousand"), (r"\bAKD1500\b", "A K D fifteen hundred"),
     (r"\bRISC-V\b", "risk five"), (r"\bSRAM\b", "S ram"), (r"\bOpenRAM\b", "open ram"), (r"\bMNIST\b", "em nist"), (r"\bSPI\b", "S P I"),
     (r"\bKLayout\b", "K layout"), (r"\bAkida\b", "a keeda"), (r"\bBrainChip's\b", "brain chip's"), (r"\bCPU\b", "C P U"), (r"(?<=\d) mm²", " square millimeters"),
