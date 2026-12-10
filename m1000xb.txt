@@ -1,15 +1,9 @@
-Thu Dec 10 06:16:21 UTC 2026
+Thu Dec 10 06:19:42 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:26:53, memory = 5122.10 (MB).                             
-    Completing 90% with 5220 violations.                                        
-    elapsed time = 00:27:18, memory = 5122.10 (MB).                             
-    Completing 100% with 5220 violations.                                       
-    elapsed time = 00:27:18, memory = 5122.10 (MB).                             
-[INFO DRT-0199]   Number of violations = 5220.                                  
 Viol/Layer        met1    via   met2   via2   met3   via3   met4   met5         
 Cut Spacing          0      0      0      4      0      2      0      0         
 Metal Spacing      166      0    200      0    260      0    237     10         
@@ -44,3 +38,9 @@ Up-via summary (total 745412):
     elapsed time = 00:23:33, memory = 5122.10 (MB).                             
     Completing 30% with 5218 violations.                                        
     elapsed time = 00:23:33, memory = 5122.10 (MB).                             
+    Completing 40% with 5217 violations.                                        
+    elapsed time = 00:25:06, memory = 5122.10 (MB).                             
+    Completing 50% with 5217 violations.                                        
+    elapsed time = 00:25:06, memory = 5122.10 (MB).                             
+    Completing 60% with 5217 violations.                                        
+    elapsed time = 00:25:06, memory = 5122.10 (MB).                             
