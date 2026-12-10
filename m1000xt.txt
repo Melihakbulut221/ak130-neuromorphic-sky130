@@ -1,46 +1,46 @@
-Thu Dec 10 22:34:43 UTC 2026
+Thu Dec 10 22:36:52 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /min/rcx.log)…                                              
-[16:59:17] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[16:59:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/max/rcx.log'…                      
-[19:10:22] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-[19:18:17] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[19:18:18] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[19:18:19] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/56-openroad-stapostpnr'…                           
-[19:18:19] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[19:18:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
+[INFO ANT-0001] Found 18 pin violations.                                        
+[INFO] Running antenna repair iteration 3…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
+[INFO GRT-0012] Found 20 antenna violations.                                    
+[INFO GRT-0015] Inserted 40 diodes.                                             
++ detailed_route -droute_end_iter 64 -or_seed 42 -verbose 1 -output_drc         
+/work/flow/m1000xt/runs/ci/45-openroad-detailedrouting/drt-run-3/ak130_1000x.drc
+[INFO DRT-0018]   Complete 100000 insts.                                        
+[INFO DRT-0018]   Complete 200000 insts.                                        
+[INFO DRT-0018]   Complete 300000 insts.                                        
+[INFO DRT-0018]   Complete 400000 insts.                                        
+[INFO DRT-0018]   Complete 500000 insts.                                        
+[INFO DRT-0018]   Complete 600000 insts.                                        
+[INFO DRT-0018]   Complete 700000 insts.                                        
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0076]   Complete 4000 pins.                                           
+[INFO DRT-0076]   Complete 5000 pins.                                           
+[INFO DRT-0078]   Complete 5698 pins.                                           
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0081]   Complete 252 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
+[INFO DRT-0082]   Complete 20000 groups.                                        
+[INFO DRT-0082]   Complete 30000 groups.                                        
