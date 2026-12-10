@@ -32,7 +32,7 @@
 //   0x42 UARTDIV rw   0x43 GPIO out rw   0x44 GPIO in r   0x45 TIMER r
 //   0x60+k XROUTE rw [4:0] source of node k's input (k = NODES: the event output):
 //                    0 = host, 1+n = node n, 31 = none.  A node can listen to its grid neighbours only
-//                    (n = k-1, k+1, k-COLS, k+COLS); the event output can listen to any node
+//                    (n = k-1, k+1, k-COLS, k+COLS); the event output can listen to the host or a node of the bottom row
 module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     input         clk,
     input         rst_n,
@@ -160,11 +160,15 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     wire [23*(NODES+1)-1:0] sd, kd;
     wire [NODES-1:0]      nbusy, nfdone;
     wire [32*NODES-1:0]   nrd_all;
+    // node register read data: a node drives zeros unless selected, so the bus is an OR.  It is ORed per row of
+    // tiles first (kept through synthesis) so that only one 32-bit bus per row runs down to the CPU, not one per tile.
+    localparam ROWS = (NODES + COLS - 1) / COLS;
+    wire [32*ROWS-1:0]    nrd_row;
     reg  [31:0]           nrd;
     integer q;
     always @(*) begin
         nrd = 32'd0;
-        for (q = 0; q < NODES; q = q + 1) nrd = nrd | nrd_all[32*q +: 32];
+        for (q = 0; q < ROWS; q = q + 1) nrd = nrd | nrd_row[32*q +: 32];
     end
 
     assign sv[0]       = ev_valid | ei_valid;
@@ -179,11 +183,12 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     generate
         // Node event mesh.  Sink j (the input of node j) may listen to the host (source 0) or to one of its
         // neighbours on the COLS-wide grid: node j-1, j+1, j-COLS or j+COLS (source 1+n is node n).  Any other
-        // value means "none".  The event output (sink NODES) may listen to every source.  A full crossbar
+        // value means "none".  The event output (sink NODES) may listen to the host or a node of the bottom row
+        // (nodes 0 .. COLS-1, next to the CPU); events of other nodes reach it through the mesh.  A full crossbar
         // would send every node's events to every tile, which the channels between the tiles cannot carry.
         for (j = 0; j <= NODES; j = j + 1) begin : g_sel
             for (i = 0; i <= NODES; i = i + 1) begin : g_i
-                if (j == NODES || i == 0 || i == j || i == j + 2 || i + COLS == j + 1 || i == j + 1 + COLS) begin : g_on
+                if (j == NODES ? i <= COLS : (i == 0 || i == j || i == j + 2 || i + COLS == j + 1 || i == j + 1 + COLS)) begin : g_on
                     assign xs[(NODES+1)*j + i] = (xroute[5*j +: 5] == i);
                 end else begin : g_off
                     assign xs[(NODES+1)*j + i] = 1'b0;
@@ -212,6 +217,16 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
             end
             assign kv[j] = (|(mine & sv)) & (&(kr | ~oth));
             assign kd[23*j +: 23] = dsel;
+        end
+        for (j = 0; j < ROWS; j = j + 1) begin : g_row
+            (* keep *) reg [31:0] rd;
+            integer c;
+            always @(*) begin
+                rd = 32'd0;
+                for (c = 0; c < COLS; c = c + 1)
+                    if (j * COLS + c < NODES) rd = rd | nrd_all[32*(j*COLS+c) +: 32];
+            end
+            assign nrd_row[32*j +: 32] = rd;
         end
         // a tile is a node with its eight memories (ak_tile.v), hardened once and placed 20 times
         for (k = 0; k < NODES; k = k + 1) begin : g_node

@@ -12,9 +12,9 @@ over a whole 130 mm2 die)."""
 import json, math, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 COLS, ROWS = 5, 4
-TW, TH = 2600, 2300                   # tile pitch
+TW, TH = 2900, 2450                   # tile pitch
 NW, NH = 2400, 2150                   # tile size (flow/tile DIE_AREA)
-GX, GY = (TW - NW) // 2, (TH - NH) // 2   # tile offset in its cell: channels of 200 um (x) and 150 um (y)
+GX, GY = (TW - NW) // 2, (TH - NH) // 2   # tile offset in its cell: channels of 500 um (x) and 300 um (y)
 X0, Y0 = 100, 1000
 DIE = [0, 0, X0 * 2 + COLS * TW, Y0 + ROWS * TH + 100]
 SR = "sky130_sram_2kbyte_1rw1r_32x512_8"
@@ -24,15 +24,15 @@ for k in range(COLS * ROWS):
     x, y = X0 + TW * (k % COLS) + GX, Y0 + TH * (k // COLS) + GY
     tile[f"g_node[{k}].u_tile"] = {"location": [x, y], "orientation": "N"}
 
-CX0, CX1, BAND = 4200, 8400, 120      # CPU block in the bottom strip; a row band under the tile array
+CX0, CX1, BAND = 3900, 10800, 120     # CPU block in the bottom strip; a row band under the tile array
 obs = [[0, 0, CX0, Y0 - BAND], [CX1, 0, DIE[2], Y0 - BAND]]
 CORE = [5.52, 10.88, DIE[2] - 5.82, 10.88 + 2.72 * int((Y0 + ROWS * TH - 10.88) / 2.72)]
 R0, RH = 10.88, 2.72                  # snap the obstruction edges to the row grid
 for o in obs:
     o[1] = max(0, round(R0 + RH * math.floor((o[1] - R0) / RH + 1e-6), 2))
     o[3] = min(DIE[3], round(R0 + RH * math.ceil((o[3] - R0) / RH - 1e-6), 2))
-sram = {"u_ram.u_sram0": {"location": [5200, 300], "orientation": "N"},
-        "u_ram.u_sram1": {"location": [6300, 300], "orientation": "N"}}
+sram = {"u_ram.u_sram0": {"location": [6200, 300], "orientation": "N"},
+        "u_ram.u_sram1": {"location": [7700, 300], "orientation": "N"}}
 
 cfg = {
     "DESIGN_NAME": "ak130_1000x",
