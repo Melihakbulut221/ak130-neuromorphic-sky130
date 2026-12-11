@@ -1,11 +1,9 @@
-Fri Dec 11 19:43:33 UTC 2026
+Fri Dec 11 19:46:55 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
-Overflow                                                                        
 --------------------------------------------------------------------------------
 -------                                                                         
 li1                  0             0            0.00%             0 /  0 /  0   
@@ -44,3 +42,5 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     14000 |     +0.0% |     326 |    1607 |          1522 |     30452           
     15000 |     +0.0% |     378 |    1952 |          1851 |     29452           
     16000 |     +0.0% |     410 |    2280 |          2212 |     28452           
+    17000 |     +0.0% |     430 |    2626 |          2567 |     27452           
+    18000 |     +0.0% |     451 |    2958 |          2915 |     26452           
