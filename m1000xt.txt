@@ -1,11 +1,9 @@
-Fri Dec 11 09:37:59 UTC 2026
+Fri Dec 11 09:41:21 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:00:00, memory = 4428.67 (MB).                             
-[INFO DRT-0199]   Number of violations = 1.                                     
 Viol/Layer        met2                                                          
 Short                1                                                          
 [INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 4428.67  
@@ -44,3 +42,5 @@ Up-via summary (total 376707):
     elapsed time = 00:08:36, memory = 4428.67 (MB).                             
     Completing 60% with 1 violations.                                           
     elapsed time = 00:09:48, memory = 4428.67 (MB).                             
+    Completing 70% with 1 violations.                                           
+    elapsed time = 00:11:40, memory = 4428.67 (MB).                             
