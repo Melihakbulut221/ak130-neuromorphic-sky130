@@ -14,6 +14,8 @@ awk "$STRIP" results/tile/macro/ak_tile.nl.v > build/gls/tile.nl.v
 wc -l build/gls/top.nl.v build/gls/tile.nl.v
 sudo fallocate -l 24G /mnt/swap_gls && sudo chmod 600 /mnt/swap_gls && sudo mkswap -q /mnt/swap_gls && sudo swapon /mnt/swap_gls || true
 free -g | sed -n 2,3p
+python3 tools/gls_backdoor.py > build/gls/backdoor.vh
+grep -m1 -E "reg .*mem *\[" $PDK/libs.ref/sky130_sram_macros/verilog/sky130_sram_2kbyte_1rw1r_32x512_8.v || echo "no mem array in the SRAM model"
 sed 's/parameter VERBOSE = 1/parameter VERBOSE = 0/' $PDK/libs.ref/sky130_sram_macros/verilog/sky130_sram_2kbyte_1rw1r_32x512_8.v > build/gls/sram.v
 time iverilog -g2012 -DGLS -DFUNCTIONAL -DUNIT_DELAY=#1 -I build -s tb_1000x -o build/gls/tb_1000x.vvp tb/tb_1000x.v build/gls/top.nl.v \
     build/gls/tile.nl.v build/gls/sram.v $PDK/libs.ref/sky130_fd_sc_hd/verilog/primitives.v $PDK/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v 2>&1 | grep -v warning | head -20

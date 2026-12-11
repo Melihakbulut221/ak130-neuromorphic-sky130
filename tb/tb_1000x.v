@@ -80,6 +80,12 @@ module tb_1000x;
             #160 csn = 1; #320;
         end
     endtask
+`ifdef GLS
+    // gate-level runs fill the weight SRAM models directly (build/gls/backdoor.vh, written by tools/gls_backdoor.py):
+    // loading 20 nodes over SPI is millions of clock cycles, more than a 5 h gate-level run gets through. Register
+    // writes, events and result reads still go over SPI.
+`include "gls/backdoor.vh"
+`endif
     task wait_idle;
         begin
             #2000; t = 0;
@@ -119,12 +125,19 @@ module tb_1000x;
         // ---------------------------------------------------------------- phase 1: broadcast
         for (n = 0; n < NODES; n = n + 1) begin
             wreg(8'h0D, n);
+`ifdef GLS
+            bd_load(0, n, 0); bd_load(1, n, 1); bd_load(2, n, 2); bd_load(3, n, 3);
+`else
             load(0, 2'd0); load(1, 2'd1); load(2, 2'd2); load(3, 2'd3);
+`endif
             // local mesh: in -> p0, p1 ; merge0(p0, p1) -> p2 -> p3
             wreg(8'h88, {3'd7, 3'd7, 3'd2, 3'd1, 3'd7, 3'd3, 3'd5, 3'd0, 3'd0});
             wreg(8'h89, 32'd3);
             wreg(8'h93, 32'd2);
             wreg(8'h60 + n, 32'd0);                  // node input <- host
+`ifdef GLS
+            $display("%0t ns: node %0d set up", $time, n);   // progress of the slow gate-level run
+`endif
         end
         wreg(8'h09, NODES - 1);
         wreg(8'h00, 32'hF);
@@ -153,7 +166,11 @@ module tb_1000x;
             // first node of the pair: in -> p0, p1 ; merge0 -> p2 -> node output
             wreg(8'h88, {3'd7, 3'd7, 3'd2, 3'd1, 3'd3, 3'd7, 3'd5, 3'd0, 3'd0});
             wreg(8'h0D, n + 1);
+`ifdef GLS
+            bd_load(3, n + 1, 0);
+`else
             load(3, 2'd0);
+`endif
             wreg(8'h88, {3'd7, 3'd7, 3'd7, 3'd7, 3'd7, 3'd7, 3'd7, 3'd7, 3'd0});
             wreg(8'h89, 32'd0);
             wreg(8'h90, 32'd2);
