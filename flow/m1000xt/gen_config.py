@@ -76,6 +76,9 @@ cfg = {
                              for v in tile.values()
                              for l, dx, dy in (("met1", 0, 0), ("met2", 0, 1), ("met3", 1, 1), ("met4", 0, 0), ("met5", 0, 0))],
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+    # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit: cap the passes so the job
+    # ends and writes its violation report
+    "DRT_OPT_ITERS": 30,
 }
 json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
 # black-box header of the tile macro (lint and synthesis)
