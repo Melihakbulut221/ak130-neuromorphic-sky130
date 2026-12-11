@@ -20,7 +20,11 @@ module tb_1000x;
     wire [22:0] eo_data;
     always #20 clk = ~clk;
 
+`ifdef GLS
+    ak130_1000x dut (                      // the synthesized netlist has no parameters
+`else
     ak130_1000x #(.NODES(NODES)) dut (
+`endif
         .clk(clk), .rst_n(rst_n), .sck(sck), .csn(csn), .mosi(mosi), .miso(miso),
         .irq(irq), .busy(busy), .host_rdy(host_rdy), .in_rdy(in_rdy), .uart_tx(uart_tx),
         .gpio_out(gpio_out), .gpio_in(8'd0),
