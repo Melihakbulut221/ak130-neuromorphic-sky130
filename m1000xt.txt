@@ -1,22 +1,18 @@
-Fri Dec 11 14:32:20 UTC 2026
+Fri Dec 11 14:35:42 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 40% with 26 violations.                                          
-    elapsed time = 00:00:00, memory = 4451.02 (MB).                             
-    Completing 60% with 26 violations.                                          
-    elapsed time = 00:00:26, memory = 4282.12 (MB).                             
     Completing 80% with 20 violations.                                          
-    elapsed time = 00:00:26, memory = 4282.12 (MB).                             
+    elapsed time = 00:01:30, memory = 4282.12 (MB).                             
     Completing 100% with 20 violations.                                         
-    elapsed time = 00:00:26, memory = 4282.12 (MB).                             
+    elapsed time = 00:01:30, memory = 4282.12 (MB).                             
 [INFO DRT-0199]   Number of violations = 20.                                    
 Viol/Layer        met1   met2   met4                                            
 Metal Spacing        0      1      1                                            
 Short                8     10      0                                            
-[INFO DRT-0267] cpu time = 00:00:28, elapsed time = 00:00:27, memory = 4282.12  
+[INFO DRT-0267] cpu time = 00:01:32, elapsed time = 00:01:30, memory = 4282.12  
 (MB), peak = 4714.62 (MB)                                                       
 Total wire length = 19698748 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
@@ -39,8 +35,12 @@ Up-via summary (total 376663):
                376663                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 27th guides tiles iteration.                              
+[INFO DRT-0195] Start 28th stubborn tiles iteration.                            
+    Completing 10% with 20 violations.                                          
+    elapsed time = 00:00:49, memory = 4282.18 (MB).                             
     Completing 20% with 20 violations.                                          
-    elapsed time = 00:00:00, memory = 4429.66 (MB).                             
+    elapsed time = 00:01:33, memory = 4311.41 (MB).                             
+    Completing 30% with 20 violations.                                          
+    elapsed time = 00:02:00, memory = 4380.37 (MB).                             
     Completing 40% with 20 violations.                                          
-    elapsed time = 00:00:00, memory = 4451.02 (MB).                             
+    elapsed time = 00:03:05, memory = 4428.77 (MB).                             
