@@ -1,14 +1,22 @@
-Fri Dec 11 09:44:43 UTC 2026
+Fri Dec 11 09:48:04 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 4428.67  
-(MB), peak = 4687.05 (MB)                                                       
-Total wire length = 19698937 um.                                                
+            li1    128280                                                       
+           met1    186666                                                       
+           met2     44297                                                       
+           met3     15061                                                       
+           met4      2403                                                       
+-------------------------                                                       
+               376707                                                           
+                                                                                
+                                                                                
+[INFO DRT-0198] Complete detail routing.                                        
+Total wire length = 19698936 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 7541328 um.                                   
+Total wire length on LAYER met1 = 7541326 um.                                   
 Total wire length on LAYER met2 = 7591697 um.                                   
 Total wire length on LAYER met3 = 2758038 um.                                   
 Total wire length on LAYER met4 = 1660305 um.                                   
@@ -27,20 +35,12 @@ Up-via summary (total 376707):
                376707                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 46th stubborn tiles iteration.                            
-    Completing 10% with 1 violations.                                           
-    elapsed time = 00:00:22, memory = 4428.67 (MB).                             
-    Completing 20% with 1 violations.                                           
-    elapsed time = 00:05:25, memory = 4428.67 (MB).                             
-    Completing 30% with 1 violations.                                           
-    elapsed time = 00:05:37, memory = 4428.67 (MB).                             
-    Completing 40% with 1 violations.                                           
-    elapsed time = 00:06:49, memory = 4428.67 (MB).                             
-    Completing 50% with 1 violations.                                           
-    elapsed time = 00:08:36, memory = 4428.67 (MB).                             
-    Completing 60% with 1 violations.                                           
-    elapsed time = 00:09:48, memory = 4428.67 (MB).                             
-    Completing 70% with 1 violations.                                           
-    elapsed time = 00:11:40, memory = 4428.67 (MB).                             
-    Completing 80% with 1 violations.                                           
-    elapsed time = 00:17:17, memory = 4428.67 (MB).                             
+[INFO DRT-0267] cpu time = 06:54:42, elapsed time = 02:31:56, memory = 4428.67  
+(MB), peak = 4687.05 (MB)                                                       
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
+[INFO ANT-0002] Found 540 net violations.                                       
+[INFO ANT-0001] Found 590 pin violations.                                       
+[INFO] Running antenna repair iteration 1…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
