@@ -1,46 +1,46 @@
-Fri Dec 11 03:04:50 UTC 2026
+Fri Dec 11 03:07:53 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ SCL                                             ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd                                 │ 13009368                   │
+└─────────────────────────────────────────────────┴────────────────────────────┘
+                             Buffers by Cell Master                             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Buffer                                                       ┃ Count         ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__buf_1                                       │ 789           │
+│ sky130_fd_sc_hd__buf_12                                      │ 8924          │
+│ sky130_fd_sc_hd__buf_2                                       │ 316           │
+│ sky130_fd_sc_hd__buf_4                                       │ 3287          │
+│ sky130_fd_sc_hd__buf_6                                       │ 125           │
+│ sky130_fd_sc_hd__buf_8                                       │ 417           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 609           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 487           │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 16131         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 5914          │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 383           │
+└──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[23:46:00] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/55-openroad-rcx'…                                  
+[23:46:00] INFO     Running RCX for corners matching nom_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
                     /nom/rcx.log)…                                              
-[23:23:44] INFO     Running RCX for corners matching min_*      openroad.py:2147
+[23:46:00] INFO     Running RCX for corners matching min_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
                     /min/rcx.log)…                                              
-[23:23:44] INFO     Running RCX for corners matching max_*      openroad.py:2147
+[23:46:00] INFO     Running RCX for corners matching max_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
                     /max/rcx.log)…                                              
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
+[23:46:00] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/55-openroad-rcx/max/rcx.log'…                      
-[02:01:54] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[02:02:58] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-[02:08:06] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[02:08:06] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/56-openroad-stapostpnr'…                           
-[02:08:06] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[02:08:06] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[02:08:06] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[02:08:06] INFO     Starting STA for the min_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[02:08:06] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[02:08:06] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
-[02:08:06] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[02:08:06] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-stapostpnr/min_tt_025C_1v8             
-                    0/sta.log'…                                                 
+[23:46:00] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[23:46:00] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
+[03:07:33] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
