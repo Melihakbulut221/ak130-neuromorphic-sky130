@@ -1,13 +1,9 @@
-Fri Dec 11 22:37:05 UTC 2026
+Fri Dec 11 22:40:26 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0199]   Number of violations = 1321.                                  
-Viol/Layer        met1    via   met2   met3   met4                              
-Metal Spacing       46      0     75     33      3                              
-Short              557      1    423    141     42                              
 [INFO DRT-0267] cpu time = 00:04:17, elapsed time = 00:02:47, memory = 12184.42 
 (MB), peak = 12230.50 (MB)                                                      
 Total wire length = 19611764 um.                                                
@@ -44,3 +40,7 @@ Up-via summary (total 381324):
     elapsed time = 00:00:36, memory = 12184.42 (MB).                            
     Completing 60% with 1321 violations.                                        
     elapsed time = 00:00:36, memory = 12184.42 (MB).                            
+    Completing 70% with 1307 violations.                                        
+    elapsed time = 00:00:58, memory = 12184.42 (MB).                            
+    Completing 80% with 1307 violations.                                        
+    elapsed time = 00:00:58, memory = 12184.42 (MB).                            
