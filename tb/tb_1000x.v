@@ -136,7 +136,7 @@ module tb_1000x;
             wreg(8'h93, 32'd2);
             wreg(8'h60 + n, 32'd0);                  // node input <- host
 `ifdef GLS
-            $display("%0t ns: node %0d set up", $time, n);   // progress of the slow gate-level run
+            $display("%0t ps: node %0d set up", $time, n);   // progress of the slow gate-level run
 `endif
         end
         wreg(8'h09, NODES - 1);
@@ -194,7 +194,13 @@ module tb_1000x;
         rreg(8'h04); frames2 = rd;
         $display("chained pairs: frames %0d  pair results %0d  mismatches (both phases) %0d  correct %0d  events node 0 -> node 1: %0d",
                  frames2 - frames1, lim * NODES / 2, bad, hit, link_events);
+`ifdef GLS
+        // link_events counts internal RTL signals and stays 0 at gate level; the chained results above already need
+        // every event of the first node of a pair to reach the second
+        if (bad == 0 && frames1 == lim && frames2 == 2 * lim) $display("PASS"); else $display("FAIL");
+`else
         if (bad == 0 && frames1 == lim && frames2 == 2 * lim && link_events != 0) $display("PASS"); else $display("FAIL");
+`endif
         $finish;
     end
 endmodule
