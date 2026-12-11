@@ -71,11 +71,13 @@ cfg = {
     # those slivers and left 4 met4 shorts next to the east pins, so met1/met2/met4 are blocked over the whole tile
     # too (met2 from 1 um above the south edge: the bus pins there are met2).  The tile's met3 OBS leave 10.7 um at the
     # south edge and 12 um at the north edge; run 48598040164 left 4 met3 shorts there, so met3 is blocked as well,
-    # 1 um in from the east/west edges (the event pins there are met3, 0.6 um deep) and from the south edge.
+    # 1 um in from the east/west edges (the event pins there are met3, 0.6 um deep) and 2 um above the south edge.
+    # Blocking met3 from 1 um (run 48721279230/48789962170) left the south met2 pins hard to reach: detailed routing
+    # needed 30 passes instead of 3, then 702 antenna violations sent it round again; 2 um keeps a via landing above them.
     "ROUTING_OBSTRUCTIONS": [[l, v["location"][0] + dx, v["location"][1] + dy, v["location"][0] + NW - dx, v["location"][1] + NH]
                              for v in tile.values()
-                             for l, dx, dy in (("met1", 0, 0), ("met2", 0, 1), ("met3", 1, 1), ("met4", 0, 0), ("met5", 0, 0))],
-    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 5, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+                             for l, dx, dy in (("met1", 0, 0), ("met2", 0, 1), ("met3", 1, 2), ("met4", 0, 0), ("met5", 0, 0))],
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 3, "DRT_ANTENNA_REPAIR_MARGIN": 20,
     # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit: cap the passes so the job
     # ends and writes its violation report
     "DRT_OPT_ITERS": 30,
