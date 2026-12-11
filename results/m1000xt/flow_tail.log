@@ -1,300 +1,300 @@
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 22644 connections made, 0 conflicts skipped.                    
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Buffer                                   55     291.53                        
-  Clock buffer                            536    8144.06                        
-  Timing Repair Buffer                  36595  351757.36                        
-  Inverter                                144     570.55                        
-  Clock inverter                           91    1302.50                        
-  Sequential cell                        2122   45318.46                        
-  Multi-Input combinational cell         9222  101621.21                        
-  Total                                745800 105251607.56                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'… 
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…   
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…   
-────────────────────── Diodes on Ports Protection Routine ──────────────────────
-[07:01:56] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
-                    'runs/ci/42-odb-diodesonports'…                             
-[07:01:56] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-[07:01:56] INFO     Gating variable for step                   sequential.py:362
-                    'Odb.HeuristicDiodeInsertion' set to                        
-                    'False'- the step will be skipped.                          
-[07:01:56] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[07:01:56] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
-                    'runs/ci/43-openroad-repairantennas'…                       
-─────────────────────────────── Diode Insertion ────────────────────────────────
-[07:01:56] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
-                    'runs/ci/43-openroad-repairantennas/1-openroad-             
-                    diodeinsertion'…                                            
-[07:01:56] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-openroad-repairantennas/1-openroad-             
-                    diodeinsertion/openroad-diodeinsertion.log'…                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
--allow_congestion                                                               
-[INFO GRT-0012] Found 5447 antenna violations.                                  
-[INFO GRT-0302] Inserted 5722 jumpers for 5065 nets.                            
-[INFO GRT-0012] Found 709 antenna violations.                                   
-[07:03:51] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 3421 diodes.                                           
-[INFO GRT-0012] Found 1452 antenna violations.                                  
-[INFO GRT-0302] Inserted 1251 jumpers for 1160 nets.                            
-[INFO GRT-0012] Found 413 antenna violations.                                   
-[07:05:17] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 2025 diodes.                                           
-[INFO GRT-0012] Found 82 antenna violations.                                    
-[INFO GRT-0302] Inserted 60 jumpers for 56 nets.                                
-[INFO GRT-0012] Found 31 antenna violations.                                    
-[07:05:34] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 191 diodes.                                            
-[INFO GRT-0012] Found 7 antenna violations.                                     
-[INFO GRT-0302] Inserted 4 jumpers for 3 nets.                                  
-[INFO GRT-0012] Found 4 antenna violations.                                     
-[INFO GRT-0015] Inserted 17 diodes.                                             
-[INFO GRT-0012] Found 0 antenna violations.                                     
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
-.*u_sram.* matched with u_ram.u_sram0_15129                                     
-.*u_sram.* matched with u_ram.u_sram1_15130                                     
-.*u_sram.* matched with u_ram.u_sram0                                           
-.*u_sram.* matched with u_ram.u_sram1                                           
-.*u_tile matched with g_node\[0\].u_tile                                        
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 22616 connections made, 0 conflicts skipped.                    
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Antenna cell                           5654   14148.57                        
-  Buffer                                   55     291.53                        
-  Clock buffer                            536    8144.06                        
-  Timing Repair Buffer                  36595  351757.36                        
-  Inverter                                144     570.55                        
-  Clock inverter                           91    1302.50                        
-  Sequential cell                        2122   45318.46                        
-  Multi-Input combinational cell         9222  101621.21                        
-  Total                                751454 105265756.13                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.odb'…                                                              
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.def'…                                                              
-──────────────────────────────── Check Antennas ────────────────────────────────
-[07:06:08] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
-                    'runs/ci/43-openroad-repairantennas/2-openroad-             
-                    checkantennas'…                                             
-[07:06:08] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-openroad-repairantennas/2-openroad-             
-                    checkantennas/openroad-checkantennas.log'…                  
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.odb'…                                                              
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[07:06:50] INFO     Gating variable for step                   sequential.py:362
-                    'OpenROAD.ResizerTimingPostGRT' set to                      
-                    'False'- the step will be skipped.                          
-[07:06:50] INFO     Skipping step 'Resizer Timing              sequential.py:370
-                    Optimizations (Post-Global Routing)'…                       
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[07:06:50] VERBOSE  Running 'OpenROAD.STAMidPNR-3' at               step.py:1138
-                    'runs/ci/44-openroad-stamidpnr-3'…                          
-[07:06:50] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/44-openroad-stamidpnr-3/openroad-stami             
-                    dpnr-3.log'…                                                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/43-openroad-repairantennas/1-openroad-diodeinsertion
-/ak130_1000x.odb'…                                                              
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[07:07:22] INFO     Skipping step 'Detailed Routing'…          sequential.py:370
-[07:07:22] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
-[07:07:22] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[07:07:22] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
-[07:07:22] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
-[07:07:22] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
-[07:07:22] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
-[07:07:22] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
-                    Checker'…                                                   
-[07:07:22] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
-[07:07:22] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
-                    Tables'…                                                    
-[07:07:22] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
-                    Extraction'…                                                
-[07:07:22] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
-[07:07:22] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
-[07:07:22] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
-[07:07:22] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
-                    (KLayout)'…                                                 
-[07:07:22] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
-[07:07:22] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[07:07:22] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
-                    Pins in The Generated Design LEF view'…                     
-[07:07:22] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
-[07:07:22] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
-[07:07:22] INFO     Skipping step 'DRC'…                       sequential.py:370
-[07:07:22] INFO     Skipping step 'Design Rule Check           sequential.py:370
-                    (KLayout)'…                                                 
-[07:07:22] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
-[07:07:22] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
-[07:07:22] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[07:07:22] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[07:07:22] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[07:07:22] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[07:07:22] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
-                    to 'False'- the step will be skipped.                       
-[07:07:22] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[07:07:22] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
-                    Checker'…                                                   
-[07:07:22] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
-                    Checker'…                                                   
-[07:07:22] INFO     Skipping step 'Max Slew Violations         sequential.py:370
-                    Checker'…                                                   
-[07:07:22] INFO     Skipping step 'Max Cap Violations          sequential.py:370
-                    Checker'…                                                   
-[07:07:22] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[07:07:22] INFO     Saving views to                                 state.py:209
-                    '/work/flow/m1000xt/runs/ci/final'…                         
-[07:07:23] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 1:25:30
-
-[07:07:23] WARNING  The following warnings were generated by the     flow.py:699
-                    flow:                                                       
-[07:07:23] WARNING  [Checker.LintWarnings] 527 Lint warnings found.  flow.py:701
-[07:07:23] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not   flow.py:701
-                    defined. Using generic fallback SDC for OpenROAD            
-                    PnR steps.                                                  
-[07:07:23] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is   flow.py:701
-                    not defined. Using generic fallback SDC for                 
-                    OpenROAD PnR steps.                                         
-[07:07:23] WARNING  [Odb.CheckMacroAntennaProperties] Cell           flow.py:701
-                    'sky130_sram_2kbyte_1rw1r_32x512_8' has (59)                
-                    input pin(s) without antenna gate information.              
-                    They might not be connected to a gate. (and 2               
-                    similar warnings)                                           
-[07:07:23] WARNING  [OpenROAD.GeneratePDN] [PDN-0110] No via         flow.py:701
-                    inserted between met4 and met5 at (474.3400,                
-                    10600.4500) - (475.9400, 10601.0500) on VGND                
-                    (and 482 similar warnings)                                  
-[07:07:23] WARNING  [OpenROAD.GlobalPlacement] [GRT-0281] Net clk    flow.py:701
-                    has a large fanout of 2147 terminals.                       
-[07:07:23] WARNING  [OpenROAD.RepairDesignPostGPL] [STA-1140]        flow.py:701
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
-                    12_8_TT_1p8V_25C.lib line 1, library                        
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
-                    b already exists. (and 15 similar warnings)                 
-[07:07:23] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0065] max    flow.py:701
-                    wire length less than 5977u increases wire                  
-                    delays. (and 2 similar warnings)                            
-[07:07:23] WARNING  [OpenROAD.RepairDesignPostGPL] [RSZ-0020] found  flow.py:701
-                    2 floating nets.                                            
-[07:07:23] WARNING  [OpenROAD.RepairDesignPostGRT] [EST-0026]        flow.py:701
-                    Missing route to pin fanout14161/A in net                   
-                    _00000_. (and 1000 similar warnings)                        
-[07:07:23] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
-                    repair antennas on net with diodes. (and 2                  
-                    similar warnings)                                           
+[INFO DRT-0195] Start 38th guides tiles iteration.                              
+    Completing 50% with 6 violations.                                           
+    elapsed time = 00:01:21, memory = 12237.82 (MB).                            
+    Completing 100% with 6 violations.                                          
+    elapsed time = 00:01:21, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 6.                                     
+Viol/Layer        met1   met2                                                   
+Short                3      3                                                   
+[INFO DRT-0267] cpu time = 00:01:22, elapsed time = 00:01:21, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693762 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574196 um.                                   
+Total wire length on LAYER met2 = 7576722 um.                                   
+Total wire length on LAYER met3 = 2717445 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382392.                                                  
+Up-via summary (total 382392):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190345                                                       
+           met2     44583                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382392                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 39th stubborn tiles iteration.                            
+    Completing 10% with 6 violations.                                           
+    elapsed time = 00:00:52, memory = 12237.82 (MB).                            
+    Completing 20% with 6 violations.                                           
+    elapsed time = 00:01:29, memory = 12237.82 (MB).                            
+    Completing 30% with 6 violations.                                           
+    elapsed time = 00:02:38, memory = 12237.82 (MB).                            
+    Completing 40% with 6 violations.                                           
+    elapsed time = 00:03:15, memory = 12237.82 (MB).                            
+    Completing 50% with 6 violations.                                           
+    elapsed time = 00:04:00, memory = 12237.82 (MB).                            
+    Completing 60% with 6 violations.                                           
+    elapsed time = 00:04:43, memory = 12237.82 (MB).                            
+    Completing 70% with 6 violations.                                           
+    elapsed time = 00:05:54, memory = 12237.82 (MB).                            
+    Completing 80% with 6 violations.                                           
+    elapsed time = 00:06:30, memory = 12237.82 (MB).                            
+    Completing 90% with 6 violations.                                           
+    elapsed time = 00:07:28, memory = 12237.82 (MB).                            
+    Completing 100% with 6 violations.                                          
+    elapsed time = 00:07:41, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 6.                                     
+Viol/Layer        met1   met2                                                   
+Short                3      3                                                   
+[INFO DRT-0267] cpu time = 00:29:06, elapsed time = 00:07:42, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693761 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574196 um.                                   
+Total wire length on LAYER met2 = 7576720 um.                                   
+Total wire length on LAYER met3 = 2717445 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382392.                                                  
+Up-via summary (total 382392):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190345                                                       
+           met2     44583                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382392                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 40th guides tiles iteration.                              
+    Completing 50% with 6 violations.                                           
+    elapsed time = 00:02:08, memory = 12237.82 (MB).                            
+    Completing 100% with 6 violations.                                          
+    elapsed time = 00:02:09, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 6.                                     
+Viol/Layer        met1   met2                                                   
+Short                3      3                                                   
+[INFO DRT-0267] cpu time = 00:02:10, elapsed time = 00:02:09, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693761 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574196 um.                                   
+Total wire length on LAYER met2 = 7576720 um.                                   
+Total wire length on LAYER met3 = 2717445 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382392.                                                  
+Up-via summary (total 382392):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190345                                                       
+           met2     44583                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382392                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 41st optimization iteration.                              
+    Completing 10% with 6 violations.                                           
+    elapsed time = 00:00:00, memory = 12237.82 (MB).                            
+    Completing 20% with 6 violations.                                           
+    elapsed time = 00:00:00, memory = 12237.82 (MB).                            
+    Completing 30% with 6 violations.                                           
+    elapsed time = 00:00:00, memory = 12237.82 (MB).                            
+    Completing 40% with 6 violations.                                           
+    elapsed time = 00:00:00, memory = 12237.82 (MB).                            
+    Completing 50% with 6 violations.                                           
+    elapsed time = 00:00:00, memory = 12237.82 (MB).                            
+    Completing 60% with 6 violations.                                           
+    elapsed time = 00:00:00, memory = 12237.82 (MB).                            
+    Completing 70% with 6 violations.                                           
+    elapsed time = 00:00:10, memory = 12237.82 (MB).                            
+    Completing 80% with 6 violations.                                           
+    elapsed time = 00:00:10, memory = 12237.82 (MB).                            
+    Completing 90% with 6 violations.                                           
+    elapsed time = 00:00:10, memory = 12237.82 (MB).                            
+    Completing 100% with 6 violations.                                          
+    elapsed time = 00:00:10, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 6.                                     
+Viol/Layer        met1   met2                                                   
+Short                3      3                                                   
+[INFO DRT-0267] cpu time = 00:00:12, elapsed time = 00:00:10, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693761 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574196 um.                                   
+Total wire length on LAYER met2 = 7576720 um.                                   
+Total wire length on LAYER met3 = 2717445 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382392.                                                  
+Up-via summary (total 382392):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190345                                                       
+           met2     44583                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382392                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 42nd guides tiles iteration.                              
+    Completing 50% with 6 violations.                                           
+    elapsed time = 00:04:47, memory = 12237.82 (MB).                            
+    Completing 100% with 6 violations.                                          
+    elapsed time = 00:04:49, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 6.                                     
+Viol/Layer        met1   met2                                                   
+Short                3      3                                                   
+[INFO DRT-0267] cpu time = 00:04:50, elapsed time = 00:04:49, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693761 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574196 um.                                   
+Total wire length on LAYER met2 = 7576720 um.                                   
+Total wire length on LAYER met3 = 2717445 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382392.                                                  
+Up-via summary (total 382392):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190345                                                       
+           met2     44583                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382392                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 43rd stubborn tiles iteration.                            
+    Completing 10% with 6 violations.                                           
+    elapsed time = 00:02:36, memory = 12237.82 (MB).                            
+    Completing 20% with 6 violations.                                           
+    elapsed time = 00:08:07, memory = 12237.82 (MB).                            
+    Completing 30% with 6 violations.                                           
+    elapsed time = 00:09:19, memory = 12237.82 (MB).                            
+    Completing 40% with 6 violations.                                           
+    elapsed time = 00:11:01, memory = 12237.82 (MB).                            
+    Completing 50% with 6 violations.                                           
+    elapsed time = 00:16:53, memory = 12237.82 (MB).                            
+    Completing 60% with 6 violations.                                           
+    elapsed time = 00:18:01, memory = 12237.82 (MB).                            
+    Completing 70% with 6 violations.                                           
+    elapsed time = 00:21:22, memory = 12237.82 (MB).                            
+    Completing 80% with 6 violations.                                           
+    elapsed time = 00:23:11, memory = 12237.82 (MB).                            
+    Completing 90% with 6 violations.                                           
+    elapsed time = 00:24:39, memory = 12237.82 (MB).                            
+    Completing 100% with 3 violations.                                          
+    elapsed time = 00:28:24, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 3.                                     
+Viol/Layer        met2                                                          
+Short                3                                                          
+[INFO DRT-0267] cpu time = 01:43:53, elapsed time = 00:28:24, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693772 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574226 um.                                   
+Total wire length on LAYER met2 = 7576721 um.                                   
+Total wire length on LAYER met3 = 2717425 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382397.                                                  
+Up-via summary (total 382397):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190352                                                       
+           met2     44581                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382397                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 44th guides tiles iteration.                              
+    Completing 50% with 3 violations.                                           
+    elapsed time = 00:00:06, memory = 12237.82 (MB).                            
+    Completing 100% with 3 violations.                                          
+    elapsed time = 00:01:07, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 3.                                     
+Viol/Layer        met2                                                          
+Short                3                                                          
+[INFO DRT-0267] cpu time = 00:01:08, elapsed time = 00:01:07, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693772 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574226 um.                                   
+Total wire length on LAYER met2 = 7576721 um.                                   
+Total wire length on LAYER met3 = 2717425 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382397.                                                  
+Up-via summary (total 382397):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190352                                                       
+           met2     44581                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382397                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 45th guides tiles iteration.                              
+    Completing 50% with 3 violations.                                           
+    elapsed time = 00:00:00, memory = 12237.82 (MB).                            
+    Completing 100% with 3 violations.                                          
+    elapsed time = 00:00:09, memory = 12237.82 (MB).                            
+[INFO DRT-0199]   Number of violations = 3.                                     
+Viol/Layer        met2                                                          
+Metal Spacing        2                                                          
+Short                1                                                          
+[INFO DRT-0267] cpu time = 00:00:10, elapsed time = 00:00:09, memory = 12237.82 
+(MB), peak = 12743.74 (MB)                                                      
+Total wire length = 19693772 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 7574228 um.                                   
+Total wire length on LAYER met2 = 7576719 um.                                   
+Total wire length on LAYER met3 = 2717425 um.                                   
+Total wire length on LAYER met4 = 1675667 um.                                   
+Total wire length on LAYER met5 = 149731 um.                                    
+Total number of vias = 382399.                                                  
+Up-via summary (total 382399):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    129655                                                       
+           met1    190354                                                       
+           met2     44581                                                       
+           met3     15423                                                       
+           met4      2386                                                       
+-------------------------                                                       
+               382399                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 46th stubborn tiles iteration.                            
+    Completing 10% with 3 violations.                                           
+    elapsed time = 00:00:16, memory = 12237.82 (MB).                            
