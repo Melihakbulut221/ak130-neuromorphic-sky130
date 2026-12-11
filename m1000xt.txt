@@ -1,31 +1,9 @@
-Fri Dec 11 09:51:26 UTC 2026
+Fri Dec 11 09:54:48 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0028]   Complete met2.                                                
-[INFO DRT-0028]   Complete via2.                                                
-[INFO DRT-0028]   Complete met3.                                                
-[INFO DRT-0028]   Complete via3.                                                
-[INFO DRT-0028]   Complete met4.                                                
-[INFO DRT-0028]   Complete via4.                                                
-[INFO DRT-0028]   Complete met5.                                                
-[INFO DRT-0178] Init guide query.                                               
-[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).                              
-[INFO DRT-0035]   Complete licon (guide).                                       
-[INFO DRT-0035]   Complete li1 (guide).                                         
-[INFO DRT-0035]   Complete mcon (guide).                                        
-[INFO DRT-0035]   Complete met1 (guide).                                        
-[INFO DRT-0035]   Complete via (guide).                                         
-[INFO DRT-0035]   Complete met2 (guide).                                        
-[INFO DRT-0035]   Complete via2 (guide).                                        
-[INFO DRT-0035]   Complete met3 (guide).                                        
-[INFO DRT-0035]   Complete via3 (guide).                                        
-[INFO DRT-0035]   Complete met4 (guide).                                        
-[INFO DRT-0035]   Complete via4 (guide).                                        
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
 [INFO DRT-0036] licon guide region query size = 0.                              
 [INFO DRT-0036] li1 guide region query size = 113816.                           
 [INFO DRT-0036] mcon guide region query size = 0.                               
@@ -44,3 +22,25 @@ warning.log
 [INFO DRT-0245] skipped writing guide updates to database.                      
 [INFO DRT-0185] Post process initialize RPin region query.                      
 [INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 200636 vertical wires in 43 frboxes and 138535        
+horizontal wires in 32 frboxes.                                                 
+[INFO DRT-0186] Done with 23397 vertical wires in 43 frboxes and 36710          
+horizontal wires in 32 frboxes.                                                 
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:02:31, elapsed time = 00:00:46, memory = 11500.93 
+(MB), peak = 11500.66 (MB)                                                      
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 12010.35 
+(MB), peak = 12010.03 (MB)                                                      
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 178 violations.                                         
+    elapsed time = 00:00:13, memory = 12185.23 (MB).                            
+    Completing 20% with 7073 violations.                                        
+    elapsed time = 00:01:04, memory = 12248.29 (MB).                            
+    Completing 30% with 7260 violations.                                        
+    elapsed time = 00:01:14, memory = 12203.21 (MB).                            
+    Completing 40% with 13743 violations.                                       
+    elapsed time = 00:02:24, memory = 12261.69 (MB).                            
+    Completing 50% with 14137 violations.                                       
+    elapsed time = 00:02:36, memory = 12227.91 (MB).                            
