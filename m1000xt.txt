@@ -1,46 +1,46 @@
-Fri Dec 11 20:07:04 UTC 2026
-error.log
+Fri Dec 11 20:16:04 UTC 2026
+final
 flow.log
 resolved.json
 tmp
 warning.log
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-+ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
--allow_congestion                                                               
-[INFO GRT-0012] Found 5433 antenna violations.                                  
-[INFO GRT-0302] Inserted 5716 jumpers for 5069 nets.                            
-[INFO GRT-0012] Found 677 antenna violations.                                   
-[20:05:02] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 3475 diodes.                                           
-[INFO GRT-0012] Found 1546 antenna violations.                                  
-[INFO GRT-0302] Inserted 1376 jumpers for 1250 nets.                            
-[INFO GRT-0012] Found 421 antenna violations.                                   
-[20:06:33] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 1941 diodes.                                           
-[INFO GRT-0012] Found 88 antenna violations.                                    
-[INFO GRT-0302] Inserted 76 jumpers for 64 nets.                                
-[INFO GRT-0012] Found 28 antenna violations.                                    
-[20:06:49] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 152 diodes.                                            
-[INFO GRT-0012] Found 12 antenna violations.                                    
-[INFO GRT-0302] Inserted 12 jumpers for 11 nets.                                
-[INFO GRT-0012] Found 1 antenna violations.                                     
-[INFO GRT-0015] Inserted 1 diodes.                                              
-[INFO GRT-0012] Found 0 antenna violations.                                     
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
+[INFO DRT-0018]   Complete 700000 insts.                                        
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
+[INFO DRT-0033] licon shape region query size = 0.                              
+[INFO DRT-0033] li1 shape region query size = 4271018.                          
+[INFO DRT-0033] mcon shape region query size = 0.                               
+[INFO DRT-0033] met1 shape region query size = 1738464.                         
+[INFO DRT-0033] via shape region query size = 936535.                           
+[INFO DRT-0033] met2 shape region query size = 566860.                          
+[INFO DRT-0033] via2 shape region query size = 749228.                          
+[INFO DRT-0033] met3 shape region query size = 563591.                          
+[INFO DRT-0033] via3 shape region query size = 749228.                          
+[INFO DRT-0033] met4 shape region query size = 213279.                          
+[INFO DRT-0033] via4 shape region query size = 19168.                           
+[INFO DRT-0033] met5 shape region query size = 20342.                           
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
+[INFO DRT-0076]   Complete 2000 pins.                                           
+[INFO DRT-0076]   Complete 3000 pins.                                           
+[INFO DRT-0076]   Complete 4000 pins.                                           
+[INFO DRT-0076]   Complete 5000 pins.                                           
+[INFO DRT-0078]   Complete 5705 pins.                                           
+[INFO DRT-0079]   Complete 100 unique inst patterns.                            
+[INFO DRT-0079]   Complete 200 unique inst patterns.                            
+[INFO DRT-0081]   Complete 253 unique inst patterns.                            
+[INFO DRT-0082]   Complete 10000 groups.                                        
+[INFO DRT-0082]   Complete 20000 groups.                                        
+[INFO DRT-0082]   Complete 30000 groups.                                        
