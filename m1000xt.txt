@@ -1,46 +1,46 @@
-Fri Dec 11 05:53:53 UTC 2026
+Fri Dec 11 05:57:15 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'nom_ff_n40C_1v95' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_ff_n40C_1v95.lib'…                       
-[05:53:50] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xt/macro/ak_tile__nom_ff_n40                
-                    C_1v95.lib line 1, library ak_tile already                  
-                    exists.                                                     
-Reading timing models for corner nom_ss_100C_1v60…                              
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[05:53:51] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_ss_100C_1v60.lib'…                       
-[05:53:51] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xt/macro/ak_tile__nom_ss_100                
-                    C_1v60.lib line 1, library ak_tile already                  
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
-Reading design constraints file at                                              
-'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
-ite-packages/librelane/scripts/base.sdc'…                                       
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
+     2360 |     233 |    5685 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2370 |     233 |    5711 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2380 |     233 |    5729 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2390 |     233 |    5750 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2400 |     233 |    5773 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2410 |     233 |    5800 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2420 |     233 |    5829 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2430 |     233 |    5854 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2440 |     233 |    5870 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2450 |     233 |    5890 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2460 |     233 |    5909 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2470 |     233 |    5930 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2480 |     234 |    5951 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2490 |     234 |    5975 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2500 |     234 |    5997 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2510 |     234 |    6027 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2520 |     234 |    6059 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2530 |     234 |    6080 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2540 |     234 |    6101 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
+     2550 |     234 |    6125 |            0 |    +0.0% |  -1.909 |  -6.421 |   
+_20013_/SET_B                                                                   
