@@ -1,26 +1,24 @@
-Fri Dec 11 11:59:06 UTC 2026
+Fri Dec 11 12:02:28 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-           met1    190346                                                       
-           met2     44585                                                       
            met3     15423                                                       
            met4      2386                                                       
 -------------------------                                                       
                382395                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 29th guides tiles iteration.                              
+[INFO DRT-0195] Start 31st guides tiles iteration.                              
     Completing 50% with 14 violations.                                          
-    elapsed time = 00:01:09, memory = 12237.82 (MB).                            
+    elapsed time = 00:01:42, memory = 12237.82 (MB).                            
     Completing 100% with 14 violations.                                         
-    elapsed time = 00:01:11, memory = 12237.82 (MB).                            
+    elapsed time = 00:01:44, memory = 12237.82 (MB).                            
 [INFO DRT-0199]   Number of violations = 14.                                    
 Viol/Layer        met1   met2                                                   
 Short                8      6                                                   
-[INFO DRT-0267] cpu time = 00:01:13, elapsed time = 00:01:11, memory = 12237.82 
+[INFO DRT-0267] cpu time = 00:01:45, elapsed time = 00:01:44, memory = 12237.82 
 (MB), peak = 12743.74 (MB)                                                      
 Total wire length = 19693749 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
@@ -43,4 +41,6 @@ Up-via summary (total 382395):
                382395                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 30th guides tiles iteration.                              
+[INFO DRT-0195] Start 32nd stubborn tiles iteration.                            
+    Completing 10% with 14 violations.                                          
+    elapsed time = 00:00:45, memory = 12237.82 (MB).                            
