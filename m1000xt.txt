@@ -1,46 +1,46 @@
-Fri Dec 11 18:39:44 UTC 2026
+Fri Dec 11 18:43:05 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Buffer                                   55     235.23                        
-  Inverter                                144     540.52                        
-  Sequential cell                        2122   45145.80                        
-  Multi-Input combinational cell         9222   94819.69                        
-  Total                                708578 104883343.12                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
+[INFO GPL-0011] Number of pins:                  51407                          
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 14700.000 10900.000 ) um         
+[INFO GPL-0013] Core BBox: (  5.520 10.880 ) ( 14693.780 10798.400 ) um         
+[INFO GPL-0016] Core area:                  158449898.515 um^2                  
+[INFO GPL-0014] Region name: top-level.                                         
+[INFO GPL-0015] Region area:                158449898.515 um^2                  
+[INFO GPL-0017] Fixed instances area:       113545103.757 um^2                  
+[INFO GPL-0018] Movable instances area:     159633.390 um^2                     
+[INFO GPL-0019] Utilization:                     0.355 %                        
+[INFO GPL-0020] Standard cells area:        159633.390 um^2                     
+[INFO GPL-0021] Large instances area:            0.000 um^2                     
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.              
+[INFO GPL-0051] Source of initial instance position counters:                   
+        Odb location = 11543    Core center = 0 Region center = 0               
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00007946 HPWL:           
+17612821588                                                                     
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00002421 HPWL:           
+17037202308                                                                     
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00001866 HPWL:           
+16920334655                                                                     
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00001044 HPWL:           
+16859799624                                                                     
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000808 HPWL:           
+16829322232                                                                     
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
+[INFO GPL-0023] Placement target density:       0.2000                          
+[INFO GPL-0024] Movable insts average area:     13.829 um^2                     
+[INFO GPL-0025] Ideal bin area:                 69.147 um^2                     
+[INFO GPL-0026] Ideal bin count:               2291484                          
+[INFO GPL-0027] Total bin area:             158449898.515 um^2                  
+[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
+[INFO GPL-0029] Bin size (W * H):      14.344 * 10.535 um                       
+[INFO GPL-0030] Number of bins:                1048576                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.8698 |  1.163562e+07 |   +0.00% |  1.07e-15 |                   
+       10 |   0.8534 |  1.196231e+07 |   +2.81% |  1.61e-15 |                   
+       20 |   0.8777 |  1.198227e+07 |   +0.17% |  2.61e-15 |                   
