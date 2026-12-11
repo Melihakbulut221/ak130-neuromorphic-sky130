@@ -1,46 +1,46 @@
-Fri Dec 11 18:04:06 UTC 2026
+Fri Dec 11 18:07:28 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 70% with 23 violations.                                          
-    elapsed time = 00:03:22, memory = 12716.37 (MB).                            
-    Completing 80% with 23 violations.                                          
-    elapsed time = 00:03:22, memory = 12716.37 (MB).                            
-    Completing 90% with 23 violations.                                          
-    elapsed time = 00:03:22, memory = 12716.37 (MB).                            
-    Completing 100% with 23 violations.                                         
-    elapsed time = 00:03:22, memory = 12716.37 (MB).                            
-[INFO DRT-0199]   Number of violations = 23.                                    
-Viol/Layer        met1   met2   met3                                            
-Metal Spacing        0      0      1                                            
-Short               13      7      2                                            
-[INFO DRT-0267] cpu time = 00:11:47, elapsed time = 00:03:22, memory = 12716.37 
+[INFO DRT-0028]   Complete met3.                                                
+[INFO DRT-0028]   Complete via3.                                                
+[INFO DRT-0028]   Complete met4.                                                
+[INFO DRT-0028]   Complete via4.                                                
+[INFO DRT-0028]   Complete met5.                                                
+[INFO DRT-0178] Init guide query.                                               
+[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).                              
+[INFO DRT-0035]   Complete licon (guide).                                       
+[INFO DRT-0035]   Complete li1 (guide).                                         
+[INFO DRT-0035]   Complete mcon (guide).                                        
+[INFO DRT-0035]   Complete met1 (guide).                                        
+[INFO DRT-0035]   Complete via (guide).                                         
+[INFO DRT-0035]   Complete met2 (guide).                                        
+[INFO DRT-0035]   Complete via2 (guide).                                        
+[INFO DRT-0035]   Complete met3 (guide).                                        
+[INFO DRT-0035]   Complete via3 (guide).                                        
+[INFO DRT-0035]   Complete met4 (guide).                                        
+[INFO DRT-0035]   Complete via4 (guide).                                        
+[INFO DRT-0035]   Complete met5 (guide).                                        
+[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
+[INFO DRT-0036] licon guide region query size = 0.                              
+[INFO DRT-0036] li1 guide region query size = 113912.                           
+[INFO DRT-0036] mcon guide region query size = 0.                               
+[INFO DRT-0036] met1 guide region query size = 117609.                          
+[INFO DRT-0036] via guide region query size = 0.                                
+[INFO DRT-0036] met2 guide region query size = 79666.                           
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 19788.                           
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 7206.                            
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 1228.                            
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 12716.37 
 (MB), peak = 13519.37 (MB)                                                      
-Total wire length = 19692945 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 7572753 um.                                   
-Total wire length on LAYER met2 = 7571101 um.                                   
-Total wire length on LAYER met3 = 2717224 um.                                   
-Total wire length on LAYER met4 = 1681594 um.                                   
-Total wire length on LAYER met5 = 150271 um.                                    
-Total number of vias = 383439.                                                  
-Up-via summary (total 383439):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    129872                                                       
-           met1    190975                                                       
-           met2     44728                                                       
-           met3     15486                                                       
-           met4      2378                                                       
--------------------------                                                       
-               383439                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 30th guides tiles iteration.                              
-    Completing 10% with 23 violations.                                          
-    elapsed time = 00:00:00, memory = 12716.37 (MB).                            
-    Completing 30% with 23 violations.                                          
-    elapsed time = 00:00:00, memory = 12716.37 (MB).                            
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 200784 vertical wires in 43 frboxes and 138625        
+horizontal wires in 32 frboxes.                                                 
