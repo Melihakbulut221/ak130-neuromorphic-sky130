@@ -1,46 +1,46 @@
-Fri Dec 11 20:00:21 UTC 2026
+Fri Dec 11 20:03:42 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    13000 |     +0.0% |     276 |    1223 |          1190 |     31452           
-    14000 |     +0.0% |     326 |    1607 |          1522 |     30452           
-    15000 |     +0.0% |     378 |    1952 |          1851 |     29452           
-    16000 |     +0.0% |     410 |    2280 |          2212 |     28452           
-    17000 |     +0.0% |     430 |    2626 |          2567 |     27452           
-    18000 |     +0.0% |     451 |    2958 |          2915 |     26452           
-    19000 |     +0.0% |     476 |    3250 |          3237 |     25452           
-    20000 |     +0.0% |     516 |    3474 |          3525 |     24452           
-    21000 |     +0.0% |     554 |    3625 |          3740 |     23452           
-    22000 |     +0.0% |     611 |    3707 |          3898 |     22452           
-    23000 |     +0.0% |     665 |    3752 |          4004 |     21452           
-    24000 |     +0.0% |     729 |    3772 |          4095 |     20452           
-    25000 |     +0.0% |     766 |    3803 |          4154 |     19452           
-    26000 |     +0.0% |     840 |    3822 |          4254 |     18452           
-    27000 |     +0.0% |     892 |    3872 |          4353 |     17452           
-    28000 |     +0.0% |     925 |    3896 |          4429 |     16452           
-    29000 |     +0.0% |     925 |    3896 |          4430 |     15452           
-    30000 |     +0.0% |     961 |    3910 |          4485 |     14452           
-    31000 |     +0.0% |     961 |    3910 |          4487 |     13452           
-    32000 |     +0.0% |    1012 |    3919 |          4544 |     12452           
-    33000 |     +0.0% |    1013 |    3934 |          4561 |     11452           
-    34000 |     +0.0% |    1058 |    3936 |          4612 |     10452           
-    35000 |     +0.0% |    1065 |    3957 |          4655 |      9452           
-    36000 |     +0.0% |    1065 |    3958 |          4666 |      8452           
-    37000 |     +0.0% |    1107 |    3978 |          4770 |      7452           
-    38000 |     +0.0% |    1107 |    3979 |          4776 |      6452           
-    39000 |     +0.0% |    1141 |    3984 |          4826 |      5452           
-    40000 |     +0.0% |    1149 |    3984 |          4850 |      4452           
-    41000 |     +0.0% |    1151 |    4074 |          4930 |      3452           
-    42000 |     +0.0% |    1161 |    4721 |          5468 |      2452           
-    43000 |     +0.0% |    1174 |    5245 |          5876 |      1452           
-    44000 |     +0.0% |    1175 |    5571 |          6320 |       452           
-    final |     +0.0% |    1176 |    5603 |          6374 |         0           
----------------------------------------------------------------------           
-[INFO RSZ-0034] Found 3219 slew violations.                                     
-[INFO RSZ-0036] Found 3880 capacitance violations.                              
-[INFO RSZ-0037] Found 4504 long wires.                                          
-[INFO RSZ-0039] Resized 1176 instances.                                         
-[INFO RSZ-0038] Inserted 5603 buffers in 6374 nets.                             
-+ detailed_placement -max_displacement  2000 1000                               
+                    'runs/ci/42-odb-diodesonports'…                             
+[20:03:00] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
+                    'Odb.DiodesOnPorts'…                                        
+[20:03:00] INFO     Gating variable for step                   sequential.py:362
+                    'Odb.HeuristicDiodeInsertion' set to                        
+                    'False'- the step will be skipped.                          
+[20:03:00] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
+──────────────────────────────── Antenna Repair ────────────────────────────────
+[20:03:00] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas'…                       
+─────────────────────────────── Diode Insertion ────────────────────────────────
+[20:03:00] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion'…                                            
+[20:03:00] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-openroad-repairantennas/1-openroad-             
+                    diodeinsertion/openroad-diodeinsertion.log'…                
+Reading timing models for corner nom_tt_025C_1v80…                              
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
+.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
+Reading timing library for the 'nom_tt_025C_1v80' corner at                     
+'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
+Reading OpenROAD database at                                                    
+'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
+Reading design constraints file at                                              
+'/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/s
+ite-packages/librelane/scripts/base.sdc'…                                       
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 10.0                                            
+[INFO] Setting input delay to: 10.0                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
+-allow_congestion                                                               
