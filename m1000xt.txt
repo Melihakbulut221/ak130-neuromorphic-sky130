@@ -1,34 +1,9 @@
-Fri Dec 11 20:03:42 UTC 2026
+Fri Dec 11 20:07:04 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                    'runs/ci/42-odb-diodesonports'…                             
-[20:03:00] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
-                    'Odb.DiodesOnPorts'…                                        
-[20:03:00] INFO     Gating variable for step                   sequential.py:362
-                    'Odb.HeuristicDiodeInsertion' set to                        
-                    'False'- the step will be skipped.                          
-[20:03:00] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[20:03:00] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
-                    'runs/ci/43-openroad-repairantennas'…                       
-─────────────────────────────── Diode Insertion ────────────────────────────────
-[20:03:00] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
-                    'runs/ci/43-openroad-repairantennas/1-openroad-             
-                    diodeinsertion'…                                            
-[20:03:00] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/43-openroad-repairantennas/1-openroad-             
-                    diodeinsertion/openroad-diodeinsertion.log'…                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
 Reading OpenROAD database at                                                    
 '/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
 Reading design constraints file at                                              
@@ -44,3 +19,28 @@ ite-packages/librelane/scripts/base.sdc'…
 [INFO] Setting timing derate to: 5.0%                                           
 + repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
 -allow_congestion                                                               
+[INFO GRT-0012] Found 5433 antenna violations.                                  
+[INFO GRT-0302] Inserted 5716 jumpers for 5069 nets.                            
+[INFO GRT-0012] Found 677 antenna violations.                                   
+[20:05:02] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 3475 diodes.                                           
+[INFO GRT-0012] Found 1546 antenna violations.                                  
+[INFO GRT-0302] Inserted 1376 jumpers for 1250 nets.                            
+[INFO GRT-0012] Found 421 antenna violations.                                   
+[20:06:33] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 1941 diodes.                                           
+[INFO GRT-0012] Found 88 antenna violations.                                    
+[INFO GRT-0302] Inserted 76 jumpers for 64 nets.                                
+[INFO GRT-0012] Found 28 antenna violations.                                    
+[20:06:49] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 152 diodes.                                            
+[INFO GRT-0012] Found 12 antenna violations.                                    
+[INFO GRT-0302] Inserted 12 jumpers for 11 nets.                                
+[INFO GRT-0012] Found 1 antenna violations.                                     
+[INFO GRT-0015] Inserted 1 diodes.                                              
+[INFO GRT-0012] Found 0 antenna violations.                                     
+Setting global connections for newly added cells…                               
+[INFO] Setting global connections...                                            
