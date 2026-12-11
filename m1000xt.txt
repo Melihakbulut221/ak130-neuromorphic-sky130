@@ -1,4 +1,4 @@
-Fri Dec 11 00:02:56 UTC 2026
+Fri Dec 11 00:06:09 UTC 2026
 final
 flow.log
 resolved.json
@@ -27,20 +27,20 @@ warning.log
 │ sky130_fd_sc_hd__clkbuf_8                                    │ 383           │
 └──────────────────────────────────────────────────────────────┴───────────────┘
 ───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[23:23:44] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+[23:46:00] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
                     'runs/ci/55-openroad-rcx'…                                  
-[23:23:44] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+[23:46:00] INFO     Running RCX for corners matching nom_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
                     /nom/rcx.log)…                                              
-[23:23:44] INFO     Running RCX for corners matching min_*      openroad.py:2147
+[23:46:00] INFO     Running RCX for corners matching min_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
                     /min/rcx.log)…                                              
-[23:23:44] INFO     Running RCX for corners matching max_*      openroad.py:2147
+[23:46:00] INFO     Running RCX for corners matching max_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/55-openroad-rcx                 
                     /max/rcx.log)…                                              
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
-[23:23:44] VERBOSE  Logging subprocess to                           step.py:1338
+[23:46:00] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/55-openroad-rcx/max/rcx.log'…                      
+[23:46:00] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/nom/rcx.log'…                      
+[23:46:00] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-openroad-rcx/min/rcx.log'…                      
