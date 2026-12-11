@@ -1,22 +1,26 @@
-Fri Dec 11 16:40:05 UTC 2026
+Fri Dec 11 16:43:27 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 60% with 46 violations.                                          
-    elapsed time = 00:03:20, memory = 12479.36 (MB).                            
-    Completing 70% with 46 violations.                                          
-    elapsed time = 00:03:21, memory = 12479.36 (MB).                            
-    Completing 80% with 46 violations.                                          
-    elapsed time = 00:03:22, memory = 12406.98 (MB).                            
+    Completing 20% with 41 violations.                                          
+    elapsed time = 00:00:01, memory = 12406.98 (MB).                            
+    Completing 40% with 41 violations.                                          
+    elapsed time = 00:03:02, memory = 12406.98 (MB).                            
+    Completing 50% with 41 violations.                                          
+    elapsed time = 00:03:02, memory = 12406.98 (MB).                            
+    Completing 70% with 41 violations.                                          
+    elapsed time = 00:03:02, memory = 12479.36 (MB).                            
+    Completing 80% with 41 violations.                                          
+    elapsed time = 00:03:03, memory = 12479.36 (MB).                            
     Completing 100% with 41 violations.                                         
-    elapsed time = 00:03:22, memory = 12406.98 (MB).                            
+    elapsed time = 00:03:03, memory = 12406.98 (MB).                            
 [INFO DRT-0199]   Number of violations = 41.                                    
 Viol/Layer        met1   met2   met3                                            
 Metal Spacing        5      0      0                                            
 Short               19     11      6                                            
-[INFO DRT-0267] cpu time = 00:03:29, elapsed time = 00:03:22, memory = 12406.98 
+[INFO DRT-0267] cpu time = 00:03:08, elapsed time = 00:03:04, memory = 12406.98 
 (MB), peak = 12979.93 (MB)                                                      
 Total wire length = 19693490 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
@@ -39,8 +43,4 @@ Up-via summary (total 382593):
                382593                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 27th guides tiles iteration.                              
-    Completing 10% with 41 violations.                                          
-    elapsed time = 00:00:00, memory = 12406.98 (MB).                            
-    Completing 20% with 41 violations.                                          
-    elapsed time = 00:00:01, memory = 12406.98 (MB).                            
+[INFO DRT-0195] Start 28th stubborn tiles iteration.                            
