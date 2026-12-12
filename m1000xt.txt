@@ -1,46 +1,46 @@
-Sat Dec 12 01:04:48 UTC 2026
+Sat Dec 12 01:08:09 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-+ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
-[INFO GRT-0012] Found 16 antenna violations.                                    
-[01:02:33] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 27 diodes.                                             
-+ detailed_route -droute_end_iter 30 -or_seed 42 -verbose 1 -output_drc         
-/work/flow/m1000xt/runs/ci/45-openroad-detailedrouting/drt-run-3/ak130_1000x.drc
-[INFO DRT-0018]   Complete 100000 insts.                                        
-[INFO DRT-0018]   Complete 200000 insts.                                        
-[INFO DRT-0018]   Complete 300000 insts.                                        
-[INFO DRT-0018]   Complete 400000 insts.                                        
-[INFO DRT-0018]   Complete 500000 insts.                                        
-[INFO DRT-0018]   Complete 600000 insts.                                        
-[INFO DRT-0018]   Complete 700000 insts.                                        
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0076]   Complete 4000 pins.                                           
-[INFO DRT-0076]   Complete 5000 pins.                                           
-[INFO DRT-0078]   Complete 5705 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0081]   Complete 253 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
-[INFO DRT-0082]   Complete 30000 groups.                                        
+[INFO DRT-0036] via2 guide region query size = 0.                               
+[INFO DRT-0036] met3 guide region query size = 19850.                           
+[INFO DRT-0036] via3 guide region query size = 0.                               
+[INFO DRT-0036] met4 guide region query size = 7237.                            
+[INFO DRT-0036] via4 guide region query size = 0.                               
+[INFO DRT-0036] met5 guide region query size = 1208.                            
+[INFO DRT-0179] Init gr pin query.                                              
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 12184.08 
+(MB), peak = 12832.52 (MB)                                                      
+[INFO DRT-0245] skipped writing guide updates to database.                      
+[INFO DRT-0185] Post process initialize RPin region query.                      
+[INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 200528 vertical wires in 43 frboxes and 138339        
+horizontal wires in 32 frboxes.                                                 
+[INFO DRT-0186] Done with 23143 vertical wires in 43 frboxes and 36323          
+horizontal wires in 32 frboxes.                                                 
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:02:10, elapsed time = 00:00:38, memory = 12290.52 
+(MB), peak = 12832.52 (MB)                                                      
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:00, memory = 12290.52 
+(MB), peak = 12832.52 (MB)                                                      
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 123 violations.                                         
+    elapsed time = 00:00:11, memory = 12184.08 (MB).                            
+    Completing 20% with 232 violations.                                         
+    elapsed time = 00:00:33, memory = 12184.08 (MB).                            
+    Completing 30% with 232 violations.                                         
+    elapsed time = 00:00:40, memory = 12184.08 (MB).                            
+    Completing 40% with 425 violations.                                         
+    elapsed time = 00:01:05, memory = 12199.70 (MB).                            
+    Completing 50% with 425 violations.                                         
+    elapsed time = 00:01:15, memory = 12199.70 (MB).                            
+    Completing 60% with 425 violations.                                         
+    elapsed time = 00:01:26, memory = 12199.70 (MB).                            
+    Completing 70% with 641 violations.                                         
+    elapsed time = 00:01:49, memory = 12199.70 (MB).                            
+    Completing 80% with 641 violations.                                         
+    elapsed time = 00:01:58, memory = 12199.70 (MB).                            
