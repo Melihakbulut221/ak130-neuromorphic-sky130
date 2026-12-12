@@ -1,10 +1,24 @@
-Sat Dec 12 00:51:23 UTC 2026
+Sat Dec 12 00:54:44 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0267] cpu time = 00:02:55, elapsed time = 00:02:54, memory = 12184.09 
+    Completing 60% with 178 violations.                                         
+    elapsed time = 00:00:15, memory = 12184.09 (MB).                            
+    Completing 70% with 178 violations.                                         
+    elapsed time = 00:00:15, memory = 12184.09 (MB).                            
+    Completing 80% with 178 violations.                                         
+    elapsed time = 00:00:15, memory = 12184.09 (MB).                            
+    Completing 90% with 178 violations.                                         
+    elapsed time = 00:00:15, memory = 12184.09 (MB).                            
+    Completing 100% with 178 violations.                                        
+    elapsed time = 00:00:15, memory = 12184.09 (MB).                            
+[INFO DRT-0199]   Number of violations = 178.                                   
+Viol/Layer        met1   met2   met3   met4                                     
+Metal Spacing       19     22      5      0                                     
+Short               69     47     15      1                                     
+[INFO DRT-0267] cpu time = 00:00:16, elapsed time = 00:00:15, memory = 12184.09 
 (MB), peak = 12832.52 (MB)                                                      
 Total wire length = 19614536 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
@@ -27,20 +41,6 @@ Up-via summary (total 381985):
                381985                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 24th optimization iteration.                              
+[INFO DRT-0195] Start 26th optimization iteration.                              
     Completing 10% with 178 violations.                                         
-    elapsed time = 00:00:00, memory = 12184.09 (MB).                            
-    Completing 20% with 178 violations.                                         
-    elapsed time = 00:00:00, memory = 12184.09 (MB).                            
-    Completing 30% with 178 violations.                                         
-    elapsed time = 00:00:00, memory = 12184.09 (MB).                            
-    Completing 40% with 178 violations.                                         
-    elapsed time = 00:00:00, memory = 12184.09 (MB).                            
-    Completing 50% with 178 violations.                                         
-    elapsed time = 00:00:00, memory = 12184.09 (MB).                            
-    Completing 60% with 178 violations.                                         
-    elapsed time = 00:00:00, memory = 12184.09 (MB).                            
-    Completing 70% with 178 violations.                                         
-    elapsed time = 00:00:00, memory = 12184.09 (MB).                            
-    Completing 80% with 178 violations.                                         
     elapsed time = 00:00:00, memory = 12184.09 (MB).                            
