@@ -1,19 +1,13 @@
-Sat Dec 19 05:22:51 UTC 2026
+Sat Dec 19 05:26:12 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0199]   Number of violations = 9.                                     
-Viol/Layer        met1   met2                                                   
-Metal Spacing        2      2                                                   
-Short                0      5                                                   
-[INFO DRT-0267] cpu time = 00:00:08, elapsed time = 00:00:06, memory = 4549.59  
-(MB), peak = 4999.27 (MB)                                                       
 Total wire length = 19632102 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
 Total wire length on LAYER met1 = 8769476 um.                                   
-Total wire length on LAYER met2 = 8094034 um.                                   
+Total wire length on LAYER met2 = 8094035 um.                                   
 Total wire length on LAYER met3 = 1612298 um.                                   
 Total wire length on LAYER met4 = 1096751 um.                                   
 Total wire length on LAYER met5 = 59540 um.                                     
@@ -31,16 +25,22 @@ Up-via summary (total 450777):
                450777                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 25th optimization iteration.                              
-    Completing 10% with 9 violations.                                           
-    elapsed time = 00:00:00, memory = 4549.59 (MB).                             
-    Completing 20% with 9 violations.                                           
-    elapsed time = 00:00:09, memory = 4549.59 (MB).                             
-    Completing 30% with 9 violations.                                           
-    elapsed time = 00:00:09, memory = 4549.59 (MB).                             
-    Completing 40% with 9 violations.                                           
-    elapsed time = 00:00:09, memory = 4549.59 (MB).                             
-    Completing 50% with 9 violations.                                           
-    elapsed time = 00:00:09, memory = 4549.59 (MB).                             
-    Completing 60% with 9 violations.                                           
-    elapsed time = 00:00:09, memory = 4549.59 (MB).                             
+[INFO DRT-0195] Start 28th stubborn tiles iteration.                            
+    Completing 10% with 7 violations.                                           
+    elapsed time = 00:00:18, memory = 4549.59 (MB).                             
+    Completing 20% with 7 violations.                                           
+    elapsed time = 00:00:38, memory = 4549.59 (MB).                             
+    Completing 30% with 7 violations.                                           
+    elapsed time = 00:01:02, memory = 4549.59 (MB).                             
+    Completing 40% with 7 violations.                                           
+    elapsed time = 00:01:08, memory = 4549.59 (MB).                             
+    Completing 50% with 7 violations.                                           
+    elapsed time = 00:01:22, memory = 4549.59 (MB).                             
+    Completing 60% with 7 violations.                                           
+    elapsed time = 00:02:01, memory = 4549.59 (MB).                             
+    Completing 70% with 7 violations.                                           
+    elapsed time = 00:02:20, memory = 4549.59 (MB).                             
+    Completing 80% with 7 violations.                                           
+    elapsed time = 00:02:28, memory = 4549.59 (MB).                             
+    Completing 90% with 7 violations.                                           
+    elapsed time = 00:02:41, memory = 4558.11 (MB).                             
