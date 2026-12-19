@@ -7,8 +7,8 @@ gh run download "$RUN" -n "state$N-$CHIP" -D /tmp/st
 tar tf /tmp/st/state$N-$CHIP.tar | grep -E "\.gds$|pnl\.v$" | head
 tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*final/gds/*" "*final/pnl/*" || tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*.gds" "*pnl.v"
 rm -f /tmp/st/*.tar
-GDS=$(ls flow/$CHIP/runs/ci/final/gds/$T.gds 2>/dev/null || ls -t flow/$CHIP/runs/ci/*/$T.gds | head -1)
-PNL=$(ls flow/$CHIP/runs/ci/final/pnl/$T.pnl.v 2>/dev/null || ls -t flow/$CHIP/runs/ci/*/$T.pnl.v | head -1)
+GDS=$(ls flow/$CHIP/runs/ci/final/gds/$T.gds 2>/dev/null || ls -S flow/$CHIP/runs/ci/*/$T.gds | head -1)
+PNL=$(ls flow/$CHIP/runs/ci/final/pnl/$T.pnl.v 2>/dev/null || ls -S flow/$CHIP/runs/ci/*/$T.pnl.v | head -1)
 ls -la $GDS $PNL
 P=$(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1)
 python3 tools/v2spice.py $PNL $T $P/libs.ref/sky130_fd_sc_hd/cdl/sky130_fd_sc_hd.cdl flow/sram_bb.v flow/$CHIP/tile_bb.v > /tmp/$T.spice
