@@ -1,12 +1,9 @@
-Sat Dec 19 21:23:09 UTC 2026
+Sat Dec 19 21:26:30 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0199] Via filling finished.                                           
-[INFO GRT-0111] Final number of vias: 355390                                    
-[INFO GRT-0112] Final usage 3D: 3892474                                         
                                                                                 
 [INFO GRT-0096] Final congestion report:                                        
 Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
@@ -44,3 +41,6 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
      9000 |     +0.0% |     255 |    1475 |           875 |     43874           
     10000 |     +0.0% |     265 |    1656 |          1059 |     42874           
     11000 |     +0.0% |     289 |    1871 |          1248 |     41874           
+    12000 |     +0.0% |     314 |    2186 |          1500 |     40874           
+    13000 |     +0.0% |     338 |    2503 |          1735 |     39874           
+    14000 |     +0.0% |     395 |    2982 |          1971 |     38874           
