@@ -1,0 +1,40 @@
+#!/bin/sh
+# tools/sta_probe.sh <run id> [corner] [state n]: load the sign-off STA inputs of a split run (odb + RCX spef) in OpenROAD
+# and print the worst setup and hold paths with slew/cap/fanout, the max-cap/slew/fanout violators and the clock tree
+# summary. Runs in the shell workflow (tools/runshell.sh).
+set -e
+RUN=$1; CORNER=${2:-nom_ss_100C_1v60}; N=${3:-4}; CHIP=m1000xt
+gh run download "$RUN" -n "state$N-$CHIP" -D /tmp/st
+tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_env*" "*56-openroad-rcx/nom/*" "*56-openroad-rcx/state_*" \
+  $(tar tf /tmp/st/state$N-$CHIP.tar | grep -E "\.odb$|\.nl\.v$|\.sdc$" | grep -E "/5[0-9]-|final" | tr '\n' ' ')
+rm -f /tmp/st/*.tar
+( sh flow/prepare_sram.sh; cd flow/$CHIP && ./prepare.sh ) > /tmp/prep.log 2>&1 || { tail -20 /tmp/prep.log; exit 1; }
+ENV=$(ls flow/$CHIP/runs/ci/57-openroad-stapostpnr/$CORNER/_env*)
+grep -E "CURRENT_(ODB|SPEF|NL)" $ENV | sed 's/  */ /g' | cut -c1-200
+cat > /tmp/probe.tcl <<TCL
+source /work/$ENV
+set ::env(DEFAULT_CORNER) $CORNER
+set ::env(SCRIPTS_DIR) [exec python3 -c "import librelane,os;print(os.path.join(os.path.dirname(librelane.__file__),'scripts'))"]
+source \$::env(SCRIPTS_DIR)/openroad/common/io.tcl
+puts "procs: [lsort [info procs read_*]]"
+read_current_odb
+if {[llength [info procs read_spefs]]} { read_spefs } else { read_spef [lindex \$::env(CURRENT_SPEF) 1] }
+set_propagated_clock [all_clocks]
+puts "### worst setup paths"
+report_checks -path_delay max -group_path_count 3 -endpoint_path_count 1 -unique_paths_to_endpoint -fields {slew cap fanout} -digits 2
+puts "### worst hold paths"
+report_checks -path_delay min -group_path_count 3 -fields {slew cap fanout} -digits 2
+puts "### clock"
+report_clock_latency
+puts "### max cap violators"
+report_check_types -max_capacitance -violators -digits 3
+puts "### max fanout violators"
+report_check_types -max_fanout -violators
+TCL
+cp /tmp/probe.tcl flow/$CHIP/probe.tcl
+docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/$CHIP ghcr.io/librelane/librelane:3.0.17 \
+  sh -c "openroad -exit -no_splash probe.tcl" > /tmp/probe.log 2>&1 || echo "OPENROAD FAILED"
+grep -n "procs:\|###\|ERROR" /tmp/probe.log | head -20
+awk '/### worst setup/,/### max cap/' /tmp/probe.log | cut -c1-160 | head -260
+awk '/### max cap/,0' /tmp/probe.log | head -60
+awk '/### max cap/,/### max fanout/' /tmp/probe.log | awk 'NF>=4 && $NF ~ /VIOLATED/ {print $1}' | sed 's/\/[^/]*$//; s/[0-9]\+/N/g' | sort | uniq -c | sort -rn | head -30
