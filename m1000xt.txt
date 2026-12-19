@@ -1,11 +1,9 @@
-Sat Dec 19 05:35:55 UTC 2026
+Sat Dec 19 05:39:16 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_clk1                              
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_clk0                              
 .*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[6]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[31]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[26]                          
@@ -44,3 +42,5 @@ warning.log
 .*u_tile matched with g_node\[7\].u_tile                                        
 .*u_tile matched with g_node\[8\].u_tile                                        
 .*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 48903272 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
