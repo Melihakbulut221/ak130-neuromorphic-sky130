@@ -1,46 +1,46 @@
-Sat Dec 19 02:48:40 UTC 2026
+Sat Dec 19 02:52:02 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-     2710 |     256 |    4378 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2720 |     256 |    4388 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2730 |     256 |    4401 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2740 |     257 |    4413 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2750 |     257 |    4417 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2760 |     257 |    4423 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2770 |     257 |    4431 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2780 |     257 |    4443 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2790 |     257 |    4454 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2800 |     257 |    4462 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2810 |     257 |    4475 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2820 |     257 |    4482 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2830 |     257 |    4488 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2840 |     257 |    4494 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2850 |     257 |    4503 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2860 |     258 |    4510 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2870 |     258 |    4515 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2880 |     258 |    4519 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2890 |     258 |    4521 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
-     2900 |     258 |    4524 |            0 |    +0.0% |  -0.277 |  -1.184 |   
-_19415_/D                                                                       
+---------------------------------                                               
+total displacement     159735.2 u                                               
+average displacement        0.2 u                                               
+max displacement          944.7 u                                               
+original HPWL        17475452.7 u                                               
+legalized HPWL       17623724.6 u                                               
+delta HPWL                    1 %                                               
+                                                                                
+[INFO DPL-0020] Mirrored 20450 instances                                        
+[INFO DPL-0021] HPWL before          17623724.6 u                               
+[INFO DPL-0022] HPWL after           17568138.9 u                               
+[INFO DPL-0023] HPWL delta               -0.3 %                                 
+Setting global connections for newly added cells…                               
+[INFO] Setting global connections...                                            
+.*u_sram.* matched with u_ram.u_sram0_15094                                     
+.*u_sram.* matched with u_ram.u_sram1_15095                                     
+.*u_sram.* matched with u_ram.u_sram0                                           
+.*u_sram.* matched with u_ram.u_sram1                                           
+.*u_tile matched with g_node\[0\].u_tile                                        
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 64756 connections made, 0 conflicts skipped.                    
+Updating metrics…                                                               
