@@ -17,6 +17,12 @@ source /work/$ENV
 set ::env(DEFAULT_CORNER) $CORNER
 set ::env(SCRIPTS_DIR) \$::env(LL_SCRIPTS)
 source \$::env(SCRIPTS_DIR)/openroad/common/io.tcl
+set ::env(_CURRENT_CORNER_NAME) $CORNER
+set ::env(_CURRENT_CORNER_LIBS) [list [glob /pdk/ciel/sky130/versions/*/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__[string range $CORNER 4 end].lib] \
+  [glob /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib] /work/flow/$CHIP/macro/ak_tile__$CORNER.lib]
+set ::env(_CURRENT_CORNER_NETLISTS) {}
+set ::env(_CURRENT_SPEF_BY_CORNER) /work/flow/$CHIP/runs/ci/56-openroad-rcx/nom/ak130_1000x.nom.spef
+puts "libs: \$::env(_CURRENT_CORNER_LIBS)"
 read_timing_info
 read_db \$::env(CURRENT_ODB)
 read_current_sdc
