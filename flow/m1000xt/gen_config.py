@@ -73,14 +73,21 @@ cfg = {
     # south edge and 12 um at the north edge; run 48598040164 left 4 met3 shorts there, so met3 is blocked as well,
     # 1 um in from the east/west edges (the event pins there are met3, 0.6 um deep) and 2 um above the south edge.
     # Blocking met3 from 1 um (run 48721279230/48789962170) left the south met2 pins hard to reach: detailed routing
-    # needed 30 passes instead of 3, then 702 antenna violations sent it round again; 2 um keeps a via landing above them.
+    # needed 30 passes instead of 3, then 702 antenna violations sent it round again.  Run 48846783802 (2 um) was no
+    # better: the south strip is where the router reaches the met2 pins from met3, so it is left open (12 um, as in run
+    # 48598040164); only the north strip, a plain routing lane with no pins, stays blocked.
     "ROUTING_OBSTRUCTIONS": [[l, v["location"][0] + dx, v["location"][1] + dy, v["location"][0] + NW - dx, v["location"][1] + NH]
                              for v in tile.values()
-                             for l, dx, dy in (("met1", 0, 0), ("met2", 0, 1), ("met3", 1, 2), ("met4", 0, 0), ("met5", 0, 0))],
-    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 3, "DRT_ANTENNA_REPAIR_MARGIN": 20,
-    # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit: cap the passes so the job
-    # ends and writes its violation report
-    "DRT_OPT_ITERS": 30,
+                             for l, dx, dy in (("met1", 0, 0), ("met2", 0, 1), ("met3", 1, 12), ("met4", 0, 0), ("met5", 0, 0))],
+    # Antennas: every detailed-routing antenna round so far undid the routing (run 48846783802: 28 violations after the
+    # first route, then 704 antenna nets -> diodes -> reroute -> 112, 113 -> 123, 16 -> 123).  Diodes now go in before
+    # routing instead (heuristic insertion on nets longer than 150 um, as in the flat m1000x) and the routed design is
+    # not sent round again.
+    "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 150,
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 0, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+    # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit; with no antenna rounds
+    # one route of up to 50 passes fits
+    "DRT_OPT_ITERS": 50,
 }
 json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
 # black-box header of the tile macro (lint and synthesis)

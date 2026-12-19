@@ -26,7 +26,7 @@ def where(x, y):
 
 for f in sys.argv[1:]:
     txt = open(f).read()
-    viols = re.findall(r"violation type: (.+?)\n.*?srcs: (.*?)\n.*?bbox = \( ([\d.]+), ([\d.]+) \) - \( ([\d.]+), ([\d.]+) \) on Layer (\S+)", txt, re.S)
+    viols = re.findall(r"violation type: (.+?)\n.*?srcs: (.*?)\n.*?bbox = \(([\d.]+), ([\d.]+)\) - \(([\d.]+), ([\d.]+)\) on Layer (\S+)", txt, re.S)
     print(f"== {f}: {len(viols)} violations")
     print("  by type/layer:", dict(Counter((v[0], v[6]) for v in viols)))
     print("  by place:", dict(Counter(where(float(v[2]), float(v[3])).split(":")[-1] for v in viols)))
