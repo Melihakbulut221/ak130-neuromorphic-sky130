@@ -1,46 +1,46 @@
-Sat Dec 19 13:16:09 UTC 2026
+Sat Dec 19 13:19:31 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Cell sky130_fd_sc_hd__sedfxtp_2 port order was modified.                        
-Annotating cell sky130_fd_sc_hd__sedfxtp_4                                      
-Cell sky130_fd_sc_hd__sedfxtp_4 port order was modified.                        
-Annotating cell sky130_fd_sc_hd__tap_1                                          
-Cell sky130_fd_sc_hd__tap_1 port order was modified.                            
-Annotating cell sky130_fd_sc_hd__tap_2                                          
-Cell sky130_fd_sc_hd__tap_2 port order was modified.                            
-Annotating cell sky130_fd_sc_hd__tapvgnd2_1                                     
-Cell sky130_fd_sc_hd__tapvgnd2_1 port order was modified.                       
-Annotating cell sky130_fd_sc_hd__tapvgnd_1                                      
-Cell sky130_fd_sc_hd__tapvgnd_1 port order was modified.                        
-Annotating cell sky130_fd_sc_hd__tapvpwrvgnd_1                                  
-Cell sky130_fd_sc_hd__tapvpwrvgnd_1 port order was modified.                    
-Annotating cell sky130_fd_sc_hd__xnor2_1                                        
-Cell sky130_fd_sc_hd__xnor2_1 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor2_2                                        
-Cell sky130_fd_sc_hd__xnor2_2 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor2_4                                        
-Cell sky130_fd_sc_hd__xnor2_4 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor3_1                                        
-Cell sky130_fd_sc_hd__xnor3_1 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor3_2                                        
-Cell sky130_fd_sc_hd__xnor3_2 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xnor3_4                                        
-Cell sky130_fd_sc_hd__xnor3_4 port order was modified.                          
-Annotating cell sky130_fd_sc_hd__xor2_1                                         
-Cell sky130_fd_sc_hd__xor2_1 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor2_2                                         
-Cell sky130_fd_sc_hd__xor2_2 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor2_4                                         
-Cell sky130_fd_sc_hd__xor2_4 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor3_1                                         
-Cell sky130_fd_sc_hd__xor3_1 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor3_2                                         
-Cell sky130_fd_sc_hd__xor3_2 port order was modified.                           
-Annotating cell sky130_fd_sc_hd__xor3_4                                         
-Cell sky130_fd_sc_hd__xor3_4 port order was modified.                           
-sky130_sram_2kbyte_1rw1r_32x512_8 matched with the expression 'sky130_sram_.*'  
-ak_tile matched with the expression 'ak_tile'                                   
-Processing ak130_1000x                                                          
+Extracting sky130_fd_sc_hd__a21oi_4 into sky130_fd_sc_hd__a21oi_4.ext:          
+Extracting sky130_fd_sc_hd__a22o_4 into sky130_fd_sc_hd__a22o_4.ext:            
+Extracting sky130_fd_sc_hd__o32a_2 into sky130_fd_sc_hd__o32a_2.ext:            
+Extracting sky130_fd_sc_hd__o41ai_2 into sky130_fd_sc_hd__o41ai_2.ext:          
+Extracting sky130_fd_sc_hd__a22oi_2 into sky130_fd_sc_hd__a22oi_2.ext:          
+Extracting sky130_fd_sc_hd__o31ai_1 into sky130_fd_sc_hd__o31ai_1.ext:          
+Extracting sky130_fd_sc_hd__o311ai_2 into sky130_fd_sc_hd__o311ai_2.ext:        
+Extracting sky130_fd_sc_hd__a211o_4 into sky130_fd_sc_hd__a211o_4.ext:          
+Extracting sky130_fd_sc_hd__a21o_4 into sky130_fd_sc_hd__a21o_4.ext:            
+Extracting sky130_fd_sc_hd__inv_4 into sky130_fd_sc_hd__inv_4.ext:              
+Extracting sky130_fd_sc_hd__o31a_4 into sky130_fd_sc_hd__o31a_4.ext:            
+Extracting sky130_fd_sc_hd__o22a_4 into sky130_fd_sc_hd__o22a_4.ext:            
+Extracting sky130_fd_sc_hd__a31o_4 into sky130_fd_sc_hd__a31o_4.ext:            
+Extracting sky130_fd_sc_hd__and3_4 into sky130_fd_sc_hd__and3_4.ext:            
+Extracting sky130_fd_sc_hd__or4_1 into sky130_fd_sc_hd__or4_1.ext:              
+Extracting sky130_fd_sc_hd__a41o_4 into sky130_fd_sc_hd__a41o_4.ext:            
+Extracting sky130_fd_sc_hd__nor4_4 into sky130_fd_sc_hd__nor4_4.ext:            
+Extracting sky130_fd_sc_hd__a221o_4 into sky130_fd_sc_hd__a221o_4.ext:          
+Extracting sky130_fd_sc_hd__o211a_4 into sky130_fd_sc_hd__o211a_4.ext:          
+Extracting sky130_fd_sc_hd__o2111a_2 into sky130_fd_sc_hd__o2111a_2.ext:        
+Extracting sky130_fd_sc_hd__and2b_4 into sky130_fd_sc_hd__and2b_4.ext:          
+Extracting sky130_fd_sc_hd__o211a_1 into sky130_fd_sc_hd__o211a_1.ext:          
+Extracting sky130_fd_sc_hd__o21a_4 into sky130_fd_sc_hd__o21a_4.ext:            
+Extracting sky130_fd_sc_hd__and3b_4 into sky130_fd_sc_hd__and3b_4.ext:          
+Extracting sky130_fd_sc_hd__or4b_4 into sky130_fd_sc_hd__or4b_4.ext:            
+Extracting sky130_fd_sc_hd__and4bb_4 into sky130_fd_sc_hd__and4bb_4.ext:        
+Extracting sky130_fd_sc_hd__or4_4 into sky130_fd_sc_hd__or4_4.ext:              
+Extracting sky130_fd_sc_hd__nor4b_4 into sky130_fd_sc_hd__nor4b_4.ext:          
+Extracting sky130_fd_sc_hd__nand4_4 into sky130_fd_sc_hd__nand4_4.ext:          
+Extracting sky130_fd_sc_hd__a221oi_4 into sky130_fd_sc_hd__a221oi_4.ext:        
+Extracting sky130_fd_sc_hd__and4b_4 into sky130_fd_sc_hd__and4b_4.ext:          
+Extracting sky130_fd_sc_hd__nor3b_4 into sky130_fd_sc_hd__nor3b_4.ext:          
+Extracting sky130_fd_sc_hd__nor4_1 into sky130_fd_sc_hd__nor4_1.ext:            
+Extracting sky130_fd_sc_hd__nor4b_1 into sky130_fd_sc_hd__nor4b_1.ext:          
+Extracting sky130_fd_sc_hd__and4_4 into sky130_fd_sc_hd__and4_4.ext:            
+Extracting sky130_fd_sc_hd__nand3_4 into sky130_fd_sc_hd__nand3_4.ext:          
+Extracting sky130_fd_sc_hd__o32a_4 into sky130_fd_sc_hd__o32a_4.ext:            
+Extracting sky130_fd_sc_hd__nand2_4 into sky130_fd_sc_hd__nand2_4.ext:          
+Extracting sky130_fd_sc_hd__dfstp_2 into sky130_fd_sc_hd__dfstp_2.ext:          
+Extracting ak130_1000x into ak130_1000x.ext:                                    
