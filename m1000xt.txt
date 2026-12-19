@@ -1,11 +1,9 @@
-Sat Dec 19 21:26:30 UTC 2026
+Sat Dec 19 21:29:51 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-                                                                                
-[INFO GRT-0096] Final congestion report:                                        
 Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
 Overflow                                                                        
 --------------------------------------------------------------------------------
@@ -44,3 +42,5 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     12000 |     +0.0% |     314 |    2186 |          1500 |     40874           
     13000 |     +0.0% |     338 |    2503 |          1735 |     39874           
     14000 |     +0.0% |     395 |    2982 |          1971 |     38874           
+    15000 |     +0.0% |     440 |    3454 |          2254 |     37874           
+    16000 |     +0.0% |     477 |    3964 |          2620 |     36874           
