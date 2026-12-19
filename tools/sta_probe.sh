@@ -24,6 +24,8 @@ set ::env(_CURRENT_CORNER_NETLISTS) {}
 set ::env(_CURRENT_SPEF_BY_CORNER) /work/flow/$CHIP/runs/ci/56-openroad-rcx/nom/ak130_1000x.nom.spef
 puts "libs: \$::env(_CURRENT_CORNER_LIBS)"
 read_timing_info
+set ::env(CURRENT_SDC) [lindex [glob /work/flow/$CHIP/runs/ci/5*-*/ak130_1000x.sdc /work/flow/$CHIP/runs/ci/final/sdc/ak130_1000x.sdc] end]
+puts "sdc: \$::env(CURRENT_SDC)"
 read_current_sdc
 read_spefs
 set_propagated_clock [all_clocks]
