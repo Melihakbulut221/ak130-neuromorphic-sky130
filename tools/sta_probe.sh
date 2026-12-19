@@ -10,16 +10,17 @@ tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_e
 rm -f /tmp/st/*.tar
 ( sh flow/prepare_sram.sh; cd flow/$CHIP && ./prepare.sh ) > /tmp/prep.log 2>&1 || { tail -20 /tmp/prep.log; exit 1; }
 ENV=$(ls flow/$CHIP/runs/ci/57-openroad-stapostpnr/$CORNER/_env*)
-grep -E "CURRENT_(ODB|SPEF|NL)" $ENV | sed 's/  */ /g' | cut -c1-200
+grep -E "CURRENT_(ODB|SPEF|NL)|_CURRENT_CORNER_NAME|_CURRENT_SPEF_BY" $ENV | sed 's/  */ /g' | cut -c1-200
 cat > /tmp/probe.tcl <<TCL
 set ::env(_TCL_ENV_IN) /work/$ENV
 source /work/$ENV
 set ::env(DEFAULT_CORNER) $CORNER
 set ::env(SCRIPTS_DIR) \$::env(LL_SCRIPTS)
 source \$::env(SCRIPTS_DIR)/openroad/common/io.tcl
-puts "procs: [lsort [info procs read_*]]"
-read_current_odb
-if {[llength [info procs read_spefs]]} { read_spefs } else { read_spef [lindex \$::env(CURRENT_SPEF) 1] }
+read_timing_info
+read_db \$::env(CURRENT_ODB)
+read_current_sdc
+read_spefs
 set_propagated_clock [all_clocks]
 puts "### worst setup paths"
 report_checks -path_delay max -group_path_count 3 -endpoint_path_count 1 -unique_paths_to_endpoint -fields {slew cap fanout} -digits 2
