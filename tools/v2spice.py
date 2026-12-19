@@ -37,12 +37,26 @@ def parse_ports(text, module):
     hdr = body[:body.index(";")]
     order = [norm(x) for x in re.findall(r"\\\S+|[A-Za-z_]\w*", hdr) if x not in ("input", "output", "inout", "wire", "reg", "parameter")]
     widths = {}
-    for d in re.finditer(r"\b(input|output|inout)\b\s*(?:wire|reg)?\s*(\[\s*(\d+)\s*:\s*(\d+)\s*\])?\s*([^;,)]+(?:\s*,\s*[A-Za-z_\\][^;,)]*)*)", body):
-        msb, lsb = (int(d.group(3)), int(d.group(4))) if d.group(2) else (None, None)
-        for n in re.findall(r"\\\S+|[A-Za-z_]\w*", d.group(5)):
-            if n in ("input", "output", "inout", "wire", "reg"):
-                continue
-            widths[norm(n)] = (msb, lsb)
+    tk = tokens(body)
+    i = 0
+    while i < len(tk):
+        if tk[i] in ("input", "output", "inout"):
+            i += 1
+            if i < len(tk) and tk[i] in ("wire", "reg"):
+                i += 1
+            msb = lsb = None
+            if i < len(tk) and tk[i] == "[":
+                j = tk.index("]", i)
+                rng = tk[i + 1:j]
+                k = rng.index(":")
+                msb, lsb = int("".join(rng[:k])), int("".join(rng[k + 1:]))
+                i = j + 1
+            while i < len(tk) and tk[i] not in (";", ")", "input", "output", "inout"):
+                if tk[i] != ",":
+                    widths[norm(tk[i])] = (msb, lsb)
+                i += 1
+        else:
+            i += 1
     out = []
     for n in order:
         if n in widths:
@@ -63,9 +77,10 @@ def bits(name, msb, lsb):
 
 # standard cell port orders from the CDL
 cdl_ports = {}
-for line in open(cdl):
+cdl_text = re.sub(r"\n\+", " ", open(cdl).read())       # join continuation lines
+for line in cdl_text.splitlines():
     if line.lower().startswith(".subckt"):
-        p = line.split()
+        p = [x for x in line.split() if "=" not in x]
         cdl_ports[p[1]] = p[2:]
 
 # black-box macros
@@ -100,8 +115,10 @@ def expr_bits(toks):
         if t in ("{", "}", ","):
             i += 1
             continue
-        if re.match(r"\d+'[bB]", t):
-            v = t.split("'")[1][1:].replace("_", "")
+        if re.match(r"\d+'[bBhHdD]", t):
+            w, v = t.split("'")
+            base = {"b": 2, "h": 16, "d": 10}[v[0].lower()]
+            v = format(int(v[1:].replace("_", "").replace("x", "0").replace("z", "0"), base), "b").zfill(int(w))[-int(w):]
             for c in v:
                 n = "__const1" if c == "1" else "__const0"
                 const_nets.add(n)
