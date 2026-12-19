@@ -158,7 +158,7 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     reg [9:0]     uart_sh;
     reg [3:0]     uart_bits;
     reg [7:0]     gpo;
-    reg [7:0]     gpi_s;
+    reg [7:0]     gpi_s, gpi_m;
 
     // ------------------------------------------------------------ event router between the nodes
     // sources: 0 host, 1+n node n.  sinks: node inputs, then the chip's event output
@@ -177,13 +177,18 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
         for (q = 0; q < ROWS; q = q + 1) nrd = nrd | nrd_row[32*q +: 32];
     end
 
-    assign sv[0]       = ev_valid | ei_valid;
-    assign sd[22:0]    = ev_valid ? ev_q : ei_data;
-    assign ei_ready    = sr[0] & ~ev_valid;
+    // The event ports are registered at the chip edge (register slices with registered ready): the clock reaches
+    // the flops 13-17 ns late at the slow corner, too late for paths from a tile straight to a pin and back.
+    wire        xi_valid, xi_ready;
+    wire [22:0] xi_data;
+    ak_rslice #(.W(23)) u_ei (.clk(clk), .rst(rst), .i_valid(ei_valid), .i_ready(ei_ready), .i_data(ei_data),
+                              .o_valid(xi_valid), .o_ready(xi_ready), .o_data(xi_data));
+    ak_rslice #(.W(23)) u_eo (.clk(clk), .rst(rst), .i_valid(kv[NODES]), .i_ready(kr[NODES]), .i_data(kd[23*NODES +: 23]),
+                              .o_valid(eo_valid), .o_ready(eo_ready), .o_data(eo_data));
+    assign sv[0]       = ev_valid | xi_valid;
+    assign sd[22:0]    = ev_valid ? ev_q : xi_data;
+    assign xi_ready    = sr[0] & ~ev_valid;
     wire   ev_take     = ev_valid & sr[0];
-    assign eo_valid    = kv[NODES];
-    assign eo_data     = kd[23*NODES +: 23];
-    assign kr[NODES]   = eo_ready;
 
     genvar i, j, k;
     generate
@@ -248,7 +253,10 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
         end
     endgenerate
 
-    assign busy     = (|nbusy) | ev_valid;
+    wire   busy_c = (|nbusy) | ev_valid;
+    reg    busy_q;                          // registered: a tile's busy flag reaches the pin one cycle later
+    always @(posedge clk) busy_q <= rst ? 1'b0 : busy_c;
+    assign busy     = busy_q;
     assign irq      = out_flag;
     assign host_rdy = ~mbox_valid;
     assign in_rdy   = ~ev_valid;
@@ -259,7 +267,7 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     function [31:0] rdmux(input [7:0] a);
         begin
             casez (a)
-                8'h01:   rdmux = {29'b0, ovf, done, busy};
+                8'h01:   rdmux = {29'b0, ovf, done, busy_c};
                 8'h03:   rdmux = 32'hA1301080;
                 8'h04:   rdmux = frames;
                 8'h05:   rdmux = cycles;
@@ -347,6 +355,34 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
             if (nfdone[resnode]) begin
                 done <= 1'b1; frames <= frames + 32'd1; cycles <= cyc_cnt; timing <= 1'b0;
             end
+        end
+    end
+endmodule
+
+// Valid/ready register slice with a registered ready (two entries: main + skid), full throughput.
+module ak_rslice #(parameter W = 8) (
+    input              clk,
+    input              rst,
+    input              i_valid,
+    output             i_ready,
+    input  [W-1:0]     i_data,
+    output             o_valid,
+    input              o_ready,
+    output [W-1:0]     o_data
+);
+    reg         m_v, s_v;
+    reg [W-1:0] m_d, s_d;
+    assign i_ready = ~s_v;
+    assign o_valid = m_v;
+    assign o_data  = m_d;
+    always @(posedge clk) begin
+        if (rst) begin
+            m_v <= 1'b0; s_v <= 1'b0; m_d <= {W{1'b0}}; s_d <= {W{1'b0}};
+        end else if (o_ready | ~m_v) begin
+            if (s_v) begin m_v <= 1'b1; m_d <= s_d; s_v <= 1'b0; end
+            else     begin m_v <= i_valid; m_d <= i_data; end
+        end else if (i_valid & ~s_v) begin
+            s_v <= 1'b1; s_d <= i_data;
         end
     end
 endmodule
