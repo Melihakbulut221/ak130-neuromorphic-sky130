@@ -12,7 +12,6 @@ PNL=$(ls flow/$CHIP/runs/ci/final/pnl/$T.pnl.v 2>/dev/null || ls -S flow/$CHIP/r
 ls -la $GDS $PNL
 P=$(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1)
 python3 tools/v2spice.py $PNL $T $P/libs.ref/sky130_fd_sc_hd/cdl/sky130_fd_sc_hd.cdl flow/sram_bb.v flow/$CHIP/tile_bb.v > /tmp/$T.spice
-sed -i "s#^.include .*#.include /pdk/$(echo $P | sed 's#.*/pdk/##')/libs.ref/sky130_fd_sc_hd/cdl/sky130_fd_sc_hd.cdl#" /tmp/$T.spice
 head -c 600 /tmp/$T.spice; echo; wc -l /tmp/$T.spice
 mkdir -p /tmp/lvs && cp $P/libs.tech/klayout/lvs/sky130.lvs /tmp/lvs/deck.lvs
 # the macros are blank circuits: only their pins take part in the comparison
