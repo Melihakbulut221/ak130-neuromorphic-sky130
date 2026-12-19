@@ -12,6 +12,7 @@ rm -f /tmp/st/*.tar
 ENV=$(ls flow/$CHIP/runs/ci/57-openroad-stapostpnr/$CORNER/_env*)
 grep -E "CURRENT_(ODB|SPEF|NL)" $ENV | sed 's/  */ /g' | cut -c1-200
 cat > /tmp/probe.tcl <<TCL
+set ::env(_TCL_ENV_IN) /work/$ENV
 source /work/$ENV
 set ::env(DEFAULT_CORNER) $CORNER
 set ::env(SCRIPTS_DIR) \$::env(LL_SCRIPTS)
