@@ -43,7 +43,7 @@ TCL
 cp /tmp/probe.tcl flow/$CHIP/probe.tcl
 docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/$CHIP ghcr.io/librelane/librelane:3.0.17 \
   sh -c "export LL_SCRIPTS=\$(python3 -c 'import librelane,os;print(os.path.join(os.path.dirname(librelane.__file__),\"scripts\"))'); sta -no_splash -exit probe.tcl" > /tmp/probe.log 2>&1 || { echo "OPENROAD FAILED"; tail -30 /tmp/probe.log; }
-grep -n "procs:\|###\|ERROR" /tmp/probe.log | head -20
+grep -v "VIOLATED\|^Reading\|^\[INFO" /tmp/probe.log | head -40
 awk '/### worst setup/,/### max cap/' /tmp/probe.log | cut -c1-160 | head -260
 awk '/### max cap/,0' /tmp/probe.log | head -60
 awk '/### max cap/,/### max fanout/' /tmp/probe.log | awk 'NF>=4 && $NF ~ /VIOLATED/ {print $1}' | sed 's/\/[^/]*$//; s/[0-9]\+/N/g' | sort | uniq -c | sort -rn | head -30
