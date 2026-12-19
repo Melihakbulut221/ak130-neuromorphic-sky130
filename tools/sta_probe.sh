@@ -5,7 +5,7 @@
 set -e
 RUN=$1; CORNER=${2:-nom_ss_100C_1v60}; N=${3:-4}; CHIP=m1000xt
 gh run download "$RUN" -n "state$N-$CHIP" -D /tmp/st
-tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_env*" "*56-openroad-rcx/nom/*" "*56-openroad-rcx/state_*" \
+tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_env*" "*56-openroad-rcx/*" \
   $(tar tf /tmp/st/state$N-$CHIP.tar | grep -E "\.odb$|\.nl\.v$|\.sdc$" | grep -E "/5[0-9]-|final" | tr '\n' ' ')
 rm -f /tmp/st/*.tar
 ( sh flow/prepare_sram.sh; cd flow/$CHIP && ./prepare.sh ) > /tmp/prep.log 2>&1 || { tail -20 /tmp/prep.log; exit 1; }
@@ -14,7 +14,7 @@ grep -E "CURRENT_(ODB|SPEF|NL)" $ENV | sed 's/  */ /g' | cut -c1-200
 cat > /tmp/probe.tcl <<TCL
 source /work/$ENV
 set ::env(DEFAULT_CORNER) $CORNER
-set ::env(SCRIPTS_DIR) [exec python3 -c "import librelane,os;print(os.path.join(os.path.dirname(librelane.__file__),'scripts'))"]
+set ::env(SCRIPTS_DIR) \$::env(LL_SCRIPTS)
 source \$::env(SCRIPTS_DIR)/openroad/common/io.tcl
 puts "procs: [lsort [info procs read_*]]"
 read_current_odb
@@ -33,7 +33,7 @@ report_check_types -max_fanout -violators
 TCL
 cp /tmp/probe.tcl flow/$CHIP/probe.tcl
 docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/$CHIP ghcr.io/librelane/librelane:3.0.17 \
-  sh -c "openroad -exit -no_splash probe.tcl" > /tmp/probe.log 2>&1 || echo "OPENROAD FAILED"
+  sh -c "export LL_SCRIPTS=\$(python3 -c 'import librelane,os;print(os.path.join(os.path.dirname(librelane.__file__),\"scripts\"))'); openroad -exit -no_splash probe.tcl" > /tmp/probe.log 2>&1 || { echo "OPENROAD FAILED"; tail -30 /tmp/probe.log; }
 grep -n "procs:\|###\|ERROR" /tmp/probe.log | head -20
 awk '/### worst setup/,/### max cap/' /tmp/probe.log | cut -c1-160 | head -260
 awk '/### max cap/,0' /tmp/probe.log | head -60
