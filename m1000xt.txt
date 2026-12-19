@@ -1,46 +1,46 @@
-Sat Dec 19 20:46:15 UTC 2026
+Sat Dec 19 20:49:36 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Buffer                                   32     120.12                        
-  Inverter                                145     544.27                        
-  Sequential cell                        2229   47421.73                        
-  Multi-Input combinational cell         9436   96896.68                        
-  Total                                708877 104887584.69                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
-[INFO PSM-0040] All shapes on net VPWR are connected.                           
+[INFO GPL-0061] Total non-inflated area:    8981034.479 um^2 (+0.00%)           
+[INFO GPL-0062] Total inflated area:        9005955.527 um^2 (+0.00%)           
+[INFO GPL-0063] New Target Density:             0.2000                          
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to
+snapshot.                                                                       
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+      460 |   0.4271 |  1.228271e+07 |   +2.91% |  6.86e-11 |                   
+      470 |   0.4078 |  1.217477e+07 |   -0.88% |  1.01e-10 |                   
+      480 |   0.3718 |  1.204768e+07 |   -1.04% |  1.49e-10 |                   
+      490 |   0.3382 |  1.194013e+07 |   -0.89% |  2.19e-10 |                   
+[INFO GPL-0040] Routability iteration: 5                                        
+[INFO GPL-0041] Total routing overflow: 23090.6988                              
+[INFO GPL-0042] Number of overflowed tiles: 2154024 (64.05%)                    
+[INFO GPL-0043] Average top 0.5% routing congestion: 1.1828                     
+[INFO GPL-0044] Average top 1.0% routing congestion: 1.1294                     
+[INFO GPL-0045] Average top 2.0% routing congestion: 1.0915                     
+[INFO GPL-0046] Average top 5.0% routing congestion: 1.0551                     
+[INFO GPL-0047] Routability iteration weighted routing congestion: 1.1561       
+[INFO GPL-0049] Routing congestion (1.1561) higher than minimum (1.1384).       
+Consecutive non-improvement count: 2.                                           
+[INFO GPL-0051] Inflated area:               30513.531 um^2 (+12.79%)           
+[INFO GPL-0052] Placement target density:       0.2000                          
+[INFO GPL-0076] Removing fillers, count: Before: 115434, After: 115032 (-0.35%) 
+[INFO GPL-0077] Filler area (um^2)     : Before: 8742437.162, After: 8711991.542
+(-0.35%)                                                                        
+[INFO GPL-0078] Removed fillers count: 402, area removed: 30445.620 um^2.       
+Remaining area to be compensated by modifying density: 67.912 um^2              
+[INFO GPL-0058] White space area:           44904794.758 um^2 (+0.00%)          
+[INFO GPL-0059] Movable instances area:     8980959.068 um^2 (+0.00%)           
+[INFO GPL-0060] Total filler area:          8711991.542 um^2 (-0.35%)           
+[INFO GPL-0061] Total non-inflated area:    8981102.391 um^2 (+0.00%)           
+[INFO GPL-0062] Total inflated area:        9011615.923 um^2 (+0.00%)           
+[INFO GPL-0063] New Target Density:             0.2000                          
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to
+snapshot.                                                                       
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+      500 |   0.4670 |  1.223963e+07 |   +2.51% |  5.23e-11 |                   
+      510 |   0.4382 |  1.220672e+07 |   -0.27% |  7.68e-11 |                   
