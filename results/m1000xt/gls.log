@@ -1,1 +1,26 @@
-/dev/root       145G   99G   46G  69% /
+# gate-level simulation of run 50431163618 (routed top netlist + ak_tile netlist; tap/decap/fill/diode cells stripped, weight SRAMs backdoor-loaded), tools/gls_1000x.sh, 279 min
+same-word read/write warnings of the SRAM models: 0
+96800000 ps: node 0 set up
+176800000 ps: node 1 set up
+256800000 ps: node 2 set up
+336800000 ps: node 3 set up
+416800000 ps: node 4 set up
+496800000 ps: node 5 set up
+576800000 ps: node 6 set up
+656800000 ps: node 7 set up
+736800000 ps: node 8 set up
+816800000 ps: node 9 set up
+896800000 ps: node 10 set up
+976800000 ps: node 11 set up
+1056800000 ps: node 12 set up
+1136800000 ps: node 13 set up
+1216800000 ps: node 14 set up
+1296800000 ps: node 15 set up
+1376800000 ps: node 16 set up
+1456800000 ps: node 17 set up
+1536800000 ps: node 18 set up
+1616800000 ps: node 19 set up
+broadcast: frames 1  node results 20  mismatches 0  correct 20  avg cycles after last event 81084
+chained pairs: frames 1  pair results 10  mismatches (both phases) 0  correct 10  events node 0 -> node 1: 0
+PASS
+tb/tb_1000x.v:204: $finish called at 13057240000 (1ps)
