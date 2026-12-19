@@ -1,17 +1,9 @@
-Sat Dec 19 04:25:48 UTC 2026
+Sat Dec 19 04:29:09 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0035]   Complete met4 (guide).                                        
-[INFO DRT-0035]   Complete via4 (guide).                                        
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
-[INFO DRT-0036] licon guide region query size = 0.                              
-[INFO DRT-0036] li1 guide region query size = 138012.                           
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 138298.                          
 [INFO DRT-0036] via guide region query size = 0.                                
 [INFO DRT-0036] met2 guide region query size = 77690.                           
 [INFO DRT-0036] via2 guide region query size = 0.                               
@@ -44,3 +36,11 @@ horizontal wires in 32 frboxes.
     elapsed time = 00:01:28, memory = 4186.80 (MB).                             
     Completing 30% with 11572 violations.                                       
     elapsed time = 00:01:37, memory = 4186.80 (MB).                             
+    Completing 40% with 22523 violations.                                       
+    elapsed time = 00:03:06, memory = 4245.73 (MB).                             
+    Completing 50% with 24003 violations.                                       
+    elapsed time = 00:03:22, memory = 4245.73 (MB).                             
+    Completing 60% with 24882 violations.                                       
+    elapsed time = 00:03:38, memory = 4245.73 (MB).                             
+    Completing 70% with 34068 violations.                                       
+    elapsed time = 00:05:05, memory = 4437.02 (MB).                             
