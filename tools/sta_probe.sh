@@ -24,7 +24,6 @@ set ::env(_CURRENT_CORNER_NETLISTS) {}
 set ::env(_CURRENT_SPEF_BY_CORNER) /work/flow/$CHIP/runs/ci/56-openroad-rcx/nom/ak130_1000x.nom.spef
 puts "libs: \$::env(_CURRENT_CORNER_LIBS)"
 read_timing_info
-read_db \$::env(CURRENT_ODB)
 read_current_sdc
 read_spefs
 set_propagated_clock [all_clocks]
@@ -41,7 +40,7 @@ report_check_types -max_fanout -violators
 TCL
 cp /tmp/probe.tcl flow/$CHIP/probe.tcl
 docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/$CHIP ghcr.io/librelane/librelane:3.0.17 \
-  sh -c "export LL_SCRIPTS=\$(python3 -c 'import librelane,os;print(os.path.join(os.path.dirname(librelane.__file__),\"scripts\"))'); openroad -exit -no_splash probe.tcl" > /tmp/probe.log 2>&1 || { echo "OPENROAD FAILED"; tail -30 /tmp/probe.log; }
+  sh -c "export LL_SCRIPTS=\$(python3 -c 'import librelane,os;print(os.path.join(os.path.dirname(librelane.__file__),\"scripts\"))'); sta -no_splash -exit probe.tcl" > /tmp/probe.log 2>&1 || { echo "OPENROAD FAILED"; tail -30 /tmp/probe.log; }
 grep -n "procs:\|###\|ERROR" /tmp/probe.log | head -20
 awk '/### worst setup/,/### max cap/' /tmp/probe.log | cut -c1-160 | head -260
 awk '/### max cap/,0' /tmp/probe.log | head -60
