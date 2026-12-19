@@ -1,46 +1,46 @@
-Sat Dec 12 01:18:13 UTC 2026
-final
+Sat Dec 19 02:35:14 UTC 2026
+error.log
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 60% with 139 violations.                                         
-    elapsed time = 00:00:00, memory = 12199.70 (MB).                            
-    Completing 70% with 139 violations.                                         
-    elapsed time = 00:00:17, memory = 12199.70 (MB).                            
-    Completing 80% with 139 violations.                                         
-    elapsed time = 00:00:17, memory = 12199.70 (MB).                            
-    Completing 90% with 139 violations.                                         
-    elapsed time = 00:00:19, memory = 12199.70 (MB).                            
-    Completing 100% with 139 violations.                                        
-    elapsed time = 00:00:19, memory = 12199.70 (MB).                            
-[INFO DRT-0199]   Number of violations = 139.                                   
-Viol/Layer        met1   met2   met3   met4                                     
-Metal Spacing       15     20      5      0                                     
-Short               48     36     14      1                                     
-[INFO DRT-0267] cpu time = 00:00:21, elapsed time = 00:00:19, memory = 12199.70 
-(MB), peak = 12832.52 (MB)                                                      
-Total wire length = 19614533 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 7573773 um.                                   
-Total wire length on LAYER met2 = 7549533 um.                                   
-Total wire length on LAYER met3 = 2694672 um.                                   
-Total wire length on LAYER met4 = 1656715 um.                                   
-Total wire length on LAYER met5 = 139839 um.                                    
-Total number of vias = 382130.                                                  
-Up-via summary (total 382130):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    129797                                                       
-           met1    190920                                                       
-           met2     43736                                                       
-           met3     15314                                                       
-           met4      2363                                                       
--------------------------                                                       
-               382130                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 18th optimization iteration.                              
-    Completing 10% with 139 violations.                                         
-    elapsed time = 00:00:00, memory = 12199.70 (MB).                            
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                    22 103769076.95                      
+  Fill cell                             40530  152133.41                        
+  Tap cell                             656483  821391.53                        
+  Buffer                                   55     235.23                        
+  Inverter                                144     540.52                        
+  Sequential cell                        2122   45145.80                        
+  Multi-Input combinational cell         9222   94819.69                        
+  Total                                708578 104883343.12                      
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
+Writing netlist to                                                              
+'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
+Writing powered netlist to                                                      
+'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
+Writing layout to                                                               
+'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
+Writing timing constraints to                                                   
+'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
