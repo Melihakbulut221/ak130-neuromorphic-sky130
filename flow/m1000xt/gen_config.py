@@ -39,6 +39,8 @@ cfg = {
     "VERILOG_FILES": ["dir::../../rtl/ak130_1000x.v", "dir::picorv32.v", "dir::../../rtl/ak_spi.v", "dir::../../rtl/ak_mem.v", "dir::../../rtl/ak_ram.v"],
     "VERILOG_DEFINES": ["AK_SRAM_MACRO"],
     "CLOCK_PORT": "clk", "CLOCK_PERIOD": 50,
+    # base.sdc plus a false path on the synchronized inputs and the two-cycle node register read (see the file)
+    "PNR_SDC_FILE": "dir::ak130_1000x.sdc", "SIGNOFF_SDC_FILE": "dir::ak130_1000x.sdc",
     "FP_SIZING": "absolute", "DIE_AREA": DIE, "CORE_AREA": CORE,
     "FP_OBSTRUCTIONS": obs,
     "FP_PDN_VPITCH": 90,
@@ -61,11 +63,14 @@ cfg = {
     # not (run 48669379311: RCX 3 h 20, STA unfinished after 2 h), so RCX and STA now run in separate jobs (split3/4)
     "STA_CORNERS": ["nom_tt_025C_1v80", "nom_ss_100C_1v60", "nom_ff_n40C_1v95"],
     "GRT_ALLOW_CONGESTION": True,          # 2 gcells over after 50 passes (run 48534780204); detailed routing clears that
-    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.8,
+    # (run 50431163618: hold +0.07 ns estimated after global routing, -1.03 ns FF / -1.10 ns TT after extraction)
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
     # repeaters on the long wires between the tiles (without them the first sign-off had 52743 slew violations)
-    "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 1500,
+    "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 800, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 800,
+    # (1500 um left the wire repeaters driving 0.3-0.47 pF after extraction: run 50431163618 sign-off had 7672 max-cap
+    # and 32507 slow-corner slew violations against estimates of 15 and 8673)
     # signals stay in the channels: over a tile met1-met4 are taken and met5 holds the tile's and the top's power straps.
     # The tile LEF's OBS stop 6-11 um short of its edges on met1, met2 and met4; run 48547355092 squeezed wires into
     # those slivers and left 4 met4 shorts next to the east pins, so met1/met2/met4 are blocked over the whole tile

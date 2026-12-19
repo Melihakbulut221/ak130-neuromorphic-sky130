@@ -67,7 +67,8 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     wire [23:0] s_ev_data;
     reg  [31:0] s_reg_rdata;
 
-    ak_spi u_spi (
+    // register reads of a node take two cycles: the read path crosses the die to the tile and back (SDC multicycle)
+    ak_spi #(.LD_DELAY(1)) u_spi (
         .clk(clk), .rst(rst), .sck(sck), .csn(csn), .mosi(mosi), .miso(miso),
         .mem_we(s_mem_we), .ram_we(s_ram_we), .mem_addr(s_addr), .mem_wdata(s_wdata),
         .reg_we(s_reg_we), .reg_addr(s_reg_addr), .reg_wdata(s_reg_wdata), .reg_rdata(s_reg_rdata),
@@ -109,6 +110,11 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     wire oth_sel = c_valid & (c_addr[31:28] != 4'h0);
     wire ram_go  = ram_sel & ~ram_ack;
     wire per_go  = oth_sel & ~per_ack;
+    // a node register read waits one cycle: the address goes across the die to the tile and the data comes back
+    // (two clock periods, set as a multicycle path in flow/m1000xt/ak130_1000x.sdc)
+    reg  rd_wait;
+    wire node_rd  = per_sel & c_addr[11] & ~(|c_wstrb);
+    wire per_done = per_go & ~(node_rd & ~rd_wait);
     wire c_wr    = |c_wstrb;
 
     ak_cpuram u_ram (
@@ -288,14 +294,16 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
             done <= 1'b0; ovf <= 1'b0; timing <= 1'b0; cpu_run <= 1'b0;
             frames <= 0; cycles <= 0; cyc_cnt <= 0; timer <= 0; ev_valid <= 1'b0; ev_q <= 0;
             mbox <= 0; out0 <= 0; out1 <= 0; mbox_valid <= 1'b0; out_flag <= 1'b0;
-            uart_div <= 16'd8; uart_cnt <= 0; uart_sh <= 10'h3FF; uart_bits <= 0; gpo <= 0; gpi_s <= 0;
-            ram_ack <= 1'b0; per_ack <= 1'b0; per_rdata <= 0;
+            uart_div <= 16'd8; uart_cnt <= 0; uart_sh <= 10'h3FF; uart_bits <= 0; gpo <= 0; gpi_s <= 0; gpi_m <= 0;
+            ram_ack <= 1'b0; per_ack <= 1'b0; per_rdata <= 0; rd_wait <= 1'b0;
         end else begin
             timer <= timer + 32'd1;
-            gpi_s <= gpio_in;
+            gpi_m <= gpio_in;              // two-flop synchronizer (gpio_in is not timed)
+            gpi_s <= gpi_m;
             ram_ack <= ram_go;
-            per_ack <= per_go;
-            if (per_go) per_rdata <= c_node ? nrd : rdmux(c_addr[9:2]);
+            rd_wait <= per_go & node_rd & ~rd_wait;
+            per_ack <= per_done;
+            if (per_done) per_rdata <= c_node ? nrd : rdmux(c_addr[9:2]);
             if (c_reg_rd && !c_node && c_addr[9:2] == 8'h30) mbox_valid <= 1'b0;
 
             if (g_we) begin

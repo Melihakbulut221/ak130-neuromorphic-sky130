@@ -3,7 +3,7 @@
 # and print the worst setup and hold paths with slew/cap/fanout, the max-cap/slew/fanout violators and the clock tree
 # summary. Runs in the shell workflow (tools/runshell.sh).
 set -e
-RUN=$1; CORNER=${2:-nom_ss_100C_1v60}; N=${3:-4}; CHIP=m1000xt
+RUN=$1; CORNER=${2:-nom_ss_100C_1v60}; N=${3:-4}; SDC=${4:-}; CHIP=m1000xt
 gh run download "$RUN" -n "state$N-$CHIP" -D /tmp/st
 tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_env*" "*56-openroad-rcx/*" \
   $(tar tf /tmp/st/state$N-$CHIP.tar | grep -E "\.odb$|\.nl\.v$|\.sdc$" | grep -E "/5[0-9]-|final" | tr '\n' ' ')
@@ -24,11 +24,16 @@ set ::env(_CURRENT_CORNER_NETLISTS) {}
 set ::env(_CURRENT_SPEF_BY_CORNER) /work/flow/$CHIP/runs/ci/56-openroad-rcx/nom/ak130_1000x.nom.spef
 puts "libs: \$::env(_CURRENT_CORNER_LIBS)"
 read_timing_info
-puts "sdc: \$::env(FALLBACK_SDC)"
-read_sdc \$::env(FALLBACK_SDC)
+set sdc [expr {"$SDC" ne "" ? "/work/$SDC" : \$::env(FALLBACK_SDC)}]
+puts "sdc: \$sdc"
+read_sdc \$sdc
 puts "clocks: [all_clocks]"
 read_spefs
 set_propagated_clock [all_clocks]
+puts "### summary"
+report_worst_slack -max -digits 2
+report_worst_slack -min -digits 2
+report_tns -digits 1
 puts "### worst setup paths"
 report_checks -path_delay max -group_path_count 3 -endpoint_path_count 1 -unique_paths_to_endpoint -fields {slew cap fanout} -digits 2
 puts "### worst hold paths"
@@ -44,6 +49,6 @@ cp /tmp/probe.tcl flow/$CHIP/probe.tcl
 docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -w /work/flow/$CHIP ghcr.io/librelane/librelane:3.0.17 \
   sh -c "export LL_SCRIPTS=\$(python3 -c 'import librelane,os;print(os.path.join(os.path.dirname(librelane.__file__),\"scripts\"))'); sta -no_splash -exit probe.tcl" > /tmp/probe.log 2>&1 || { echo "OPENROAD FAILED"; tail -30 /tmp/probe.log; }
 grep -v "VIOLATED\|^Reading\|^\[INFO" /tmp/probe.log | head -40
-awk '/### worst setup/,/### max cap/' /tmp/probe.log | cut -c1-160 | head -260
+awk '/### summary/,/### max cap/' /tmp/probe.log | cut -c1-160 | head -260
 awk '/### max cap/,0' /tmp/probe.log | head -60
 awk '/### max cap/,/### max fanout/' /tmp/probe.log | awk 'NF>=4 && $NF ~ /VIOLATED/ {print $1}' | sed 's/\/[^/]*$//; s/[0-9]\+/N/g' | sort | uniq -c | sort -rn | head -30
