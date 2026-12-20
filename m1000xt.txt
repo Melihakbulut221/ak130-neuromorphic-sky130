@@ -1,46 +1,46 @@
-Sun Dec 20 10:12:11 UTC 2026
+Sun Dec 20 10:15:32 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.              
-[INFO GPL-0051] Source of initial instance position counters:                   
-        Odb location = 0        Core center = 11850     Region center = 0       
-[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
-[INFO GPL-0023] Placement target density:       0.2000                          
-[INFO GPL-0024] Movable insts average area:     13.878 um^2                     
-[INFO GPL-0025] Ideal bin area:                 69.390 um^2                     
-[INFO GPL-0026] Ideal bin count:               2283467                          
-[INFO GPL-0027] Total bin area:             158449898.515 um^2                  
-[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
-[INFO GPL-0029] Bin size (W * H):      14.344 * 10.535 um                       
-[INFO GPL-0030] Number of bins:                1048576                          
-[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
-[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+[INFO GPL-0055] Reverting inflation values and target density from the iteration
+with minimum observed routing congestion.                                       
+[INFO GPL-0056] Minimum observed routing congestion: 1.1387                     
+[INFO GPL-0057] Target density at minimum routing congestion: 0.2000            
+[INFO GPL-0080] Restoring 1468 previously removed fillers.                      
+[INFO GPL-0081] Number of fillers before restoration 114683 and after 116151 .  
+Relative change: +1.28%%                                                        
+[INFO GPL-0082] Total filler area before restoration 8676442.37 and after       
+8787505.19 (um^2). Relative change: +1.28%%                                     
+[INFO GPL-0089] Routability finished. Reverting to minimal observed routing     
+congestion, could not reach target.                                             
 Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
 ---------------------------------------------------------------                 
-        0 |   0.9887 |  1.279032e+07 |   +0.00% |  1.12e-15 |                   
-       10 |   0.9586 |  1.186862e+07 |   -7.21% |  1.82e-15 |                   
-       20 |   0.9511 |  1.178357e+07 |   -0.72% |  2.96e-15 |                   
-       30 |   0.9461 |  1.178169e+07 |   -0.02% |  4.82e-15 |                   
-       40 |   0.9464 |  1.179097e+07 |   +0.08% |  7.84e-15 |                   
-       50 |   0.9447 |  1.180602e+07 |   +0.13% |  1.27e-14 |                   
-       60 |   0.9439 |  1.181769e+07 |   +0.10% |  2.07e-14 |                   
-       70 |   0.9379 |  1.182565e+07 |   +0.07% |  3.37e-14 |                   
-       80 |   0.9350 |  1.183065e+07 |   +0.04% |  5.49e-14 |                   
-       90 |   0.9304 |  1.183055e+07 |   -0.00% |  8.95e-14 |                   
-      100 |   0.9266 |  1.182418e+07 |   -0.05% |  1.46e-13 |                   
-      110 |   0.9226 |  1.181390e+07 |   -0.09% |  2.37e-13 |                   
-      120 |   0.9147 |  1.180507e+07 |   -0.07% |  3.87e-13 |                   
-      130 |   0.9150 |  1.180680e+07 |   +0.01% |  6.30e-13 |                   
-      140 |   0.9205 |  1.182790e+07 |   +0.18% |  1.02e-12 |                   
-      150 |   0.8837 |  1.188872e+07 |   +0.51% |  1.66e-12 |                   
-      160 |   0.8170 |  1.197465e+07 |   +0.72% |  2.67e-12 |                   
-      170 |   0.7601 |  1.202500e+07 |   +0.42% |  4.33e-12 |                   
-      180 |   0.7202 |  1.206151e+07 |   +0.30% |  7.02e-12 |                   
-      190 |   0.6906 |  1.204901e+07 |   -0.10% |  1.14e-11 |                   
-      200 |   0.6602 |  1.202487e+07 |   -0.20% |  1.86e-11 |                   
-      210 |   0.6298 |  1.203171e+07 |   +0.06% |  3.02e-11 |                   
-      220 |   0.6007 |  1.201804e+07 |   -0.11% |  4.92e-11 |                   
-      230 |   0.5630 |  1.202638e+07 |   +0.07% |  8.01e-11 |                   
+      550 |   0.3029 |  1.207878e+07 |   +0.88% |  5.44e-11 |                   
+      560 |   0.2952 |  1.192727e+07 |   -1.25% |  7.95e-11 |                   
+      570 |   0.2769 |  1.186456e+07 |   -0.53% |  1.17e-10 |                   
+      580 |   0.2531 |  1.181499e+07 |   -0.42% |  1.73e-10 |                   
+      590 |   0.2279 |  1.175067e+07 |   -0.54% |  2.54e-10 |                   
+      600 |   0.2028 |  1.173282e+07 |   -0.15% |  3.74e-10 |                   
+      610 |   0.1890 |  1.169363e+07 |   -0.33% |  5.52e-10 |                   
+      620 |   0.1926 |  1.166480e+07 |   -0.25% |  8.13e-10 |                   
+      630 |   0.1884 |  1.165778e+07 |   -0.06% |  1.20e-09 |                   
+      640 |   0.1762 |  1.168212e+07 |   +0.21% |  1.76e-09 |                   
+      650 |   0.1406 |  1.172416e+07 |   +0.36% |  2.58e-09 |                   
+      660 |   0.1207 |  1.169836e+07 |   -0.22% |  3.79e-09 |                   
+      666 |   0.0987 |  1.170427e+07 |          |  4.97e-09 |                   
+---------------------------------------------------------------                 
+[INFO GPL-1001] Global placement finished at iteration 666                      
+[INFO GPL-1003] Routability mode iteration count: 325                           
+[INFO GPL-1005] Routability final weighted congestion: 1.2184                   
+[INFO GPL-1002] Placed Cell Area            269747.0989                         
+[INFO GPL-1003] Available Free Area         44904794.7584                       
+[INFO GPL-1004] Minimum Feasible Density        0.0100 (cell_area / free_area)  
+[INFO GPL-1006]   Suggested Target Densities:                                   
+[INFO GPL-1007]     - For 90% usage of free space: 0.0067                       
+[INFO GPL-1008]     - For 80% usage of free space: 0.0075                       
+[INFO GPL-1009]     - For 50% usage of free space: 0.0120                       
+[INFO GPL-1011] Original area (um^2): 164454.42                                 
+[INFO GPL-1012] Total routability artificial inflation: 29009.96 (+17.64%)      
+[INFO GPL-1014] Final placement area: 269747.10 (+64.03%)                       
