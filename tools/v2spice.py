@@ -169,13 +169,20 @@ for mod, ports in bb.items():
 top_pins = [b for n, a, c in top_ports for b in bits(n, a, c)]
 lines.append(f".subckt {top} " + " ".join(spice_name(p) for p in top_pins))
 n_inst = 0
+n_skip = 0
 missing = set()
+# physical-only cells (no signal pins) that the sky130 Netgen setup also ignores; the layout side drops them too
+import os
+SKIP = os.environ.get("V2S_SKIP", r"sky130_fd_sc_hd__(decap|fill|tapvpwrvgnd|tap)_")
 for st in body.split(";"):
     tk = tokens(st)
     if len(tk) < 4 or tk[0] in ("wire", "input", "output", "inout", "assign", "reg", "supply0", "supply1"):
         continue
     cell, inst = tk[0], norm(tk[1])
     if tk[2] != "(":
+        continue
+    if SKIP and re.match(SKIP, cell):
+        n_skip += 1
         continue
     conns = {}
     i = 3
@@ -232,4 +239,4 @@ while todo:
             todo.append(w[-1])
 lines[1:1] = cells_out
 print("\n".join(lines))
-sys.stderr.write(f"instances {n_inst}, top pins {len(top_pins)}, black boxes {list(bb)}, unknown cells {sorted(missing)}\n")
+sys.stderr.write(f"instances {n_inst} (physical-only skipped {n_skip}), top pins {len(top_pins)}, black boxes {list(bb)}, unknown cells {sorted(missing)}\n")
