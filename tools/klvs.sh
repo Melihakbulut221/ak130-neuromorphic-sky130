@@ -35,6 +35,18 @@ ly.layer_indexes.each do |li|
   dev << li if [64, 65, 89, 97, 75, 78, 125, 93, 94, 95, 86, 79].include?(i.layer) || (i.layer == 66 && i.datatype != 44)
 end
 dev.each { |li| ly.clear_layer(li) }
+# the cells carry their pin names as texts on the pin purpose (N/16); the deck reads labels from N/5 only, so the
+# black-box pins would stay unnamed (nc_1, nc_2 ...) and could not be matched by name
+nt = 0
+(67..72).each do |ln|
+  tgt = ly.layer(ln, 5)
+  ly.layer_indexes.each do |li|
+    i = ly.get_info(li)
+    next unless i.layer == ln && i.datatype != 5
+    ly.each_cell { |c| c.shapes(li).each { |sh| if sh.is_text? then c.shapes(tgt).insert(sh.text); nt += 1 end } }
+  end
+end
+puts "copied #{nt} pin texts to the label layers"
 puts "removed #{gone.size} physical-only cells, cleared #{dev.size} device layers"
 ly.write("/lvs/top.gds")
 RB
