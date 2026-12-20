@@ -1,15 +1,9 @@
-Sun Dec 20 14:09:09 UTC 2026
+Sun Dec 20 14:12:30 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:07:32, memory = 5286.30 (MB).                             
-    Completing 80% with 48613 violations.                                       
-    elapsed time = 00:07:49, memory = 5286.30 (MB).                             
-    Completing 90% with 37583 violations.                                       
-    elapsed time = 00:10:23, memory = 5361.25 (MB).                             
-    Completing 100% with 35008 violations.                                      
     elapsed time = 00:10:50, memory = 5361.25 (MB).                             
 [INFO DRT-0199]   Number of violations = 35012.                                 
 Viol/Layer         li1   mcon   met1    via   met2   via2   met3   met4         
@@ -44,3 +38,9 @@ Up-via summary (total 849121):
 [INFO DRT-0195] Start 2nd optimization iteration.                               
     Completing 10% with 34883 violations.                                       
     elapsed time = 00:00:10, memory = 5316.61 (MB).                             
+    Completing 20% with 34663 violations.                                       
+    elapsed time = 00:02:03, memory = 5316.61 (MB).                             
+    Completing 30% with 34581 violations.                                       
+    elapsed time = 00:02:06, memory = 5316.61 (MB).                             
+    Completing 40% with 33856 violations.                                       
+    elapsed time = 00:03:41, memory = 5316.61 (MB).                             
