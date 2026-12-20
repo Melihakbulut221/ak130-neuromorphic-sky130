@@ -1,11 +1,9 @@
-Sun Dec 20 12:02:53 UTC 2026
+Sun Dec 20 12:06:14 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0112] Final usage 3D: 4685971                                         
-                                                                                
 [INFO GRT-0096] Final congestion report:                                        
 Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
 Overflow                                                                        
@@ -44,3 +42,5 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     11000 |     +0.0% |     292 |    5374 |          3417 |     82464           
     12000 |     +0.0% |     318 |    5822 |          3615 |     81464           
     13000 |     +0.0% |     347 |    6230 |          3787 |     80464           
+    14000 |     +0.0% |     383 |    6685 |          3982 |     79464           
+    15000 |     +0.1% |     429 |    7173 |          4182 |     78464           
