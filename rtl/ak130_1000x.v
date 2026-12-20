@@ -239,11 +239,20 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
             end
             assign nrd_row[32*j +: 32] = rd;
         end
-        // a tile is a node with its eight memories (ak_tile.v), hardened once and placed 20 times
+        // a tile is a node with its eight memories (ak_tile.v), hardened once and placed 20 times.
+        // Each tile's reset comes from a flop next to it, fed by its neighbour: along the bottom row from the
+        // synchroniser, then up each column.  One die-wide reset net with every tile on it missed the slow corner by
+        // 6.7 ns after extraction; this way every hop is one tile pitch and one clock.  The last tile leaves reset
+        // 8 clocks after the first, long before the first SPI command can reach it.
+        wire [NODES-1:0] rst_t;
         for (k = 0; k < NODES; k = k + 1) begin : g_node
             wire nsel = init_all | (bus_node == k);
+            wire rst_src = (k == 0) ? rst : (k < COLS) ? rst_t[k-1] : rst_t[k-COLS];
+            reg  rst_q;
+            always @(posedge clk) rst_q <= rst_src;
+            assign rst_t[k] = rst_q;
             ak_tile u_tile (
-                .clk(clk), .rst(rst), .sel(nsel),
+                .clk(clk), .rst(rst_q), .sel(nsel),
                 .mem_we(mem_we), .mem_np(mem_np), .mem_wa(mem_wa), .mem_wd(mem_wd),
                 .reg_we(n_reg_we), .reg_addr(n_addr), .reg_wd(reg_wdata), .reg_rd(nrd_all[32*k +: 32]),
                 .ei_valid(kv[k]), .ei_ready(kr[k]), .ei_data(kd[23*k +: 23]),

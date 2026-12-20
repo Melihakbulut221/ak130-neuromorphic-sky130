@@ -63,12 +63,16 @@ cfg = {
     # not (run 48669379311: RCX 3 h 20, STA unfinished after 2 h), so RCX and STA now run in separate jobs (split3/4)
     "STA_CORNERS": ["nom_tt_025C_1v80", "nom_ss_100C_1v60", "nom_ff_n40C_1v95"],
     "GRT_ALLOW_CONGESTION": True,          # 2 gcells over after 50 passes (run 48534780204); detailed routing clears that
-    "PL_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.8,
-    # (run 50431163618: hold +0.07 ns estimated after global routing, -1.03 ns FF / -1.10 ns TT after extraction)
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 1.0, "GRT_RESIZER_HOLD_SLACK_MARGIN": 3.0,
+    # (run 50431163618: hold +0.07 ns estimated after global routing, -1.03 ns FF / -1.10 ns TT after extraction;
+    # run 50536429692 with a 0.8 ns margin: +0.42 ns estimated, -2.55 ns SS (event inputs) / -0.96 ns TT after it)
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
     "RUN_POST_GRT_DESIGN_REPAIR": True, "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 40, "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30,
     # repeaters on the long wires between the tiles (without them the first sign-off had 52743 slew violations)
-    "CTS_CLK_MAX_WIRE_LENGTH": 1000, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 800, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 800,
+    "CTS_CLK_MAX_WIRE_LENGTH": 600, "DESIGN_REPAIR_MAX_WIRE_LENGTH": 500, "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 500,
+    # (800 um, run 50536429692: 14570 slow-corner slew and 234 max-cap violations after extraction)
+    # the IR-drop report of the 13 M-instance die pushed the sign-off STA job past 6 h (run 50536429692)
+    "RUN_IRDROP_REPORT": False,
     # (1500 um left the wire repeaters driving 0.3-0.47 pF after extraction: run 50431163618 sign-off had 7672 max-cap
     # and 32507 slow-corner slew violations against estimates of 15 and 8673)
     # signals stay in the channels: over a tile met1-met4 are taken and met5 holds the tile's and the top's power straps.
