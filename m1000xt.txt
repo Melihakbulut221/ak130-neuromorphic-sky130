@@ -1,27 +1,9 @@
-Sun Dec 20 15:02:22 UTC 2026
+Sun Dec 20 15:05:43 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-│ sky130_fd_sc_hd__o22a                                    │ 226               │
-│ sky130_fd_sc_hd__o22ai                                   │ 2                 │
-│ sky130_fd_sc_hd__o2bb2a                                  │ 39                │
-│ sky130_fd_sc_hd__o311a                                   │ 14                │
-│ sky130_fd_sc_hd__o31a                                    │ 28                │
-│ sky130_fd_sc_hd__o31ai                                   │ 5                 │
-│ sky130_fd_sc_hd__o32a                                    │ 9                 │
-│ sky130_fd_sc_hd__o41a                                    │ 9                 │
-│ sky130_fd_sc_hd__or2                                     │ 634               │
-│ sky130_fd_sc_hd__or3                                     │ 367               │
-│ sky130_fd_sc_hd__or3b                                    │ 32                │
-│ sky130_fd_sc_hd__or4                                     │ 54                │
-│ sky130_fd_sc_hd__or4b                                    │ 17                │
-│ sky130_fd_sc_hd__or4bb                                   │ 5                 │
-│ sky130_fd_sc_hd__tapvpwrvgnd                             │ 656483            │
-│ sky130_fd_sc_hd__xnor2                                   │ 53                │
-│ sky130_fd_sc_hd__xor2                                    │ 45                │
-└──────────────────────────────────────────────────────────┴───────────────────┘
                                   Cells by SCL                                  
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ SCL                                             ┃ Count                      ┃
@@ -44,3 +26,21 @@ warning.log
 │ sky130_fd_sc_hd__clkbuf_4                                    │ 24701         │
 │ sky130_fd_sc_hd__clkbuf_8                                    │ 5634          │
 └──────────────────────────────────────────────────────────────┴───────────────┘
+───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
+[15:03:12] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/56-openroad-rcx'…                                  
+[15:03:12] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
+                    /nom/rcx.log)…                                              
+[15:03:12] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[15:03:12] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[15:03:12] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-rcx/max/rcx.log'…                      
+[15:03:12] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-rcx/min/rcx.log'…                      
+[15:03:12] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-rcx/nom/rcx.log'…                      
