@@ -1,46 +1,46 @@
-Sun Dec 20 14:42:41 UTC 2026
+Sun Dec 20 14:46:03 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:00:10, memory = 5336.58 (MB).                             
-    Completing 60% with 4 violations.                                           
-    elapsed time = 00:00:30, memory = 5354.84 (MB).                             
-    Completing 70% with 4 violations.                                           
-    elapsed time = 00:00:50, memory = 5336.58 (MB).                             
-    Completing 80% with 4 violations.                                           
-    elapsed time = 00:01:07, memory = 5371.85 (MB).                             
-    Completing 90% with 4 violations.                                           
-    elapsed time = 00:01:36, memory = 5449.98 (MB).                             
-    Completing 100% with 3 violations.                                          
-    elapsed time = 00:01:56, memory = 5567.64 (MB).                             
-[INFO DRT-0199]   Number of violations = 3.                                     
-Viol/Layer        met1   met3                                                   
-Short                2      1                                                   
-[INFO DRT-0267] cpu time = 00:07:22, elapsed time = 00:01:57, memory = 5567.64  
-(MB), peak = 5583.98 (MB)                                                       
-Total wire length = 21089961 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9749062 um.                                   
-Total wire length on LAYER met2 = 8771572 um.                                   
-Total wire length on LAYER met3 = 1382107 um.                                   
-Total wire length on LAYER met4 = 1149503 um.                                   
-Total wire length on LAYER met5 = 37715 um.                                     
-Total number of vias = 871406.                                                  
-Up-via summary (total 871406):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    405334                                                       
-           met1    394273                                                       
-           met2     53593                                                       
-           met3     17665                                                       
-           met4       541                                                       
--------------------------                                                       
-               871406                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 22nd guides tiles iteration.                              
-    Completing 30% with 3 violations.                                           
-    elapsed time = 00:00:00, memory = 5567.64 (MB).                             
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr0[6]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr0[7]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr0[8]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[17]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[6]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[8]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[7]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[20]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[3]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr1[7]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr1[8]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[1]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[8]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[16]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[18]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[16]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[18]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[19]                          
+.*u_tile matched with g_node\[0\].u_tile                                        
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
+Updating metrics…                                                               
