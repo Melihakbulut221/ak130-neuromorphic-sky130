@@ -6,7 +6,7 @@ set -e
 RUN=$1; CORNER=${2:-nom_ss_100C_1v60}; N=${3:-4}; SDC=${4:-}; CHIP=m1000xt
 gh run download "$RUN" -n "state$N-$CHIP" -D /tmp/st
 tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_env*" "*56-openroad-rcx/*" \
-  $(tar tf /tmp/st/state$N-$CHIP.tar | grep -E "\.odb$|\.nl\.v$|\.sdc$" | grep -E "/5[0-9]-|final" | tr '\n' ' ')
+  $(tar tf /tmp/st/state$N-$CHIP.tar | grep -E "\.odb$|\.nl\.v$|\.sdc$" | grep -E "/5[0-9]-|final" | tr "\n" " ") || true
 rm -f /tmp/st/*.tar
 if ! ls flow/$CHIP/runs/ci/57-openroad-stapostpnr/$CORNER/_env* >/dev/null 2>&1; then
   # the state artifact predates sign-off STA (flow4 cancelled): take the STA step's env from the flow4 artifact
