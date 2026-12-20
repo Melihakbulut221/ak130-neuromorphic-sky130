@@ -1,11 +1,9 @@
-Sun Dec 20 11:56:10 UTC 2026
+Sun Dec 20 11:59:32 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0197] Via related to pin nodes: 392954                                
-[INFO GRT-0198] Via related Steiner nodes: 4904                                 
 [INFO GRT-0199] Via filling finished.                                           
 [INFO GRT-0111] Final number of vias: 567765                                    
 [INFO GRT-0112] Final usage 3D: 4685971                                         
@@ -44,3 +42,5 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
      7000 |     +0.0% |     201 |    3877 |          2571 |     86464           
      8000 |     +0.0% |     219 |    4285 |          2861 |     85464           
      9000 |     +0.0% |     232 |    4604 |          3081 |     84464           
+    10000 |     +0.0% |     255 |    4912 |          3227 |     83464           
+    11000 |     +0.0% |     292 |    5374 |          3417 |     82464           
