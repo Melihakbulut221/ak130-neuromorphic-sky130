@@ -18,15 +18,14 @@ mkdir -p /tmp/lvs && cp $P/libs.tech/klayout/lvs/sky130.lvs /tmp/lvs/deck.lvs
 sed -i 's/^#=== COMPARE ===/blank_circuit("ak_tile")\nblank_circuit("sky130_sram_2kbyte_1rw1r_32x512_8")\n#=== COMPARE ===/' /tmp/lvs/deck.lvs
 grep -n "blank_circuit" /tmp/lvs/deck.lvs
 cp /tmp/$T.spice /tmp/lvs/; cp $GDS /tmp/lvs/full.gds
-# drop the physical-only cells (decap, fill, tap) from the layout as v2spice.py drops them from the schematic:
+# drop the decap and fill cells from the layout (v2spice.py drops them and the device-less taps from the schematic;
+# the taps stay in the layout: they tie the n-wells to VPWR):
 # the sky130 Netgen setup ignores the same classes, and they are ~95 % of the 13 M instances
 cat > /tmp/lvs/strip.rb <<'RB'
 ly = RBA::Layout.new
 ly.read("/lvs/full.gds")
 gone = []
-ly.each_cell { |c| gone << c.cell_index if c.name =~ /^sky130_fd_sc_hd__(decap|fill|tapvpwrvgnd|tap)_/ }
-n = 0
-ly.each_cell { |c| c.each_inst { |i| n += 1 if gone.include?(i.cell_index) } } if false
+ly.each_cell { |c| gone << c.cell_index if c.name =~ /^sky130_fd_sc_hd__(decap|fill)_/ }
 gone.each { |ci| ly.delete_cell(ci) }
 puts "removed #{gone.size} physical-only cells"
 ly.write("/lvs/top.gds")
