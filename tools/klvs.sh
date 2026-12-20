@@ -15,7 +15,7 @@ V2S_ABSTRACT=1 python3 tools/v2spice.py $PNL $T $P/libs.ref/sky130_fd_sc_hd/cdl/
 head -c 600 /tmp/$T.spice; echo; wc -l /tmp/$T.spice
 mkdir -p /tmp/lvs && cp $P/libs.tech/klayout/lvs/sky130.lvs /tmp/lvs/deck.lvs
 # the macros are blank circuits: only their pins take part in the comparison
-sed -i 's/^#=== COMPARE ===/blank_circuit("ak_tile")\nblank_circuit("sky130_sram_*")\nblank_circuit("sky130_fd_sc_hd__*")\n#=== COMPARE ===/' /tmp/lvs/deck.lvs
+sed -i 's/^#=== COMPARE ===/blank_circuit("ak_tile")\nblank_circuit("sky130_sram_*")\nblank_circuit("sky130_fd_sc_hd__*")\nblank_circuit("AK_TILE")\nblank_circuit("SKY130_SRAM_*")\nblank_circuit("SKY130_FD_SC_HD__*")\n#=== COMPARE ===/' /tmp/lvs/deck.lvs
 grep -n "blank_circuit" /tmp/lvs/deck.lvs
 cp /tmp/$T.spice /tmp/lvs/; cp $GDS /tmp/lvs/full.gds
 # Cell-level LVS (what LibreLane's Netgen run does from DEF + LEF): the standard cells, the tiles and the SRAM
