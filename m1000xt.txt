@@ -1,46 +1,46 @@
-Sun Dec 20 13:13:20 UTC 2026
+Sun Dec 20 13:16:41 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold76648/A  openroad.py:314
-                    in net _00138_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12332_/X in openroad.py:314
-                    net _00138_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold76648/A  openroad.py:314
-                    in net _00138_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12332_/X in openroad.py:314
-                    net _00138_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold73904/A  openroad.py:314
-                    in net _00139_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12333_/X in openroad.py:314
-                    net _00139_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold73904/A  openroad.py:314
-                    in net _00139_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12333_/X in openroad.py:314
-                    net _00139_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold73904/A  openroad.py:314
-                    in net _00139_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12333_/X in openroad.py:314
-                    net _00139_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold62768/A  openroad.py:314
-                    in net _00140_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12334_/X in openroad.py:314
-                    net _00140_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold62768/A  openroad.py:314
-                    in net _00140_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12334_/X in openroad.py:314
-                    net _00140_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold62768/A  openroad.py:314
-                    in net _00140_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12334_/X in openroad.py:314
-                    net _00140_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold77411/A  openroad.py:314
-                    in net _00141_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12335_/X in openroad.py:314
-                    net _00141_.                                                
-[13:13:20] WARNING  [EST-0026] Missing route to pin hold77411/A  openroad.py:314
-                    in net _00141_.                                             
-[13:13:20] WARNING  [EST-0026] Missing route to pin _12335_/X in openroad.py:314
-                    net _00141_.                                                
+Cell type report:                       Count       Area                        
+  Macro                                    22 103769076.95                      
+  Fill cell                             40530  152133.41                        
+  Tap cell                             656483  821391.53                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            799   11010.56                        
+  Timing Repair Buffer                 101360  732085.88                        
+  Inverter                                145     571.80                        
+  Clock inverter                          113    1502.69                        
+  Sequential cell                        2237   47795.84                        
+  Multi-Input combinational cell         9436  103618.13                        
+  Total                                811157 105639306.90                      
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.odb'…   
+Writing netlist to                                                              
+'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.nl.v'…  
+Writing powered netlist to                                                      
+'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.pnl.v'… 
+Writing layout to                                                               
+'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.def'…   
+Writing timing constraints to                                                   
+'/work/flow/m1000xt/runs/ci/41-openroad-repairdesignpostgrt/ak130_1000x.sdc'…   
+────────────────────── Diodes on Ports Protection Routine ──────────────────────
+[13:16:41] VERBOSE  Running 'Odb.DiodesOnPorts' at                  step.py:1138
+                    'runs/ci/42-odb-diodesonports'…                             
+[13:16:41] INFO     'DIODE_ON_PORTS' is set to 'none': skipping       odb.py:820
+                    'Odb.DiodesOnPorts'…                                        
+────────────────────── Heuristic Diode Insertion Routine ───────────────────────
+[13:16:41] VERBOSE  Running 'Odb.HeuristicDiodeInsertion' at        step.py:1138
+                    'runs/ci/43-odb-heuristicdiodeinsertion'…                   
+──────────────────────────── Fuzzy Diode Placement ─────────────────────────────
+[13:16:41] VERBOSE  Running 'Odb.FuzzyDiodePlacement' at            step.py:1138
+                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
+                    uzzydiodeplacement'…                                        
+[13:16:41] WARNING  'GPL_CELL_PADDING' is set to 0. This step may     odb.py:884
+                    cause overlap failures.                                     
+[13:16:41] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/43-odb-heuristicdiodeinsertion/1-odb-f             
+                    uzzydiodeplacement/odb-fuzzydiodeplacement.log'             
+                    …                                                           
