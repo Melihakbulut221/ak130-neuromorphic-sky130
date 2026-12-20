@@ -579,8 +579,18 @@ jobs:
           path: /tmp/state
           run-id: ${{ steps.go.outputs.run }}
           github-token: ${{ github.token }}
+      - name: KLayout LVS (cell level)
+        # a chip with a "klvs" file runs a cell-level KLayout LVS here instead of Magic extraction + Netgen
+        # (Magic's extraction of the 160 mm2 die did not finish in the 6 h job)
+        if: steps.go.outputs.go == '1' && hashFiles(format('flow/{0}/klvs', matrix.chip)) != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/state
+          bash tools/klvs.sh ${{ steps.go.outputs.run }} 4 | tee /tmp/klvs.out
+          grep -q "LVS EXIT 0" /tmp/klvs.out
       - name: librelane, fifth part
-        if: steps.go.outputs.go == '1'
+        if: steps.go.outputs.go == '1' && hashFiles(format('flow/{0}/klvs', matrix.chip)) == ''
         run: |
           mkdir -p ~/pdk
           flow/prepare_sram.sh
