@@ -12,6 +12,18 @@ PNL=$(ls flow/$CHIP/runs/ci/final/pnl/$T.pnl.v 2>/dev/null || ls -S flow/$CHIP/r
 ls -la $GDS $PNL
 P=$(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1)
 V2S_ABSTRACT=1 python3 tools/v2spice.py $PNL $T $P/libs.ref/sky130_fd_sc_hd/cdl/sky130_fd_sc_hd.cdl flow/sram_bb.v flow/$CHIP/tile_bb.v > /tmp/$T.spice
+if [ -n "$KLVS_MUTATE" ]; then
+  # self-check: swap the first and last net of one gate in the schematic; LVS has to fail
+  python3 - /tmp/$T.spice <<'PY'
+import sys
+p = sys.argv[1]; L = open(p).read().split("\n")
+for k, l in enumerate(L):
+    w = l.split()
+    if w and w[0].startswith("X") and w[-1].endswith("nand2_1") and len(w) >= 6:
+        w[1], w[-2] = w[-2], w[1]; L[k] = " ".join(w); print("mutated:", l, "->", L[k]); break
+open(p, "w").write("\n".join(L))
+PY
+fi
 head -c 600 /tmp/$T.spice; echo; wc -l /tmp/$T.spice
 mkdir -p /tmp/lvs && cp $P/libs.tech/klayout/lvs/sky130.lvs /tmp/lvs/deck.lvs
 # the macros are blank circuits: only their pins take part in the comparison
