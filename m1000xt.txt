@@ -1,13 +1,9 @@
-Sat Dec 19 23:58:56 UTC 2026
+Sun Dec 20 00:02:18 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-           met3      8908                                                       
-           met4       352                                                       
--------------------------                                                       
-               560652                                                           
                                                                                 
                                                                                 
 [INFO DRT-0195] Start 42nd guides tiles iteration.                              
@@ -44,3 +40,7 @@ Up-via summary (total 560652):
 [INFO DRT-0195] Start 43rd stubborn tiles iteration.                            
     Completing 10% with 1 violations.                                           
     elapsed time = 00:01:31, memory = 4631.84 (MB).                             
+    Completing 20% with 1 violations.                                           
+    elapsed time = 00:04:44, memory = 4631.84 (MB).                             
+    Completing 30% with 1 violations.                                           
+    elapsed time = 00:06:29, memory = 4631.84 (MB).                             
