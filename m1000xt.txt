@@ -1,13 +1,29 @@
-Sun Dec 20 00:15:43 UTC 2026
+Sun Dec 20 00:19:04 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Total wire length = 19811802 um.                                                
+           met3      8908                                                       
+           met4       352                                                       
+-------------------------                                                       
+               560652                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 45th guides tiles iteration.                              
+    Completing 50% with 1 violations.                                           
+    elapsed time = 00:00:00, memory = 4631.84 (MB).                             
+    Completing 100% with 1 violations.                                          
+    elapsed time = 00:00:03, memory = 4631.84 (MB).                             
+[INFO DRT-0199]   Number of violations = 1.                                     
+Viol/Layer        met2                                                          
+Short                1                                                          
+[INFO DRT-0267] cpu time = 00:00:04, elapsed time = 00:00:03, memory = 4631.84  
+(MB), peak = 4734.20 (MB)                                                       
+Total wire length = 19811804 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
 Total wire length on LAYER met1 = 8971860 um.                                   
-Total wire length on LAYER met2 = 8143950 um.                                   
+Total wire length on LAYER met2 = 8143952 um.                                   
 Total wire length on LAYER met3 = 1515101 um.                                   
 Total wire length on LAYER met4 = 1124611 um.                                   
 Total wire length on LAYER met5 = 56278 um.                                     
@@ -25,22 +41,6 @@ Up-via summary (total 560652):
                560652                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 43rd stubborn tiles iteration.                            
+[INFO DRT-0195] Start 46th stubborn tiles iteration.                            
     Completing 10% with 1 violations.                                           
-    elapsed time = 00:01:31, memory = 4631.84 (MB).                             
-    Completing 20% with 1 violations.                                           
-    elapsed time = 00:04:44, memory = 4631.84 (MB).                             
-    Completing 30% with 1 violations.                                           
-    elapsed time = 00:06:29, memory = 4631.84 (MB).                             
-    Completing 40% with 1 violations.                                           
-    elapsed time = 00:08:21, memory = 4631.84 (MB).                             
-    Completing 50% with 1 violations.                                           
-    elapsed time = 00:10:39, memory = 4631.84 (MB).                             
-    Completing 60% with 1 violations.                                           
-    elapsed time = 00:12:14, memory = 4631.84 (MB).                             
-    Completing 70% with 1 violations.                                           
-    elapsed time = 00:16:26, memory = 4631.84 (MB).                             
-    Completing 80% with 1 violations.                                           
-    elapsed time = 00:17:26, memory = 4666.77 (MB).                             
-    Completing 90% with 1 violations.                                           
-    elapsed time = 00:19:25, memory = 4666.77 (MB).                             
+    elapsed time = 00:01:45, memory = 4647.89 (MB).                             
