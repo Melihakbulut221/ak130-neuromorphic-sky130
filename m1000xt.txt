@@ -1,19 +1,27 @@
-Sun Dec 20 13:30:06 UTC 2026
+Sun Dec 20 13:33:28 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[13:25:31] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
-                    'runs/ci/44-openroad-repairantennas'…                       
-─────────────────────────────── Diode Insertion ────────────────────────────────
-[13:25:31] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
-                    'runs/ci/44-openroad-repairantennas/1-openroad-             
-                    diodeinsertion'…                                            
-[13:25:31] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/44-openroad-repairantennas/1-openroad-             
-                    diodeinsertion/openroad-diodeinsertion.log'…                
+  Inverter                                145     571.80                        
+  Clock inverter                          113    1502.69                        
+  Sequential cell                        2237   47795.84                        
+  Multi-Input combinational cell         9436  103618.13                        
+  Total                                921883 105916387.64                      
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/44-openroad-repairantennas/1-openroad-diodeinsertion
+/ak130_1000x.odb'…                                                              
+Writing layout to                                                               
+'/work/flow/m1000xt/runs/ci/44-openroad-repairantennas/1-openroad-diodeinsertion
+/ak130_1000x.def'…                                                              
+──────────────────────────────── Check Antennas ────────────────────────────────
+[13:33:09] VERBOSE  Running 'OpenROAD.CheckAntennas' at             step.py:1138
+                    'runs/ci/44-openroad-repairantennas/2-openroad-             
+                    checkantennas'…                                             
+[13:33:09] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/44-openroad-repairantennas/2-openroad-             
+                    checkantennas/openroad-checkantennas.log'…                  
 Reading timing models for corner nom_tt_025C_1v80…                              
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
@@ -23,8 +31,8 @@ Reading timing library for the 'nom_tt_025C_1v80' corner at
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
 Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/43-odb-heuristicdiodeinsertion/3-openroad-globalrout
-ing/ak130_1000x.odb'…                                                           
+'/work/flow/m1000xt/runs/ci/44-openroad-repairantennas/1-openroad-diodeinsertion
+/ak130_1000x.odb'…                                                              
 Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…        
 [INFO] Using clock clk…                                                         
 [INFO] Setting output delay to: 10.0                                            
@@ -36,11 +44,3 @@ Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…
 [INFO] Setting timing derate to: 5.0%                                           
 [INFO] No information on clock propagation in input SDC file-- propagating all  
 clocks.                                                                         
-+ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
--allow_congestion                                                               
-[INFO GRT-0012] Found 193 antenna violations.                                   
-[INFO GRT-0302] Inserted 185 jumpers for 183 nets.                              
-[INFO GRT-0012] Found 16 antenna violations.                                    
-[13:29:20] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
-                    with diodes.                                                
-[INFO GRT-0015] Inserted 16 diodes.                                             
