@@ -10,6 +10,8 @@ import sys
 
 src_v, top, cdl = sys.argv[1], sys.argv[2], sys.argv[3]
 bb_files = sys.argv[4:]
+import os
+ABSTRACT = os.environ.get("V2S_ABSTRACT", "") == "1"
 
 
 def strip_comments(t):
@@ -163,6 +165,9 @@ for mod, ports in bb.items():
         continue
     pins = [b for n, a, c in ports for b in bits(n, a, c)]
     lines.append(f".subckt {mod} " + " ".join(pins))
+    if ABSTRACT:
+        # placeholder resistors so that KLayout keeps the pins of the (blanked) black box
+        lines += [f"R__bb{i} {spice_name(p)} __bbn 1e6" for i, p in enumerate(pins)]
     lines.append(".ends")
     lines.append("")
 
@@ -173,7 +178,6 @@ n_skip = 0
 missing = set()
 # physical-only cells (no signal pins) that the sky130 Netgen setup also ignores; the layout side drops them too
 import os
-ABSTRACT = os.environ.get("V2S_ABSTRACT", "") == "1"
 SKIP = os.environ.get("V2S_SKIP", r"sky130_fd_sc_hd__(decap|fill|tapvpwrvgnd|tap)_")
 for st in body.split(";"):
     tk = tokens(st)
@@ -236,7 +240,8 @@ while todo:
     if ABSTRACT:
         # cell-level LVS: the standard cells are black boxes with their signal and rail pins (the layout side loses
         # its wells, diffusion and poly, so there is no body pin either)
-        cells_out += [f".SUBCKT {c} " + " ".join(x for x in cdl_ports[c] if x not in ("VNB", "VPB")), ".ENDS", ""]
+        # (the devices stay: KLayout's blank_circuit empties both sides, and an empty SPICE subcircuit lost its pins)
+        cells_out += [f".SUBCKT {c} " + " ".join(x for x in cdl_ports[c] if x not in ("VNB", "VPB"))] + cdl_body[c][1:] + [""]
         continue
     cells_out += cdl_body[c] + [""]
     for l in cdl_body[c][1:]:
