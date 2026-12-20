@@ -8,15 +8,10 @@ tar xf /tmp/st/state2-$CHIP.tar --wildcards "*46-openroad-detailedrouting/*"
 rm -f /tmp/st/*.tar
 ( sh flow/prepare_sram.sh; cd flow/$CHIP && ./prepare.sh ) > /tmp/prep.log 2>&1 || { tail -20 /tmp/prep.log; exit 1; }
 S=flow/$CHIP/runs/ci/46-openroad-detailedrouting
+grep -E "RT_M|DRT_|ROUTING_LAYER|VIA_IN_PIN" $S/_env.tcl | cut -c1-160
 mkdir -p flow/$CHIP/eco
 cat > flow/$CHIP/eco/eco.tcl <<TCL
-set ::env(_TCL_ENV_IN) /work/$S/_env.tcl
-source /work/$S/_env.tcl
-set ::env(SCRIPTS_DIR) \$::env(LL_SCRIPTS)
-set ::env(STEP_DIR) /work/flow/$CHIP/eco
-set ::env(CURRENT_ODB) /work/$S/$T.odb
-source \$::env(SCRIPTS_DIR)/openroad/common/io.tcl
-read_current_odb
+read_db /work/$S/$T.odb
 set block [ord::get_db_block]
 foreach n {$NETS} {
   set net [\$block findNet \$n]
@@ -25,7 +20,7 @@ foreach n {$NETS} {
   if {\$w ne "NULL"} { odb::dbWire_destroy \$w }
 }
 set_thread_count 4
-detailed_route -droute_end_iter 30 -or_seed 42 -verbose 1 -output_drc /work/flow/$CHIP/eco/$T.drc
+detailed_route -bottom_routing_layer met1 -top_routing_layer met5 -droute_end_iter 30 -or_seed 42 -verbose 1 -output_drc /work/flow/$CHIP/eco/$T.drc
 write_db /work/flow/$CHIP/eco/$T.odb
 TCL
 start=$(date +%s)
