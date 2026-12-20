@@ -20,7 +20,7 @@ grep -n "blank_circuit" /tmp/lvs/deck.lvs
 cp /tmp/$T.spice /tmp/lvs/; cp $GDS /tmp/lvs/full.gds
 # Cell-level LVS (what LibreLane's Netgen run does from DEF + LEF): the standard cells, the tiles and the SRAM
 # macros are black boxes, each LVS-clean in its own flow.  On the layout side every cell loses the device layers
-# (wells, diffusion, tap, poly, MIM): only li1..met5 connectivity and the pin labels stay.  Decap, fill and tap
+# (wells, diffusion, tap, MIM): only li1..met5 connectivity and the pin labels stay.  Decap, fill and tap
 # cells go entirely (no signal pins; the sky130 Netgen setup ignores them too).  A device-level run of the full die
 # did not finish in 6 h, even with decap and fill removed (runs 50538888699, 50570339735).
 cat > /tmp/lvs/strip.rb <<'RB'
@@ -32,7 +32,9 @@ gone.each { |ci| ly.delete_cell(ci) }
 dev = []
 ly.layer_indexes.each do |li|
   i = ly.get_info(li)
-  dev << li if [64, 65, 89, 97, 75, 78, 125, 93, 94, 95, 86, 79].include?(i.layer) || (i.layer == 66 && i.datatype != 44)
+  # poly (66/20) and npc (95) stay: without diffusion they form no transistor, and some cells join the two halves
+  # of a pin through poly (a31oi_2 showed an extra unnamed pin without it)
+  dev << li if [64, 65, 89, 97, 75, 78, 125, 93, 94, 86, 79].include?(i.layer) || (i.layer == 66 && ![44, 20].include?(i.datatype))
 end
 dev.each { |li| ly.clear_layer(li) }
 # the cells carry their pin names as texts on the pin purpose (N/16); the deck reads labels from N/5 only, so the
