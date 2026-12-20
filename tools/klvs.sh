@@ -11,31 +11,39 @@ GDS=$(ls flow/$CHIP/runs/ci/final/gds/$T.gds 2>/dev/null || ls -S flow/$CHIP/run
 PNL=$(ls flow/$CHIP/runs/ci/final/pnl/$T.pnl.v 2>/dev/null || ls -S flow/$CHIP/runs/ci/*/$T.pnl.v | head -1)
 ls -la $GDS $PNL
 P=$(ls -d ~/pdk/ciel/sky130/versions/*/sky130A | head -1)
-python3 tools/v2spice.py $PNL $T $P/libs.ref/sky130_fd_sc_hd/cdl/sky130_fd_sc_hd.cdl flow/sram_bb.v flow/$CHIP/tile_bb.v > /tmp/$T.spice
+V2S_ABSTRACT=1 python3 tools/v2spice.py $PNL $T $P/libs.ref/sky130_fd_sc_hd/cdl/sky130_fd_sc_hd.cdl flow/sram_bb.v flow/$CHIP/tile_bb.v > /tmp/$T.spice
 head -c 600 /tmp/$T.spice; echo; wc -l /tmp/$T.spice
 mkdir -p /tmp/lvs && cp $P/libs.tech/klayout/lvs/sky130.lvs /tmp/lvs/deck.lvs
 # the macros are blank circuits: only their pins take part in the comparison
-sed -i 's/^#=== COMPARE ===/blank_circuit("ak_tile")\nblank_circuit("sky130_sram_2kbyte_1rw1r_32x512_8")\n#=== COMPARE ===/' /tmp/lvs/deck.lvs
+sed -i 's/^#=== COMPARE ===/blank_circuit("ak_tile")\nblank_circuit("sky130_sram_*")\nblank_circuit("sky130_fd_sc_hd__*")\n#=== COMPARE ===/' /tmp/lvs/deck.lvs
 grep -n "blank_circuit" /tmp/lvs/deck.lvs
 cp /tmp/$T.spice /tmp/lvs/; cp $GDS /tmp/lvs/full.gds
-# drop the decap and fill cells from the layout (v2spice.py drops them and the device-less taps from the schematic;
-# the taps stay in the layout: they tie the n-wells to VPWR):
-# the sky130 Netgen setup ignores the same classes, and they are ~95 % of the 13 M instances
+# Cell-level LVS (what LibreLane's Netgen run does from DEF + LEF): the standard cells, the tiles and the SRAM
+# macros are black boxes, each LVS-clean in its own flow.  On the layout side every cell loses the device layers
+# (wells, diffusion, tap, poly, MIM): only li1..met5 connectivity and the pin labels stay.  Decap, fill and tap
+# cells go entirely (no signal pins; the sky130 Netgen setup ignores them too).  A device-level run of the full die
+# did not finish in 6 h, even with decap and fill removed (runs 50538888699, 50570339735).
 cat > /tmp/lvs/strip.rb <<'RB'
 ly = RBA::Layout.new
 ly.read("/lvs/full.gds")
 gone = []
-ly.each_cell { |c| gone << c.cell_index if c.name =~ /^sky130_fd_sc_hd__(decap|fill)_/ }
+ly.each_cell { |c| gone << c.cell_index if c.name =~ /^sky130_fd_sc_hd__(decap|fill|tapvpwrvgnd|tap)_/ }
 gone.each { |ci| ly.delete_cell(ci) }
-puts "removed #{gone.size} physical-only cells"
+dev = []
+ly.layer_indexes.each do |li|
+  i = ly.get_info(li)
+  dev << li if [64, 65, 89, 97, 75, 78, 125, 93, 94, 95, 86, 79].include?(i.layer) || (i.layer == 66 && i.datatype != 44)
+end
+dev.each { |li| ly.clear_layer(li) }
+puts "removed #{gone.size} physical-only cells, cleared #{dev.size} device layers"
 ly.write("/lvs/top.gds")
 RB
 docker run --rm -v /tmp/lvs:/lvs ghcr.io/librelane/librelane:3.0.17 klayout -b -r /lvs/strip.rb 2>&1 | grep -v "Pull\|Verif\|Download\|Digest\|Status\|Unable" | tail -3
 mv /tmp/lvs/top.gds /tmp/lvs/$T.gds; rm -f /tmp/lvs/full.gds; ls -la /tmp/lvs/$T.gds
 sudo fallocate -l 24G /mnt/swap_lvs && sudo chmod 600 /mnt/swap_lvs && sudo mkswap -q /mnt/swap_lvs && sudo swapon /mnt/swap_lvs || true
-SW="-rd run_mode=deep -rd spice_net_names=true -rd spice_comments=false -rd scale=false -rd verbose=false -rd schematic_simplify=false -rd net_only=false -rd top_lvl_pins=true -rd combine=false -rd purge=false -rd purge_nets=false"
+SW="-rd run_mode=deep -rd spice_net_names=true -rd spice_comments=false -rd scale=false -rd verbose=true -rd schematic_simplify=false -rd net_only=false -rd top_lvl_pins=true -rd combine=false -rd purge=false -rd purge_nets=false"
 start=$(date +%s)
-timeout ${LVS_TIMEOUT:-19000} docker run --rm -v /tmp/lvs:/lvs -v "$HOME/pdk:/pdk" -w /lvs ghcr.io/librelane/librelane:3.0.17 \
+timeout ${LVS_TIMEOUT:-16000} docker run --rm -v /tmp/lvs:/lvs -v "$HOME/pdk:/pdk" -w /lvs ghcr.io/librelane/librelane:3.0.17 \
   klayout -b -r /lvs/deck.lvs -rd input=/lvs/$T.gds -rd report=/lvs/$T.lvsdb -rd schematic=/lvs/$T.spice -rd target_netlist=/lvs/$T.ext.cir -rd thr=4 $SW \
   > /tmp/lvs/lvs.log 2>&1 && echo "LVS EXIT 0" || echo "LVS EXIT $?"
 echo "time $(( $(date +%s) - start )) s"

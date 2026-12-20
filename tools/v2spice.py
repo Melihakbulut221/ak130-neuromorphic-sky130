@@ -173,6 +173,7 @@ n_skip = 0
 missing = set()
 # physical-only cells (no signal pins) that the sky130 Netgen setup also ignores; the layout side drops them too
 import os
+ABSTRACT = os.environ.get("V2S_ABSTRACT", "") == "1"
 SKIP = os.environ.get("V2S_SKIP", r"sky130_fd_sc_hd__(decap|fill|tapvpwrvgnd|tap)_")
 for st in body.split(";"):
     tk = tokens(st)
@@ -206,7 +207,7 @@ for st in body.split(";"):
             i += 1
     if cell in cdl_ports:
         used_cells.add(cell)
-        order = cdl_ports[cell]
+        order = [x for x in cdl_ports[cell] if not (ABSTRACT and x in ("VNB", "VPB"))]
         nets = [conns.get(p, [f"__nc_{inst}_{p}"])[0] for p in order]
     elif cell in bb and bb[cell]:
         nets = []
@@ -232,6 +233,11 @@ while todo:
     if c in done or c not in cdl_body:
         continue
     done.add(c)
+    if ABSTRACT:
+        # cell-level LVS: the standard cells are black boxes with their signal and rail pins (the layout side loses
+        # its wells, diffusion and poly, so there is no body pin either)
+        cells_out += [f".SUBCKT {c} " + " ".join(x for x in cdl_ports[c] if x not in ("VNB", "VPB")), ".ENDS", ""]
+        continue
     cells_out += cdl_body[c] + [""]
     for l in cdl_body[c][1:]:
         w = l.split()
