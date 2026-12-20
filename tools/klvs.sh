@@ -51,4 +51,7 @@ grep -vE "^\s*$" /tmp/lvs/lvs.log | grep -v "Extracting\|Starting" | tail -15
 cp tools/lvsdb_summary.rb /tmp/lvs/
 docker run --rm -v /tmp/lvs:/lvs ghcr.io/librelane/librelane:3.0.17 klayout -b -r /lvs/lvsdb_summary.rb -rd db=/lvs/$T.lvsdb 2>&1 | cut -c1-220 | head -150
 grep -c "" /tmp/lvs/$T.ext.cir 2>/dev/null; grep -m3 "^.SUBCKT ak130\|^\.subckt ak130" /tmp/lvs/$T.ext.cir | cut -c1-600
+grep -n -A3 "^ *circuit(sky130_fd_sc_hd__a21o_2\|^ *circuit(SKY130_FD_SC_HD__A21O_2\|^ *circuit(ak_tile\|^ *circuit(AK_TILE" /tmp/lvs/$T.lvsdb | cut -c1-200 | head -40
+grep -n "^layout\|^reference\|^xref\|^ *top(" /tmp/lvs/$T.lvsdb | head
+grep -A4 "SUBCKT sky130_fd_sc_hd__a21o_2" /tmp/lvs/$T.ext.cir | head -6
 mkdir -p results/$CHIP && tail -60 /tmp/lvs/lvs.log > results/$CHIP/klvs_tail.log
