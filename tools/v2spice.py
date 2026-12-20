@@ -230,6 +230,26 @@ if const_nets:
     sys.stderr.write(f"constant nets used: {sorted(const_nets)}\n")
 lines.append(f".ends {top}")
 # the standard cells used (and the cells they call), copied from the CDL
+# cell-level LVS: a pin no instance connects is not a pin of the extracted layout cell either (conb_1's LO when only
+# HI is used), so such pins leave the abstract cell definitions and the instance lines
+unused = {}
+if ABSTRACT:
+    used_pos = {}
+    for l in lines:
+        w = l.split()
+        if w and w[0][0] == "X" and w[-1] in cdl_ports:
+            u = used_pos.setdefault(w[-1], set())
+            u.update(i for i, n in enumerate(w[1:-1]) if not n.startswith("__nc_"))
+    for c, u in used_pos.items():
+        order = [x for x in cdl_ports[c] if x not in ("VNB", "VPB")]
+        unused[c] = {order[i] for i in range(len(order)) if i not in u}
+    for k, l in enumerate(lines):
+        w = l.split()
+        if w and w[0][0] == "X" and unused.get(w[-1]):
+            order = [x for x in cdl_ports[w[-1]] if x not in ("VNB", "VPB")]
+            lines[k] = " ".join([w[0]] + [n for x, n in zip(order, w[1:-1]) if x not in unused[w[-1]]] + [w[-1]])
+    if any(unused.values()):
+        sys.stderr.write("pins no instance uses: " + str({c: sorted(u) for c, u in unused.items() if u}) + "\n")
 todo, done = sorted(used_cells), set()
 cells_out = []
 while todo:
@@ -241,7 +261,7 @@ while todo:
         # cell-level LVS: the standard cells are black boxes with their signal and rail pins (the layout side loses
         # its wells, diffusion and poly, so there is no body pin either)
         # (the devices stay: KLayout's blank_circuit empties both sides, and an empty SPICE subcircuit lost its pins)
-        cells_out += [f".SUBCKT {c} " + " ".join(x for x in cdl_ports[c] if x not in ("VNB", "VPB"))] + cdl_body[c][1:] + [""]
+        cells_out += [f".SUBCKT {c} " + " ".join(x for x in cdl_ports[c] if x not in ("VNB", "VPB") and x not in unused.get(c, ()))] + cdl_body[c][1:] + [""]
         continue
     cells_out += cdl_body[c] + [""]
     for l in cdl_body[c][1:]:
