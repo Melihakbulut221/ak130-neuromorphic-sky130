@@ -1,46 +1,46 @@
-Sun Dec 20 00:43:59 UTC 2026
+Sun Dec 20 00:47:21 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                    'runs/ci/52-odb-reportwirelength'…                          
-[00:42:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/52-odb-reportwirelength/odb-reportwire             
-                    length.log'…                                                
-──────────────────────── Wire Length Threshold Checker ─────────────────────────
-[00:42:48] VERBOSE  Running 'Checker.WireLength' at                 step.py:1138
-                    'runs/ci/53-checker-wirelength'…                            
-[00:42:48] WARNING  Threshold for Threshold-surpassing long wires checker.py:108
-                    is not set. The checker will be skipped.                    
-──────────────────────────────── Fill Insertion ────────────────────────────────
-[00:42:48] VERBOSE  Running 'OpenROAD.FillInsertion' at             step.py:1138
-                    'runs/ci/54-openroad-fillinsertion'…                        
-[00:42:48] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/54-openroad-fillinsertion/openroad-fil             
-                    linsertion.log'…                                            
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/50-odb-reportdisconnectedpins/ak130_1000x.odb'…     
-Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…        
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 10.0                                            
-[INFO] Setting input delay to: 10.0                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO] No information on clock propagation in input SDC file-- propagating all  
-clocks.                                                                         
-sky130_fd_sc_hd__decap_3 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_1        
-[INFO DPL-0001] Placed 12171369 filler instances.                               
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[1]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[3]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[4]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[4]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[5]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[0]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[2]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[5]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[6]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[17]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[6]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[7]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[7]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[16]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[18]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[19]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[6]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[7]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[8]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[5]                          
+.*u_tile matched with g_node\[0\].u_tile                                        
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
