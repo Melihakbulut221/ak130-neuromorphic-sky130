@@ -61,8 +61,10 @@ timeout ${LVS_TIMEOUT:-16000} docker run --rm -v /tmp/lvs:/lvs -v "$HOME/pdk:/pd
 echo "time $(( $(date +%s) - start )) s"
 grep -vE "^\s*$" /tmp/lvs/lvs.log | grep -v "Extracting\|Starting" | tail -15
 cp tools/lvsdb_summary.rb /tmp/lvs/
-docker run --rm -v /tmp/lvs:/lvs ghcr.io/librelane/librelane:3.0.17 klayout -b -r /lvs/lvsdb_summary.rb -rd db=/lvs/$T.lvsdb 2>&1 | grep -v '^  pin ' | cut -c1-220 | head -40
+docker run --rm -v /tmp/lvs:/lvs ghcr.io/librelane/librelane:3.0.17 klayout -b -r /lvs/lvsdb_summary.rb -rd db=/lvs/$T.lvsdb 2>&1 | cut -c1-220 | head -80
 grep -c "" /tmp/lvs/$T.ext.cir 2>/dev/null; grep -m3 "^.SUBCKT ak130\|^\.subckt ak130" /tmp/lvs/$T.ext.cir | cut -c1-600
 echo "--- ext.cir"; grep -c "^.SUBCKT" /tmp/lvs/$T.ext.cir; grep "^.SUBCKT" /tmp/lvs/$T.ext.cir | cut -c1-160 | head -8; grep -m3 -i "a21o_2" /tmp/lvs/$T.ext.cir | cut -c1-200
+echo "--- a31oi_2 in the layout netlist"; awk '/^.SUBCKT sky130_fd_sc_hd__a31oi_2 /,/^.ENDS/' /tmp/lvs/$T.ext.cir | head -5
+grep -m3 "sky130_fd_sc_hd__a31oi_2$" /tmp/lvs/$T.ext.cir; grep -m3 -i "sky130_fd_sc_hd__a31oi_2$" /tmp/lvs/$T.spice
 echo "--- lvsdb"; head -c 3000 /tmp/lvs/$T.lvsdb; echo; grep -n -m6 -i "a21o_2" /tmp/lvs/$T.lvsdb | cut -c1-300
 mkdir -p results/$CHIP && tail -60 /tmp/lvs/lvs.log > results/$CHIP/klvs_tail.log
