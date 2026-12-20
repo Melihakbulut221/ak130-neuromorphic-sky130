@@ -1,13 +1,9 @@
-Sun Dec 20 00:25:47 UTC 2026
+Sun Dec 20 00:29:08 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0195] Start 45th guides tiles iteration.                              
-    Completing 50% with 1 violations.                                           
-    elapsed time = 00:00:00, memory = 4631.84 (MB).                             
-    Completing 100% with 1 violations.                                          
     elapsed time = 00:00:03, memory = 4631.84 (MB).                             
 [INFO DRT-0199]   Number of violations = 1.                                     
 Viol/Layer        met2                                                          
@@ -44,3 +40,7 @@ Up-via summary (total 560652):
     elapsed time = 00:06:25, memory = 4631.84 (MB).                             
     Completing 40% with 1 violations.                                           
     elapsed time = 00:07:38, memory = 4631.84 (MB).                             
+    Completing 50% with 1 violations.                                           
+    elapsed time = 00:09:53, memory = 4631.84 (MB).                             
+    Completing 60% with 1 violations.                                           
+    elapsed time = 00:10:46, memory = 4631.84 (MB).                             
