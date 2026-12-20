@@ -47,5 +47,8 @@ timeout ${LVS_TIMEOUT:-16000} docker run --rm -v /tmp/lvs:/lvs -v "$HOME/pdk:/pd
   klayout -b -r /lvs/deck.lvs -rd input=/lvs/$T.gds -rd report=/lvs/$T.lvsdb -rd schematic=/lvs/$T.spice -rd target_netlist=/lvs/$T.ext.cir -rd thr=4 $SW \
   > /tmp/lvs/lvs.log 2>&1 && echo "LVS EXIT 0" || echo "LVS EXIT $?"
 echo "time $(( $(date +%s) - start )) s"
-grep -vE "^\s*$" /tmp/lvs/lvs.log | tail -40
+grep -vE "^\s*$" /tmp/lvs/lvs.log | grep -v "Extracting\|Starting" | tail -15
+cp tools/lvsdb_summary.rb /tmp/lvs/
+docker run --rm -v /tmp/lvs:/lvs ghcr.io/librelane/librelane:3.0.17 klayout -b -r /lvs/lvsdb_summary.rb -rd db=/lvs/$T.lvsdb 2>&1 | cut -c1-220 | head -150
+grep -c "" /tmp/lvs/$T.ext.cir 2>/dev/null; grep -m3 "^.SUBCKT ak130\|^\.subckt ak130" /tmp/lvs/$T.ext.cir | cut -c1-600
 mkdir -p results/$CHIP && tail -60 /tmp/lvs/lvs.log > results/$CHIP/klvs_tail.log
