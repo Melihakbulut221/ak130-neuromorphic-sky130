@@ -8,6 +8,12 @@ gh run download "$RUN" -n "state$N-$CHIP" -D /tmp/st
 tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_env*" "*56-openroad-rcx/*" \
   $(tar tf /tmp/st/state$N-$CHIP.tar | grep -E "\.odb$|\.nl\.v$|\.sdc$" | grep -E "/5[0-9]-|final" | tr '\n' ' ')
 rm -f /tmp/st/*.tar
+if ! ls flow/$CHIP/runs/ci/57-openroad-stapostpnr/$CORNER/_env* >/dev/null 2>&1; then
+  # the state artifact predates sign-off STA (flow4 cancelled): take the STA step's env from the flow4 artifact
+  gh run download "$RUN" -n "flow4-$CHIP" -D /tmp/f4
+  mkdir -p flow/$CHIP/runs/ci && for f in $(find /tmp/f4 -name "*.tar*"); do tar xf $f -C /tmp/f4; done
+  cp -r /tmp/f4/57-openroad-stapostpnr flow/$CHIP/runs/ci/
+fi
 ( sh flow/prepare_sram.sh; cd flow/$CHIP && ./prepare.sh ) > /tmp/prep.log 2>&1 || { tail -20 /tmp/prep.log; exit 1; }
 ENV=$(ls flow/$CHIP/runs/ci/57-openroad-stapostpnr/$CORNER/_env*)
 grep -E "CURRENT_(ODB|SPEF|NL)|_CURRENT_CORNER_NAME|_CURRENT_SPEF_BY" $ENV | sed 's/  */ /g' | cut -c1-200
