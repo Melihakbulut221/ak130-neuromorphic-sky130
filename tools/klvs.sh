@@ -37,6 +37,9 @@ ly.layer_indexes.each do |li|
   dev << li if [64, 65, 89, 97, 75, 78, 125, 93, 94, 86, 79].include?(i.layer) || (i.layer == 66 && ![44, 20].include?(i.datatype))
 end
 dev.each { |li| ly.clear_layer(li) }
+# conb_1 ties HI and LO to the rails through poly resistors: without the resistor marker that poly would short LO to VGND
+poly = ly.find_layer(66, 20)
+ly.each_cell { |c| c.shapes(poly).clear if c.name =~ /^sky130_fd_sc_hd__conb_/ } if poly
 # the cells carry their pin names as texts on the pin purpose (N/16); the deck reads labels from N/5 only, so the
 # black-box pins would stay unnamed (nc_1, nc_2 ...) and could not be matched by name
 nt = 0
