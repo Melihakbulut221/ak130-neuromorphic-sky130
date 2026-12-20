@@ -20,7 +20,8 @@ foreach n {$NETS} {
   if {\$w ne "NULL"} { odb::dbWire_destroy \$w }
 }
 set_thread_count 4
-detailed_route -bottom_routing_layer met1 -top_routing_layer met5 -droute_end_iter 30 -or_seed 42 -verbose 1 -output_drc /work/flow/$CHIP/eco/$T.drc
+set_routing_layers -signal met1-met5
+detailed_route -droute_end_iter 30 -or_seed 42 -verbose 1 -output_drc /work/flow/$CHIP/eco/$T.drc
 write_db /work/flow/$CHIP/eco/$T.odb
 TCL
 start=$(date +%s)
