@@ -19,8 +19,10 @@ import sys
 p = sys.argv[1]; L = open(p).read().split("\n")
 for k, l in enumerate(L):
     w = l.split()
-    if w and w[0].startswith("X") and w[-1].endswith("nand2_1") and len(w) >= 6:
+    if w and w[0].startswith("X") and w[-1].startswith("sky130_fd_sc_hd__a21o") and len(w) >= 6:
         w[1], w[-2] = w[-2], w[1]; L[k] = " ".join(w); print("mutated:", l, "->", L[k]); break
+else:
+    print("mutated: nothing")
 open(p, "w").write("\n".join(L))
 PY
 fi
