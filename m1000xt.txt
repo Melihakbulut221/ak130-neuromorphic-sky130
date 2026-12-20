@@ -1,46 +1,46 @@
-Sun Dec 20 09:33:42 UTC 2026
-final
+Sun Dec 20 10:08:49 UTC 2026
+error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[09:19:43] WARNING  [STA-1648]                                   openroad.py:314
-                    /work/flow/m1000xt/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 15011999,                      
-                    instance                                                    
-                    ANTENNA_g_node[16\].u_tile_ei_data[6\] not                  
-                    found.                                                      
-[09:19:43] WARNING  [STA-1648]                                   openroad.py:314
-                    /work/flow/m1000xt/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 15012884,                      
-                    instance                                                    
-                    ANTENNA_g_node[10\].u_tile_ei_data[0\] not                  
-                    found.                                                      
-[09:19:43] WARNING  [STA-1648]                                   openroad.py:314
-                    /work/flow/m1000xt/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 15012938,                      
-                    instance                                                    
-                    ANTENNA_g_node[10\].u_tile_ei_data[1\] not                  
-                    found.                                                      
-[09:19:43] WARNING  [STA-1648]                                   openroad.py:314
-                    /work/flow/m1000xt/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 15016642,                      
-                    instance                                                    
-                    ANTENNA_g_node[15\].u_tile_reg_wd[15\] not                  
-                    found.                                                      
-[09:19:43] WARNING  [STA-1648]                                   openroad.py:314
-                    /work/flow/m1000xt/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 15016760,                      
-                    instance                                                    
-                    ANTENNA_g_node[18\].u_tile_reg_wd[14\] not                  
-                    found.                                                      
-[09:19:43] WARNING  [STA-1648]                                   openroad.py:314
-                    /work/flow/m1000xt/runs/ci/56-openroad-rcx/n                
-                    om/ak130_1000x.nom.spef line 15016807,                      
-                    instance                                                    
-                    ANTENNA_g_node[15\].u_tile_reg_wd[13\] not                  
-                    found.                                                      
-[09:19:43] WARNING  [STA-1648] message limit (1000) reached.     openroad.py:314
-                    This message will no longer print.                          
-[INFO] Using voltage extracted from lib (1.8000000000V) for power nets and 0V   
-for ground nets…                                                                
+      535   $_SDFFE_PP0P_                                                       
+      109   $_SDFFE_PP1P_                                                       
+       33   $_SDFF_PN0_                                                         
+        1   $_SDFF_PN1_                                                         
+      121   $_SDFF_PP0_                                                         
+       12   $_SDFF_PP1_                                                         
+      122   $_XNOR_                                                             
+      368   $_XOR_                                                              
+        5   $scopeinfo                                                          
+       20   ak_tile                                                             
+        2   sky130_sram_2kbyte_1rw1r_32x512_8                                   
+                                                                                
+163. Executing OPT pass (performing simple optimizations).                      
+                                                                                
+163.1. Executing OPT_EXPR pass (perform const folding).                         
+Optimizing module ak130_1000x.                                                  
+                                                                                
+163.2. Executing OPT_MERGE pass (detect identical cells).                       
+Finding identical cells in module `\ak130_1000x'.                               
+Computing hashes of 17742 cells of `\ak130_1000x'.                              
+Finding duplicate cells in `\ak130_1000x'.                                      
+Removed a total of 0 cells.                                                     
+                                                                                
+163.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).          
+Running muxtree optimizer on module \ak130_1000x..                              
+  Creating internal representation of mux trees.                                
+  No muxes found in this module.                                                
+Removed 0 multiplexer ports.                                                    
+                                                                                
+163.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).      
+  Optimizing cells in module \ak130_1000x.                                      
+Performed a total of 0 changes.                                                 
+                                                                                
+163.5. Executing OPT_MERGE pass (detect identical cells).                       
+Finding identical cells in module `\ak130_1000x'.                               
+Computing hashes of 17742 cells of `\ak130_1000x'.                              
+Finding duplicate cells in `\ak130_1000x'.                                      
+Removed a total of 0 cells.                                                     
+                                                                                
+163.6. Executing OPT_DFF pass (perform DFF optimizations).                      
