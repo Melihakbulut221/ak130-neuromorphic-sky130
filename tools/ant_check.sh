@@ -17,4 +17,9 @@ docker run --rm -v /tmp/ac:/ac -w /ac ghcr.io/librelane/librelane:3.0.17 sh -c "
 grep -v "^\[INFO ODB" /tmp/ac/log | tail -8
 grep -E "^Net|VIOLATED" /tmp/ac/ant.rpt | awk '/^Net/{n=$2} /VIOLATED/{print n, $0}' | head -60
 echo "nets: $(grep -c '^Net' /tmp/ac/ant.rpt)"
-grep -A3 "^Net" /tmp/ac/ant.rpt | head -40
+# violating pins: layer, side-area ratio, over by how much (the lines just before each VIOLATED)
+awk '/^Net/{n=$2} /Pin:/{p=$2" "$3} /Layer:/{l=$2} /Partial side area ratio/{r=$5} /Required ratio:.*Side area.*VIOLATED/{print n, p, l, r}' /tmp/ac/ant.rpt > /tmp/ac/v.txt
+echo "### by layer"; awk '{print $4}' /tmp/ac/v.txt | sort | uniq -c
+echo "### by ratio band"; awk '{r=$5; b=(r<500)?"400-500":(r<800)?"500-800":(r<1600)?"800-1600":">1600"; print b}' /tmp/ac/v.txt | sort | uniq -c
+echo "### pin cell types"; awk '{print $3}' /tmp/ac/v.txt | sort | uniq -c | sort -rn | head
+head -20 /tmp/ac/v.txt
