@@ -19,6 +19,10 @@ module tb_1000x;
     wire [7:0] gpio_out;
     wire [22:0] eo_data;
     always #20 clk = ~clk;
+    reg ei_v = 0;
+    reg [22:0] ei_d = 0;
+    reg [2:0] eo_d = 0;
+    wire eo_ack = eo_d[2];
 
 `ifdef GLS
     ak130_1000x dut (                      // the synthesized netlist has no parameters
@@ -28,8 +32,19 @@ module tb_1000x;
         .clk(clk), .rst_n(rst_n), .sck(sck), .csn(csn), .mosi(mosi), .miso(miso),
         .irq(irq), .busy(busy), .host_rdy(host_rdy), .in_rdy(in_rdy), .uart_tx(uart_tx),
         .gpio_out(gpio_out), .gpio_in(8'd0),
-        .ei_valid(1'b0), .ei_ready(ei_ready), .ei_data(23'd0),
-        .eo_valid(eo_valid), .eo_ready(1'b1), .eo_data(eo_data));
+        .ei_valid(ei_v), .ei_ready(ei_ready), .ei_data(ei_d),
+        .eo_valid(eo_valid), .eo_ready(eo_ack), .eo_data(eo_data));
+
+    // the event ports are four-phase handshakes: the testbench is the neighbouring chip on both sides.  Its receiver
+    // acknowledges three clocks after eo_valid changes and keeps the data of every event it gets.
+    reg        eo_v1 = 0;
+    integer    eo_cnt = 0;
+    reg [22:0] eo_got [0:3];
+    always @(posedge clk) begin
+        eo_d <= {eo_d[1:0], eo_valid === 1'b1};
+        eo_v1 <= eo_valid === 1'b1;
+        if (eo_valid === 1'b1 && !eo_v1) begin if (eo_cnt < 4) eo_got[eo_cnt] <= eo_data; eo_cnt <= eo_cnt + 1; end
+    end
 
     reg [31:0] mem0 [0:511];
     reg [31:0] mem1 [0:511];
@@ -192,6 +207,20 @@ module tb_1000x;
             end
         end
         rreg(8'h04); frames2 = rd;
+
+        // ---------------------------------------------------------------- event ports (four-phase handshakes)
+        // the event output listens to the host: one event pushed over SPI and one sent into ei_* must both come out
+        wreg(8'h60 + NODES, 32'd0);
+        csn = 0; #160; spi_bits(8'h04, 8); ev24(24'h01_2345); while (!in_rdy) #40; #160 csn = 1; #320;
+        ei_d = 23'h05_5AA5; #40 ei_v = 1;
+        t = 0; while (ei_ready !== 1'b1 && t < 200) begin #40; t = t + 1; end
+        #40 ei_v = 0;
+        while (ei_ready !== 1'b0 && t < 400) begin #40; t = t + 1; end
+        #4000;
+        if (t >= 400 || eo_cnt != 2 || eo_got[0] !== 23'h01_2345 || eo_got[1] !== 23'h05_5AA5) begin
+            $display("FAIL: event ports: %0d events out (%h %h), handshake steps %0d", eo_cnt, eo_got[0], eo_got[1], t);
+            bad = bad + 1;
+        end else $display("event ports: host event and ei event both left through eo (four-phase handshakes)");
         $display("chained pairs: frames %0d  pair results %0d  mismatches (both phases) %0d  correct %0d  events node 0 -> node 1: %0d",
                  frames2 - frames1, lim * NODES / 2, bad, hit, link_events);
 `ifdef GLS

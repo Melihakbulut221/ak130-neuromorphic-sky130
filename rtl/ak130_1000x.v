@@ -15,6 +15,11 @@
 //   0x1000_0800 + (node << 16) + 4*r           node registers (ak_node.v)
 //   0x2000_0000 + (node << 16) + (processor << 14) + 4*word   neural memories (write only)
 //
+// Event ports (chip to chip): four-phase handshake, asynchronous to clk.  The sender sets ei_data, then raises
+// ei_valid; the chip synchronises ei_valid (two flops), takes the data and raises ei_ready; the sender drops ei_valid,
+// the chip drops ei_ready.  eo_valid/eo_ready/eo_data work the same way in the other direction.  About eight clocks
+// per event; the event pins need no timing against clk (the clock reaches the flops ~20 ns late at the slow corner).
+//
 // Chip registers (r = SPI register address)
 //   0x00 CTRL    w  init pulse, sent to every node ([3:0] = processors)
 //   0x01 STATUS  r  [0] busy [1] done [2] event overflow; write clears done/overflow
@@ -67,8 +72,9 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     wire [23:0] s_ev_data;
     reg  [31:0] s_reg_rdata;
 
-    // register reads of a node take two cycles: the read path crosses the die to the tile and back (SDC multicycle)
-    ak_spi #(.LD_DELAY(1)) u_spi (
+    // register reads of a node take three cycles: one into the node bus register, then two for the path across the
+    // die to the tile and back (SDC multicycle)
+    ak_spi #(.LD_DELAY(2)) u_spi (
         .clk(clk), .rst(rst), .sck(sck), .csn(csn), .mosi(mosi), .miso(miso),
         .mem_we(s_mem_we), .ram_we(s_ram_we), .mem_addr(s_addr), .mem_wdata(s_wdata),
         .reg_we(s_reg_we), .reg_addr(s_reg_addr), .reg_wdata(s_reg_wdata), .reg_rdata(s_reg_rdata),
@@ -110,11 +116,11 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     wire oth_sel = c_valid & (c_addr[31:28] != 4'h0);
     wire ram_go  = ram_sel & ~ram_ack;
     wire per_go  = oth_sel & ~per_ack;
-    // a node register read waits one cycle: the address goes across the die to the tile and the data comes back
-    // (two clock periods, set as a multicycle path in flow/m1000xt/ak130_1000x.sdc)
-    reg  rd_wait;
+    // a node register read waits two cycles: the address goes into the node bus register, then across the die to
+    // the tile and the data comes back (two clock periods, a multicycle path in flow/m1000xt/ak130_1000x.sdc)
+    reg  [1:0] rd_wait;
     wire node_rd  = per_sel & c_addr[11] & ~(|c_wstrb);
-    wire per_done = per_go & ~(node_rd & ~rd_wait);
+    wire per_done = per_go & ~(node_rd & (rd_wait != 2'd2));
     wire c_wr    = |c_wstrb;
 
     ak_cpuram u_ram (
@@ -143,6 +149,19 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     wire [1:0]  mem_np   = s_mem_we ? s_addr[13:12] : c_addr[15:14];
     wire [8:0]  mem_wa   = s_mem_we ? s_addr[8:0] : c_addr[10:2];
     wire [31:0] mem_wd   = s_mem_we ? s_wdata : c_wdata;
+
+    // node bus register: everything a tile sees of the shared bus is one clock late (see g_node below)
+    reg           nb_reg_we, nb_mem_we;
+    reg  [5:0]    nb_addr;
+    reg  [31:0]   nb_wdata, nb_mem_wd;
+    reg  [1:0]    nb_mem_np;
+    reg  [8:0]    nb_mem_wa;
+    always @(posedge clk) begin
+        nb_reg_we <= rst ? 1'b0 : n_reg_we;
+        nb_mem_we <= rst ? 1'b0 : mem_we;
+        nb_addr <= n_addr; nb_wdata <= reg_wdata;
+        nb_mem_np <= mem_np; nb_mem_wa <= mem_wa; nb_mem_wd <= mem_wd;
+    end
 
     reg [4:0]     nodesel, resnode;
     reg [5*(NODES+1)-1:0] xroute;
@@ -177,14 +196,15 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
         for (q = 0; q < ROWS; q = q + 1) nrd = nrd | nrd_row[32*q +: 32];
     end
 
-    // The event ports are registered at the chip edge (register slices with registered ready): the clock reaches
-    // the flops 13-17 ns late at the slow corner, too late for paths from a tile straight to a pin and back.
+    // Event ports: four-phase handshakes with two-flop synchronisers (see the header).  Clocked from the board,
+    // the event pins could not be timed against clk: the clock reaches the flops ~20 ns late at the slow corner
+    // and input hold failed by 2-4.5 ns after extraction (runs 50610238546, 50711226284).
     wire        xi_valid, xi_ready;
     wire [22:0] xi_data;
-    ak_rslice #(.W(23)) u_ei (.clk(clk), .rst(rst), .i_valid(ei_valid), .i_ready(ei_ready), .i_data(ei_data),
+    ak_hs_in  #(.W(23)) u_ei (.clk(clk), .rst(rst), .req(ei_valid), .ack(ei_ready), .din(ei_data),
                               .o_valid(xi_valid), .o_ready(xi_ready), .o_data(xi_data));
-    ak_rslice #(.W(23)) u_eo (.clk(clk), .rst(rst), .i_valid(kv[NODES]), .i_ready(kr[NODES]), .i_data(kd[23*NODES +: 23]),
-                              .o_valid(eo_valid), .o_ready(eo_ready), .o_data(eo_data));
+    ak_hs_out #(.W(23)) u_eo (.clk(clk), .rst(rst), .i_valid(kv[NODES]), .i_ready(kr[NODES]), .i_data(kd[23*NODES +: 23]),
+                              .req(eo_valid), .ack(eo_ready), .dout(eo_data));
     assign sv[0]       = ev_valid | xi_valid;
     assign sd[22:0]    = ev_valid ? ev_q : xi_data;
     assign xi_ready    = sr[0] & ~ev_valid;
@@ -246,15 +266,19 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
         // 8 clocks after the first, long before the first SPI command can reach it.
         wire [NODES-1:0] rst_t;
         for (k = 0; k < NODES; k = k + 1) begin : g_node
-            wire nsel = init_all | (bus_node == k);
+            // the node bus (select, register and memory writes, register read address) leaves the hub from flops:
+            // combinational from the CPU address decode it missed the slow corner by 7.9-10.5 ns at the far tiles,
+            // and hold buffers for the near tiles landed on the same decode logic (runs 50610238546, 50711226284)
+            reg nsel;
+            always @(posedge clk) nsel <= rst ? 1'b0 : (init_all | (bus_node == k));
             wire rst_src = (k == 0) ? rst : (k < COLS) ? rst_t[k-1] : rst_t[k-COLS];
             reg  rst_q;
             always @(posedge clk) rst_q <= rst_src;
             assign rst_t[k] = rst_q;
             ak_tile u_tile (
                 .clk(clk), .rst(rst_q), .sel(nsel),
-                .mem_we(mem_we), .mem_np(mem_np), .mem_wa(mem_wa), .mem_wd(mem_wd),
-                .reg_we(n_reg_we), .reg_addr(n_addr), .reg_wd(reg_wdata), .reg_rd(nrd_all[32*k +: 32]),
+                .mem_we(nb_mem_we), .mem_np(nb_mem_np), .mem_wa(nb_mem_wa), .mem_wd(nb_mem_wd),
+                .reg_we(nb_reg_we), .reg_addr(nb_addr), .reg_wd(nb_wdata), .reg_rd(nrd_all[32*k +: 32]),
                 .ei_valid(kv[k]), .ei_ready(kr[k]), .ei_data(kd[23*k +: 23]),
                 .eo_valid(sv[k+1]), .eo_ready(sr[k+1]), .eo_data(sd[23*(k+1) +: 23]),
                 .busy(nbusy[k]), .fdone(nfdone[k])
@@ -312,13 +336,13 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
             frames <= 0; cycles <= 0; cyc_cnt <= 0; timer <= 0; ev_valid <= 1'b0; ev_q <= 0;
             mbox <= 0; out0 <= 0; out1 <= 0; mbox_valid <= 1'b0; out_flag <= 1'b0;
             uart_div <= 16'd8; uart_cnt <= 0; uart_sh <= 10'h3FF; uart_bits <= 0; gpo <= 0; gpi_s <= 0; gpi_m <= 0;
-            ram_ack <= 1'b0; per_ack <= 1'b0; per_rdata <= 0; rd_wait <= 1'b0;
+            ram_ack <= 1'b0; per_ack <= 1'b0; per_rdata <= 0; rd_wait <= 2'd0;
         end else begin
             timer <= timer + 32'd1;
             gpi_m <= gpio_in;              // two-flop synchronizer (gpio_in is not timed)
             gpi_s <= gpi_m;
             ram_ack <= ram_go;
-            rd_wait <= per_go & node_rd & ~rd_wait;
+            rd_wait <= (per_go & node_rd & (rd_wait != 2'd2)) ? rd_wait + 2'd1 : 2'd0;
             per_ack <= per_done;
             if (per_done) per_rdata <= c_node ? nrd : rdmux(c_addr[9:2]);
             if (c_reg_rd && !c_node && c_addr[9:2] == 8'h30) mbox_valid <= 1'b0;
@@ -368,30 +392,51 @@ module ak130_1000x #(parameter NODES = 20, parameter COLS = 5) (
     end
 endmodule
 
-// Valid/ready register slice with a registered ready (two entries: main + skid), full throughput.
-module ak_rslice #(parameter W = 8) (
+// Four-phase handshake receiver: req is synchronised by two flops; din must be stable while req is high.
+module ak_hs_in #(parameter W = 8) (
+    input              clk,
+    input              rst,
+    input              req,
+    output reg         ack,
+    input  [W-1:0]     din,
+    output reg         o_valid,
+    input              o_ready,
+    output reg [W-1:0] o_data
+);
+    reg [1:0] rs;
+    always @(posedge clk) begin
+        if (rst) begin
+            rs <= 2'b00; ack <= 1'b0; o_valid <= 1'b0; o_data <= {W{1'b0}};
+        end else begin
+            rs <= {rs[0], req};
+            if (o_valid && o_ready) o_valid <= 1'b0;
+            if (!ack && rs[1] && (!o_valid || o_ready)) begin
+                o_data <= din; o_valid <= 1'b1; ack <= 1'b1;
+            end else if (ack && !rs[1]) ack <= 1'b0;
+        end
+    end
+endmodule
+
+// Four-phase handshake sender: dout is set with req and held until ack (synchronised by two flops) returns.
+module ak_hs_out #(parameter W = 8) (
     input              clk,
     input              rst,
     input              i_valid,
     output             i_ready,
     input  [W-1:0]     i_data,
-    output             o_valid,
-    input              o_ready,
-    output [W-1:0]     o_data
+    output reg         req,
+    input              ack,
+    output reg [W-1:0] dout
 );
-    reg         m_v, s_v;
-    reg [W-1:0] m_d, s_d;
-    assign i_ready = ~s_v;
-    assign o_valid = m_v;
-    assign o_data  = m_d;
+    reg [1:0] as;
+    assign i_ready = ~req & ~as[1];
     always @(posedge clk) begin
         if (rst) begin
-            m_v <= 1'b0; s_v <= 1'b0; m_d <= {W{1'b0}}; s_d <= {W{1'b0}};
-        end else if (o_ready | ~m_v) begin
-            if (s_v) begin m_v <= 1'b1; m_d <= s_d; s_v <= 1'b0; end
-            else     begin m_v <= i_valid; m_d <= i_data; end
-        end else if (i_valid & ~s_v) begin
-            s_v <= 1'b1; s_d <= i_data;
+            as <= 2'b00; req <= 1'b0; dout <= {W{1'b0}};
+        end else begin
+            as <= {as[0], ack};
+            if (i_valid && i_ready) begin dout <= i_data; req <= 1'b1; end
+            else if (req && as[1]) req <= 1'b0;
         end
     end
 endmodule
