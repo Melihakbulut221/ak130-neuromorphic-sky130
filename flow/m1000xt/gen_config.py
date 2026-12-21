@@ -70,7 +70,12 @@ cfg = {
     # sign-off STA of run 50610238546 sat 6 h without finishing (plain OpenSTA on the same files takes minutes)
     "STA_THREADS": 1,
     "GRT_ALLOW_CONGESTION": True,          # 2 gcells over after 50 passes (run 48534780204); detailed routing clears that
-    "PL_RESIZER_HOLD_SLACK_MARGIN": 2.5, "GRT_RESIZER_HOLD_SLACK_MARGIN": 3.0,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 1.0,
+    # post-GRT timing repair (hold), with global-route parasitics: run 50711226284 with a 2.5 ns post-CTS margin still
+    # left -0.72 ns FF / -0.64 ns TT inside the CPU after extraction (3 ns of skew between leaves of one clock tree
+    # the placement estimate did not see), and the extra buffers went onto the shared bus logic.  The step runs in
+    # its own job (split/split_from): it took > 6 h on the flat die (run 48067536172, setup then far off)
+    "RUN_POST_GRT_RESIZER_TIMING": True, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_SETUP_SLACK_MARGIN": 0.0,
     # (the post-GRT margin does nothing here: OpenROAD.ResizerTimingPostGRT is off, it took > 6 h on this die.  Run
     # 50610238546 with a 1.0 ns post-CTS margin: -0.68 ns FF / -0.54 ns TT after extraction, 3 ns of clock skew between
     # neighbouring hub flops that the placement-parasitic estimate did not see)
