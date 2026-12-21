@@ -11,7 +11,7 @@
   "AK_SRAM_MACRO"
  ],
  "CLOCK_PORT": "clk",
- "CLOCK_PERIOD": 50,
+ "CLOCK_PERIOD": 62.5,
  "PNR_SDC_FILE": "dir::ak130_1000x.sdc",
  "SIGNOFF_SDC_FILE": "dir::ak130_1000x.sdc",
  "FP_SIZING": "absolute",
@@ -262,8 +262,9 @@
   "nom_ss_100C_1v60",
   "nom_ff_n40C_1v95"
  ],
+ "STA_THREADS": 1,
  "GRT_ALLOW_CONGESTION": true,
- "PL_RESIZER_HOLD_SLACK_MARGIN": 1.0,
+ "PL_RESIZER_HOLD_SLACK_MARGIN": 2.5,
  "GRT_RESIZER_HOLD_SLACK_MARGIN": 3.0,
  "EXTRA_EXCLUDED_CELLS": [
   "sky130_fd_sc_hd__clkdlybuf4s*",

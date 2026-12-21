@@ -38,7 +38,11 @@ cfg = {
     "DESIGN_NAME": "ak130_1000x",
     "VERILOG_FILES": ["dir::../../rtl/ak130_1000x.v", "dir::picorv32.v", "dir::../../rtl/ak_spi.v", "dir::../../rtl/ak_mem.v", "dir::../../rtl/ak_ram.v"],
     "VERILOG_DEFINES": ["AK_SRAM_MACRO"],
-    "CLOCK_PORT": "clk", "CLOCK_PERIOD": 50,
+    # 62.5 ns (16 MHz): at 50 ns the RCX sign-off of run 50610238546 failed setup by 7.9 ns at the slow corner on the
+    # node register write bus (hub -> farthest tile, ~15 mm of repeaters plus the tile's 8 ns internal setup), and the
+    # event-port input hold by 2.1 ns (input delay 20 % of the period vs a 19 ns clock tree); at 60 ns plain OpenSTA on
+    # the same layout gave setup +2.1 ns, input hold -0.1 ns (tools/sta_plain.sh)
+    "CLOCK_PORT": "clk", "CLOCK_PERIOD": 62.5,
     # base.sdc plus a false path on the synchronized inputs and the two-cycle node register read (see the file)
     "PNR_SDC_FILE": "dir::ak130_1000x.sdc", "SIGNOFF_SDC_FILE": "dir::ak130_1000x.sdc",
     "FP_SIZING": "absolute", "DIE_AREA": DIE, "CORE_AREA": CORE,
@@ -62,8 +66,14 @@ cfg = {
     # chip did not fit the 6 h job with RCX and STA (run 48547355092 timed out in STAPostPNR).  Even three corners did
     # not (run 48669379311: RCX 3 h 20, STA unfinished after 2 h), so RCX and STA now run in separate jobs (split3/4)
     "STA_CORNERS": ["nom_tt_025C_1v80", "nom_ss_100C_1v60", "nom_ff_n40C_1v95"],
+    # one corner at a time: three OpenROAD processes with the 920k-instance database did not fit the 16 GB runner and
+    # sign-off STA of run 50610238546 sat 6 h without finishing (plain OpenSTA on the same files takes minutes)
+    "STA_THREADS": 1,
     "GRT_ALLOW_CONGESTION": True,          # 2 gcells over after 50 passes (run 48534780204); detailed routing clears that
-    "PL_RESIZER_HOLD_SLACK_MARGIN": 1.0, "GRT_RESIZER_HOLD_SLACK_MARGIN": 3.0,
+    "PL_RESIZER_HOLD_SLACK_MARGIN": 2.5, "GRT_RESIZER_HOLD_SLACK_MARGIN": 3.0,
+    # (the post-GRT margin does nothing here: OpenROAD.ResizerTimingPostGRT is off, it took > 6 h on this die.  Run
+    # 50610238546 with a 1.0 ns post-CTS margin: -0.68 ns FF / -0.54 ns TT after extraction, 3 ns of clock skew between
+    # neighbouring hub flops that the placement-parasitic estimate did not see)
     # (run 50431163618: hold +0.07 ns estimated after global routing, -1.03 ns FF / -1.10 ns TT after extraction;
     # run 50536429692 with a 0.8 ns margin: +0.42 ns estimated, -2.55 ns SS (event inputs) / -0.96 ns TT after it)
     "EXTRA_EXCLUDED_CELLS": ["sky130_fd_sc_hd__clkdlybuf4s*", "sky130_fd_sc_hd__dlygate4sd*", "sky130_fd_sc_hd__dlymetal6s*"],
