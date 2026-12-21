@@ -1,46 +1,46 @@
-Mon Dec 21 19:20:55 UTC 2026
+Mon Dec 21 19:24:16 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Buffer                                   32     120.12                        
-  Inverter                                139     521.75                        
-  Sequential cell                        2299   48910.66                        
-  Multi-Input combinational cell         9286   95465.31                        
-  Total                                708791 104887619.72                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.odb'…           
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.nl.v'…          
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.pnl.v'…         
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.def'…           
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/21-openroad-generatepdn/ak130_1000x.sdc'…           
+17159438867                                                                     
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00002586 HPWL:           
+17051251060                                                                     
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00001386 HPWL:           
+16998618685                                                                     
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00001027 HPWL:           
+16972732974                                                                     
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00000965 HPWL:           
+16955130636                                                                     
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level                      
+[INFO GPL-0023] Placement target density:       0.2000                          
+[INFO GPL-0024] Movable insts average area:     14.003 um^2                     
+[INFO GPL-0025] Ideal bin area:                 70.016 um^2                     
+[INFO GPL-0026] Ideal bin count:               2263068                          
+[INFO GPL-0027] Total bin area:             158449898.515 um^2                  
+[INFO GPL-0028] Bin count (X, Y):        1024 ,   1024                          
+[INFO GPL-0029] Bin size (W * H):      14.344 * 10.535 um                       
+[INFO GPL-0030] Number of bins:                1048576                          
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.                         
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength                                 
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group             
+---------------------------------------------------------------                 
+        0 |   0.9047 |  1.171241e+07 |   +0.00% |  1.09e-15 |                   
+       10 |   0.8825 |  1.204512e+07 |   +2.84% |  1.64e-15 |                   
+       20 |   0.8857 |  1.208442e+07 |   +0.33% |  2.66e-15 |                   
+       30 |   0.8869 |  1.206908e+07 |   -0.13% |  4.33e-15 |                   
+       40 |   0.8941 |  1.205178e+07 |   -0.14% |  7.05e-15 |                   
+       50 |   0.9005 |  1.203939e+07 |   -0.10% |  1.15e-14 |                   
+       60 |   0.9051 |  1.202141e+07 |   -0.15% |  1.87e-14 |                   
+       70 |   0.9070 |  1.199933e+07 |   -0.18% |  3.05e-14 |                   
+       80 |   0.9072 |  1.197959e+07 |   -0.16% |  4.96e-14 |                   
+       90 |   0.9110 |  1.196438e+07 |   -0.13% |  8.09e-14 |                   
+      100 |   0.9142 |  1.195379e+07 |   -0.09% |  1.32e-13 |                   
+      110 |   0.9160 |  1.194918e+07 |   -0.04% |  2.15e-13 |                   
+      120 |   0.9167 |  1.195204e+07 |   +0.02% |  3.49e-13 |                   
+      130 |   0.9170 |  1.196378e+07 |   +0.10% |  5.68e-13 |                   
+      140 |   0.9173 |  1.198755e+07 |   +0.20% |  9.24e-13 |                   
+      150 |   0.8869 |  1.204006e+07 |   +0.44% |  1.50e-12 |                   
+      160 |   0.8315 |  1.213394e+07 |   +0.78% |  2.41e-12 |                   
+      170 |   0.7825 |  1.221151e+07 |   +0.64% |  3.90e-12 |                   
