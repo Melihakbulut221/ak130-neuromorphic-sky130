@@ -1,11 +1,9 @@
-Mon Dec 21 20:44:50 UTC 2026
+Mon Dec 21 20:48:11 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Total         38490455       2998941            7.79%             0 /  0 /  0   
-                                                                                
 [INFO GRT-0018] Total wirelength: 22167692 um                                   
 [INFO GRT-0014] Routed nets: 92460                                              
 [INFO GRT-0303] Global routing runtime = 00:08:07                               
@@ -44,3 +42,5 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     26000 |     +0.0% |     516 |    5597 |          2468 |     66739           
     27000 |     +0.0% |     539 |    5972 |          2697 |     65739           
     28000 |     +0.0% |     581 |    6407 |          2965 |     64739           
+    29000 |     +0.0% |     616 |    6780 |          3184 |     63739           
+    30000 |     +0.1% |     642 |    7266 |          3465 |     62739           
