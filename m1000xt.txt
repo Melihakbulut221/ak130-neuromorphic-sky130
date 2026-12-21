@@ -1,15 +1,9 @@
-Mon Dec 21 07:31:29 UTC 2026
+Mon Dec 21 07:34:51 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-│ sky130_fd_sc_hd__or2                                     │ 634               │
-│ sky130_fd_sc_hd__or3                                     │ 367               │
-│ sky130_fd_sc_hd__or3b                                    │ 32                │
-│ sky130_fd_sc_hd__or4                                     │ 54                │
-│ sky130_fd_sc_hd__or4b                                    │ 17                │
-│ sky130_fd_sc_hd__or4bb                                   │ 5                 │
 │ sky130_fd_sc_hd__tapvpwrvgnd                             │ 656483            │
 │ sky130_fd_sc_hd__xnor2                                   │ 53                │
 │ sky130_fd_sc_hd__xor2                                    │ 45                │
@@ -44,3 +38,9 @@ warning.log
                     /nom/rcx.log)…                                              
 [07:26:27] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/56-openroad-rcx/nom/rcx.log'…                      
+[07:33:45] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
+[07:33:45] INFO     Running RCX for corners matching min_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
+                    /min/rcx.log)…                                              
+[07:33:45] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-rcx/min/rcx.log'…                      
