@@ -1,18 +1,9 @@
-Mon Dec 21 04:01:02 UTC 2026
+Mon Dec 21 04:04:24 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-met5           1178603         11022            0.94%             0 /  0 /  0   
---------------------------------------------------------------------------------
--------                                                                         
-Total         38490368       2994832            7.78%             1 /  2 /  7   
-                                                                                
-[INFO GRT-0018] Total wirelength: 22062156 um                                   
-[INFO GRT-0014] Routed nets: 83269                                              
-[03:23:59] WARNING  [GRT-0115] Global routing finished with      openroad.py:314
-                    congestion. Check the congestion regions in                 
                     the DRC Viewer.                                             
 [INFO GRT-0303] Global routing runtime = 00:10:07                               
 + repair_design -verbose -max_wire_length 500.0 -slew_margin 40.0 -cap_margin   
@@ -44,3 +35,12 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     20000 |     +0.1% |     777 |   11375 |          6625 |     63544           
     21000 |     +0.1% |     798 |   11584 |          6756 |     62544           
     22000 |     +0.1% |     811 |   11663 |          6812 |     61544           
+    23000 |     +0.1% |     828 |   11860 |          6901 |     60544           
+    24000 |     +0.1% |     838 |   12010 |          6959 |     59544           
+    25000 |     +0.1% |     852 |   12169 |          7023 |     58544           
+    26000 |     +0.1% |     852 |   12184 |          7030 |     57544           
+    27000 |     +0.1% |     861 |   12290 |          7077 |     56544           
+    28000 |     +0.1% |     866 |   12398 |          7133 |     55544           
+    29000 |     +0.1% |     873 |   12483 |          7182 |     54544           
+    30000 |     +0.1% |     881 |   12585 |          7238 |     53544           
+    31000 |     +0.1% |     934 |   12774 |          7373 |     52544           
