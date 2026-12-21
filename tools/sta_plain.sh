@@ -65,7 +65,11 @@ ts "all done"
 TCL
 docker run --rm -v "$PWD:/work" -v "$HOME/pdk:/pdk" -v /tmp/sta:/sta -w /sta ghcr.io/librelane/librelane:3.0.17 \
   sh -c "sta -no_splash -exit p.tcl" > /tmp/sta/p.log 2>&1 || { echo "STA FAILED"; }
-grep -v "^Warning: .*line [0-9]*, " /tmp/sta/p.log | awk '/### max slew/{exit} {print}' | cut -c1-170 | head -320
+awk '/### worst setup/{exit} {print}' /tmp/sta/p.log | grep -v "^Warning: .*line [0-9]*, " | cut -c1-170 | tail -40
+echo "### setup endpoints (worst 5)"; awk '/### worst setup/,/### worst hold/' /tmp/sta/p.log | grep -E "^Startpoint|^Endpoint|slack \(" | head -15
+echo "### hold endpoints (worst 5)"; awk '/### worst hold/,/paths done/' /tmp/sta/p.log | grep -E "^Startpoint|^Endpoint|slack \(" | head -15
+awk '/### worst setup/,/### worst hold/' /tmp/sta/p.log | cut -c1-150 | head -${SETUP_LINES:-140}
+awk '/### worst hold/,/paths done/' /tmp/sta/p.log | cut -c1-150 | head -${HOLD_LINES:-260}
 echo "### slew violators: $(awk '/### max slew/,/### max cap/' /tmp/sta/p.log | grep -c VIOLATED)"
 echo "### cap violators: $(awk '/### max cap/,0' /tmp/sta/p.log | grep -c VIOLATED)"
 awk '/### max slew/,/### max cap/' /tmp/sta/p.log | head -25
