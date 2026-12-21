@@ -1,46 +1,46 @@
-Mon Dec 21 19:30:59 UTC 2026
+Mon Dec 21 19:34:21 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-  Clock inverter                           98    1362.56                        
-  Sequential cell                        2299   49319.80                        
-  Multi-Input combinational cell         9286  101302.16                        
-  Total                                742778 105241836.94                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.nl.v'…                  
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.pnl.v'…                 
-Writing layout to '/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.def'… 
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.sdc'…                   
-─────────────────────── Static Timing Analysis (Mid-PnR) ───────────────────────
-[19:30:42] VERBOSE  Running 'OpenROAD.STAMidPNR-1' at               step.py:1138
-                    'runs/ci/36-openroad-stamidpnr-1'…                          
-[19:30:42] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/36-openroad-stamidpnr-1/openroad-stami             
-                    dpnr-1.log'…                                                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/35-openroad-cts/ak130_1000x.odb'…                   
-Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…        
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 12.5                                            
-[INFO] Setting input delay to: 12.5                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO] No information on clock propagation in input SDC file-- propagating all  
-clocks.                                                                         
+     1550 |      14 |     527 |            0 |    +0.0% |  -1.561 | -15.853 |   
+g_node[12].u_tile/sel                                                           
+     1560 |      14 |     552 |            0 |    +0.0% |  -1.561 | -15.681 |   
+g_node[12].u_tile/sel                                                           
+     1570 |      14 |     572 |            0 |    +0.0% |  -1.561 | -15.681 |   
+g_node[12].u_tile/sel                                                           
+     1580 |      14 |     595 |            0 |    +0.0% |  -1.561 | -15.475 |   
+g_node[12].u_tile/sel                                                           
+     1590 |      14 |     616 |            0 |    +0.0% |  -1.561 | -15.471 |   
+g_node[12].u_tile/sel                                                           
+     1600 |      14 |     639 |            0 |    +0.0% |  -1.561 | -15.263 |   
+g_node[12].u_tile/sel                                                           
+     1610 |      14 |     666 |            0 |    +0.0% |  -1.561 | -15.263 |   
+g_node[12].u_tile/sel                                                           
+     1620 |      14 |     697 |            0 |    +0.0% |  -1.561 | -15.263 |   
+g_node[12].u_tile/sel                                                           
+     1630 |      14 |     724 |            0 |    +0.0% |  -1.561 | -15.263 |   
+g_node[12].u_tile/sel                                                           
+     1640 |      14 |     744 |            0 |    +0.0% |  -1.561 | -15.263 |   
+g_node[12].u_tile/sel                                                           
+     1650 |      14 |     780 |            0 |    +0.0% |  -1.561 | -15.263 |   
+g_node[12].u_tile/sel                                                           
+     1660 |      14 |     805 |            0 |    +0.0% |  -1.561 | -15.263 |   
+g_node[12].u_tile/sel                                                           
+     1670 |      14 |     829 |            0 |    +0.0% |  -1.561 | -15.151 |   
+g_node[12].u_tile/sel                                                           
+     1680 |      14 |     850 |            0 |    +0.0% |  -1.561 | -15.043 |   
+g_node[12].u_tile/sel                                                           
+     1690 |      14 |     873 |            0 |    +0.0% |  -1.561 | -15.043 |   
+g_node[12].u_tile/sel                                                           
+     1700 |      14 |     907 |            0 |    +0.0% |  -1.561 | -15.043 |   
+g_node[12].u_tile/sel                                                           
+     1710 |      14 |     930 |            0 |    +0.0% |  -1.561 | -15.043 |   
+g_node[12].u_tile/sel                                                           
+     1720 |      16 |     966 |            0 |    +0.0% |  -1.561 | -15.043 |   
+g_node[12].u_tile/sel                                                           
+     1730 |      16 |     988 |            0 |    +0.0% |  -1.561 | -15.043 |   
+g_node[12].u_tile/sel                                                           
+     1740 |      16 |    1014 |            0 |    +0.0% |  -1.561 | -15.043 |   
+g_node[12].u_tile/sel                                                           
