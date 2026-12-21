@@ -1,46 +1,46 @@
-Mon Dec 21 23:40:41 UTC 2026
+Mon Dec 21 23:44:03 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Metal Spacing        8      1                                                   
-Short               14      6                                                   
-[INFO DRT-0267] cpu time = 00:00:08, elapsed time = 00:00:07, memory = 5521.04  
-(MB), peak = 5649.11 (MB)                                                       
-Total wire length = 21210835 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9562263 um.                                   
-Total wire length on LAYER met2 = 8528288 um.                                   
-Total wire length on LAYER met3 = 1599427 um.                                   
-Total wire length on LAYER met4 = 1463541 um.                                   
-Total wire length on LAYER met5 = 57313 um.                                     
-Total number of vias = 867419.                                                  
-Up-via summary (total 867419):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    417225                                                       
-           met1    384168                                                       
-           met2     46649                                                       
-           met3     18621                                                       
-           met4       756                                                       
--------------------------                                                       
-               867419                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 16th stubborn tiles iteration.                            
-    Completing 10% with 29 violations.                                          
-    elapsed time = 00:00:02, memory = 5521.11 (MB).                             
-    Completing 20% with 29 violations.                                          
-    elapsed time = 00:00:04, memory = 5521.11 (MB).                             
-    Completing 30% with 29 violations.                                          
-    elapsed time = 00:00:06, memory = 5521.11 (MB).                             
-    Completing 40% with 29 violations.                                          
-    elapsed time = 00:00:08, memory = 5521.11 (MB).                             
-    Completing 50% with 29 violations.                                          
-    elapsed time = 00:00:11, memory = 5521.11 (MB).                             
-    Completing 60% with 28 violations.                                          
-    elapsed time = 00:00:54, memory = 5521.11 (MB).                             
-    Completing 70% with 28 violations.                                          
-    elapsed time = 00:01:15, memory = 5521.11 (MB).                             
+[23:43:07] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[23:43:07] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[23:43:07] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[23:43:07] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[23:43:07] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[23:43:07] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[23:43:07] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+                    Checker'…                                                   
+[23:43:07] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+                    Checker'…                                                   
+[23:43:07] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+                    Checker'…                                                   
+[23:43:07] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+                    Checker'…                                                   
+[23:43:07] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[23:43:07] INFO     Saving views to                                 state.py:209
+                    '/work/flow/m1000xt/runs/ci/final'…                         
+[23:43:07] INFO     Flow complete.                             sequential.py:413
+Classic' - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━ 80/80 1:41:32
+
+[23:43:07] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[23:43:07] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
+                    repair antennas on net with diodes. (and 1                  
+                    similar warnings)                                           
+[23:43:07] WARNING  [OpenROAD.ResizerTimingPostGRT] [STA-1140]       flow.py:701
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
+                    12_8_TT_1p8V_25C.lib line 1, library                        
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
+                    b already exists. (and 3 similar warnings)                  
+[23:43:07] WARNING  [OpenROAD.ResizerTimingPostGRT] [EST-0026]       flow.py:701
+                    Missing route to pin fanout22585/A in net                   
+                    _00000_. (and 1000 similar warnings)                        
+[23:43:07] WARNING  [Odb.FuzzyDiodePlacement] 'GPL_CELL_PADDING' is  flow.py:701
+                    set to 0. This step may cause overlap failures.             
+[23:43:07] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
