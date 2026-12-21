@@ -10,7 +10,8 @@ tar xf /tmp/st/state$N-$CHIP.tar --wildcards "*57-openroad-stapostpnr/$CORNER/_e
 rm -f /tmp/st/*.tar
 if ! ls flow/$CHIP/runs/ci/57-openroad-stapostpnr/$CORNER/_env* >/dev/null 2>&1; then
   # the state artifact predates sign-off STA (flow4 cancelled): take the STA step's env from the flow4 artifact
-  gh run download "$RUN" -n "flow4-$CHIP" -D /tmp/f4
+  # ENVRUN=<older run>: borrow its STA env when this run's flow4 was cancelled before writing one (same file layout)
+  gh run download "${ENVRUN:-$RUN}" -n "flow4-$CHIP" -D /tmp/f4
   mkdir -p flow/$CHIP/runs/ci && for f in $(find /tmp/f4 -name "*.tar*"); do tar xf $f -C /tmp/f4; done
   cp -r /tmp/f4/57-openroad-stapostpnr flow/$CHIP/runs/ci/
 fi
@@ -29,16 +30,22 @@ set ::env(_CURRENT_CORNER_LIBS) [list [glob /pdk/ciel/sky130/versions/*/sky130A/
 set ::env(_CURRENT_CORNER_NETLISTS) {}
 set ::env(_CURRENT_SPEF_BY_CORNER) /work/flow/$CHIP/runs/ci/56-openroad-rcx/nom/ak130_1000x.nom.spef
 puts "libs: \$::env(_CURRENT_CORNER_LIBS)"
+puts "[clock format [clock seconds]] reading timing info"
 read_timing_info
+puts "[clock format [clock seconds]] timing info read"
 set sdc [expr {"$SDC" ne "" ? "/work/$SDC" : \$::env(FALLBACK_SDC)}]
 puts "sdc: \$sdc"
 read_sdc \$sdc
 puts "clocks: [all_clocks]"
+puts "[clock format [clock seconds]] reading spef"
 read_spefs
+puts "[clock format [clock seconds]] spef read"
 set_propagated_clock [all_clocks]
 puts "### summary"
 report_worst_slack -max -digits 2
+puts "[clock format [clock seconds]] setup done"
 report_worst_slack -min -digits 2
+puts "[clock format [clock seconds]] hold done"
 report_tns -digits 1
 puts "### worst setup paths"
 report_checks -path_delay max -group_path_count 3 -endpoint_path_count 1 -unique_paths_to_endpoint -fields {slew cap fanout} -digits 2
