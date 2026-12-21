@@ -1,46 +1,46 @@
-Mon Dec 21 08:24:27 UTC 2026
+Mon Dec 21 08:27:48 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-ignoring.                                                                       
-LEF read, Line 172 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
-ignoring.                                                                       
-LEF read, Line 173 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
-ignoring.                                                                       
-LEF read, Line 210 (Message): Unknown keyword "ANTENNAMODEL" in LEF file;       
-ignoring.                                                                       
-LEF read, Line 211 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF 
-file; ignoring.                                                                 
-LEF read, Line 213 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;     
-ignoring.                                                                       
-LEF read, Line 214 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
-ignoring.                                                                       
-LEF read, Line 215 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
-ignoring.                                                                       
-LEF read, Line 252 (Message): Unknown keyword "ANTENNAMODEL" in LEF file;       
-ignoring.                                                                       
-LEF read, Line 253 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF 
-file; ignoring.                                                                 
-LEF read, Line 255 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;     
-ignoring.                                                                       
-LEF read, Line 256 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
-ignoring.                                                                       
-LEF read, Line 257 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
-ignoring.                                                                       
-LEF read, Line 294 (Message): Unknown keyword "ANTENNAMODEL" in LEF file;       
-ignoring.                                                                       
-LEF read, Line 295 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF 
-file; ignoring.                                                                 
-LEF read: Processed 801 lines.                                                  
-> def read /work/flow/m1000xt/runs/ci/55-odb-cellfrequencytables/ak130_1000x.def
--noblockage                                                                     
-Reading DEF data from file                                                      
-/work/flow/m1000xt/runs/ci/55-odb-cellfrequencytables/ak130_1000x.def.          
-This action cannot be undone.                                                   
-  Processed 5 vias total.                                                       
-  Processed 2 non-default rules total.                                          
-  Processed 13014038 subcell instances total.                                   
-  Processed 79 pins total.                                                      
-  Processed 2 special nets total.                                               
+Cell sky130_sram_2kbyte_1rw1r_32x512_8_and2_dec read from path                  
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag                                                      
+Warning: cell <sky130_sram_2kbyte_1rw1r_32x512_8_and2_dec_0> from file          
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag/sky130_sram_2kbyte_1rw1r_32x512_8_and2_dec_0.mag is  
+not writeable                                                                   
+Cell sky130_sram_2kbyte_1rw1r_32x512_8_and2_dec_0 read from path                
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag                                                      
+Warning: cell <sky130_sram_2kbyte_1rw1r_32x512_8_port_address> from file        
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag/sky130_sram_2kbyte_1rw1r_32x512_8_port_address.mag is
+not writeable                                                                   
+Cell sky130_sram_2kbyte_1rw1r_32x512_8_port_address read from path              
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag                                                      
+Warning: cell <sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode2x4_0>   
+from file                                                                       
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag/sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predec
+ode2x4_0.mag is not writeable                                                   
+Cell sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode2x4_0 read from    
+path                                                                            
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag                                                      
+Warning: cell <sky130_sram_2kbyte_1rw1r_32x512_8_pand2_0> from file             
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag/sky130_sram_2kbyte_1rw1r_32x512_8_pand2_0.mag is not 
+writeable                                                                       
+Cell sky130_sram_2kbyte_1rw1r_32x512_8_pand2_0 read from path                   
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag                                                      
+Warning: cell <sky130_sram_2kbyte_1rw1r_32x512_8_pdriver_0> from file           
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag/sky130_sram_2kbyte_1rw1r_32x512_8_pdriver_0.mag is   
+not writeable                                                                   
+Cell sky130_sram_2kbyte_1rw1r_32x512_8_pdriver_0 read from path                 
+/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.
+ref/sky130_sram_macros/mag                                                      
