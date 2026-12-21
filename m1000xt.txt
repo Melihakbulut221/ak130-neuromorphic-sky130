@@ -1,46 +1,46 @@
-Mon Dec 21 14:37:41 UTC 2026
+Mon Dec 21 14:41:03 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[14:34:32] WARNING  [EST-0026] Missing route to pin hold58440/A  openroad.py:314
-                    in net _00181_.                                             
-[14:34:32] WARNING  [EST-0026] Missing route to pin _12114_/X in openroad.py:314
-                    net _00181_.                                                
-[14:34:32] WARNING  [EST-0026] Missing route to pin hold58440/A  openroad.py:314
-                    in net _00181_.                                             
-[14:34:32] WARNING  [EST-0026] Missing route to pin _12114_/X in openroad.py:314
-                    net _00181_.                                                
-[14:34:32] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
-                    This message will no longer print.                          
-[INFO GRT-0102] Start extra iteration 4/50                                      
-[INFO GRT-0102] Start extra iteration 5/50                                      
-[INFO GRT-0102] Start extra iteration 6/50                                      
-[INFO GRT-0102] Start extra iteration 7/50                                      
-[INFO GRT-0102] Start extra iteration 8/50                                      
-[INFO GRT-0102] Start extra iteration 9/50                                      
-[INFO GRT-0102] Start extra iteration 10/50                                     
-[INFO GRT-0102] Start extra iteration 11/50                                     
-[INFO GRT-0102] Start extra iteration 12/50                                     
-[INFO GRT-0102] Start extra iteration 13/50                                     
-[INFO GRT-0102] Start extra iteration 14/50                                     
-[INFO GRT-0102] Start extra iteration 15/50                                     
-[INFO GRT-0102] Start extra iteration 16/50                                     
-[INFO GRT-0102] Start extra iteration 17/50                                     
-[INFO GRT-0102] Start extra iteration 18/50                                     
-[INFO GRT-0102] Start extra iteration 19/50                                     
-[INFO GRT-0102] Start extra iteration 20/50                                     
-[INFO GRT-0102] Start extra iteration 21/50                                     
-[INFO GRT-0102] Start extra iteration 22/50                                     
-[INFO GRT-0102] Start extra iteration 23/50                                     
-[INFO GRT-0102] Start extra iteration 24/50                                     
-[INFO GRT-0102] Start extra iteration 25/50                                     
-[INFO GRT-0102] Start extra iteration 26/50                                     
-[INFO GRT-0102] Start extra iteration 27/50                                     
-[INFO GRT-0102] Start extra iteration 28/50                                     
-[INFO GRT-0102] Start extra iteration 29/50                                     
-[INFO GRT-0102] Start extra iteration 30/50                                     
-[INFO GRT-0102] Start extra iteration 31/50                                     
-[INFO GRT-0102] Start extra iteration 32/50                                     
-[INFO GRT-0102] Start extra iteration 33/50                                     
+  Complete 900000 instances.                                                    
+[INFO DRT-0164] Number of unique instances = 463.                               
+[INFO DRT-0168] Init region query.                                              
+[INFO DRT-0018]   Complete 100000 insts.                                        
+[INFO DRT-0018]   Complete 200000 insts.                                        
+[INFO DRT-0018]   Complete 300000 insts.                                        
+[INFO DRT-0018]   Complete 400000 insts.                                        
+[INFO DRT-0018]   Complete 500000 insts.                                        
+[INFO DRT-0018]   Complete 600000 insts.                                        
+[INFO DRT-0018]   Complete 700000 insts.                                        
+[INFO DRT-0018]   Complete 800000 insts.                                        
+[INFO DRT-0018]   Complete 900000 insts.                                        
+[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
+[INFO DRT-0024]   Complete licon.                                               
+[INFO DRT-0024]   Complete li1.                                                 
+[INFO DRT-0024]   Complete mcon.                                                
+[INFO DRT-0024]   Complete met1.                                                
+[INFO DRT-0024]   Complete via.                                                 
+[INFO DRT-0024]   Complete met2.                                                
+[INFO DRT-0024]   Complete via2.                                                
+[INFO DRT-0024]   Complete met3.                                                
+[INFO DRT-0024]   Complete via3.                                                
+[INFO DRT-0024]   Complete met4.                                                
+[INFO DRT-0024]   Complete via4.                                                
+[INFO DRT-0024]   Complete met5.                                                
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
+[INFO DRT-0033] licon shape region query size = 0.                              
+[INFO DRT-0033] li1 shape region query size = 5827743.                          
+[INFO DRT-0033] mcon shape region query size = 0.                               
+[INFO DRT-0033] met1 shape region query size = 2081773.                         
+[INFO DRT-0033] via shape region query size = 936535.                           
+[INFO DRT-0033] met2 shape region query size = 566860.                          
+[INFO DRT-0033] via2 shape region query size = 749228.                          
+[INFO DRT-0033] met3 shape region query size = 563591.                          
+[INFO DRT-0033] via3 shape region query size = 749228.                          
+[INFO DRT-0033] met4 shape region query size = 213279.                          
+[INFO DRT-0033] via4 shape region query size = 19168.                           
+[INFO DRT-0033] met5 shape region query size = 20342.                           
+[INFO DRT-0165] Start pin access.                                               
+[INFO DRT-0076]   Complete 1000 pins.                                           
