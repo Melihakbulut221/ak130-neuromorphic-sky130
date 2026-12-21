@@ -1,12 +1,9 @@
-Mon Dec 21 20:48:11 UTC 2026
+Mon Dec 21 20:51:33 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0018] Total wirelength: 22167692 um                                   
-[INFO GRT-0014] Routed nets: 92460                                              
-[INFO GRT-0303] Global routing runtime = 00:08:07                               
 + repair_design -verbose -max_wire_length 500.0 -slew_margin 40.0 -cap_margin   
 30.0                                                                            
 [20:14:19] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
@@ -44,3 +41,6 @@ Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
     28000 |     +0.0% |     581 |    6407 |          2965 |     64739           
     29000 |     +0.0% |     616 |    6780 |          3184 |     63739           
     30000 |     +0.1% |     642 |    7266 |          3465 |     62739           
+    31000 |     +0.1% |     675 |    7695 |          3753 |     61739           
+    32000 |     +0.1% |     720 |    8088 |          3979 |     60739           
+    33000 |     +0.1% |     758 |    8370 |          4209 |     59739           
