@@ -1,46 +1,46 @@
-Mon Dec 21 02:20:11 UTC 2026
+Mon Dec 21 02:23:33 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[02:20:05] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xt/macro/ak_tile__nom_ff_n40                
-                    C_1v95.lib line 1, library ak_tile already                  
-                    exists.                                                     
-Reading timing models for corner nom_ss_100C_1v60…                              
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…                    
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-[02:20:05] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_                
-                    32x512_8_TT_1p8V_25C.lib line 1, library                    
-                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25                
-                    C_lib already exists.                                       
-Reading timing library for the 'nom_ss_100C_1v60' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_ss_100C_1v60.lib'…                       
-[02:20:05] WARNING  [STA-1140]                                   openroad.py:314
-                    /work/flow/m1000xt/macro/ak_tile__nom_ss_100                
-                    C_1v60.lib line 1, library ak_tile already                  
-                    exists.                                                     
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/28-openroad-globalplacement/ak130_1000x.odb'…       
-Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…        
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 12.5                                            
-[INFO] Setting input delay to: 12.5                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO] No information on clock propagation in input SDC file-- propagating all  
-clocks.                                                                         
-[INFO RSZ-0027] Inserted 37 sky130_fd_sc_hd__buf_1 input buffers.               
-[INFO RSZ-0028] Inserted 39 sky130_fd_sc_hd__buf_1 output buffers.              
-+ repair_design -verbose -max_wire_length 500.0 -slew_margin 20.0 -cap_margin   
-20.0                                                                            
-[02:20:10] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
-                    increases wire delays.                                      
+      160 |       4 |     937 |            0 |    +0.0% |  -0.649 | -105.638 |  
+_20560_/D                                                                       
+      170 |       4 |     984 |            0 |    +0.0% |  -0.649 | -103.306 |  
+_20560_/D                                                                       
+      180 |       4 |    1042 |            0 |    +0.0% |  -0.649 | -99.353 |   
+_20560_/D                                                                       
+      190 |       4 |    1100 |            0 |    +0.0% |  -0.649 | -95.590 |   
+_20560_/D                                                                       
+      200 |       4 |    1162 |            0 |    +0.0% |  -0.649 | -90.953 |   
+_20560_/D                                                                       
+      210 |       4 |    1227 |            0 |    +0.0% |  -0.649 | -82.965 |   
+_20560_/D                                                                       
+      220 |       4 |    1285 |            0 |    +0.0% |  -0.649 | -73.055 |   
+_20560_/D                                                                       
+      230 |       4 |    1330 |            0 |    +0.0% |  -0.649 | -66.951 |   
+_20560_/D                                                                       
+      240 |       4 |    1384 |            0 |    +0.0% |  -0.649 | -65.142 |   
+_20560_/D                                                                       
+      250 |       4 |    1434 |            0 |    +0.0% |  -0.649 | -63.241 |   
+_20560_/D                                                                       
+      260 |       4 |    1485 |            0 |    +0.0% |  -0.649 | -57.737 |   
+_20560_/D                                                                       
+      270 |       4 |    1522 |            0 |    +0.0% |  -0.649 | -53.209 |   
+_20560_/D                                                                       
+      280 |       4 |    1574 |            0 |    +0.0% |  -0.649 | -49.648 |   
+_20560_/D                                                                       
+      290 |       4 |    1626 |            0 |    +0.0% |  -0.649 | -41.141 |   
+_20560_/D                                                                       
+      300 |       4 |    1688 |            0 |    +0.0% |  -0.649 | -34.612 |   
+_20560_/D                                                                       
+      310 |       4 |    1719 |            0 |    +0.0% |  -0.649 | -34.277 |   
+_20560_/D                                                                       
+      320 |       4 |    1755 |            0 |    +0.0% |  -0.649 | -33.274 |   
+_20560_/D                                                                       
+      330 |       4 |    1792 |            0 |    +0.0% |  -0.649 | -28.886 |   
+_20560_/D                                                                       
+      340 |       4 |    1832 |            0 |    +0.0% |  -0.649 | -25.399 |   
+_20560_/D                                                                       
+      350 |       4 |    1873 |            0 |    +0.0% |  -0.649 | -24.001 |   
+_20560_/D                                                                       
