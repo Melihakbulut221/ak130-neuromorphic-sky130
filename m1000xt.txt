@@ -1,15 +1,9 @@
-Mon Dec 21 07:38:13 UTC 2026
+Mon Dec 21 07:41:35 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-│ sky130_fd_sc_hd__tapvpwrvgnd                             │ 656483            │
-│ sky130_fd_sc_hd__xnor2                                   │ 53                │
-│ sky130_fd_sc_hd__xor2                                    │ 45                │
-└──────────────────────────────────────────────────────────┴───────────────────┘
-                                  Cells by SCL                                  
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ SCL                                             ┃ Count                      ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
 │ sky130_fd_sc_hd                                 │ 13014016                   │
@@ -44,3 +38,9 @@ warning.log
                     /min/rcx.log)…                                              
 [07:33:45] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/56-openroad-rcx/min/rcx.log'…                      
+[07:40:59] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
+[07:41:00] INFO     Running RCX for corners matching max_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
+                    /max/rcx.log)…                                              
+[07:41:00] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-rcx/max/rcx.log'…                      
