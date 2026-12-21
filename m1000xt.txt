@@ -1,17 +1,9 @@
-Mon Dec 21 04:44:44 UTC 2026
+Mon Dec 21 04:48:06 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/43-odb-heuristicdiodeinsertion/3-openroad-globalrout
-ing/ak130_1000x.odb'…                                                           
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/43-odb-heuristicdiodeinsertion/3-openroad-globalrout
-ing/ak130_1000x.def'…                                                           
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[04:44:37] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
                     'runs/ci/44-openroad-repairantennas'…                       
 ─────────────────────────────── Diode Insertion ────────────────────────────────
 [04:44:37] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
@@ -44,3 +36,11 @@ Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…
 clocks.                                                                         
 + repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
 -allow_congestion                                                               
+[INFO GRT-0012] Found 308 antenna violations.                                   
+[INFO GRT-0302] Inserted 309 jumpers for 302 nets.                              
+[INFO GRT-0012] Found 15 antenna violations.                                    
+[04:46:46] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 15 diodes.                                             
+[INFO GRT-0012] Found 58 antenna violations.                                    
+[INFO GRT-0302] Inserted 58 jumpers for 58 nets.                                
