@@ -1,19 +1,9 @@
-Mon Dec 21 05:03:41 UTC 2026
+Mon Dec 21 05:07:02 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0035]   Complete met4 (guide).                                        
-[INFO DRT-0035]   Complete via4 (guide).                                        
-[INFO DRT-0035]   Complete met5 (guide).                                        
-[INFO DRT-0036] FR_MASTERSLICE guide region query size = 0.                     
-[INFO DRT-0036] licon guide region query size = 0.                              
-[INFO DRT-0036] li1 guide region query size = 266467.                           
-[INFO DRT-0036] mcon guide region query size = 0.                               
-[INFO DRT-0036] met1 guide region query size = 256478.                          
-[INFO DRT-0036] via guide region query size = 0.                                
-[INFO DRT-0036] met2 guide region query size = 137933.                          
 [INFO DRT-0036] via2 guide region query size = 0.                               
 [INFO DRT-0036] met3 guide region query size = 17056.                           
 [INFO DRT-0036] via3 guide region query size = 0.                               
@@ -44,3 +34,13 @@ horizontal wires in 32 frboxes.
     elapsed time = 00:02:01, memory = 5134.92 (MB).                             
     Completing 30% with 15824 violations.                                       
     elapsed time = 00:02:13, memory = 5134.92 (MB).                             
+    Completing 40% with 31137 violations.                                       
+    elapsed time = 00:04:27, memory = 5185.70 (MB).                             
+    Completing 50% with 32952 violations.                                       
+    elapsed time = 00:04:44, memory = 5185.70 (MB).                             
+    Completing 60% with 34100 violations.                                       
+    elapsed time = 00:05:03, memory = 5185.70 (MB).                             
+    Completing 70% with 45791 violations.                                       
+    elapsed time = 00:06:59, memory = 5349.31 (MB).                             
+    Completing 80% with 47044 violations.                                       
+    elapsed time = 00:07:16, memory = 5349.31 (MB).                             
