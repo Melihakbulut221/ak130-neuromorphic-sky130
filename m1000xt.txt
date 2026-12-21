@@ -1,26 +1,9 @@
-Mon Dec 21 07:18:01 UTC 2026
+Mon Dec 21 07:21:23 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[1]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[0]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[3]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[4]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[1]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[5]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[6]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[3]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[23]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[16]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[17]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[18]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[19]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[16]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[18]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[19]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[20]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[7]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr1[7]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[3]                          
@@ -44,3 +27,20 @@ warning.log
 .*u_tile matched with g_node\[7\].u_tile                                        
 .*u_tile matched with g_node\[8\].u_tile                                        
 .*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 48402432 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                    22 103769076.95                      
+  Fill cell                           12141138 43926791.78                      
+  Tap cell                             656483  821391.53                        
+  Antenna cell                         112266  280934.44                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            799   11010.56                        
+  Timing Repair Buffer                  91367  684594.08                        
+  Inverter                                145     571.80                        
+  Clock inverter                          113    1502.69                        
+  Sequential cell                        2237   47793.34                        
+  Multi-Input combinational cell         9436  103609.37                        
+  Total                               13014038 149647396.64                     
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/54-openroad-fillinsertion/ak130_1000x.odb'…         
