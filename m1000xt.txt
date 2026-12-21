@@ -1,19 +1,9 @@
-Mon Dec 21 16:25:41 UTC 2026
+Mon Dec 21 16:29:03 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[16:23:14] INFO     Skipping step 'Manual Global Placement'…   sequential.py:370
-[16:23:14] INFO     Skipping step 'Detailed Placement'…        sequential.py:370
-[16:23:14] INFO     Skipping step 'Clock Tree Synthesis'…      sequential.py:370
-[16:23:14] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[16:23:14] INFO     Skipping step 'Resizer Timing              sequential.py:370
-                    Optimizations (Post-Clock Tree                              
-                    Synthesis)'…                                                
-[16:23:14] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[16:23:14] INFO     Skipping step 'Global Routing'…            sequential.py:370
-[16:23:14] INFO     Skipping step 'Check Antennas'…            sequential.py:370
 [16:23:14] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
                     Routing)'…                                                  
 [16:23:14] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
@@ -43,4 +33,14 @@ warning.log
                     corner…                                                     
 [16:23:14] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/sta.log'…                                                 
+[16:27:19] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
+                    corner.                                                     
+[16:27:19] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/filter_unannotated.log'…                                  
+[16:27:53] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
+                    corner…                                                     
+[16:27:53] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
                     0/sta.log'…                                                 
