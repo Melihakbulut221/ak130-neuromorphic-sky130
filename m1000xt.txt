@@ -1,31 +1,9 @@
-Mon Dec 21 15:51:43 UTC 2026
+Mon Dec 21 15:55:05 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[3]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[5]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[6]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[7]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[17]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr0[4]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[2]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[9]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[10]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[11]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[12]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[15]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[16]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[2]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[0]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[1]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[3]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[4]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[5]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[7]                           
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[13]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[16]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[25]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[8]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[0]                          
@@ -44,3 +22,25 @@ warning.log
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[18]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[20]                          
 .*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[28]                          
+.*u_tile matched with g_node\[0\].u_tile                                        
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 48351644 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
