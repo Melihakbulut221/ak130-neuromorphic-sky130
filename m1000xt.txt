@@ -1,15 +1,9 @@
-Mon Dec 21 14:10:51 UTC 2026
+Mon Dec 21 14:14:12 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[14:08:41] INFO     Skipping step 'Global Routing'…            sequential.py:370
-[14:08:41] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[14:08:41] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
-                    Routing)'…                                                  
-[14:08:41] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
-[14:08:41] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
 ──────────────────────────────── Antenna Repair ────────────────────────────────
 [14:08:41] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
                     'runs/ci/44-openroad-repairantennas'…                       
@@ -44,3 +38,9 @@ Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…
 clocks.                                                                         
 + repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
 -allow_congestion                                                               
+[INFO GRT-0012] Found 240 antenna violations.                                   
+[INFO GRT-0302] Inserted 213 jumpers for 206 nets.                              
+[INFO GRT-0012] Found 57 antenna violations.                                    
+[14:12:34] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 68 diodes.                                             
