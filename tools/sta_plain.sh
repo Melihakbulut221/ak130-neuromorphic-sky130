@@ -23,6 +23,8 @@ try:
     print("puts {env from resolved config}")
 except Exception as e:
     print("puts {env: sky130 defaults (%s)}" % type(e).__name__)
+import os
+if os.environ.get("PERIOD"): d["CLOCK_PERIOD"] = float(os.environ["PERIOD"]); print("puts {CLOCK_PERIOD override %s}" % d["CLOCK_PERIOD"])
 for k, v in d.items():
     print("set ::env(%s) {%s}" % (k, v[0] if isinstance(v, list) else v))
 PY
