@@ -1,46 +1,46 @@
-Mon Dec 21 12:22:10 UTC 2026
+Mon Dec 21 12:25:31 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
-[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
-[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
-[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
-[INFO GRT-0003] Macros: 22                                                      
-[INFO GRT-0004] Blockages: 48727                                                
-[INFO GRT-0019] Found 793 clock nets.                                           
-[INFO GRT-0001] Minimum degree: 2                                               
-[INFO GRT-0002] Maximum degree: 14                                              
-                                                                                
-[INFO GRT-0053] Routing resources analysis:                                     
-          Routing      Original      Derated      Resource                      
-Layer     Direction    Resources     Resources    Reduction (%)                 
----------------------------------------------------------------                 
-li1        Vertical            0             0          0.00%                   
-met1       Horizontal   18979120      12720215          32.98%                  
-met2       Vertical     17073464      11352842          33.51%                  
-met3       Horizontal   11910974       8165520          31.45%                  
-met4       Vertical      8436467       5073275          39.86%                  
-met5       Horizontal    2268411       1178603          48.04%                  
----------------------------------------------------------------                 
-                                                                                
-[INFO GRT-0101] Running extra iterations to remove overflow.                    
-[INFO GRT-0102] Start extra iteration 1/50                                      
-[INFO GRT-0102] Start extra iteration 2/50                                      
-[INFO GRT-0102] Start extra iteration 3/50                                      
-[INFO GRT-0102] Start extra iteration 4/50                                      
-[INFO GRT-0102] Start extra iteration 5/50                                      
-[INFO GRT-0102] Start extra iteration 6/50                                      
-[INFO GRT-0102] Start extra iteration 7/50                                      
-[INFO GRT-0102] Start extra iteration 8/50                                      
-[INFO GRT-0102] Start extra iteration 9/50                                      
-[INFO GRT-0102] Start extra iteration 10/50                                     
-[INFO GRT-0102] Start extra iteration 11/50                                     
-[INFO GRT-0102] Start extra iteration 12/50                                     
-[INFO GRT-0102] Start extra iteration 13/50                                     
-[INFO GRT-0102] Start extra iteration 14/50                                     
 [INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0197] Via related to pin nodes: 389088                                
+[INFO GRT-0198] Via related Steiner nodes: 4763                                 
+[INFO GRT-0199] Via filling finished.                                           
+[INFO GRT-0111] Final number of vias: 567387                                    
+[INFO GRT-0112] Final usage 3D: 4701214                                         
+                                                                                
+[INFO GRT-0096] Final congestion report:                                        
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
+Overflow                                                                        
+--------------------------------------------------------------------------------
+-------                                                                         
+li1                  0             0            0.00%             0 /  0 /  0   
+met1          12720215       1239957            9.75%             0 /  0 /  0   
+met2          11352842       1190251           10.48%             0 /  0 /  0   
+met3           8165520        322100            3.94%             0 /  0 /  0   
+met4           5073275        233593            4.60%             0 /  0 /  0   
+met5           1178603         13152            1.12%             0 /  0 /  0   
+--------------------------------------------------------------------------------
+-------                                                                         
+Total         38490455       2999053            7.79%             0 /  0 /  0   
+                                                                                
+[INFO GRT-0018] Total wirelength: 22166995 um                                   
+[INFO GRT-0014] Routed nets: 92460                                              
+[INFO GRT-0303] Global routing runtime = 00:06:51                               
++ repair_design -verbose -max_wire_length 500.0 -slew_margin 40.0 -cap_margin   
+30.0                                                                            
+[12:24:16] WARNING  [RSZ-0065] max wire length less than 5977u   openroad.py:314
+                    increases wire delays.                                      
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining           
+---------------------------------------------------------------------           
+        0 |     +0.0% |       0 |       0 |             0 |     92739           
