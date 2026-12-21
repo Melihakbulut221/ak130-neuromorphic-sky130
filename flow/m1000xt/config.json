@@ -983,10 +983,17 @@
   ]
  ],
  "RUN_HEURISTIC_DIODE_INSERTION": true,
- "HEURISTIC_ANTENNA_THRESHOLD": 150,
+ "HEURISTIC_ANTENNA_THRESHOLD": 120,
  "GRT_ANTENNA_REPAIR_ITERS": 10,
  "GRT_ANTENNA_REPAIR_MARGIN": 20,
  "DRT_ANTENNA_REPAIR_ITERS": 0,
  "DRT_ANTENNA_REPAIR_MARGIN": 20,
- "DRT_OPT_ITERS": 50
+ "DRT_OPT_ITERS": 50,
+ "meta": {
+  "flow": "Classic",
+  "substituting_steps": {
+   "Odb.HeuristicDiodeInsertion": null,
+   "+OpenROAD.ResizerTimingPostGRT": "Odb.HeuristicDiodeInsertion"
+  }
+ }
 }

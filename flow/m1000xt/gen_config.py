@@ -107,11 +107,18 @@ cfg = {
     # first route, then 704 antenna nets -> diodes -> reroute -> 112, 113 -> 123, 16 -> 123).  Diodes now go in before
     # routing instead (heuristic insertion on nets longer than 150 um, as in the flat m1000x) and the routed design is
     # not sent round again.
-    "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 150,
+    # Run 50790573575 still had 170 antenna nets after routing (side-area ratio ~416 against 400, 128 on met1, all on
+    # inputs of repeaters and hold buffers): post-GRT timing repair ran after the diodes and put new buffers between
+    # the diodes and the long wires.  The diodes now go in after that repair (meta.substituting_steps below), on nets
+    # longer than 120 um.
+    "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 120,
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 0, "DRT_ANTENNA_REPAIR_MARGIN": 20,
     # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit; with no antenna rounds
     # one route of up to 50 passes fits
     "DRT_OPT_ITERS": 50,
+    # Classic flow with the heuristic diode insertion moved behind the post-GRT timing repair (see above)
+    "meta": {"flow": "Classic", "substituting_steps": {
+        "Odb.HeuristicDiodeInsertion": None, "+OpenROAD.ResizerTimingPostGRT": "Odb.HeuristicDiodeInsertion"}},
 }
 json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
 # black-box header of the tile macro (lint and synthesis)
