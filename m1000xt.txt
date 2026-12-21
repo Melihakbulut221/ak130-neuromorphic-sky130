@@ -1,46 +1,46 @@
-Mon Dec 21 22:23:25 UTC 2026
+Mon Dec 21 22:26:46 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 451376 connections made, 0 conflicts skipped.                   
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Antenna cell                         120978  302735.35                        
-  Buffer                                   32     120.12                        
-  Clock buffer                            906   12410.65                        
-  Timing Repair Buffer                 100810  729856.24                        
-  Inverter                                139     568.04                        
-  Clock inverter                           98    1362.56                        
-  Sequential cell                        2299   49372.35                        
-  Multi-Input combinational cell         9286  101254.61                        
-  Total                                931583 105940281.81                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/45-odb-heuristicdiodeinsertion/2-openroad-detailedpl
-acement/ak130_1000x.odb'…                                                       
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/45-odb-heuristicdiodeinsertion/2-openroad-detailedpl
-acement/ak130_1000x.nl.v'…                                                      
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/45-odb-heuristicdiodeinsertion/2-openroad-detailedpl
-acement/ak130_1000x.pnl.v'…                                                     
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/45-odb-heuristicdiodeinsertion/2-openroad-detailedpl
-acement/ak130_1000x.def'…                                                       
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/45-odb-heuristicdiodeinsertion/2-openroad-detailedpl
-acement/ak130_1000x.sdc'…                                                       
+[INFO GRT-0001] Minimum degree: 2                                               
+[INFO GRT-0002] Maximum degree: 22                                              
+                                                                                
+[INFO GRT-0053] Routing resources analysis:                                     
+          Routing      Original      Derated      Resource                      
+Layer     Direction    Resources     Resources    Reduction (%)                 
+---------------------------------------------------------------                 
+li1        Vertical            0             0          0.00%                   
+met1       Horizontal   18979157      12720234          32.98%                  
+met2       Vertical     17073464      11352842          33.51%                  
+met3       Horizontal   11910974       8165520          31.45%                  
+met4       Vertical      8436467       5073275          39.86%                  
+met5       Horizontal    2268411       1178603          48.04%                  
+---------------------------------------------------------------                 
+                                                                                
+[INFO GRT-0101] Running extra iterations to remove overflow.                    
+[INFO GRT-0102] Start extra iteration 1/50                                      
+[INFO GRT-0102] Start extra iteration 2/50                                      
+[INFO GRT-0102] Start extra iteration 3/50                                      
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0102] Start extra iteration 24/50                                     
