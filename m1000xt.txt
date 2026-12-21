@@ -1,46 +1,46 @@
-Mon Dec 21 15:44:51 UTC 2026
+Mon Dec 21 15:51:43 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Total wire length = 21226885 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9596049 um.                                   
-Total wire length on LAYER met2 = 8502649 um.                                   
-Total wire length on LAYER met3 = 1581741 um.                                   
-Total wire length on LAYER met4 = 1485902 um.                                   
-Total wire length on LAYER met5 = 60541 um.                                     
-Total number of vias = 842898.                                                  
-Up-via summary (total 842898):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    407562                                                       
-           met1    371465                                                       
-           met2     44731                                                       
-           met3     18409                                                       
-           met4       731                                                       
--------------------------                                                       
-               842898                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 16th stubborn tiles iteration.                            
-    Completing 10% with 3 violations.                                           
-    elapsed time = 00:00:23, memory = 5495.23 (MB).                             
-    Completing 20% with 3 violations.                                           
-    elapsed time = 00:00:36, memory = 5495.23 (MB).                             
-    Completing 30% with 3 violations.                                           
-    elapsed time = 00:00:49, memory = 5457.98 (MB).                             
-    Completing 40% with 3 violations.                                           
-    elapsed time = 00:00:53, memory = 5495.23 (MB).                             
-    Completing 50% with 3 violations.                                           
-    elapsed time = 00:01:02, memory = 5457.98 (MB).                             
-    Completing 60% with 3 violations.                                           
-    elapsed time = 00:01:32, memory = 5496.39 (MB).                             
-    Completing 70% with 3 violations.                                           
-    elapsed time = 00:01:51, memory = 5496.39 (MB).                             
-    Completing 80% with 3 violations.                                           
-    elapsed time = 00:02:02, memory = 5564.06 (MB).                             
-    Completing 90% with 3 violations.                                           
-    elapsed time = 00:02:15, memory = 5570.25 (MB).                             
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[3]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[5]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[6]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[7]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[17]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr0[4]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[2]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[9]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[10]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[11]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[12]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[15]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[16]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[2]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[0]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[1]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[3]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[4]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[5]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[7]                           
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[13]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[16]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[25]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[8]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[0]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[1]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[6]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[13]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[19]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[14]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr1[8]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[21]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[22]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[20]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[21]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[22]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[27]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[18]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[20]                          
+.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[28]                          
