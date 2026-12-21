@@ -1,46 +1,46 @@
-Mon Dec 21 11:48:34 UTC 2026
+Mon Dec 21 11:51:55 UTC 2026
 error.log
 flow.log
 resolved.json
 tmp
 warning.log
-  Macro                                    22 103769076.95                      
-  Fill cell                             40530  152133.41                        
-  Tap cell                             656483  821391.53                        
-  Buffer                                   32     120.12                        
-  Timing Repair Buffer                  32983  334152.98                        
-  Inverter                                139     566.79                        
-  Sequential cell                        2299   49319.80                        
-  Multi-Input combinational cell         9286  101302.16                        
-  Total                                741774 105228063.73                      
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.odb'…   
-Writing netlist to                                                              
-'/work/flow/m1000xt/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.nl.v'…  
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.pnl.v'… 
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.def'…   
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.sdc'…   
-─────────────────────────── Manual Global Placement ────────────────────────────
-[11:48:33] VERBOSE  Running 'Odb.ManualGlobalPlacement' at          step.py:1138
-                    'runs/ci/33-odb-manualglobalplacement'…                     
-[11:48:33] INFO     'MANUAL_GLOBAL_PLACEMENTS' not set. Skipping     odb.py:1033
-                    'Odb.ManualGlobalPlacement'…                                
-────────────────────────────── Detailed Placement ──────────────────────────────
-[11:48:33] VERBOSE  Running 'OpenROAD.DetailedPlacement' at         step.py:1138
-                    'runs/ci/34-openroad-detailedplacement'…                    
-[11:48:33] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/34-openroad-detailedplacement/openroad             
-                    -detailedplacement.log'…                                    
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/32-openroad-repairdesignpostgpl/ak130_1000x.odb'…   
+       30 |       0 |     142 |            0 |    +0.0% |  -1.561 | -244.436 |  
+g_node[12].u_tile/sel                                                           
+       40 |       0 |     190 |            0 |    +0.0% |  -1.561 | -235.965 |  
+g_node[12].u_tile/sel                                                           
+       50 |       0 |     244 |            0 |    +0.0% |  -1.561 | -228.814 |  
+g_node[12].u_tile/sel                                                           
+       60 |       0 |     303 |            0 |    +0.0% |  -1.561 | -218.761 |  
+g_node[12].u_tile/sel                                                           
+       70 |       0 |     355 |            0 |    +0.0% |  -1.561 | -215.310 |  
+g_node[12].u_tile/sel                                                           
+       80 |       0 |     409 |            0 |    +0.0% |  -1.561 | -210.279 |  
+g_node[12].u_tile/sel                                                           
+       90 |       0 |     473 |            0 |    +0.0% |  -1.561 | -202.445 |  
+g_node[12].u_tile/sel                                                           
+      100 |       0 |     534 |            0 |    +0.0% |  -1.561 | -147.073 |  
+g_node[12].u_tile/sel                                                           
+      110 |       0 |     600 |            0 |    +0.0% |  -1.561 | -115.291 |  
+g_node[12].u_tile/sel                                                           
+      120 |       0 |     650 |            0 |    +0.0% |  -1.561 | -105.759 |  
+g_node[12].u_tile/sel                                                           
+      130 |       0 |     715 |            0 |    +0.0% |  -1.561 | -92.449 |   
+g_node[12].u_tile/sel                                                           
+      140 |       0 |     767 |            0 |    +0.0% |  -1.561 | -86.750 |   
+g_node[12].u_tile/sel                                                           
+      150 |       0 |     830 |            0 |    +0.0% |  -1.561 | -80.938 |   
+g_node[12].u_tile/sel                                                           
+      160 |       0 |     880 |            0 |    +0.0% |  -1.561 | -77.539 |   
+g_node[12].u_tile/sel                                                           
+      170 |       0 |     925 |            0 |    +0.0% |  -1.561 | -74.766 |   
+g_node[12].u_tile/sel                                                           
+      180 |       0 |     981 |            0 |    +0.0% |  -1.561 | -72.646 |   
+g_node[12].u_tile/sel                                                           
+      190 |       0 |    1027 |            0 |    +0.0% |  -1.561 | -69.951 |   
+g_node[12].u_tile/sel                                                           
+      200 |       0 |    1076 |            0 |    +0.0% |  -1.561 | -67.659 |   
+g_node[12].u_tile/sel                                                           
+      210 |       0 |    1145 |            0 |    +0.0% |  -1.561 | -61.703 |   
+g_node[12].u_tile/sel                                                           
+      220 |       0 |    1200 |            0 |    +0.0% |  -1.561 | -57.973 |   
+g_node[12].u_tile/sel                                                           
