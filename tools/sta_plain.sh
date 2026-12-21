@@ -55,10 +55,12 @@ report_worst_slack -min -digits 2
 ts "hold done"
 report_tns -digits 1
 puts "### worst setup paths"
-report_checks -path_delay max -group_path_count 5 -endpoint_path_count 1 -unique_paths_to_endpoint -fields {slew cap fanout} -digits 2
+report_checks -path_delay max -group_path_count ${SETUP_COUNT:-5} -endpoint_path_count 1 -unique_paths_to_endpoint -fields {slew cap fanout} -digits 2
 puts "### worst hold paths"
 report_checks -path_delay min -group_path_count 5 -fields {slew cap fanout} -digits 2
 ts "paths done"
+puts "### setup ends"
+report_checks -path_delay max -group_path_count ${SETUP_COUNT:-5} -format end -digits 2
 puts "### max slew"
 report_check_types -max_slew -violators -digits 3
 puts "### max cap"
@@ -75,4 +77,5 @@ awk '/### worst hold/,/paths done/' /tmp/sta/p.log | cut -c1-150 | head -${HOLD_
 echo "### slew violators: $(awk '/### max slew/,/### max cap/' /tmp/sta/p.log | grep -c VIOLATED)"
 echo "### cap violators: $(awk '/### max cap/,0' /tmp/sta/p.log | grep -c VIOLATED)"
 awk '/### max slew/,/### max cap/' /tmp/sta/p.log | head -25
+echo "### setup ends (not tile pins)"; awk '/### setup ends/,/### max slew/' /tmp/sta/p.log | grep -v "u_tile" | head -40
 grep "all done\|STA FAILED" /tmp/sta/p.log || tail -20 /tmp/sta/p.log
