@@ -109,16 +109,23 @@ cfg = {
     # not sent round again.
     # Run 50790573575 still had 170 antenna nets after routing (side-area ratio ~416 against 400, 128 on met1, all on
     # inputs of repeaters and hold buffers): post-GRT timing repair ran after the diodes and put new buffers between
-    # the diodes and the long wires.  The diodes now go in after that repair (meta.substituting_steps below), on nets
-    # longer than 120 um.
+    # the diodes and the long wires.
+    # Run 50877088837 moved the heuristic diodes behind that repair: 146 nets left (ratio 400-500), and hold at the
+    # fast corner fell from +0.01 to -0.62 ns.  Two causes: (1) the split jobs ran flow1 --to Odb.DiodesOnPorts and
+    # flow2 --from OpenROAD.RepairAntennas, so in the Classic order the heuristic insertion (between the two) never
+    # ran in any earlier run; moved behind the repair it skipped every net that already had a GRT repair diode
+    # (diodes.py leaves such nets alone), and (2) its diodes on clock nets came after the hold repair.
+    # Now: heuristic diodes in their Classic place (flow2 starts there: split_from), then the post-GRT timing repair
+    # (hold fixed with the diodes in), then the GRT antenna repair on what is left, with a 40 % margin (the routed
+    # ratios were up to 25 % above the global-route estimate).
     "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 120,
-    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 0, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 40, "DRT_ANTENNA_REPAIR_ITERS": 0, "DRT_ANTENNA_REPAIR_MARGIN": 20,
     # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit; with no antenna rounds
     # one route of up to 50 passes fits
     "DRT_OPT_ITERS": 50,
-    # Classic flow with the heuristic diode insertion moved behind the post-GRT timing repair (see above)
+    # Classic flow with the GRT antenna repair moved behind the post-GRT timing repair (see above)
     "meta": {"flow": "Classic", "substituting_steps": {
-        "Odb.HeuristicDiodeInsertion": None, "+OpenROAD.ResizerTimingPostGRT": "Odb.HeuristicDiodeInsertion"}},
+        "OpenROAD.RepairAntennas": None, "+OpenROAD.ResizerTimingPostGRT": "OpenROAD.RepairAntennas"}},
 }
 json.dump(cfg, open(os.path.join(HERE, "config.json"), "w"), indent=1)
 # black-box header of the tile macro (lint and synthesis)
