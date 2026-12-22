@@ -75,7 +75,8 @@ cfg = {
     # left -0.72 ns FF / -0.64 ns TT inside the CPU after extraction (3 ns of skew between leaves of one clock tree
     # the placement estimate did not see), and the extra buffers went onto the shared bus logic.  The step runs in
     # its own job (split/split_from): it took > 6 h on the flat die (run 48067536172, setup then far off)
-    "RUN_POST_GRT_RESIZER_TIMING": True, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.4, "GRT_RESIZER_SETUP_SLACK_MARGIN": 0.0,
+    # hold margin 0.4 -> 0.6 ns: run 50790573575 ended at +0.011 ns at the fast corner after extraction
+    "RUN_POST_GRT_RESIZER_TIMING": True, "GRT_RESIZER_HOLD_SLACK_MARGIN": 0.6, "GRT_RESIZER_SETUP_SLACK_MARGIN": 0.0,
     # (the post-GRT margin does nothing here: OpenROAD.ResizerTimingPostGRT is off, it took > 6 h on this die.  Run
     # 50610238546 with a 1.0 ns post-CTS margin: -0.68 ns FF / -0.54 ns TT after extraction, 3 ns of clock skew between
     # neighbouring hub flops that the placement-parasitic estimate did not see)
@@ -115,10 +116,13 @@ cfg = {
     # flow2 --from OpenROAD.RepairAntennas, so in the Classic order the heuristic insertion (between the two) never
     # ran in any earlier run; moved behind the repair it skipped every net that already had a GRT repair diode
     # (diodes.py leaves such nets alone), and (2) its diodes on clock nets came after the hold repair.
-    # Now: heuristic diodes in their Classic place (flow2 starts there: split_from), then the post-GRT timing repair
-    # (hold fixed with the diodes in), then the GRT antenna repair on what is left, with a 40 % margin (the routed
-    # ratios were up to 25 % above the global-route estimate).
-    "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 120,
+    # Run 51087449829 put them back in their Classic place (before the timing repair, GRT antenna repair after it):
+    # 87 antenna nets, but 99 routing DRC errors (LVS failed on the shorts) and fast-corner hold -0.55 ns.  A diode on
+    # every pin of every net over 120 um crowds the routing and moves the clock arrival times.  Both runs with the
+    # heuristic diodes were worse than run 50790573575 without them, so they stay off: the GRT antenna repair alone,
+    # after the post-GRT timing repair (so it sees the new buffers), with a 40 % margin (the routed ratios were up
+    # to 25 % above the global-route estimate); it puts diodes only on nets it predicts to fail.
+    "RUN_HEURISTIC_DIODE_INSERTION": False,
     "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 40, "DRT_ANTENNA_REPAIR_ITERS": 0, "DRT_ANTENNA_REPAIR_MARGIN": 20,
     # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit; with no antenna rounds
     # one route of up to 50 passes fits
