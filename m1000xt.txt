@@ -1,14 +1,9 @@
-Tue Dec 22 01:46:01 UTC 2026
+Tue Dec 22 01:49:23 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[01:44:41] INFO     Skipping step 'Manual Global Placement'…   sequential.py:370
-[01:44:41] INFO     Skipping step 'Detailed Placement'…        sequential.py:370
-[01:44:41] INFO     Skipping step 'Clock Tree Synthesis'…      sequential.py:370
-[01:44:41] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[01:44:41] INFO     Skipping step 'Resizer Timing              sequential.py:370
                     Optimizations (Post-Clock Tree                              
                     Synthesis)'…                                                
 [01:44:41] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
@@ -44,3 +39,8 @@ warning.log
 [01:44:41] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
                     0/sta.log'…                                                 
+[01:49:23] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
+                    corner.                                                     
+[01:49:23] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
+                    0/filter_unannotated.log'…                                  
