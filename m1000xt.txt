@@ -1,9 +1,23 @@
-Tue Dec 22 22:15:34 UTC 2026
+Tue Dec 22 22:18:56 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
+total displacement       5899.4 u                                               
+average displacement        0.0 u                                               
+max displacement           28.1 u                                               
+original HPWL        20231137.4 u                                               
+legalized HPWL       20335669.2 u                                               
+delta HPWL                    1 %                                               
+                                                                                
+[INFO DPL-0020] Mirrored 56311 instances                                        
+[INFO DPL-0021] HPWL before          20335669.2 u                               
+[INFO DPL-0022] HPWL after           20233703.8 u                               
+[INFO DPL-0023] HPWL delta               -0.5 %                                 
++ global_route -congestion_iterations 50 -verbose -allow_congestion             
+[INFO GRT-0020] Min routing layer: met1                                         
+[INFO GRT-0021] Max routing layer: met5                                         
 [INFO GRT-0022] Global adjustment: 30%                                          
 [INFO GRT-0023] Grid origin: (0, 0)                                             
 [INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
@@ -23,24 +37,10 @@ warning.log
 Layer     Direction    Resources     Resources    Reduction (%)                 
 ---------------------------------------------------------------                 
 li1        Vertical            0             0          0.00%                   
-met1       Horizontal   18979162      12720240          32.98%                  
+met1       Horizontal   18979156      12720235          32.98%                  
 met2       Vertical     17073464      11352842          33.51%                  
 met3       Horizontal   11910974       8165520          31.45%                  
 met4       Vertical      8436467       5073275          39.86%                  
 met5       Horizontal    2268411       1178603          48.04%                  
 ---------------------------------------------------------------                 
                                                                                 
-[INFO GRT-0101] Running extra iterations to remove overflow.                    
-[INFO GRT-0102] Start extra iteration 1/50                                      
-[INFO GRT-0102] Start extra iteration 2/50                                      
-[INFO GRT-0102] Start extra iteration 3/50                                      
-[INFO GRT-0102] Start extra iteration 4/50                                      
-[INFO GRT-0102] Start extra iteration 5/50                                      
-[INFO GRT-0102] Start extra iteration 6/50                                      
-[INFO GRT-0102] Start extra iteration 7/50                                      
-[INFO GRT-0102] Start extra iteration 8/50                                      
-[INFO GRT-0102] Start extra iteration 9/50                                      
-[INFO GRT-0102] Start extra iteration 10/50                                     
-[INFO GRT-0102] Start extra iteration 11/50                                     
-[INFO GRT-0102] Start extra iteration 12/50                                     
-[INFO GRT-0102] Start extra iteration 13/50                                     
