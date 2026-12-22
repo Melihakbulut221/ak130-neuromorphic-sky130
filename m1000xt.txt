@@ -1,13 +1,9 @@
-Tue Dec 22 20:52:44 UTC 2026
+Tue Dec 22 20:56:06 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-ignoring.                                                                       
-LEF read, Line 172 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
-ignoring.                                                                       
-LEF read, Line 173 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
 ignoring.                                                                       
 LEF read, Line 210 (Message): Unknown keyword "ANTENNAMODEL" in LEF file;       
 ignoring.                                                                       
@@ -44,3 +40,7 @@ This action cannot be undone.
   Processed 13012295 subcell instances total.                                   
   Processed 79 pins total.                                                      
   Processed 2 special nets total.                                               
+  Processed 114679 nets total.                                                  
+DEF read: Processed 15871712 lines.                                             
+Warning: I/O error in writing file                                              
+"/work/flow/m1000xt/runs/ci/59-magic-streamout/ak130_1000x.mag"                 
