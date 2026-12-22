@@ -1,19 +1,9 @@
-Tue Dec 22 17:11:56 UTC 2026
+Tue Dec 22 17:15:17 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:16:16, memory = 5496.64 (MB).                             
-    Completing 100% with 10874 violations.                                      
-    elapsed time = 00:16:27, memory = 5496.64 (MB).                             
-[INFO DRT-0199]   Number of violations = 10877.                                 
-Viol/Layer         li1   mcon   met1    via   met2   met3   met4                
-Cut Spacing          0      1      0      4      0      0      0                
-Metal Spacing        0      0   1208      0    985     93      5                
-Min Hole             0      0      2      0      2      0      0                
-Recheck              1      0      2      0      0      0      0                
-Short                0      0   6005      3   2380    163     23                
 [INFO DRT-0267] cpu time = 00:48:25, elapsed time = 00:16:29, memory = 5496.64  
 (MB), peak = 5547.43 (MB)                                                       
 Total wire length = 21263653 um.                                                
@@ -44,3 +34,13 @@ Up-via summary (total 889851):
     elapsed time = 00:02:47, memory = 5496.64 (MB).                             
     Completing 30% with 9347 violations.                                        
     elapsed time = 00:02:47, memory = 5496.64 (MB).                             
+    Completing 40% with 7749 violations.                                        
+    elapsed time = 00:04:49, memory = 5496.64 (MB).                             
+    Completing 50% with 7739 violations.                                        
+    elapsed time = 00:04:49, memory = 5496.64 (MB).                             
+    Completing 60% with 7736 violations.                                        
+    elapsed time = 00:04:50, memory = 5496.64 (MB).                             
+    Completing 70% with 6710 violations.                                        
+    elapsed time = 00:06:58, memory = 5496.64 (MB).                             
+    Completing 80% with 6709 violations.                                        
+    elapsed time = 00:06:58, memory = 5496.64 (MB).                             
