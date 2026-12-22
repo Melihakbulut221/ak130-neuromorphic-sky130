@@ -1,14 +1,9 @@
-Tue Dec 22 20:42:39 UTC 2026
+Tue Dec 22 20:46:00 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-                    Optimizations (Post-Global Routing)'…                       
-[20:30:35] INFO     Skipping step 'Antenna Repair'…            sequential.py:370
-[20:30:35] INFO     Skipping step 'STA (Mid-PnR)'…             sequential.py:370
-[20:30:35] INFO     Skipping step 'Detailed Routing'…          sequential.py:370
-[20:30:36] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
 [20:30:36] INFO     Skipping step 'Check Antennas'…            sequential.py:370
 [20:30:36] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
 [20:30:36] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
@@ -44,3 +39,8 @@ warning.log
 [20:42:05] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
                     0/filter_unannotated.log'…                                  
+[20:42:47] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
+                    corner…                                                     
+[20:42:47] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/58-openroad-stapostpnr/nom_ff_n40C_1v9             
+                    5/sta.log'…                                                 
