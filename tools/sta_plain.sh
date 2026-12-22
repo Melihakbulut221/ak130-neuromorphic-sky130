@@ -8,9 +8,9 @@ RUN=$1; CORNER=${2:-nom_ss_100C_1v60}; N=${3:-3}; CHIP=m1000xt; TOP=ak130_1000x
 gh run download "$RUN" -n "state$N-$CHIP" -D /tmp/st
 T=/tmp/st/state$N-$CHIP.tar
 NL=$(tar tf $T | grep -E "/[0-9]+-[^/]*/$TOP\.nl\.v$" | awk '{d=$0; sub(/\/[^\/]*$/,"",d); sub(/.*\//,"",d); sub(/-.*/,"",d); print d+0, $0}' | sort -n | tail -1 | cut -d" " -f2)
-SPEF=$(tar tf $T | grep -E "56-openroad-rcx/nom/$TOP\.nom\.spef$" | head -1)
-echo "netlist: $NL"; echo "spef: $SPEF"
-RES=$(tar tf $T | grep -E "/56-openroad-rcx/config\.json$" | head -1)
+SPEF=$(tar tf $T | grep -E "/[0-9]+-openroad-rcx/nom/$TOP\.nom\.spef$" | head -1)
+echo "netlist: $NL"; echo "spef: $SPEF"; [ -n "$SPEF" ] || { echo "no RCX SPEF in state$N"; exit 1; }
+RES=$(tar tf $T | grep -E "/[0-9]+-openroad-rcx/config\.json$" | head -1)
 mkdir -p /tmp/sta && tar xf $T -C /tmp/sta "$NL" "$SPEF" $RES; rm -f $T
 # base.sdc reads its constraints from env: take them from the RCX step's resolved config (sky130 defaults otherwise)
 python3 - /tmp/sta/$RES > /tmp/sta/env.tcl <<'PY'
