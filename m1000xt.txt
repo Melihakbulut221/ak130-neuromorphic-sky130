@@ -1,46 +1,46 @@
-Tue Dec 22 20:46:00 UTC 2026
+Tue Dec 22 20:49:23 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[20:30:36] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[20:30:36] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
-[20:30:36] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
-[20:30:36] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
-[20:30:36] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
-[20:30:36] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
-                    Checker'…                                                   
-[20:30:36] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
-[20:30:36] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
-                    Tables'…                                                    
-[20:30:36] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
-                    Extraction'…                                                
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[20:30:36] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/58-openroad-stapostpnr'…                           
-[20:30:36] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[20:30:36] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[20:36:03] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
-                    corner.                                                     
-[20:36:03] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/filter_unannotated.log'…                                  
-[20:36:44] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[20:36:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[20:42:05] INFO     Finished STA for the nom_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[20:42:05] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
-[20:42:47] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[20:42:47] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_25".                         
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_26".                         
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_27".                         
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_precharge_1".                        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_column_mux_0".                       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode2x4".          
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode3x8".          
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_wordline_driver".                    
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pnand2_0".                           
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pdriver_0".                          
+Reading "sky130_fd_bd_sram__openram_dff".                                       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_2".                             
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_3".                             
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m2_w2_000_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m2_w1_260_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m5_w2_000_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m5_w2_000_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m15_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m15_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m42_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m42_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_4".                             
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m3_w2_000_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m3_w2_000_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m8_w2_000_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m8_w2_000_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m24_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m24_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m1_w0_740_sactive_dactive".     
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_15".                            
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_16".                            
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m5_w1_680_sli_dli_da_p".        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m14_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m14_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m41_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m41_w2_000_sli_dli_da_p".       
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_bitcell_array".                      
+    5000 uses                                                                   
+    10000 uses                                                                  
+    15000 uses                                                                  
