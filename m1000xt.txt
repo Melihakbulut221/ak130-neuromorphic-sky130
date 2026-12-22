@@ -1,28 +1,9 @@
-Tue Dec 22 22:22:17 UTC 2026
+Tue Dec 22 22:25:39 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-'/work/flow/m1000xt/runs/ci/43-openroad-resizertimingpostgrt/ak130_1000x.nl.v'… 
-Writing powered netlist to                                                      
-'/work/flow/m1000xt/runs/ci/43-openroad-resizertimingpostgrt/ak130_1000x.pnl.v'…
-Writing layout to                                                               
-'/work/flow/m1000xt/runs/ci/43-openroad-resizertimingpostgrt/ak130_1000x.def'…  
-Writing timing constraints to                                                   
-'/work/flow/m1000xt/runs/ci/43-openroad-resizertimingpostgrt/ak130_1000x.sdc'…  
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[22:21:54] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
-                    'runs/ci/44-openroad-repairantennas'…                       
-─────────────────────────────── Diode Insertion ────────────────────────────────
-[22:21:54] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
-                    'runs/ci/44-openroad-repairantennas/1-openroad-             
-                    diodeinsertion'…                                            
-[22:21:54] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/44-openroad-repairantennas/1-openroad-             
-                    diodeinsertion/openroad-diodeinsertion.log'…                
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
 .ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
@@ -44,3 +25,22 @@ Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…
 clocks.                                                                         
 + repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 40      
 -allow_congestion                                                               
+[INFO GRT-0012] Found 12240 antenna violations.                                 
+[INFO GRT-0302] Inserted 11121 jumpers for 10520 nets.                          
+[INFO GRT-0012] Found 2199 antenna violations.                                  
+[22:24:02] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 15113 diodes.                                          
+[INFO GRT-0012] Found 2299 antenna violations.                                  
+[INFO GRT-0302] Inserted 2089 jumpers for 1973 nets.                            
+[INFO GRT-0012] Found 457 antenna violations.                                   
+[22:25:19] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 2113 diodes.                                           
+[INFO GRT-0012] Found 90 antenna violations.                                    
+[INFO GRT-0302] Inserted 72 jumpers for 66 nets.                                
+[INFO GRT-0012] Found 29 antenna violations.                                    
+[INFO GRT-0015] Inserted 175 diodes.                                            
+[INFO GRT-0012] Found 4 antenna violations.                                     
+[INFO GRT-0302] Inserted 3 jumpers for 3 nets.                                  
+[INFO GRT-0012] Found 1 antenna violations.                                     
