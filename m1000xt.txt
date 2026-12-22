@@ -1,46 +1,46 @@
-Tue Dec 22 01:59:28 UTC 2026
+Tue Dec 22 02:02:49 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[01:44:41] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[01:44:41] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
-[01:44:41] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
-[01:44:41] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
-[01:44:41] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
-[01:44:41] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
-                    Checker'…                                                   
-[01:44:41] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
-[01:44:41] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
-                    Tables'…                                                    
-[01:44:41] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
-                    Extraction'…                                                
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[01:44:41] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/58-openroad-stapostpnr'…                           
-[01:44:41] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[01:44:41] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[01:49:23] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
-                    corner.                                                     
-[01:49:23] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/filter_unannotated.log'…                                  
-[01:50:17] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[01:50:17] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[01:55:06] INFO     Finished STA for the nom_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[01:55:06] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
-[01:56:00] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[01:56:00] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
+    815000 uses                                                                 
+    820000 uses                                                                 
+    825000 uses                                                                 
+    830000 uses                                                                 
+    835000 uses                                                                 
+    840000 uses                                                                 
+    845000 uses                                                                 
+    850000 uses                                                                 
+    855000 uses                                                                 
+    860000 uses                                                                 
+    865000 uses                                                                 
+    870000 uses                                                                 
+    875000 uses                                                                 
+    880000 uses                                                                 
+    885000 uses                                                                 
+    890000 uses                                                                 
+    895000 uses                                                                 
+    900000 uses                                                                 
+    905000 uses                                                                 
+    910000 uses                                                                 
+    915000 uses                                                                 
+    920000 uses                                                                 
+    925000 uses                                                                 
+    930000 uses                                                                 
+    935000 uses                                                                 
+    940000 uses                                                                 
+    945000 uses                                                                 
+    950000 uses                                                                 
+    955000 uses                                                                 
+    960000 uses                                                                 
+    965000 uses                                                                 
+    970000 uses                                                                 
+    975000 uses                                                                 
+    980000 uses                                                                 
+    985000 uses                                                                 
+    990000 uses                                                                 
+    995000 uses                                                                 
+    1000000 uses                                                                
+    1005000 uses                                                                
+    1010000 uses                                                                
