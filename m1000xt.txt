@@ -1,24 +1,24 @@
-Tue Dec 22 18:56:01 UTC 2026
+Tue Dec 22 18:59:23 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    Completing 60% with 142 violations.                                         
-    elapsed time = 00:00:44, memory = 5368.80 (MB).                             
+    Completing 60% with 139 violations.                                         
+    elapsed time = 00:01:18, memory = 5368.80 (MB).                             
     Completing 70% with 139 violations.                                         
-    elapsed time = 00:00:52, memory = 5368.80 (MB).                             
+    elapsed time = 00:01:45, memory = 5368.80 (MB).                             
     Completing 80% with 139 violations.                                         
-    elapsed time = 00:00:52, memory = 5368.80 (MB).                             
+    elapsed time = 00:01:45, memory = 5368.80 (MB).                             
     Completing 90% with 139 violations.                                         
-    elapsed time = 00:01:38, memory = 5368.80 (MB).                             
+    elapsed time = 00:03:28, memory = 5368.80 (MB).                             
     Completing 100% with 139 violations.                                        
-    elapsed time = 00:01:38, memory = 5368.80 (MB).                             
+    elapsed time = 00:03:28, memory = 5368.80 (MB).                             
 [INFO DRT-0199]   Number of violations = 139.                                   
 Viol/Layer        met1   met2                                                   
 Metal Spacing       26     12                                                   
 Short               57     44                                                   
-[INFO DRT-0267] cpu time = 00:01:42, elapsed time = 00:01:38, memory = 5368.80  
+[INFO DRT-0267] cpu time = 00:03:30, elapsed time = 00:03:28, memory = 5368.80  
 (MB), peak = 5547.43 (MB)                                                       
 Total wire length = 21263916 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
@@ -41,6 +41,6 @@ Up-via summary (total 892077):
                892077                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 37th optimization iteration.                              
+[INFO DRT-0195] Start 38th optimization iteration.                              
     Completing 10% with 139 violations.                                         
     elapsed time = 00:00:00, memory = 5368.80 (MB).                             
