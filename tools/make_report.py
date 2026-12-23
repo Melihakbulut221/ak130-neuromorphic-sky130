@@ -2,11 +2,14 @@
 Text processing only: every number comes from files that CI wrote."""
 import json, os, re, html
 
-CHIPS = [('pico', 'AK130-Pico'), ('m1500', 'AK130-1500'), ('m1000', 'AK130-1000'), ('node', '1000X düğümü'), ('m1000x', 'AK130-1000X'), ('pico_chip', 'Pico tam çip')]
+CHIPS = [('pico', 'AK130-Pico'), ('m1500', 'AK130-1500'), ('m1000', 'AK130-1000'), ('tile', '1000X karosu'), ('m1000xt', 'AK130-1000X (16 MHz)'), ('pico_chip', 'Pico tam çip')]
 M = {}
 for c, _ in CHIPS:
     f = 'results/%s/metrics_all.json' % c
     M[c] = json.load(open(f)) if os.path.exists(f) else {}
+    so = 'results/%s/signoff.json' % c      # split flows (m1000xt): metrics collected from the sign-off job by tools/signoff_json.py
+    if os.path.exists(so):
+        M[c] = json.load(open(so))
 CH = [(c, n) for c, n in CHIPS if M[c].get('route__drc_errors') is not None or c in ('pico', 'm1500', 'm1000')]
 
 
@@ -59,6 +62,8 @@ def steps(c):
 
 def layout(c, name):
     f = 'results/%s/layout.svg' % c
+    if os.path.exists('results/%s/layout_full.svg' % c):     # top level with its tile macros drawn in (video/compose_x.py)
+        f = 'results/%s/layout_full.svg' % c
     if not os.path.exists(f) or M[c].get('route__drc_errors') is None:
         return ''
     s = open(f).read()

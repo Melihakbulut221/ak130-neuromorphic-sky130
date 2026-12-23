@@ -49,9 +49,9 @@ def main():
     for c in ("pico", "m1500", "m1000", "pico_chip"):       # layout renders written by CI
         shutil.copy(os.path.join(K.ROOT, "results", c, "layout.png"), os.path.join(FILM, "assets", c + ".png"))
         shutil.copy(os.path.join(K.ROOT, "results", c, "layout.svg"), os.path.join(FILM, "assets", c + ".svg"))
-    shutil.copy(os.path.join(K.ROOT, "results", "node", "layout.svg"), os.path.join(FILM, "assets", "node.svg"))
+    shutil.copy(os.path.join(K.ROOT, "results", "tile", "layout.svg"), os.path.join(FILM, "assets", "tile.svg"))
     if S1.XK:
-        shutil.copy(os.path.join(K.ROOT, "results", S1.XK, "layout.svg"), os.path.join(FILM, "assets", "x.svg"))
+        shutil.copy(os.path.join(K.ROOT, "results", S1.XK, "layout_full.svg"), os.path.join(FILM, "assets", "x.svg"))
     narration(tm, os.path.join(FILM, "assets", "narration.wav"))
 
     total = tm.total + TAIL

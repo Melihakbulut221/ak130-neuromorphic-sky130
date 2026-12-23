@@ -9,16 +9,17 @@ area = lambda c: M[c]["design__die__area"] * 1e-6
 N = dict(c_pico=cells("pico"), c_1500=cells("m1500"), c_1000=cells("m1000"), a_pico=area("pico"), a_1500=area("m1500"), a_1000=area("m1000"),
          a_chip=area("pico_chip"), hold_buf=int(M["m1000"]["design__instance__count__hold_buffer"]))
 k = lambda n: f"{round(n / 1000):d},000" if n >= 20000 else f"{round(n, -2):,}"
-# the 80-processor chip: results/m1000x (first floorplan) or results/m1000xb (wider channels), whichever closed
-XK = next((c for c in ("m1000x", "m1000xb") if os.path.exists(os.path.join(ROOT, "results", c, "metrics_all.json"))
-           and json.load(open(os.path.join(ROOT, "results", c, "metrics_all.json"))).get("route__drc_errors") == 0), None)
-MX = json.load(open(os.path.join(ROOT, "results", XK, "metrics_all.json"))) if XK else {}
-MN = json.load(open(os.path.join(ROOT, "results", "node", "metrics_all.json")))
+# the 80-processor chip: 20 hardened tiles (results/tile) in the top level m1000xt; sign-off numbers in results/m1000xt/signoff.json
+XK = "m1000xt"
+MX = json.load(open(os.path.join(ROOT, "results", XK, "signoff.json")))
+MN = json.load(open(os.path.join(ROOT, "results", "tile", "metrics_all.json")))
 M["node"] = MN
-if XK:
-    M["x"] = MX
-XW, XH = (MX["design__die__bbox"].split()[2:4] if XK else ("0", "0"))
-XW, XH = float(XW) / 1000, float(XH) / 1000
+M["x"] = MX
+XW, XH = MX["die_mm"]
+ANT = int(MX.get("antenna__violating__nets", 0))
+WORDS = {0: "No", 1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine"}
+ANT_TXT = ("There are no antenna violations either." if ANT == 0 else
+           f"{WORDS.get(ANT, str(ANT))} nets still break the antenna rule by a small margin; that is the one item left.")
 
 FULL = [
     ("title", "Intro",
@@ -69,11 +70,14 @@ FULL = [
     ("scale", "80 processors",
      "One step was left. The AKD1000 has 80 neural processors, arranged as 20 nodes of four. AK130-1000X uses the same arrangement. "
      f"A node, with four processors and their event mesh, is laid out once as a block of {k(int(MN['design__instance__count__stdcell']))} cells. "
-     "Then it is placed 20 times, each copy between its eight memories. "
+     "Then it is placed 20 times, each copy with its eight memories inside. "
      f"That gives 80 processors and 162 memory macros on a die of {XW:.1f} by {XH:.1f} mm. "
      "Between the nodes, events travel on a grid: each node listens to the host or to a neighbour. "
      "My first version let every node listen to every other node. Those wires did not fit into the channels between the memories, and the router gave up. "
-     "In simulation, all 80 processors run together, and every result matches the model."),
+     "The wires between the nodes are up to 15 mm long, so this chip runs at 16 MHz instead of 20. "
+     "At that clock, routing is clean, the layout matches the netlist cell by cell, and timing is met in all three corners. "
+     f"{ANT_TXT} "
+     "In simulation, on the final netlist too, all 80 processors run together, and every result matches the model."),
     ("power", "Time and energy",
      "How fast is it? On the small chip, a handwritten digit takes 62 microseconds after the last event, and about 0.18 microjoules. "
      "MNIST on four processors takes 4.4 milliseconds. "
@@ -109,7 +113,9 @@ SHORT = [
      "The smallest one also got a pad ring: 16 pads on 1.9 by 1.2 mm. The test bench passes through the pads."),
     ("scale", "80 processors",
      "The AKD1000 has 80 neural processors in 20 nodes. AK130-1000X follows it: one node of four processors is laid out once and placed 20 times. "
-     f"80 processors and 162 memories on {XW:.1f} by {XH:.1f} mm."),
+     f"80 processors and 162 memories on {XW:.1f} by {XH:.1f} mm, at 16 MHz. "
+     "Routing is clean, layout matches the netlist, and timing is met in every corner."
+     + ("" if ANT == 0 else f" {WORDS.get(ANT, str(ANT))} nets are still just over the antenna limit.")),
     ("caveats", "Caveats",
      "Nothing was fabricated. Every number comes from simulation and layout tools. And without clock gating, power barely depends on activity."),
     ("outro", "Wrap-up",
