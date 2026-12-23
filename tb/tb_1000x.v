@@ -54,6 +54,7 @@ module tb_1000x;
     reg [31:0] exp [0:2*NIMG-1];
     reg [31:0] rd;
     integer i, n, img, vi, bad, hit, t, lim, link_events, frames1, frames2;
+    integer ph;     // +phase=1: broadcast only, +phase=2: chained pairs and event ports only (two parallel gate-level jobs); default both
     reg [63:0] cyc_sum;
 `ifndef GLS
     always @(posedge clk) if (dut.sv[1] && dut.sr[1] && !dut.sd[45]) link_events = link_events + 1;
@@ -133,6 +134,7 @@ module tb_1000x;
         $readmemh("build/m1500_exp.hex", exp);
         link_events = 0;
         if (!$value$plusargs("nimg=%d", lim)) lim = 3;
+        if (!$value$plusargs("phase=%d", ph)) ph = 0;
         #400 rst_n = 1; #400;
         rreg(8'h03);
         if (rd !== 32'hA1301080) begin $display("FAIL: ID %h", rd); $finish; end
@@ -158,7 +160,7 @@ module tb_1000x;
         wreg(8'h00, 32'hF);
         wait_idle;
         bad = 0; hit = 0; vi = 0; cyc_sum = 0;
-        for (img = 0; img < lim; img = img + 1) begin
+        for (img = 0; img < (ph == 2 ? 0 : lim); img = img + 1) begin
             frame;
             rreg(8'h05); cyc_sum = cyc_sum + {32'd0, rd};
             for (n = 0; n < NODES; n = n + 1) begin
@@ -174,6 +176,10 @@ module tb_1000x;
         rreg(8'h04); frames1 = rd;
         $display("broadcast: frames %0d  node results %0d  mismatches %0d  correct %0d  avg cycles after last event %0d",
                  frames1, lim * NODES, bad, hit, cyc_sum / lim);
+        if (ph == 1) begin
+            if (bad == 0 && frames1 == lim) $display("PASS"); else $display("FAIL");
+            $finish;
+        end
 
         // ---------------------------------------------------------------- phase 2: ten chained pairs
         for (n = 0; n < NODES; n = n + 2) begin
@@ -226,9 +232,9 @@ module tb_1000x;
 `ifdef GLS
         // link_events counts internal RTL signals and stays 0 at gate level; the chained results above already need
         // every event of the first node of a pair to reach the second
-        if (bad == 0 && frames1 == lim && frames2 == 2 * lim) $display("PASS"); else $display("FAIL");
+        if (bad == 0 && frames1 == (ph == 2 ? 0 : lim) && frames2 == frames1 + lim) $display("PASS"); else $display("FAIL");
 `else
-        if (bad == 0 && frames1 == lim && frames2 == 2 * lim && link_events != 0) $display("PASS"); else $display("FAIL");
+        if (bad == 0 && frames1 == (ph == 2 ? 0 : lim) && frames2 == frames1 + lim && link_events != 0) $display("PASS"); else $display("FAIL");
 `endif
         $finish;
     end

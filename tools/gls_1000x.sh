@@ -19,6 +19,6 @@ grep -m1 -E "reg .*mem *\[" $PDK/libs.ref/sky130_sram_macros/verilog/sky130_sram
 sed 's/parameter VERBOSE = 1/parameter VERBOSE = 0/' $PDK/libs.ref/sky130_sram_macros/verilog/sky130_sram_2kbyte_1rw1r_32x512_8.v > build/gls/sram.v
 time iverilog -g2012 -DGLS -DFUNCTIONAL -DUNIT_DELAY=#1 -I build -s tb_1000x -o build/gls/tb_1000x.vvp tb/tb_1000x.v build/gls/top.nl.v \
     build/gls/tile.nl.v build/gls/sram.v $PDK/libs.ref/sky130_fd_sc_hd/verilog/primitives.v $PDK/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v 2>&1 | grep -v warning | head -20
-time timeout ${GLS_TIMEOUT:-18000} vvp build/gls/tb_1000x.vvp +nimg=1 > build/gls/tb_1000x.log 2>&1 || echo "vvp ended with $?"
+time timeout ${GLS_TIMEOUT:-18000} vvp build/gls/tb_1000x.vvp +nimg=1 ${GLS_ARGS} > build/gls/tb_1000x.log 2>&1 || echo "vvp ended with $?"
 echo "same-word read/write warnings of the SRAM models: $(grep -c simultaneously build/gls/tb_1000x.log)"
 grep -v "WARNING\|readmemh\|^VCD" build/gls/tb_1000x.log | tail -8
