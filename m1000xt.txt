@@ -1,46 +1,46 @@
-Wed Dec 23 04:22:21 UTC 2026
+Wed Dec 23 04:22:31 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:00:39, memory = 13941.70 (MB).                            
-    Completing 90% with 235 violations.                                         
-    elapsed time = 00:00:39, memory = 13941.70 (MB).                            
-    Completing 100% with 235 violations.                                        
-    elapsed time = 00:00:39, memory = 13941.70 (MB).                            
-[INFO DRT-0199]   Number of violations = 235.                                   
-Viol/Layer        mcon   met1   met2   met3                                     
-Cut Spacing          1      0      0      0                                     
-Metal Spacing        0     10     26      6                                     
-Short                0    126     65      1                                     
-[INFO DRT-0267] cpu time = 00:00:54, elapsed time = 00:00:40, memory = 13941.70 
-(MB), peak = 14047.83 (MB)                                                      
-Total wire length = 21213332 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9589980 um.                                   
-Total wire length on LAYER met2 = 8501739 um.                                   
-Total wire length on LAYER met3 = 1578844 um.                                   
-Total wire length on LAYER met4 = 1483337 um.                                   
-Total wire length on LAYER met5 = 59429 um.                                     
-Total number of vias = 844560.                                                  
-Up-via summary (total 844560):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    407936                                                       
-           met1    372556                                                       
-           met2     44952                                                       
-           met3     18415                                                       
-           met4       701                                                       
--------------------------                                                       
-               844560                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 10th optimization iteration.                              
-    Completing 10% with 235 violations.                                         
-    elapsed time = 00:00:00, memory = 13941.70 (MB).                            
-    Completing 20% with 235 violations.                                         
-    elapsed time = 00:00:14, memory = 13941.70 (MB).                            
-    Completing 30% with 235 violations.                                         
-    elapsed time = 00:00:14, memory = 13941.70 (MB).                            
+                    'runs/ci/55-odb-cellfrequencytables/buffer_list             
+                    .txt'…                                                      
+sky130_fd_sc_hd__buf_1                                                          
+sky130_fd_sc_hd__buf_12                                                         
+sky130_fd_sc_hd__buf_16                                                         
+sky130_fd_sc_hd__buf_2                                                          
+sky130_fd_sc_hd__buf_4                                                          
+sky130_fd_sc_hd__buf_6                                                          
+sky130_fd_sc_hd__buf_8                                                          
+sky130_fd_sc_hd__bufbuf_16                                                      
+sky130_fd_sc_hd__bufbuf_8                                                       
+sky130_fd_sc_hd__clkbuf_1                                                       
+sky130_fd_sc_hd__clkbuf_16                                                      
+sky130_fd_sc_hd__clkbuf_2                                                       
+sky130_fd_sc_hd__clkbuf_4                                                       
+sky130_fd_sc_hd__clkbuf_8                                                       
+sky130_fd_sc_hd__clkdlybuf4s15_1                                                
+sky130_fd_sc_hd__clkdlybuf4s15_2                                                
+sky130_fd_sc_hd__clkdlybuf4s18_1                                                
+sky130_fd_sc_hd__clkdlybuf4s18_2                                                
+sky130_fd_sc_hd__clkdlybuf4s25_1                                                
+sky130_fd_sc_hd__clkdlybuf4s25_2                                                
+sky130_fd_sc_hd__clkdlybuf4s50_1                                                
+sky130_fd_sc_hd__clkdlybuf4s50_2                                                
+sky130_fd_sc_hd__dlygate4sd1_1                                                  
+sky130_fd_sc_hd__dlygate4sd2_1                                                  
+sky130_fd_sc_hd__dlygate4sd3_1                                                  
+sky130_fd_sc_hd__dlymetal6s2s_1                                                 
+sky130_fd_sc_hd__dlymetal6s4s_1                                                 
+sky130_fd_sc_hd__dlymetal6s6s_1                                                 
+sky130_fd_sc_hd__lpflow_clkbufkapwr_1                                           
+sky130_fd_sc_hd__lpflow_clkbufkapwr_16                                          
+sky130_fd_sc_hd__lpflow_clkbufkapwr_2                                           
+sky130_fd_sc_hd__lpflow_clkbufkapwr_4                                           
+sky130_fd_sc_hd__lpflow_clkbufkapwr_8                                           
+sky130_fd_sc_hd__probe_p_8                                                      
+sky130_fd_sc_hd__probec_p_8                                                     
+[04:21:56] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/55-odb-cellfrequencytables/odb-cellfre             
+                    quencytables.log'…                                          
