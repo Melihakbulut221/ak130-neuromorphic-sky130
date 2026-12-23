@@ -1,25 +1,9 @@
-Wed Dec 23 08:12:41 UTC 2026
+Wed Dec 23 08:16:02 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0028]   Complete met3.                                                
-[INFO DRT-0028]   Complete via3.                                                
-[INFO DRT-0028]   Complete met4.                                                
-[INFO DRT-0028]   Complete via4.                                                
-[INFO DRT-0028]   Complete met5.                                                
-  complete 100000 nets.                                                         
-[INFO DRT-0178] Init guide query.                                               
-[INFO DRT-0029]   Complete 100000 nets (guide).                                 
-[INFO DRT-0035]   Complete FR_MASTERSLICE (guide).                              
-[INFO DRT-0035]   Complete licon (guide).                                       
-[INFO DRT-0035]   Complete li1 (guide).                                         
-[INFO DRT-0035]   Complete mcon (guide).                                        
-[INFO DRT-0035]   Complete met1 (guide).                                        
-[INFO DRT-0035]   Complete via (guide).                                         
-[INFO DRT-0035]   Complete met2 (guide).                                        
-[INFO DRT-0035]   Complete via2 (guide).                                        
 [INFO DRT-0035]   Complete met3 (guide).                                        
 [INFO DRT-0035]   Complete via3 (guide).                                        
 [INFO DRT-0035]   Complete met4 (guide).                                        
@@ -44,3 +28,19 @@ warning.log
 [INFO DRT-0245] skipped writing guide updates to database.                      
 [INFO DRT-0185] Post process initialize RPin region query.                      
 [INFO DRT-0181] Start track assignment.                                         
+[INFO DRT-0184] Done with 435830 vertical wires in 43 frboxes and 291426        
+horizontal wires in 32 frboxes.                                                 
+[INFO DRT-0186] Done with 43882 vertical wires in 43 frboxes and 73008          
+horizontal wires in 32 frboxes.                                                 
+[INFO DRT-0182] Complete track assignment.                                      
+[INFO DRT-0267] cpu time = 00:03:22, elapsed time = 00:01:01, memory = 3946.91  
+(MB), peak = 4074.83 (MB)                                                       
+[INFO DRT-0187] Start routing data preparation.                                 
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 4477.47  
+(MB), peak = 4476.93 (MB)                                                       
+[INFO DRT-0194] Start detail routing.                                           
+[INFO DRT-0195] Start 0th optimization iteration.                               
+    Completing 10% with 678 violations.                                         
+    elapsed time = 00:00:20, memory = 4782.92 (MB).                             
+    Completing 20% with 8941 violations.                                        
+    elapsed time = 00:02:13, memory = 5031.02 (MB).                             
