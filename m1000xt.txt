@@ -1,46 +1,46 @@
-Wed Dec 23 11:29:58 UTC 2026
+Wed Dec 23 11:33:20 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[11:21:12] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[11:21:12] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
-[11:21:12] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
-[11:21:12] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
-[11:21:12] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
-[11:21:12] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
-                    Checker'…                                                   
-[11:21:12] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
-[11:21:12] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
-                    Tables'…                                                    
-[11:21:12] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
-                    Extraction'…                                                
-────────────────────── Static Timing Analysis (Post-PnR) ───────────────────────
-[11:21:12] VERBOSE  Running 'OpenROAD.STAPostPNR' at                step.py:1138
-                    'runs/ci/58-openroad-stapostpnr'…                           
-[11:21:12] INFO     Starting STA for the nom_tt_025C_1v80 timing openroad.py:749
-                    corner…                                                     
-[11:21:12] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/sta.log'…                                                 
-[11:24:46] INFO     Finished STA for the nom_tt_025C_1v80 timing openroad.py:764
-                    corner.                                                     
-[11:24:46] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_tt_025C_1v8             
-                    0/filter_unannotated.log'…                                  
-[11:25:19] INFO     Starting STA for the nom_ss_100C_1v60 timing openroad.py:749
-                    corner…                                                     
-[11:25:19] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/sta.log'…                                                 
-[11:28:40] INFO     Finished STA for the nom_ss_100C_1v60 timing openroad.py:764
-                    corner.                                                     
-[11:28:40] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ss_100C_1v6             
-                    0/filter_unannotated.log'…                                  
-[11:29:12] INFO     Starting STA for the nom_ff_n40C_1v95 timing openroad.py:749
-                    corner…                                                     
-[11:29:12] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/58-openroad-stapostpnr/nom_ff_n40C_1v9             
-                    5/sta.log'…                                                 
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1678254): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1678526): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1678798): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1679070): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1679342): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1679614): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1679886): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1680158): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1680430): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Error while reading cell "sky130_sram_2kbyte_1rw1r_32x512_8_row_cap_array" (byte
+position 1680702): Warning: cell "sky130_sram_2kbyte_1rw1r_32x512_8_contact_7"  
+placed on top of itself.  Ignoring the extra one.                               
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_cap_array".                      
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_col_cap_array_0".                    
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_dummy_array".                        
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_replica_column_0".                   
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_replica_column".                     
+Reading "sky130_sram_2kbyte_1rw1r_32x512_8_bitcell_array".                      
+    5000 uses                                                                   
+    10000 uses                                                                  
+    15000 uses                                                                  
