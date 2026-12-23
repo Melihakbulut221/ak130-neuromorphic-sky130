@@ -1,46 +1,46 @@
-Wed Dec 23 03:01:53 UTC 2026
+Wed Dec 23 03:02:18 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Cut Spacing          0     20      0      6      0      3      0      0      0  
-0                                                                               
-Metal Spacing        0      0   5654      0   2317      0    893      0     79  
-9                                                                               
-Min Hole             0      0      5      0      1      0      0      0      0  
-0                                                                               
-Recheck             17      0   2047      0    707      0    277      0    663  
-1                                                                               
-Short                0      1  56441     60  18034      4   2662     12    318  
-1                                                                               
-[INFO DRT-0267] cpu time = 00:40:54, elapsed time = 00:11:26, memory = 5102.23  
-(MB), peak = 5108.18 (MB)                                                       
-Total wire length = 20910355 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 8524518 um.                                   
-Total wire length on LAYER met2 = 9039737 um.                                   
-Total wire length on LAYER met3 = 2422216 um.                                   
-Total wire length on LAYER met4 = 843254 um.                                    
-Total wire length on LAYER met5 = 80629 um.                                     
-Total number of vias = 709966.                                                  
-Up-via summary (total 709966):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    271541                                                       
-           met1    351688                                                       
-           met2     63487                                                       
-           met3     18676                                                       
-           met4      4574                                                       
--------------------------                                                       
-               709966                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 1st optimization iteration.                               
-    Completing 10% with 89606 violations.                                       
-    elapsed time = 00:00:13, memory = 5102.27 (MB).                             
-    Completing 20% with 82133 violations.                                       
-    elapsed time = 00:02:43, memory = 5102.27 (MB).                             
-    Completing 30% with 81464 violations.                                       
-    elapsed time = 00:02:53, memory = 5102.27 (MB).                             
+                    net _00182_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold58152/A  openroad.py:314
+                    in net _00182_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12115_/X in openroad.py:314
+                    net _00182_.                                                
+[02:58:52] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
+                    This message will no longer print.                          
+[INFO GRT-0102] Start extra iteration 4/50                                      
+[INFO GRT-0102] Start extra iteration 5/50                                      
+[INFO GRT-0102] Start extra iteration 6/50                                      
+[INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
+[INFO GRT-0102] Start extra iteration 11/50                                     
+[INFO GRT-0102] Start extra iteration 12/50                                     
+[INFO GRT-0102] Start extra iteration 13/50                                     
+[INFO GRT-0102] Start extra iteration 14/50                                     
+[INFO GRT-0102] Start extra iteration 15/50                                     
+[INFO GRT-0102] Start extra iteration 16/50                                     
+[INFO GRT-0102] Start extra iteration 17/50                                     
+[INFO GRT-0102] Start extra iteration 18/50                                     
+[INFO GRT-0102] Start extra iteration 19/50                                     
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0102] Start extra iteration 23/50                                     
+[INFO GRT-0102] Start extra iteration 24/50                                     
+[INFO GRT-0102] Start extra iteration 25/50                                     
+[INFO GRT-0102] Start extra iteration 26/50                                     
+[INFO GRT-0102] Start extra iteration 27/50                                     
+[INFO GRT-0102] Start extra iteration 28/50                                     
+[INFO GRT-0102] Start extra iteration 29/50                                     
+[INFO GRT-0102] Start extra iteration 30/50                                     
+[INFO GRT-0102] Start extra iteration 31/50                                     
+[INFO GRT-0102] Start extra iteration 32/50                                     
+[INFO GRT-0102] Start extra iteration 33/50                                     
+[INFO GRT-0102] Start extra iteration 34/50                                     
+[INFO GRT-0102] Start extra iteration 35/50                                     
+[INFO GRT-0102] Start extra iteration 36/50                                     
