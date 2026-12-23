@@ -1,13 +1,9 @@
-Wed Dec 23 00:16:27 UTC 2026
+Wed Dec 23 00:19:49 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Viol/Layer        met1   met2                                                   
-Short                2      2                                                   
-[INFO DRT-0267] cpu time = 00:00:02, elapsed time = 00:00:00, memory = 5182.86  
-(MB), peak = 5378.25 (MB)                                                       
 Total wire length = 20904546 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
 Total wire length on LAYER met1 = 8421037 um.                                   
@@ -44,3 +40,7 @@ Up-via summary (total 743153):
     elapsed time = 00:08:23, memory = 5241.18 (MB).                             
     Completing 70% with 4 violations.                                           
     elapsed time = 00:09:40, memory = 5221.09 (MB).                             
+    Completing 80% with 4 violations.                                           
+    elapsed time = 00:11:35, memory = 5200.64 (MB).                             
+    Completing 90% with 4 violations.                                           
+    elapsed time = 00:12:39, memory = 5236.47 (MB).                             
