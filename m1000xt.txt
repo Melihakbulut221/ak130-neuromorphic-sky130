@@ -1,46 +1,46 @@
-Wed Dec 23 10:07:01 UTC 2026
+Wed Dec 23 10:10:22 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0199]   Number of violations = 38.                                    
-Viol/Layer        met1   met2                                                   
-Metal Spacing        4      2                                                   
-Short               26      6                                                   
-[INFO DRT-0267] cpu time = 00:00:23, elapsed time = 00:00:12, memory = 13896.38 
-(MB), peak = 13974.25 (MB)                                                      
-Total wire length = 21213443 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9589210 um.                                   
-Total wire length on LAYER met2 = 8501922 um.                                   
-Total wire length on LAYER met3 = 1579557 um.                                   
-Total wire length on LAYER met4 = 1483251 um.                                   
-Total wire length on LAYER met5 = 59500 um.                                     
-Total number of vias = 844669.                                                  
-Up-via summary (total 844669):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    407943                                                       
-           met1    372602                                                       
-           met2     44994                                                       
+            li1    407944                                                       
+           met1    372595                                                       
+           met2     45002                                                       
            met3     18427                                                       
            met4       703                                                       
 -------------------------                                                       
-               844669                                                           
+               844671                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 5th stubborn tiles iteration.                             
-    Completing 10% with 38 violations.                                          
-    elapsed time = 00:00:35, memory = 13986.80 (MB).                            
-    Completing 20% with 38 violations.                                          
-    elapsed time = 00:01:42, memory = 14123.41 (MB).                            
-    Completing 30% with 38 violations.                                          
-    elapsed time = 00:02:53, memory = 14311.55 (MB).                            
-    Completing 40% with 38 violations.                                          
-    elapsed time = 00:03:59, memory = 14335.23 (MB).                            
-    Completing 50% with 38 violations.                                          
-    elapsed time = 00:04:55, memory = 14817.61 (MB).                            
-    Completing 60% with 38 violations.                                          
-    elapsed time = 00:07:15, memory = 15024.94 (MB).                            
+[INFO DRT-0198] Complete detail routing.                                        
+Total wire length = 21213414 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9589114 um.                                   
+Total wire length on LAYER met2 = 8501862 um.                                   
+Total wire length on LAYER met3 = 1579647 um.                                   
+Total wire length on LAYER met4 = 1483289 um.                                   
+Total wire length on LAYER met5 = 59500 um.                                     
+Total number of vias = 844671.                                                  
+Up-via summary (total 844671):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    407944                                                       
+           met1    372595                                                       
+           met2     45002                                                       
+           met3     18427                                                       
+           met4       703                                                       
+-------------------------                                                       
+               844671                                                           
+                                                                                
+                                                                                
+[INFO DRT-0267] cpu time = 01:09:06, elapsed time = 00:18:33, memory = 15059.45 
+(MB), peak = 15170.17 (MB)                                                      
+                                                                                
+[INFO DRT-0180] Post processing.                                                
++ check_antennas                                                                
+[INFO ANT-0002] Found 5 net violations.                                         
+[INFO ANT-0001] Found 5 pin violations.                                         
+[INFO] Running antenna repair iteration 3…                                      
++ repair_antennas sky130_fd_sc_hd__diode_2 -ratio_margin 20 -allow_congestion   
