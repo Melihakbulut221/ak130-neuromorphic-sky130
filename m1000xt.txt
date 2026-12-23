@@ -1,21 +1,16 @@
-Wed Dec 23 02:38:10 UTC 2026
+Wed Dec 23 02:38:21 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[02:35:51] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
-                    Routing)'…                                                  
-[02:35:51] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
-[02:35:51] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[02:35:51] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
+[02:35:01] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
                     'runs/ci/44-openroad-repairantennas'…                       
 ─────────────────────────────── Diode Insertion ────────────────────────────────
-[02:35:51] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
+[02:35:01] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
                     'runs/ci/44-openroad-repairantennas/1-openroad-             
                     diodeinsertion'…                                            
-[02:35:51] VERBOSE  Logging subprocess to                           step.py:1338
+[02:35:01] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/44-openroad-repairantennas/1-openroad-             
                     diodeinsertion/openroad-diodeinsertion.log'…                
 Reading timing models for corner nom_tt_025C_1v80…                              
@@ -27,8 +22,7 @@ Reading timing library for the 'nom_tt_025C_1v80' corner at
 Reading timing library for the 'nom_tt_025C_1v80' corner at                     
 '/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
 Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/43-odb-heuristicdiodeinsertion/3-openroad-globalrout
-ing/ak130_1000x.odb'…                                                           
+'/work/flow/m1000xt/runs/ci/43-openroad-resizertimingpostgrt/ak130_1000x.odb'…  
 Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…        
 [INFO] Using clock clk…                                                         
 [INFO] Setting output delay to: 12.5                                            
@@ -40,7 +34,13 @@ Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…
 [INFO] Setting timing derate to: 5.0%                                           
 [INFO] No information on clock propagation in input SDC file-- propagating all  
 clocks.                                                                         
-+ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20      
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 40      
 -allow_congestion                                                               
-[INFO GRT-0012] Found 240 antenna violations.                                   
-[INFO GRT-0302] Inserted 213 jumpers for 206 nets.                              
+[INFO GRT-0012] Found 12285 antenna violations.                                 
+[INFO GRT-0302] Inserted 11118 jumpers for 10545 nets.                          
+[INFO GRT-0012] Found 2244 antenna violations.                                  
+[02:37:15] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 15234 diodes.                                          
+[INFO GRT-0012] Found 2314 antenna violations.                                  
+[INFO GRT-0302] Inserted 2076 jumpers for 1971 nets.                            
