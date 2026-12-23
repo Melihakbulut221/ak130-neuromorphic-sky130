@@ -1,46 +1,46 @@
-Wed Dec 23 04:15:38 UTC 2026
+Wed Dec 23 04:15:47 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0267] cpu time = 00:02:08, elapsed time = 00:00:52, memory = 13941.59 
-(MB), peak = 14047.83 (MB)                                                      
-Total wire length = 21213124 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9592129 um.                                   
-Total wire length on LAYER met2 = 8502503 um.                                   
-Total wire length on LAYER met3 = 1576701 um.                                   
-Total wire length on LAYER met4 = 1482370 um.                                   
-Total wire length on LAYER met5 = 59419 um.                                     
-Total number of vias = 843744.                                                  
-Up-via summary (total 843744):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    407950                                                       
-           met1    372212                                                       
-           met2     44616                                                       
-           met3     18267                                                       
-           met4       699                                                       
--------------------------                                                       
-               843744                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 3rd optimization iteration.                               
-    Completing 10% with 1494 violations.                                        
-    elapsed time = 00:00:00, memory = 13941.65 (MB).                            
-    Completing 20% with 1366 violations.                                        
-    elapsed time = 00:00:32, memory = 13941.65 (MB).                            
-    Completing 30% with 1364 violations.                                        
-    elapsed time = 00:00:32, memory = 13941.65 (MB).                            
-    Completing 40% with 1206 violations.                                        
-    elapsed time = 00:00:59, memory = 13941.65 (MB).                            
-    Completing 50% with 1198 violations.                                        
-    elapsed time = 00:00:59, memory = 13941.65 (MB).                            
-    Completing 60% with 1187 violations.                                        
-    elapsed time = 00:01:00, memory = 13941.65 (MB).                            
-    Completing 70% with 1033 violations.                                        
-    elapsed time = 00:01:25, memory = 13941.65 (MB).                            
-    Completing 80% with 1027 violations.                                        
-    elapsed time = 00:01:25, memory = 13941.65 (MB).                            
+[INFO] Using clock clk…                                                         
+[INFO] Setting output delay to: 12.5                                            
+[INFO] Setting input delay to: 12.5                                             
+[INFO] Setting load to: 0.033442                                                
+[INFO] Setting clock uncertainty to: 0.25                                       
+[INFO] Setting clock transition to:                                             
+0.1499999999999999944488848768742172978818416595458984375                       
+[INFO] Setting timing derate to: 5.0%                                           
+[INFO] No information on clock propagation in input SDC file-- propagating all  
+clocks.                                                                         
+sky130_fd_sc_hd__decap_3 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_1        
+[INFO DPL-0001] Placed 12151885 filler instances.                               
+Setting global connections for newly added cells…                               
+[INFO] Setting global connections...                                            
+.*u_sram.* matched with u_ram.u_sram0_32985                                     
+.*u_sram.* matched with u_ram.u_sram1_32986                                     
+.*u_sram.* matched with u_ram.u_sram0                                           
+.*u_sram.* matched with u_ram.u_sram1                                           
+.*u_tile matched with g_node\[0\].u_tile                                        
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 48607540 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
