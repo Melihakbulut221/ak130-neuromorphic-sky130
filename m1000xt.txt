@@ -1,30 +1,9 @@
-Wed Dec 23 00:57:36 UTC 2026
+Wed Dec 23 01:00:57 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 12.5                                            
-[INFO] Setting input delay to: 12.5                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO] No information on clock propagation in input SDC file-- propagating all  
-clocks.                                                                         
-sky130_fd_sc_hd__decap_3 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_1        
-[INFO DPL-0001] Placed 12151918 filler instances.                               
-Setting global connections for newly added cells…                               
-[INFO] Setting global connections...                                            
-.*u_sram.* matched with u_ram.u_sram0_32985                                     
-.*u_sram.* matched with u_ram.u_sram1_32986                                     
-.*u_sram.* matched with u_ram.u_sram0                                           
-.*u_sram.* matched with u_ram.u_sram1                                           
-.*u_tile matched with g_node\[0\].u_tile                                        
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
 .*u_tile matched with g_node\[12\].u_tile                                       
 .*u_tile matched with g_node\[13\].u_tile                                       
 .*u_tile matched with g_node\[14\].u_tile                                       
@@ -44,3 +23,24 @@ Setting global connections for newly added cells…
 .*u_tile matched with g_node\[9\].u_tile                                        
 [INFO ODB-0403] 48607672 connections made, 0 conflicts skipped.                 
 Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                    22 103769076.95                      
+  Fill cell                           12192448 44117761.18                      
+  Tap cell                             656483  821391.53                        
+  Antenna cell                          17414   43576.79                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            906   12410.65                        
+  Timing Repair Buffer                 100939  730501.86                        
+  Inverter                                139     568.04                        
+  Clock inverter                           98    1362.56                        
+  Sequential cell                        2299   49372.35                        
+  Multi-Input combinational cell         9286  101254.61                        
+  Total                               12980066 149647396.64                     
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/54-openroad-fillinsertion/ak130_1000x.odb'…         
+Writing netlist to                                                              
+'/work/flow/m1000xt/runs/ci/54-openroad-fillinsertion/ak130_1000x.nl.v'…        
+Writing powered netlist to                                                      
+'/work/flow/m1000xt/runs/ci/54-openroad-fillinsertion/ak130_1000x.pnl.v'…       
+Writing layout to                                                               
+'/work/flow/m1000xt/runs/ci/54-openroad-fillinsertion/ak130_1000x.def'…         
