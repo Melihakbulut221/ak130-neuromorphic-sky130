@@ -160,6 +160,11 @@ module tb_1000x;
         wreg(8'h00, 32'hF);
         wait_idle;
         bad = 0; hit = 0; vi = 0; cyc_sum = 0;
+        // phase 2 sends the images after the first lim: skip their events when phase 1 does not run
+        if (ph == 2) for (img = 0; img < lim; img = img + 1) begin
+            while (vec[vi][22] !== 1'b1) vi = vi + 1;
+            vi = vi + 1;
+        end
         for (img = 0; img < (ph == 2 ? 0 : lim); img = img + 1) begin
             frame;
             rreg(8'h05); cyc_sum = cyc_sum + {32'd0, rd};

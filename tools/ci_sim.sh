@@ -51,6 +51,8 @@ verilator --binary --timing -Wno-fatal -Wno-lint -Ibuild --top-module tb_1000x -
     tb/tb_1000x.v rtl/*.v flow/pico_chip/pads_bb.v build/picorv32.v > build/vl_1000x.log 2>&1 || (tail -40 build/vl_1000x.log; exit 1)
 build/vl_1000x/Vtb_1000x | tee build/sim_1000x.log
 grep -q '^PASS' build/sim_1000x.log
+# the gate-level run is split in two jobs (+phase=1 / +phase=2): each half must pass on its own too
+for ph in 1 2; do build/vl_1000x/Vtb_1000x +nimg=1 +phase=$ph | tee build/sim_1000x_p$ph.log; grep -q '^PASS' build/sim_1000x_p$ph.log; done
 
 echo "== 1500: temporal network (row-by-row MNIST)"
 (cd model && python3 train_seq.py ../build/seq 10 100) | grep -v "^ *\"\|^ *[\]\[{}]" | tail -30
