@@ -1,46 +1,46 @@
-Wed Dec 23 04:02:11 UTC 2026
+Wed Dec 23 04:02:54 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0018]   Complete 400000 insts.                                        
-[INFO DRT-0018]   Complete 500000 insts.                                        
-[INFO DRT-0018]   Complete 600000 insts.                                        
-[INFO DRT-0018]   Complete 700000 insts.                                        
-[INFO DRT-0018]   Complete 800000 insts.                                        
-[INFO DRT-0018]   Complete 900000 insts.                                        
-[INFO DRT-0024]   Complete FR_MASTERSLICE.                                      
-[INFO DRT-0024]   Complete licon.                                               
-[INFO DRT-0024]   Complete li1.                                                 
-[INFO DRT-0024]   Complete mcon.                                                
-[INFO DRT-0024]   Complete met1.                                                
-[INFO DRT-0024]   Complete via.                                                 
-[INFO DRT-0024]   Complete met2.                                                
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0076]   Complete 4000 pins.                                           
-[INFO DRT-0076]   Complete 5000 pins.                                           
-[INFO DRT-0076]   Complete 6000 pins.                                           
-[INFO DRT-0076]   Complete 7000 pins.                                           
-[INFO DRT-0078]   Complete 7220 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0079]   Complete 300 unique inst patterns.                            
-[INFO DRT-0079]   Complete 400 unique inst patterns.                            
-[INFO DRT-0081]   Complete 441 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
-[INFO DRT-0082]   Complete 30000 groups.                                        
-[INFO DRT-0082]   Complete 40000 groups.                                        
-[INFO DRT-0082]   Complete 50000 groups.                                        
-[INFO DRT-0082]   Complete 60000 groups.                                        
-[INFO DRT-0082]   Complete 70000 groups.                                        
+Total wire length = 21336083 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9865790 um.                                   
+Total wire length on LAYER met2 = 8560675 um.                                   
+Total wire length on LAYER met3 = 1392311 um.                                   
+Total wire length on LAYER met4 = 1468686 um.                                   
+Total wire length on LAYER met5 = 48620 um.                                     
+Total number of vias = 846866.                                                  
+Up-via summary (total 846866):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    407503                                                       
+           met1    378893                                                       
+           met2     41390                                                       
+           met3     18507                                                       
+           met4       573                                                       
+-------------------------                                                       
+               846866                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 13th stubborn tiles iteration.                            
+    Completing 10% with 7 violations.                                           
+    elapsed time = 00:00:10, memory = 5348.73 (MB).                             
+    Completing 20% with 7 violations.                                           
+    elapsed time = 00:00:24, memory = 5348.73 (MB).                             
+    Completing 30% with 7 violations.                                           
+    elapsed time = 00:00:37, memory = 5348.73 (MB).                             
+    Completing 40% with 7 violations.                                           
+    elapsed time = 00:01:06, memory = 5348.73 (MB).                             
+    Completing 50% with 7 violations.                                           
+    elapsed time = 00:01:24, memory = 5348.73 (MB).                             
+    Completing 60% with 7 violations.                                           
+    elapsed time = 00:01:31, memory = 5348.73 (MB).                             
+    Completing 70% with 7 violations.                                           
+    elapsed time = 00:01:38, memory = 5348.73 (MB).                             
+    Completing 80% with 7 violations.                                           
+    elapsed time = 00:01:54, memory = 5348.73 (MB).                             
+    Completing 90% with 7 violations.                                           
+    elapsed time = 00:02:17, memory = 5389.19 (MB).                             
