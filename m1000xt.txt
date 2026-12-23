@@ -1,46 +1,46 @@
-Wed Dec 23 03:01:41 UTC 2026
+Wed Dec 23 03:01:53 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[13]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[16]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[25]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[8]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[0]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr0[1]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_addr1[6]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[13]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[19]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[14]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_addr1[8]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[21]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[22]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram1_din0[20]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[21]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[22]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[27]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[18]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[20]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[28]                          
-.*u_tile matched with g_node\[0\].u_tile                                        
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
+Cut Spacing          0     20      0      6      0      3      0      0      0  
+0                                                                               
+Metal Spacing        0      0   5654      0   2317      0    893      0     79  
+9                                                                               
+Min Hole             0      0      5      0      1      0      0      0      0  
+0                                                                               
+Recheck             17      0   2047      0    707      0    277      0    663  
+1                                                                               
+Short                0      1  56441     60  18034      4   2662     12    318  
+1                                                                               
+[INFO DRT-0267] cpu time = 00:40:54, elapsed time = 00:11:26, memory = 5102.23  
+(MB), peak = 5108.18 (MB)                                                       
+Total wire length = 20910355 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 8524518 um.                                   
+Total wire length on LAYER met2 = 9039737 um.                                   
+Total wire length on LAYER met3 = 2422216 um.                                   
+Total wire length on LAYER met4 = 843254 um.                                    
+Total wire length on LAYER met5 = 80629 um.                                     
+Total number of vias = 709966.                                                  
+Up-via summary (total 709966):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    271541                                                       
+           met1    351688                                                       
+           met2     63487                                                       
+           met3     18676                                                       
+           met4      4574                                                       
+-------------------------                                                       
+               709966                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 89606 violations.                                       
+    elapsed time = 00:00:13, memory = 5102.27 (MB).                             
+    Completing 20% with 82133 violations.                                       
+    elapsed time = 00:02:43, memory = 5102.27 (MB).                             
+    Completing 30% with 81464 violations.                                       
+    elapsed time = 00:02:53, memory = 5102.27 (MB).                             
