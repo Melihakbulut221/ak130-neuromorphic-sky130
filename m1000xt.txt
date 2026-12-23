@@ -1,46 +1,46 @@
-Wed Dec 23 10:27:11 UTC 2026
+Wed Dec 23 10:30:32 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:03:07, memory = 14998.39 (MB).                            
-    Completing 90% with 36 violations.                                          
-    elapsed time = 00:03:47, memory = 14998.39 (MB).                            
-    Completing 100% with 36 violations.                                         
-    elapsed time = 00:04:05, memory = 14998.39 (MB).                            
-[INFO DRT-0199]   Number of violations = 43.                                    
-Viol/Layer        met1   met2                                                   
-Metal Spacing        0      2                                                   
-Recheck              6      1                                                   
-Short               15     19                                                   
-[INFO DRT-0267] cpu time = 00:15:23, elapsed time = 00:04:05, memory = 14998.45 
-(MB), peak = 15170.17 (MB)                                                      
-Total wire length = 21213424 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9589158 um.                                   
-Total wire length on LAYER met2 = 8501857 um.                                   
-Total wire length on LAYER met3 = 1579617 um.                                   
-Total wire length on LAYER met4 = 1483289 um.                                   
-Total wire length on LAYER met5 = 59500 um.                                     
-Total number of vias = 844669.                                                  
-Up-via summary (total 844669):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    407950                                                       
-           met1    372594                                                       
-           met2     44995                                                       
-           met3     18427                                                       
-           met4       703                                                       
--------------------------                                                       
-               844669                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 1st optimization iteration.                               
-    Completing 10% with 41 violations.                                          
-    elapsed time = 00:00:14, memory = 14998.48 (MB).                            
-    Completing 20% with 34 violations.                                          
-    elapsed time = 00:00:47, memory = 14998.48 (MB).                            
-    Completing 30% with 34 violations.                                          
-    elapsed time = 00:00:56, memory = 14998.48 (MB).                            
+[10:30:22] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[10:30:22] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[10:30:22] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[10:30:22] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[10:30:22] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[10:30:22] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+                    Checker'…                                                   
+[10:30:22] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+                    Checker'…                                                   
+[10:30:22] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+                    Checker'…                                                   
+[10:30:22] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+                    Checker'…                                                   
+[10:30:22] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[10:30:22] INFO     Saving views to                                 state.py:209
+                    '/work/flow/m1000xt/runs/ci/final'…                         
+[10:30:24] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 2:56:41
+
+[10:30:24] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[10:30:24] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
+                    repair antennas on net with diodes. (and 1                  
+                    similar warnings)                                           
+[10:30:24] WARNING  [OpenROAD.ResizerTimingPostGRT] [STA-1140]       flow.py:701
+                    /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
+                    12_8_TT_1p8V_25C.lib line 1, library                        
+                    sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
+                    b already exists. (and 3 similar warnings)                  
+[10:30:24] WARNING  [OpenROAD.ResizerTimingPostGRT] [GRT-0115]       flow.py:701
+                    Global routing finished with congestion. Check              
+                    the congestion regions in the DRC Viewer.                   
+[10:30:24] WARNING  [OpenROAD.ResizerTimingPostGRT] [EST-0026]       flow.py:701
+                    Missing route to pin fanout22585/A in net                   
+                    _00000_. (and 1000 similar warnings)                        
+[10:30:24] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+                    LEF58_ENCLOSURE with no CUTCLASS is not                     
+                    supported. Skipping for layer mcon (and 9                   
+                    similar warnings)                                           
