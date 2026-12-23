@@ -1,12 +1,9 @@
-Wed Dec 23 02:45:29 UTC 2026
+Wed Dec 23 02:46:02 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-met1.                                                                           
-[INFO] Setting signal max routing layer to: met5 and clock max routing layer to 
-met5.                                                                           
 + global_route -congestion_iterations 50 -verbose -allow_congestion             
 [INFO GRT-0020] Min routing layer: met1                                         
 [INFO GRT-0021] Max routing layer: met5                                         
@@ -44,3 +41,6 @@ met5       Horizontal    2268411       1178603          48.04%
 [INFO GRT-0102] Start extra iteration 5/50                                      
 [INFO GRT-0102] Start extra iteration 6/50                                      
 [INFO GRT-0102] Start extra iteration 7/50                                      
+[INFO GRT-0102] Start extra iteration 8/50                                      
+[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0102] Start extra iteration 10/50                                     
