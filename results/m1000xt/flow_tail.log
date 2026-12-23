@@ -225,12 +225,12 @@ $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
    Generating output for cell ak130_1000x                                       
 [INFO] GDS Write Complete                                                       
 ────────────────────────── GDSII Stream Out (KLayout) ──────────────────────────
-[05:21:26] VERBOSE  Running 'KLayout.StreamOut' at                  step.py:1138
+[05:23:13] VERBOSE  Running 'KLayout.StreamOut' at                  step.py:1138
                     'runs/ci/60-klayout-streamout'…                             
-[05:21:26] VERBOSE  Logging subprocess to                           step.py:1338
+[05:23:13] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/60-klayout-streamout/klayout-streamout             
                     .log'…                                                      
-Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=13032976,   
+Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=13033139,   
 cell=, file=ak130_1000x.def)                                                    
 [INFO] Clearing cells…                                                          
 [INFO] Merging GDS files…                                                       
@@ -241,60 +241,60 @@ cell=, file=ak130_1000x.def)
 '/work/flow/m1000xt/runs/ci/60-klayout-streamout/ak130_1000x.klayout.gds'…      
 [INFO] Done.                                                                    
 ────────────────────────── Render Image (w/ KLayout) ───────────────────────────
-[05:22:12] VERBOSE  Running 'KLayout.Render' at                     step.py:1138
+[05:24:10] VERBOSE  Running 'KLayout.Render' at                     step.py:1138
                     'runs/ci/61-klayout-render'…                                
-[05:22:12] VERBOSE  Logging subprocess to                           step.py:1338
+[05:24:10] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/61-klayout-render/klayout-render.log'…             
-[05:22:51] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[05:22:51] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+[05:25:07] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[05:25:07] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
                     Pins in The Generated Design LEF view'…                     
-[05:22:51] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[05:25:07] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
 ─────────────────── Magic vs. KLayout XOR Difference Checker ───────────────────
-[05:22:51] VERBOSE  Running 'Checker.XOR' at                        step.py:1138
+[05:25:07] VERBOSE  Running 'Checker.XOR' at                        step.py:1138
                     'runs/ci/62-checker-xor'…                                   
-[05:22:51] WARNING  The XOR differences metric was not found. Are checker.py:133
+[05:25:07] WARNING  The XOR differences metric was not found. Are checker.py:133
                     you sure the relevant step was run?                         
-[05:22:51] INFO     Skipping step 'DRC'…                       sequential.py:370
-[05:22:51] INFO     Skipping step 'Design Rule Check           sequential.py:370
+[05:25:07] INFO     Skipping step 'DRC'…                       sequential.py:370
+[05:25:07] INFO     Skipping step 'Design Rule Check           sequential.py:370
                     (KLayout)'…                                                 
 ────────────────────────── Magic Design Rule Checker ───────────────────────────
-[05:22:51] VERBOSE  Running 'Checker.MagicDRC' at                   step.py:1138
+[05:25:07] VERBOSE  Running 'Checker.MagicDRC' at                   step.py:1138
                     'runs/ci/63-checker-magicdrc'…                              
-[05:22:51] WARNING  The Magic DRC errors metric was not found.    checker.py:133
+[05:25:07] WARNING  The Magic DRC errors metric was not found.    checker.py:133
                     Are you sure the relevant step was run?                     
 ───────────────────────── KLayout Design Rule Checker ──────────────────────────
-[05:22:51] VERBOSE  Running 'Checker.KLayoutDRC' at                 step.py:1138
+[05:25:07] VERBOSE  Running 'Checker.KLayoutDRC' at                 step.py:1138
                     'runs/ci/64-checker-klayoutdrc'…                            
-[05:22:51] WARNING  The KLayout DRC errors metric was not found.  checker.py:133
+[05:25:07] WARNING  The KLayout DRC errors metric was not found.  checker.py:133
                     Are you sure the relevant step was run?                     
-[05:22:51] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[05:22:51] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[05:22:51] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[05:22:51] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[05:22:51] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+[05:25:07] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[05:25:07] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[05:25:07] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[05:25:07] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[05:25:07] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
                     to 'False'- the step will be skipped.                       
-[05:22:51] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[05:22:51] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+[05:25:07] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[05:25:07] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
                     Checker'…                                                   
-[05:22:51] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+[05:25:07] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
                     Checker'…                                                   
-[05:22:51] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+[05:25:07] INFO     Skipping step 'Max Slew Violations         sequential.py:370
                     Checker'…                                                   
-[05:22:51] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+[05:25:07] INFO     Skipping step 'Max Cap Violations          sequential.py:370
                     Checker'…                                                   
-[05:22:51] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[05:22:51] INFO     Saving views to                                 state.py:209
+[05:25:07] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[05:25:07] INFO     Saving views to                                 state.py:209
                     '/work/flow/m1000xt/runs/ci/final'…                         
-[05:23:47] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:26:40
+[05:26:14] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:31:48
 
-[05:23:47] WARNING  The following warnings were generated by the     flow.py:699
+[05:26:14] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[05:23:47] WARNING  [Checker.XOR] The XOR differences metric was not flow.py:701
+[05:26:14] WARNING  [Checker.XOR] The XOR differences metric was not flow.py:701
                     found. Are you sure the relevant step was run?              
-[05:23:47] WARNING  [Checker.MagicDRC] The Magic DRC errors metric   flow.py:701
+[05:26:14] WARNING  [Checker.MagicDRC] The Magic DRC errors metric   flow.py:701
                     was not found. Are you sure the relevant step               
                     was run?                                                    
-[05:23:47] WARNING  [Checker.KLayoutDRC] The KLayout DRC errors      flow.py:701
+[05:26:14] WARNING  [Checker.KLayoutDRC] The KLayout DRC errors      flow.py:701
                     metric was not found. Are you sure the relevant             
                     step was run?                                               
