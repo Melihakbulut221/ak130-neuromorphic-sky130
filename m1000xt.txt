@@ -1,46 +1,46 @@
-Wed Dec 23 00:33:15 UTC 2026
+Wed Dec 23 00:36:36 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Total wire length = 20904550 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 8421041 um.                                   
-Total wire length on LAYER met2 = 9008530 um.                                   
-Total wire length on LAYER met3 = 2512241 um.                                   
-Total wire length on LAYER met4 = 878586 um.                                    
-Total wire length on LAYER met5 = 84150 um.                                     
-Total number of vias = 743159.                                                  
-Up-via summary (total 743159):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    271016                                                       
-           met1    365301                                                       
+           met1    365300                                                       
            met2     79309                                                       
            met3     22934                                                       
            met4      4599                                                       
 -------------------------                                                       
-               743159                                                           
+               743158                                                           
                                                                                 
                                                                                 
-[INFO DRT-0195] Start 46th stubborn tiles iteration.                            
-    Completing 10% with 4 violations.                                           
-    elapsed time = 00:01:07, memory = 5216.15 (MB).                             
-    Completing 20% with 4 violations.                                           
-    elapsed time = 00:03:02, memory = 5254.72 (MB).                             
-    Completing 30% with 4 violations.                                           
-    elapsed time = 00:04:34, memory = 5254.95 (MB).                             
-    Completing 40% with 4 violations.                                           
-    elapsed time = 00:05:02, memory = 5200.47 (MB).                             
-    Completing 50% with 4 violations.                                           
-    elapsed time = 00:05:48, memory = 5200.47 (MB).                             
-    Completing 60% with 4 violations.                                           
-    elapsed time = 00:06:59, memory = 5257.65 (MB).                             
-    Completing 70% with 4 violations.                                           
-    elapsed time = 00:08:21, memory = 5256.30 (MB).                             
-    Completing 80% with 4 violations.                                           
-    elapsed time = 00:08:59, memory = 5182.86 (MB).                             
-    Completing 90% with 4 violations.                                           
-    elapsed time = 00:11:08, memory = 5288.06 (MB).                             
+[INFO DRT-0195] Start 47th guides tiles iteration.                              
+    Completing 50% with 3 violations.                                           
+    elapsed time = 00:00:01, memory = 5182.86 (MB).                             
+    Completing 100% with 3 violations.                                          
+    elapsed time = 00:00:01, memory = 5182.86 (MB).                             
+[INFO DRT-0199]   Number of violations = 3.                                     
+Viol/Layer        met1   met2                                                   
+Short                2      1                                                   
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 5182.86  
+(MB), peak = 5378.25 (MB)                                                       
+Total wire length = 20904551 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 8421040 um.                                   
+Total wire length on LAYER met2 = 9008532 um.                                   
+Total wire length on LAYER met3 = 2512241 um.                                   
+Total wire length on LAYER met4 = 878586 um.                                    
+Total wire length on LAYER met5 = 84150 um.                                     
+Total number of vias = 743158.                                                  
+Up-via summary (total 743158):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    271016                                                       
+           met1    365300                                                       
+           met2     79309                                                       
+           met3     22934                                                       
+           met4      4599                                                       
+-------------------------                                                       
+               743158                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 48th stubborn tiles iteration.                            
