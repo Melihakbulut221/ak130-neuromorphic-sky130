@@ -1,46 +1,46 @@
-Wed Dec 23 04:39:39 UTC 2026
+Wed Dec 23 04:41:39 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-┃ SCL                                             ┃ Count                      ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 13010701                   │
-└─────────────────────────────────────────────────┴────────────────────────────┘
-                             Buffers by Cell Master                             
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
-┃ Buffer                                                       ┃ Count         ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd__buf_1                                       │ 747           │
-│ sky130_fd_sc_hd__buf_12                                      │ 180           │
-│ sky130_fd_sc_hd__buf_2                                       │ 1152          │
-│ sky130_fd_sc_hd__buf_4                                       │ 6260          │
-│ sky130_fd_sc_hd__buf_6                                       │ 15808         │
-│ sky130_fd_sc_hd__buf_8                                       │ 223           │
-│ sky130_fd_sc_hd__clkbuf_1                                    │ 698           │
-│ sky130_fd_sc_hd__clkbuf_16                                   │ 91            │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 45864         │
-│ sky130_fd_sc_hd__clkbuf_4                                    │ 24754         │
-│ sky130_fd_sc_hd__clkbuf_8                                    │ 5888          │
-└──────────────────────────────────────────────────────────────┴───────────────┘
-───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[04:20:59] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
-                    'runs/ci/57-openroad-rcx'…                                  
-[04:20:59] INFO     Running RCX for corners matching nom_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[04:20:59] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-rcx/nom/rcx.log'…                      
-[04:28:12] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-[04:28:12] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
-                    /min/rcx.log)…                                              
-[04:28:12] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-rcx/min/rcx.log'…                      
-[04:35:21] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[04:35:21] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[04:35:21] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-rcx/max/rcx.log'…                      
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 48350728 connections made, 0 conflicts skipped.                 
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                    22 103769076.95                      
+  Fill cell                           12128212 43880364.75                      
+  Tap cell                             656483  821391.53                        
+  Antenna cell                         112338  281114.61                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            906   12410.65                        
+  Timing Repair Buffer                 100938  730360.47                        
+  Inverter                                139     570.55                        
+  Clock inverter                           98    1362.56                        
+  Sequential cell                        2299   49377.36                        
+  Multi-Input combinational cell         9286  101247.10                        
+  Total                               13010753 149647396.64                     
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/55-openroad-fillinsertion/ak130_1000x.odb'…         
+Writing netlist to                                                              
+'/work/flow/m1000xt/runs/ci/55-openroad-fillinsertion/ak130_1000x.nl.v'…        
+Writing powered netlist to                                                      
+'/work/flow/m1000xt/runs/ci/55-openroad-fillinsertion/ak130_1000x.pnl.v'…       
+Writing layout to                                                               
+'/work/flow/m1000xt/runs/ci/55-openroad-fillinsertion/ak130_1000x.def'…         
