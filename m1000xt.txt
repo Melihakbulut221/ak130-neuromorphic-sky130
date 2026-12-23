@@ -1,13 +1,9 @@
-Wed Dec 23 08:26:08 UTC 2026
+Wed Dec 23 08:29:29 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:07:49, memory = 5350.50 (MB).                             
-    Completing 80% with 28027 violations.                                       
-    elapsed time = 00:08:07, memory = 5288.79 (MB).                             
-    Completing 90% with 36321 violations.                                       
     elapsed time = 00:10:35, memory = 5404.32 (MB).                             
     Completing 100% with 37007 violations.                                      
     elapsed time = 00:11:01, memory = 5404.32 (MB).                             
@@ -44,3 +40,7 @@ Up-via summary (total 829636):
 [INFO DRT-0195] Start 1st optimization iteration.                               
     Completing 10% with 41819 violations.                                       
     elapsed time = 00:00:20, memory = 5404.41 (MB).                             
+    Completing 20% with 37390 violations.                                       
+    elapsed time = 00:02:48, memory = 5341.10 (MB).                             
+    Completing 30% with 37064 violations.                                       
+    elapsed time = 00:03:02, memory = 5341.10 (MB).                             
