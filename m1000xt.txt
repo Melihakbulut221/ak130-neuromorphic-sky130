@@ -1,46 +1,46 @@
-Wed Dec 23 04:22:48 UTC 2026
+Wed Dec 23 04:25:43 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-│ sky130_fd_sc_hd__or2                                     │ 676               │
-│ sky130_fd_sc_hd__or3                                     │ 333               │
-│ sky130_fd_sc_hd__or3b                                    │ 39                │
-│ sky130_fd_sc_hd__or4                                     │ 50                │
-│ sky130_fd_sc_hd__or4b                                    │ 18                │
-│ sky130_fd_sc_hd__or4bb                                   │ 8                 │
-│ sky130_fd_sc_hd__tapvpwrvgnd                             │ 656483            │
-│ sky130_fd_sc_hd__xnor2                                   │ 50                │
-│ sky130_fd_sc_hd__xor2                                    │ 38                │
-└──────────────────────────────────────────────────────────┴───────────────────┘
-                                  Cells by SCL                                  
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ SCL                                             ┃ Count                      ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 13010701                   │
-└─────────────────────────────────────────────────┴────────────────────────────┘
-                             Buffers by Cell Master                             
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
-┃ Buffer                                                       ┃ Count         ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd__buf_1                                       │ 747           │
-│ sky130_fd_sc_hd__buf_12                                      │ 180           │
-│ sky130_fd_sc_hd__buf_2                                       │ 1152          │
-│ sky130_fd_sc_hd__buf_4                                       │ 6260          │
-│ sky130_fd_sc_hd__buf_6                                       │ 15808         │
-│ sky130_fd_sc_hd__buf_8                                       │ 223           │
-│ sky130_fd_sc_hd__clkbuf_1                                    │ 698           │
-│ sky130_fd_sc_hd__clkbuf_16                                   │ 91            │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 45864         │
-│ sky130_fd_sc_hd__clkbuf_4                                    │ 24754         │
-│ sky130_fd_sc_hd__clkbuf_8                                    │ 5888          │
-└──────────────────────────────────────────────────────────────┴───────────────┘
-───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[04:20:59] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
-                    'runs/ci/57-openroad-rcx'…                                  
-[04:20:59] INFO     Running RCX for corners matching nom_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[04:20:59] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-rcx/nom/rcx.log'…                      
+    elapsed time = 00:00:17, memory = 13878.64 (MB).                            
+    Completing 80% with 100 violations.                                         
+    elapsed time = 00:00:17, memory = 13878.64 (MB).                            
+    Completing 90% with 100 violations.                                         
+    elapsed time = 00:00:45, memory = 13878.64 (MB).                            
+    Completing 100% with 100 violations.                                        
+    elapsed time = 00:00:45, memory = 13878.64 (MB).                            
+[INFO DRT-0199]   Number of violations = 100.                                   
+Viol/Layer        mcon   met1   met2                                            
+Cut Spacing          1      0      0                                            
+Metal Spacing        0     13     22                                            
+Short                0     39     25                                            
+[INFO DRT-0267] cpu time = 00:00:48, elapsed time = 00:00:45, memory = 13878.64 
+(MB), peak = 14047.83 (MB)                                                      
+Total wire length = 21213461 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9589987 um.                                   
+Total wire length on LAYER met2 = 8501790 um.                                   
+Total wire length on LAYER met3 = 1578873 um.                                   
+Total wire length on LAYER met4 = 1483380 um.                                   
+Total wire length on LAYER met5 = 59429 um.                                     
+Total number of vias = 844628.                                                  
+Up-via summary (total 844628):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    407934                                                       
+           met1    372586                                                       
+           met2     44973                                                       
+           met3     18434                                                       
+           met4       701                                                       
+-------------------------                                                       
+               844628                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 15th guides tiles iteration.                              
+    Completing 20% with 100 violations.                                         
+    elapsed time = 00:00:05, memory = 13878.65 (MB).                            
+    Completing 50% with 100 violations.                                         
+    elapsed time = 00:00:08, memory = 13878.65 (MB).                            
