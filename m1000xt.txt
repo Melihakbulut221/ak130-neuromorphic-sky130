@@ -1,46 +1,46 @@
-Wed Dec 23 05:19:57 UTC 2026
+Wed Dec 23 05:21:50 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_25".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_26".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_contact_27".                         
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_precharge_1".                        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_column_mux_0".                       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode2x4".          
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_hierarchical_predecode3x8".          
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_wordline_driver".                    
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pnand2_0".                           
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pdriver_0".                          
-Reading "sky130_fd_bd_sram__openram_dff".                                       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_2".                             
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_3".                             
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m2_w2_000_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m2_w1_260_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m5_w2_000_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m5_w2_000_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m15_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m15_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m42_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m42_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_4".                             
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m3_w2_000_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m3_w2_000_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m8_w2_000_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m8_w2_000_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m24_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m24_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m1_w0_740_sactive_dactive".     
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_15".                            
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pinv_16".                            
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m5_w1_680_sli_dli_da_p".        
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m14_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m14_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_pmos_m41_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_nmos_m41_w2_000_sli_dli_da_p".       
-Reading "sky130_sram_2kbyte_1rw1r_32x512_8_bitcell_array".                      
-    5000 uses                                                                   
-    10000 uses                                                                  
-    15000 uses                                                                  
+   Copying output for cell sky130_fd_sc_hd__and3b_4 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__nor3_4 from                         
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__a211o_4 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__a22o_4 from                         
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__nand4_4 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__and4_4 from                         
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__or4b_4 from                         
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__or4bb_1 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__o221a_4 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__and4b_4 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__a221oi_4 from                       
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__and4bb_4 from                       
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__nand4b_1 from                       
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__nand2_8 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__o32a_4 from                         
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Generating output for cell ak130_1000x                                       
+[INFO] GDS Write Complete                                                       
+────────────────────────── GDSII Stream Out (KLayout) ──────────────────────────
+[05:21:26] VERBOSE  Running 'KLayout.StreamOut' at                  step.py:1138
+                    'runs/ci/60-klayout-streamout'…                             
+[05:21:26] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/60-klayout-streamout/klayout-streamout             
+                    .log'…                                                      
+Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=13032976,   
+cell=, file=ak130_1000x.def)                                                    
