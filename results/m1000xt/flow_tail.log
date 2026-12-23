@@ -1,29 +1,30 @@
 [INFO DRT-0198] Complete detail routing.                                        
-Total wire length = 21305489 um.                                                
+Total wire length = 21336066 um.                                                
 Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 9848925 um.                                   
-Total wire length on LAYER met2 = 8554812 um.                                   
-Total wire length on LAYER met3 = 1387015 um.                                   
-Total wire length on LAYER met4 = 1466481 um.                                   
-Total wire length on LAYER met5 = 48253 um.                                     
-Total number of vias = 849105.                                                  
-Up-via summary (total 849105):                                                  
+Total wire length on LAYER met1 = 9865750 um.                                   
+Total wire length on LAYER met2 = 8560666 um.                                   
+Total wire length on LAYER met3 = 1392316 um.                                   
+Total wire length on LAYER met4 = 1468711 um.                                   
+Total wire length on LAYER met5 = 48620 um.                                     
+Total number of vias = 846855.                                                  
+Up-via summary (total 846855):                                                  
                                                                                 
 -------------------------                                                       
  FR_MASTERSLICE         0                                                       
-            li1    408147                                                       
-           met1    380138                                                       
-           met2     41748                                                       
-           met3     18513                                                       
-           met4       559                                                       
+            li1    407502                                                       
+           met1    378880                                                       
+           met2     41389                                                       
+           met3     18511                                                       
+           met4       573                                                       
 -------------------------                                                       
-               849105                                                           
+               846855                                                           
                                                                                 
                                                                                 
-[INFO DRT-0267] cpu time = 00:48:29, elapsed time = 00:18:53, memory = 13953.50 
-(MB), peak = 14079.45 (MB)                                                      
+[INFO DRT-0267] cpu time = 02:33:33, elapsed time = 00:47:51, memory = 5348.73  
+(MB), peak = 5486.28 (MB)                                                       
                                                                                 
 [INFO DRT-0180] Post processing.                                                
+[INFO] Skipping post-DRT antenna repair: DRT_ANTENNA_REPAIR_ITERS set to 0.     
 Setting global connections for newly added cells…                               
 [INFO] Setting global connections...                                            
 .*u_sram.* matched with u_ram.u_sram0_32985                                     
@@ -199,13 +200,13 @@ Setting global connections for newly added cells…
 .*u_tile matched with g_node\[7\].u_tile                                        
 .*u_tile matched with g_node\[8\].u_tile                                        
 .*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 2104 connections made, 0 conflicts skipped.                     
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                        
 Updating metrics…                                                               
 Cell type report:                       Count       Area                        
   Macro                                    22 103769076.95                      
   Fill cell                             40530  152133.41                        
   Tap cell                             656483  821391.53                        
-  Antenna cell                         112601  281772.74                        
+  Antenna cell                         112075  280456.48                        
   Buffer                                   32     120.12                        
   Clock buffer                            906   12410.65                        
   Timing Repair Buffer                 100727  729304.46                        
@@ -213,7 +214,7 @@ Cell type report:                       Count       Area
   Clock inverter                           98    1362.56                        
   Sequential cell                        2299   49377.36                        
   Multi-Input combinational cell         9286  101247.10                        
-  Total                                923123 105918767.42                      
+  Total                                922597 105917451.16                      
 Writing OpenROAD database to                                                    
 '/work/flow/m1000xt/runs/ci/47-openroad-detailedrouting/ak130_1000x.odb'…       
 Writing netlist to                                                              
@@ -224,77 +225,76 @@ Writing layout to
 '/work/flow/m1000xt/runs/ci/47-openroad-detailedrouting/ak130_1000x.def'…       
 Writing timing constraints to                                                   
 '/work/flow/m1000xt/runs/ci/47-openroad-detailedrouting/ak130_1000x.sdc'…       
-[04:02:36] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
-[04:02:36] INFO     Skipping step 'Check Antennas'…            sequential.py:370
-[04:02:36] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
-[04:02:36] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
-[04:02:36] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
-[04:02:36] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
-[04:02:36] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
+[04:03:28] INFO     Skipping step 'Remove Obstructions'…       sequential.py:370
+[04:03:28] INFO     Skipping step 'Check Antennas'…            sequential.py:370
+[04:03:28] INFO     Skipping step 'Routing DRC Checker'…       sequential.py:370
+[04:03:28] INFO     Skipping step 'Report Disconnected Pins'…  sequential.py:370
+[04:03:28] INFO     Skipping step 'Disconnected Pins Checker'… sequential.py:370
+[04:03:28] INFO     Skipping step 'Report Wire Length'…        sequential.py:370
+[04:03:28] INFO     Skipping step 'Wire Length Threshold       sequential.py:370
                     Checker'…                                                   
-[04:02:36] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
-[04:02:36] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
+[04:03:28] INFO     Skipping step 'Fill Insertion'…            sequential.py:370
+[04:03:28] INFO     Skipping step 'Generate Cell Frequency     sequential.py:370
                     Tables'…                                                    
-[04:02:36] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
+[04:03:28] INFO     Skipping step 'Parasitics (RC)             sequential.py:370
                     Extraction'…                                                
-[04:02:36] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
-[04:02:36] INFO     Gating variable for step                   sequential.py:362
+[04:03:28] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
+[04:03:28] INFO     Gating variable for step                   sequential.py:362
                     'OpenROAD.IRDropReport' set to 'False'-                     
                     the step will be skipped.                                   
-[04:02:36] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
-[04:02:36] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
-[04:02:36] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
+[04:03:28] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
+[04:03:28] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
+[04:03:28] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
                     (KLayout)'…                                                 
-[04:02:36] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
-[04:02:36] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[04:02:36] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+[04:03:28] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
+[04:03:28] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[04:03:28] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
                     Pins in The Generated Design LEF view'…                     
-[04:02:36] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
-[04:02:36] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
-[04:02:36] INFO     Skipping step 'DRC'…                       sequential.py:370
-[04:02:36] INFO     Skipping step 'Design Rule Check           sequential.py:370
+[04:03:28] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[04:03:28] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
+[04:03:28] INFO     Skipping step 'DRC'…                       sequential.py:370
+[04:03:28] INFO     Skipping step 'Design Rule Check           sequential.py:370
                     (KLayout)'…                                                 
-[04:02:36] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
-[04:02:36] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
-[04:02:36] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[04:02:36] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[04:02:36] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[04:02:36] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[04:02:36] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+[04:03:28] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[04:03:28] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[04:03:28] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[04:03:28] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[04:03:28] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[04:03:28] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[04:03:28] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
                     to 'False'- the step will be skipped.                       
-[04:02:36] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[04:02:36] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+[04:03:28] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[04:03:28] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
                     Checker'…                                                   
-[04:02:36] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+[04:03:28] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
                     Checker'…                                                   
-[04:02:36] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+[04:03:28] INFO     Skipping step 'Max Slew Violations         sequential.py:370
                     Checker'…                                                   
-[04:02:36] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+[04:03:28] INFO     Skipping step 'Max Cap Violations          sequential.py:370
                     Checker'…                                                   
-[04:02:36] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[04:02:36] INFO     Saving views to                                 state.py:209
+[04:03:28] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[04:03:28] INFO     Saving views to                                 state.py:209
                     '/work/flow/m1000xt/runs/ci/final'…                         
-[04:02:37] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 1:24:40
+[04:03:28] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 1:29:44
 
-[04:02:37] WARNING  The following warnings were generated by the     flow.py:699
+[04:03:28] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[04:02:37] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
-                    repair antennas on net with diodes. (and 1                  
-                    similar warnings)                                           
-[04:02:37] WARNING  [OpenROAD.ResizerTimingPostGRT] [STA-1140]       flow.py:701
+[04:03:28] WARNING  [OpenROAD.DiodeInsertion] [GRT-0243] Unable to   flow.py:701
+                    repair antennas on net with diodes.                         
+[04:03:28] WARNING  [OpenROAD.ResizerTimingPostGRT] [STA-1140]       flow.py:701
                     /work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x5            
                     12_8_TT_1p8V_25C.lib line 1, library                        
                     sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C_li            
                     b already exists. (and 3 similar warnings)                  
-[04:02:37] WARNING  [OpenROAD.ResizerTimingPostGRT] [GRT-0115]       flow.py:701
+[04:03:28] WARNING  [OpenROAD.ResizerTimingPostGRT] [GRT-0115]       flow.py:701
                     Global routing finished with congestion. Check              
                     the congestion regions in the DRC Viewer. (and 1            
                     similar warnings)                                           
-[04:02:37] WARNING  [OpenROAD.ResizerTimingPostGRT] [EST-0026]       flow.py:701
+[04:03:28] WARNING  [OpenROAD.ResizerTimingPostGRT] [EST-0026]       flow.py:701
                     Missing route to pin fanout22585/A in net                   
                     _00000_. (and 1000 similar warnings)                        
-[04:02:37] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
+[04:03:28] WARNING  [OpenROAD.DetailedRouting] [DRT-0349]            flow.py:701
                     LEF58_ENCLOSURE with no CUTCLASS is not                     
                     supported. Skipping for layer mcon (and 9                   
                     similar warnings)                                           
