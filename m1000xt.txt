@@ -1,46 +1,46 @@
-Wed Dec 23 04:46:15 UTC 2026
+Wed Dec 23 04:46:25 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[04:41:58] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
-[04:41:58] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
+[04:42:36] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
+[04:42:36] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
                     (KLayout)'…                                                 
-[04:41:58] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
-[04:41:58] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[04:41:58] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+[04:42:36] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
+[04:42:36] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[04:42:36] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
                     Pins in The Generated Design LEF view'…                     
-[04:41:58] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
-[04:41:58] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
-[04:41:58] INFO     Skipping step 'DRC'…                       sequential.py:370
-[04:41:58] INFO     Skipping step 'Design Rule Check           sequential.py:370
+[04:42:36] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[04:42:36] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
+[04:42:36] INFO     Skipping step 'DRC'…                       sequential.py:370
+[04:42:36] INFO     Skipping step 'Design Rule Check           sequential.py:370
                     (KLayout)'…                                                 
-[04:41:58] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
-[04:41:58] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
-[04:41:58] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[04:41:58] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[04:41:58] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[04:41:58] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[04:41:58] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+[04:42:36] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[04:42:36] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[04:42:36] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[04:42:36] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[04:42:36] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[04:42:36] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[04:42:36] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
                     to 'False'- the step will be skipped.                       
-[04:41:58] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[04:41:58] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+[04:42:36] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[04:42:36] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
                     Checker'…                                                   
-[04:41:58] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+[04:42:36] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
                     Checker'…                                                   
-[04:41:58] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+[04:42:36] INFO     Skipping step 'Max Slew Violations         sequential.py:370
                     Checker'…                                                   
-[04:41:58] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+[04:42:36] INFO     Skipping step 'Max Cap Violations          sequential.py:370
                     Checker'…                                                   
-[04:41:58] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[04:41:58] INFO     Saving views to                                 state.py:209
+[04:42:36] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[04:42:36] INFO     Saving views to                                 state.py:209
                     '/work/flow/m1000xt/runs/ci/final'…                         
-[04:42:40] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:34:45
+[04:43:19] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:35:24
 
-[04:42:40] WARNING  The following warnings were generated by the     flow.py:699
+[04:43:19] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[04:42:40] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+[04:43:19] WARNING  [Checker.WireLength] Threshold for               flow.py:701
                     Threshold-surpassing long wires is not set. The             
                     checker will be skipped.                                    
