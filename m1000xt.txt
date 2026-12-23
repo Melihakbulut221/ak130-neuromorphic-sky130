@@ -1,14 +1,9 @@
-Wed Dec 23 01:37:13 UTC 2026
+Wed Dec 23 01:40:34 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-LEF read, Line 169 (Message): Unknown keyword "ANTENNADIFFSIDEAREARATIO" in LEF 
-file; ignoring.                                                                 
-LEF read, Line 171 (Message): Unknown keyword "MAXIMUMDENSITY" in LEF file;     
-ignoring.                                                                       
-LEF read, Line 172 (Message): Unknown keyword "DENSITYCHECKWINDOW" in LEF file; 
 ignoring.                                                                       
 LEF read, Line 173 (Message): Unknown keyword "DENSITYCHECKSTEP" in LEF file;   
 ignoring.                                                                       
@@ -44,3 +39,8 @@ Reading DEF data from file
 This action cannot be undone.                                                   
   Processed 5 vias total.                                                       
   Processed 2 non-default rules total.                                          
+  Processed 12980066 subcell instances total.                                   
+  Processed 79 pins total.                                                      
+  Processed 2 special nets total.                                               
+  Processed 114833 nets total.                                                  
+DEF read: Processed 15573690 lines.                                             
