@@ -1,4 +1,4 @@
-Wed Dec 23 04:29:24 UTC 2026
+Wed Dec 23 04:29:32 UTC 2026
 final
 flow.log
 resolved.json
@@ -12,7 +12,7 @@ warning.log
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ SCL                                             ┃ Count                      ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 13010864                   │
+│ sky130_fd_sc_hd                                 │ 13010701                   │
 └─────────────────────────────────────────────────┴────────────────────────────┘
                              Buffers by Cell Master                             
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
@@ -31,16 +31,16 @@ warning.log
 │ sky130_fd_sc_hd__clkbuf_8                                    │ 5888          │
 └──────────────────────────────────────────────────────────────┴───────────────┘
 ───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[04:20:40] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+[04:20:59] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
                     'runs/ci/57-openroad-rcx'…                                  
-[04:20:40] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+[04:20:59] INFO     Running RCX for corners matching nom_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
                     /nom/rcx.log)…                                              
-[04:20:40] VERBOSE  Logging subprocess to                           step.py:1338
+[04:20:59] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-rcx/nom/rcx.log'…                      
-[04:27:42] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-[04:27:42] INFO     Running RCX for corners matching min_*      openroad.py:2147
+[04:28:12] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
+[04:28:12] INFO     Running RCX for corners matching min_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
                     /min/rcx.log)…                                              
-[04:27:42] VERBOSE  Logging subprocess to                           step.py:1338
+[04:28:12] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-rcx/min/rcx.log'…                      
