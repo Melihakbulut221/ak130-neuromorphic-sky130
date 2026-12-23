@@ -2526,3 +2526,6 @@ Cell 'ak_tile' has (5) input pin(s) without antenna gate information. They might
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
+The XOR differences metric was not found. Are you sure the relevant step was run?
+The Magic DRC errors metric was not found. Are you sure the relevant step was run?
+The KLayout DRC errors metric was not found. Are you sure the relevant step was run?
