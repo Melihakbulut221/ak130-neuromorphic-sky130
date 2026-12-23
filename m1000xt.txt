@@ -1,46 +1,46 @@
-Wed Dec 23 03:12:24 UTC 2026
+Wed Dec 23 03:12:55 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[INFO DRT-0024]   Complete via2.                                                
-[INFO DRT-0024]   Complete met3.                                                
-[INFO DRT-0024]   Complete via3.                                                
-[INFO DRT-0024]   Complete met4.                                                
-[INFO DRT-0024]   Complete via4.                                                
-[INFO DRT-0024]   Complete met5.                                                
-[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.                     
-[INFO DRT-0033] licon shape region query size = 0.                              
-[INFO DRT-0033] li1 shape region query size = 5824330.                          
-[INFO DRT-0033] mcon shape region query size = 0.                               
-[INFO DRT-0033] met1 shape region query size = 2081467.                         
-[INFO DRT-0033] via shape region query size = 936535.                           
-[INFO DRT-0033] met2 shape region query size = 566860.                          
-[INFO DRT-0033] via2 shape region query size = 749228.                          
-[INFO DRT-0033] met3 shape region query size = 563591.                          
-[INFO DRT-0033] via3 shape region query size = 749228.                          
-[INFO DRT-0033] met4 shape region query size = 213279.                          
-[INFO DRT-0033] via4 shape region query size = 19168.                           
-[INFO DRT-0033] met5 shape region query size = 20342.                           
-[INFO DRT-0165] Start pin access.                                               
-[INFO DRT-0076]   Complete 1000 pins.                                           
-[INFO DRT-0076]   Complete 2000 pins.                                           
-[INFO DRT-0076]   Complete 3000 pins.                                           
-[INFO DRT-0076]   Complete 4000 pins.                                           
-[INFO DRT-0076]   Complete 5000 pins.                                           
-[INFO DRT-0076]   Complete 6000 pins.                                           
-[INFO DRT-0076]   Complete 7000 pins.                                           
-[INFO DRT-0078]   Complete 7220 pins.                                           
-[INFO DRT-0079]   Complete 100 unique inst patterns.                            
-[INFO DRT-0079]   Complete 200 unique inst patterns.                            
-[INFO DRT-0079]   Complete 300 unique inst patterns.                            
-[INFO DRT-0079]   Complete 400 unique inst patterns.                            
-[INFO DRT-0081]   Complete 441 unique inst patterns.                            
-[INFO DRT-0082]   Complete 10000 groups.                                        
-[INFO DRT-0082]   Complete 20000 groups.                                        
-[INFO DRT-0082]   Complete 30000 groups.                                        
-[INFO DRT-0082]   Complete 40000 groups.                                        
-[INFO DRT-0082]   Complete 50000 groups.                                        
-[INFO DRT-0082]   Complete 60000 groups.                                        
-[INFO DRT-0082]   Complete 70000 groups.                                        
+    elapsed time = 00:06:32, memory = 5485.63 (MB).                             
+    Completing 100% with 32982 violations.                                      
+    elapsed time = 00:06:47, memory = 5485.63 (MB).                             
+[INFO DRT-0199]   Number of violations = 38182.                                 
+Viol/Layer         li1   mcon   met1    via   met2   met3   met4   met5         
+Cut Spacing          0      9      0      0      0      0      0      0         
+Metal Spacing        0      0   4383      0    996    186     62      5         
+Min Hole             0      0      6      0      0      0      0      0         
+Recheck             53      0   2692      0    858    259   1333      5         
+Short                0      2  23346      8   3540    211    228      0         
+[INFO DRT-0267] cpu time = 00:25:05, elapsed time = 00:06:50, memory = 5485.74  
+(MB), peak = 5485.42 (MB)                                                       
+Total wire length = 21369626 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9924584 um.                                   
+Total wire length on LAYER met2 = 8568539 um.                                   
+Total wire length on LAYER met3 = 1358468 um.                                   
+Total wire length on LAYER met4 = 1468404 um.                                   
+Total wire length on LAYER met5 = 49628 um.                                     
+Total number of vias = 836373.                                                  
+Up-via summary (total 836373):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    405572                                                       
+           met1    377404                                                       
+           met2     35205                                                       
+           met3     17544                                                       
+           met4       648                                                       
+-------------------------                                                       
+               836373                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 37893 violations.                                       
+    elapsed time = 00:00:13, memory = 5485.74 (MB).                             
+    Completing 20% with 33448 violations.                                       
+    elapsed time = 00:01:43, memory = 5485.74 (MB).                             
+    Completing 30% with 33202 violations.                                       
+    elapsed time = 00:01:52, memory = 5485.74 (MB).                             
