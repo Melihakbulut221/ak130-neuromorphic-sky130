@@ -1,4 +1,4 @@
-Wed Dec 23 04:26:10 UTC 2026
+Wed Dec 23 04:29:14 UTC 2026
 final
 flow.log
 resolved.json
@@ -18,29 +18,29 @@ warning.log
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ SCL                                             ┃ Count                      ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 13010701                   │
+│ sky130_fd_sc_hd                                 │ 12980113                   │
 └─────────────────────────────────────────────────┴────────────────────────────┘
                              Buffers by Cell Master                             
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
 ┃ Buffer                                                       ┃ Count         ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
 │ sky130_fd_sc_hd__buf_1                                       │ 747           │
-│ sky130_fd_sc_hd__buf_12                                      │ 180           │
-│ sky130_fd_sc_hd__buf_2                                       │ 1152          │
-│ sky130_fd_sc_hd__buf_4                                       │ 6260          │
-│ sky130_fd_sc_hd__buf_6                                       │ 15808         │
-│ sky130_fd_sc_hd__buf_8                                       │ 223           │
-│ sky130_fd_sc_hd__clkbuf_1                                    │ 698           │
-│ sky130_fd_sc_hd__clkbuf_16                                   │ 91            │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 45864         │
-│ sky130_fd_sc_hd__clkbuf_4                                    │ 24754         │
-│ sky130_fd_sc_hd__clkbuf_8                                    │ 5888          │
+│ sky130_fd_sc_hd__buf_12                                      │ 178           │
+│ sky130_fd_sc_hd__buf_2                                       │ 1163          │
+│ sky130_fd_sc_hd__buf_4                                       │ 6241          │
+│ sky130_fd_sc_hd__buf_6                                       │ 15824         │
+│ sky130_fd_sc_hd__buf_8                                       │ 222           │
+│ sky130_fd_sc_hd__clkbuf_1                                    │ 694           │
+│ sky130_fd_sc_hd__clkbuf_16                                   │ 95            │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 46053         │
+│ sky130_fd_sc_hd__clkbuf_4                                    │ 24773         │
+│ sky130_fd_sc_hd__clkbuf_8                                    │ 5887          │
 └──────────────────────────────────────────────────────────────┴───────────────┘
 ───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[04:20:59] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
-                    'runs/ci/57-openroad-rcx'…                                  
-[04:20:59] INFO     Running RCX for corners matching nom_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
+[04:24:06] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+                    'runs/ci/56-openroad-rcx'…                                  
+[04:24:06] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
                     /nom/rcx.log)…                                              
-[04:20:59] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/57-openroad-rcx/nom/rcx.log'…                      
+[04:24:06] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-openroad-rcx/nom/rcx.log'…                      
