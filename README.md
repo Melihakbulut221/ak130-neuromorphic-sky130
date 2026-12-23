@@ -71,6 +71,22 @@ LibreLane 3.0.17, sky130A, sky130_fd_sc_hd, OpenRAM SRAM makroları. Saat 20 MHz
 | Yavaş köşe eğim ihlali | 347 | 4415 | 8470 | 624 |
 <!-- results:end -->
 
+**AK130-1000X** ayrı bir akışla (`flow/tile` + `flow/m1000xt`, beş işe bölünmüş) serildi ve 16 MHz'de (62,5 ns) kapanır:
+
+| AK130-1000X (koşu 51274688248) | |
+|---|---|
+| Kalıp | 14,7 × 10,9 mm, 20 karo (her biri 4 işlemci + 8 SRAM, 88 322 hücre) + 2 SRAM |
+| Yönlendirme DRC | 0 |
+| LVS (KLayout, hücre düzeyi) | eşleşiyor |
+| Kurulum payı, yavaş / tipik / hızlı | +9,27 / +24,71 / +26,77 ns |
+| Tutma payı, yavaş / tipik / hızlı | +1,44 / +0,36 / +0,019 ns |
+| Anten ihlali (ağ) | 5 (sınırı az farkla aşar) |
+| Yavaş köşe eğim ihlali | 7882 |
+| Kapı düzeyi benzetim | geçti: yayın 20/20, zincirli çiftler 10/10, olay uçları (son netlist, `results/m1000xt/gls.log`) |
+
+Tam çip KLayout/Magic DRC'si 6 saatlik iş sınırı yüzünden akışta kapalıdır; karo kendi akışında temizdir. Ayrıntılar ve denenip
+bırakılan anten yolları: [docs/ak130_1000x_cip.md](docs/ak130_1000x_cip.md).
+
 Tablodaki "–", o sayının üretilmediğini gösterir. Yerleşim resimleri (hücreler bloğa göre renkli): `results/<çip>/layout.svg`.
 Kapı düzeyi benzetim ve etkinlik tabanlı güç: `results/<çip>/gls.log`. Türkçe rapor sayfası: [docs/rapor.html](docs/rapor.html).
 
@@ -107,6 +123,7 @@ Akida'nın olay tabanlı güç tasarrufuna yaklaşmak için saat kapılama ve bo
 | AK130-1500 | 130 nm | 4,80 mm² | ≈13,5 mW, 20 MHz | 4 işlemci, 8 SRAM makrosu |
 | AKD1000 (yayımlanan) | 28 nm | – | – | 80 işlemci, Cortex-M4, 300–400 MHz |
 | AK130-1000 | 130 nm | 6,48 mm² | ≈20 mW, 20 MHz | 4 işlemci, PicoRV32, çip üstü öğrenme |
+| AK130-1000X | 130 nm | 160 mm² (14,7 × 10,9 mm) | –, 16 MHz | 80 işlemci (20 karo × 4), 162 SRAM makrosu, PicoRV32 |
 
 Yayımlanan değerler üretici belgelerindendir (kaynaklar: [docs/arastirma.md](docs/arastirma.md)); AK130 değerleri akış raporlarındandır, silikon ölçümü değildir. Ölçek farkı büyük olduğu için bu bir başarım yarışı değil, boyut karşılaştırmasıdır.
 
@@ -123,7 +140,7 @@ Yayımlanan değerler üretici belgelerindendir (kaynaklar: [docs/arastirma.md](
 - **Yavaş köşe eğim ihlalleri:** tipik köşede onarılan ağların bir kısmı yavaş köşede eğim sınırını aşar; zamanlama payları yine de artıdır. Sayılar tabloda. Sınır 0,75 ns. 1500 ve 1000'de en kötüler `clk` ucu ve saat ağacının kök tamponunun girişidir (yavaş köşede 2,19 ns ve 2,49 ns): akış uçları varsayılan küçük bir standart hücrenin sürdüğünü varsayar ve saat ucundan köke giden uzun tel tamponsuzdur; pad halkası eklenince bu ağı pad sürer. Tam çipte en kötü sekiz değer (8,1 ns) pad'lerin dış (bağlantı teli) tarafındaki uçlardır; aynı varsayılan sürücü modelinin pad kapasitesini sürmesinden gelir, çip içi bir ağ değildir. `sdc` dalındaki deneme koşusu bunu doğrular: uçlara kart tarafı kısıtı verilince (`flow/pico_chip/chip.sdc`: 2 ns giriş kenarı, 5 pF çıkış yükü) 8,1 ns'lik değerler kaybolur, DRC/LVS/anten yine 0, tutma payı +0,09 ns kalır; pad çıkış gecikmesi hesaba girdiği için en kötü kurulum payı +6,80 ns'den +3,73 ns'ye iner. Çip içi eğim ihlali sayısı değişmez (yavaş köşede 639). Tablodaki sonuçlar varsayılan kısıtlarla alınmıştır. 1500 için `clkdrv` dalında saat ucuna güçlü sürücü varsayımıyla (`SYNTH_CLK_DRIVING_CELL` = clkbuf_16) yönlendirme öncesine kadar bir kısmi koşu yapıldı; ara zamanlama adımı yalnız tipik köşeyi çözdüğü için (0 eğim ihlali) yavaş köşedeki etkisi ölçülemedi, tam koşu gerekir.
 - **Güç:** OpenSTA kestirimidir; ölçüm değildir. SRAM makrolarının gücü kitaplık değeridir.
 - **Çip üstü öğrenme:** 1 bit ağırlıklı son katmanda sınıf başına 10–20 örnekle ~%75; aynı özniteliklerle en yakın merkez sınıflayıcısı %83 verir, yani sınır özniteliklerde ve 1 bit ağırlıktadır.
-- **Akida ile fark:** gerçek Akida çipleri 28 nm'de 80 işlemci düğümü taşır; burada 130 nm'de 1 ve 4 işlemci vardır. Yayımlanmamış ayrıntılar (veri yolu, olay ağı, öğrenme devresi) özgün tasarımdır, Akida'nınkiyle aynı olduğu iddia edilmez.
+- **Akida ile fark:** gerçek Akida çipleri 28 nm'de 80 işlemci düğümü taşır; burada 130 nm'de 1, 4 ve 80 işlemci vardır (80 işlemcili sürüm 160 mm²). Yayımlanmamış ayrıntılar (veri yolu, olay ağı, öğrenme devresi) özgün tasarımdır, Akida'nınkiyle aynı olduğu iddia edilmez.
 - Üretime gönderilmedi; silikon ölçümü yok.
 
 ## Depo düzeni

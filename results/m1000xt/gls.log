@@ -1,1 +1,14 @@
-no final netlist
+# AK130-1000X gate-level simulation on the signed-off netlist (sign-off run 51274688248), unit delay, nimg=1
+# phase 1 (broadcast): GitHub Actions run 51355769082
+same-word read/write warnings of the SRAM models: 0
+broadcast: frames 1  node results 20  mismatches 0  correct 20  avg cycles after last event 81084
+PASS
+tb/tb_1000x.v:181: $finish called at 6505120000 (1ps)
+
+# phase 2 (chained pairs + event ports): GitHub Actions run 51396890002
+same-word read/write warnings of the SRAM models: 0
+broadcast: frames 0  node results 20  mismatches 0  correct 0  avg cycles after last event 0
+event ports: host event and ei event both left through eo (four-phase handshakes)
+chained pairs: frames 1  pair results 10  mismatches (both phases) 0  correct 10  events node 0 -> node 1: 0
+PASS
+tb/tb_1000x.v:244: $finish called at 8289480000 (1ps)
