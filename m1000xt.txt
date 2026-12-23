@@ -1,46 +1,46 @@
-Wed Dec 23 04:09:20 UTC 2026
+Wed Dec 23 04:12:16 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[04:08:39] INFO     Check for critical disconnected pins clear.   checker.py:131
-────────────────────────────── Report Wire Length ──────────────────────────────
-[04:08:39] VERBOSE  Running 'Odb.ReportWireLength' at               step.py:1138
-                    'runs/ci/53-odb-reportwirelength'…                          
-[04:08:39] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/53-odb-reportwirelength/odb-reportwire             
-                    length.log'…                                                
-──────────────────────── Wire Length Threshold Checker ─────────────────────────
-[04:08:44] VERBOSE  Running 'Checker.WireLength' at                 step.py:1138
-                    'runs/ci/54-checker-wirelength'…                            
-[04:08:44] WARNING  Threshold for Threshold-surpassing long wires checker.py:108
-                    is not set. The checker will be skipped.                    
-──────────────────────────────── Fill Insertion ────────────────────────────────
-[04:08:44] VERBOSE  Running 'OpenROAD.FillInsertion' at             step.py:1138
-                    'runs/ci/55-openroad-fillinsertion'…                        
-[04:08:44] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/55-openroad-fillinsertion/openroad-fil             
-                    linsertion.log'…                                            
-Reading timing models for corner nom_tt_025C_1v80…                              
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/pdk/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs
-.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                    
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/sramlib/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib'…         
-Reading timing library for the 'nom_tt_025C_1v80' corner at                     
-'/work/flow/m1000xt/macro/ak_tile__nom_tt_025C_1v80.lib'…                       
-Reading OpenROAD database at                                                    
-'/work/flow/m1000xt/runs/ci/51-odb-reportdisconnectedpins/ak130_1000x.odb'…     
-Reading design constraints file at '/work/flow/m1000xt/ak130_1000x.sdc'…        
-[INFO] Using clock clk…                                                         
-[INFO] Setting output delay to: 12.5                                            
-[INFO] Setting input delay to: 12.5                                             
-[INFO] Setting load to: 0.033442                                                
-[INFO] Setting clock uncertainty to: 0.25                                       
-[INFO] Setting clock transition to:                                             
-0.1499999999999999944488848768742172978818416595458984375                       
-[INFO] Setting timing derate to: 5.0%                                           
-[INFO] No information on clock propagation in input SDC file-- propagating all  
-clocks.                                                                         
-sky130_fd_sc_hd__decap_3 sky130_fd_sc_hd__fill_2 sky130_fd_sc_hd__fill_1        
+[INFO DRT-0267] cpu time = 00:14:59, elapsed time = 00:04:17, memory = 13940.38 
+(MB), peak = 14006.34 (MB)                                                      
+Total wire length = 21214737 um.                                                
+Total wire length on LAYER li1 = 0 um.                                          
+Total wire length on LAYER met1 = 9592831 um.                                   
+Total wire length on LAYER met2 = 8503136 um.                                   
+Total wire length on LAYER met3 = 1576742 um.                                   
+Total wire length on LAYER met4 = 1482500 um.                                   
+Total wire length on LAYER met5 = 59526 um.                                     
+Total number of vias = 843962.                                                  
+Up-via summary (total 843962):                                                  
+                                                                                
+-------------------------                                                       
+ FR_MASTERSLICE         0                                                       
+            li1    407922                                                       
+           met1    372430                                                       
+           met2     44611                                                       
+           met3     18288                                                       
+           met4       711                                                       
+-------------------------                                                       
+               843962                                                           
+                                                                                
+                                                                                
+[INFO DRT-0195] Start 1st optimization iteration.                               
+    Completing 10% with 6854 violations.                                        
+    elapsed time = 00:00:12, memory = 13940.45 (MB).                            
+    Completing 20% with 5453 violations.                                        
+    elapsed time = 00:00:55, memory = 13940.80 (MB).                            
+    Completing 30% with 5365 violations.                                        
+    elapsed time = 00:01:03, memory = 13940.80 (MB).                            
+    Completing 40% with 4391 violations.                                        
+    elapsed time = 00:01:40, memory = 13940.80 (MB).                            
+    Completing 50% with 4252 violations.                                        
+    elapsed time = 00:01:50, memory = 13940.80 (MB).                            
+    Completing 60% with 4108 violations.                                        
+    elapsed time = 00:02:05, memory = 13949.58 (MB).                            
+    Completing 70% with 2980 violations.                                        
+    elapsed time = 00:02:42, memory = 13941.57 (MB).                            
+    Completing 80% with 2861 violations.                                        
+    elapsed time = 00:02:55, memory = 13941.57 (MB).                            
