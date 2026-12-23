@@ -1,46 +1,46 @@
-Wed Dec 23 02:28:15 UTC 2026
+Wed Dec 23 02:31:37 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-met5.                                                                           
-+ global_route -congestion_iterations 50 -verbose -allow_congestion             
-[INFO GRT-0020] Min routing layer: met1                                         
-[INFO GRT-0021] Max routing layer: met5                                         
-[INFO GRT-0022] Global adjustment: 30%                                          
-[INFO GRT-0023] Grid origin: (0, 0)                                             
-[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400    
-[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500    
-[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150    
-[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400    
-[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100    
-[INFO GRT-0003] Macros: 22                                                      
-[INFO GRT-0004] Blockages: 48742                                                
-[INFO GRT-0019] Found 793 clock nets.                                           
-[INFO GRT-0001] Minimum degree: 2                                               
-[INFO GRT-0002] Maximum degree: 14                                              
+[INFO GRT-0102] Start extra iteration 20/50                                     
+[INFO GRT-0102] Start extra iteration 21/50                                     
+[INFO GRT-0102] Start extra iteration 22/50                                     
+[INFO GRT-0197] Via related to pin nodes: 483941                                
+[INFO GRT-0198] Via related Steiner nodes: 4812                                 
+[INFO GRT-0199] Via filling finished.                                           
+[INFO GRT-0111] Final number of vias: 685430                                    
+[INFO GRT-0112] Final usage 3D: 5071410                                         
                                                                                 
-[INFO GRT-0053] Routing resources analysis:                                     
-          Routing      Original      Derated      Resource                      
-Layer     Direction    Resources     Resources    Reduction (%)                 
----------------------------------------------------------------                 
-li1        Vertical            0             0          0.00%                   
-met1       Horizontal   18979162      12720240          32.98%                  
-met2       Vertical     17073464      11352842          33.51%                  
-met3       Horizontal   11910974       8165520          31.45%                  
-met4       Vertical      8436467       5073275          39.86%                  
-met5       Horizontal    2268411       1178603          48.04%                  
----------------------------------------------------------------                 
+[INFO GRT-0096] Final congestion report:                                        
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total  
+Overflow                                                                        
+--------------------------------------------------------------------------------
+-------                                                                         
+li1                  0             0            0.00%             0 /  0 /  0   
+met1          12720240       1367328           10.75%             0 /  0 /  0   
+met2          11352842       1230063           10.83%             0 /  0 /  0   
+met3           8165520        208395            2.55%             0 /  0 /  0   
+met4           5073275        202078            3.98%             0 /  0 /  0   
+met5           1178603          7256            0.62%             0 /  0 /  0   
+--------------------------------------------------------------------------------
+-------                                                                         
+Total         38490480       3015120            7.83%             0 /  0 /  0   
                                                                                 
-[INFO GRT-0101] Running extra iterations to remove overflow.                    
-[INFO GRT-0102] Start extra iteration 1/50                                      
-[INFO GRT-0102] Start extra iteration 2/50                                      
-[INFO GRT-0102] Start extra iteration 3/50                                      
-[INFO GRT-0102] Start extra iteration 4/50                                      
-[INFO GRT-0102] Start extra iteration 5/50                                      
-[INFO GRT-0102] Start extra iteration 6/50                                      
-[INFO GRT-0102] Start extra iteration 7/50                                      
-[INFO GRT-0102] Start extra iteration 8/50                                      
-[INFO GRT-0102] Start extra iteration 9/50                                      
+[INFO GRT-0018] Total wirelength: 22492371 um                                   
+[INFO GRT-0014] Routed nets: 114537                                             
+[INFO GRT-0303] Global routing runtime = 00:04:38                               
++ repair_timing -verbose -setup -setup_margin 0.0 -max_buffer_percent 50.0      
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove      
+BufferMove CloneMove SplitLoadMove                                              
+[INFO RSZ-0098] No setup violations found                                       
++ repair_timing -verbose -hold -setup_margin 0.0 -hold_margin 0.6               
+-max_buffer_percent 50.0                                                        
+[INFO RSZ-0046] Found 106 endpoints with hold violations.                       
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   |   
+Endpoint                                                                        
+--------------------------------------------------------------------------------
+------                                                                          
+        0 |       0 |       0 |            0 |    +0.0% |  -0.250 |  -0.344 |   
+_19479_/D                                                                       
