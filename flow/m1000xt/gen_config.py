@@ -108,7 +108,7 @@ cfg = {
     # routing instead (heuristic insertion on nets longer than 150 um, as in the flat m1000x) and the routed design is
     # not sent round again.
     "RUN_HEURISTIC_DIODE_INSERTION": True, "HEURISTIC_ANTENNA_THRESHOLD": 150,
-    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 1, "DRT_ANTENNA_REPAIR_MARGIN": 20,
+    "GRT_ANTENNA_REPAIR_ITERS": 10, "GRT_ANTENNA_REPAIR_MARGIN": 20, "DRT_ANTENNA_REPAIR_ITERS": 3, "DRT_ANTENNA_REPAIR_MARGIN": 20,
     # run 48721279230 sat on 3 met2 violations from pass ~5 to pass 45 and hit the 6 h job limit; with no antenna rounds
     # one route of up to 50 passes fits
     "DRT_OPT_ITERS": 50,
