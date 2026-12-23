@@ -1,15 +1,9 @@
-Wed Dec 23 07:35:42 UTC 2026
+Wed Dec 23 07:39:04 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[07:33:40] INFO     Skipping step 'Repair Design (Post-Global  sequential.py:370
-                    Routing)'…                                                  
-[07:33:40] INFO     Skipping step 'Diodes on Ports'…           sequential.py:370
-[07:33:40] INFO     Skipping step 'Heuristic Diode Insertion'… sequential.py:370
-──────────────────────────────── Antenna Repair ────────────────────────────────
-[07:33:40] VERBOSE  Running 'OpenROAD.RepairAntennas' at            step.py:1138
                     'runs/ci/44-openroad-repairantennas'…                       
 ─────────────────────────────── Diode Insertion ────────────────────────────────
 [07:33:40] VERBOSE  Running 'OpenROAD.DiodeInsertion' at            step.py:1138
@@ -44,3 +38,9 @@ clocks.
 -allow_congestion                                                               
 [INFO GRT-0012] Found 240 antenna violations.                                   
 [INFO GRT-0302] Inserted 213 jumpers for 206 nets.                              
+[INFO GRT-0012] Found 57 antenna violations.                                    
+[07:37:12] WARNING  [GRT-0243] Unable to repair antennas on net  openroad.py:314
+                    with diodes.                                                
+[INFO GRT-0015] Inserted 68 diodes.                                             
+[INFO GRT-0012] Found 47 antenna violations.                                    
+[INFO GRT-0302] Inserted 48 jumpers for 47 nets.                                
