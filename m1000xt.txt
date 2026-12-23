@@ -1,46 +1,46 @@
-Wed Dec 23 10:45:32 UTC 2026
+Wed Dec 23 10:48:54 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[18]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[20]                          
-.*u_sram.* matched with ANTENNA_u_ram.u_sram0_din0[28]                          
-.*u_tile matched with g_node\[0\].u_tile                                        
-.*u_tile matched with g_node\[10\].u_tile                                       
-.*u_tile matched with g_node\[11\].u_tile                                       
-.*u_tile matched with g_node\[12\].u_tile                                       
-.*u_tile matched with g_node\[13\].u_tile                                       
-.*u_tile matched with g_node\[14\].u_tile                                       
-.*u_tile matched with g_node\[15\].u_tile                                       
-.*u_tile matched with g_node\[16\].u_tile                                       
-.*u_tile matched with g_node\[17\].u_tile                                       
-.*u_tile matched with g_node\[18\].u_tile                                       
-.*u_tile matched with g_node\[19\].u_tile                                       
-.*u_tile matched with g_node\[1\].u_tile                                        
-.*u_tile matched with g_node\[2\].u_tile                                        
-.*u_tile matched with g_node\[3\].u_tile                                        
-.*u_tile matched with g_node\[4\].u_tile                                        
-.*u_tile matched with g_node\[5\].u_tile                                        
-.*u_tile matched with g_node\[6\].u_tile                                        
-.*u_tile matched with g_node\[7\].u_tile                                        
-.*u_tile matched with g_node\[8\].u_tile                                        
-.*u_tile matched with g_node\[9\].u_tile                                        
-[INFO ODB-0403] 48350676 connections made, 0 conflicts skipped.                 
-Updating metrics…                                                               
-Cell type report:                       Count       Area                        
-  Macro                                    22 103769076.95                      
-  Fill cell                           12128199 43880312.20                      
-  Tap cell                             656483  821391.53                        
-  Antenna cell                         112359  281167.16                        
-  Buffer                                   32     120.12                        
-  Clock buffer                            906   12410.65                        
-  Timing Repair Buffer                 100938  730360.47                        
-  Inverter                                139     570.55                        
-  Clock inverter                           98    1362.56                        
-  Sequential cell                        2299   49377.36                        
-  Multi-Input combinational cell         9286  101247.10                        
-  Total                               13010761 149647396.64                     
-Writing OpenROAD database to                                                    
-'/work/flow/m1000xt/runs/ci/55-openroad-fillinsertion/ak130_1000x.odb'…         
+                    'runs/ci/56-odb-cellfrequencytables/buffer_list             
+                    .txt'…                                                      
+sky130_fd_sc_hd__buf_1                                                          
+sky130_fd_sc_hd__buf_12                                                         
+sky130_fd_sc_hd__buf_16                                                         
+sky130_fd_sc_hd__buf_2                                                          
+sky130_fd_sc_hd__buf_4                                                          
+sky130_fd_sc_hd__buf_6                                                          
+sky130_fd_sc_hd__buf_8                                                          
+sky130_fd_sc_hd__bufbuf_16                                                      
+sky130_fd_sc_hd__bufbuf_8                                                       
+sky130_fd_sc_hd__clkbuf_1                                                       
+sky130_fd_sc_hd__clkbuf_16                                                      
+sky130_fd_sc_hd__clkbuf_2                                                       
+sky130_fd_sc_hd__clkbuf_4                                                       
+sky130_fd_sc_hd__clkbuf_8                                                       
+sky130_fd_sc_hd__clkdlybuf4s15_1                                                
+sky130_fd_sc_hd__clkdlybuf4s15_2                                                
+sky130_fd_sc_hd__clkdlybuf4s18_1                                                
+sky130_fd_sc_hd__clkdlybuf4s18_2                                                
+sky130_fd_sc_hd__clkdlybuf4s25_1                                                
+sky130_fd_sc_hd__clkdlybuf4s25_2                                                
+sky130_fd_sc_hd__clkdlybuf4s50_1                                                
+sky130_fd_sc_hd__clkdlybuf4s50_2                                                
+sky130_fd_sc_hd__dlygate4sd1_1                                                  
+sky130_fd_sc_hd__dlygate4sd2_1                                                  
+sky130_fd_sc_hd__dlygate4sd3_1                                                  
+sky130_fd_sc_hd__dlymetal6s2s_1                                                 
+sky130_fd_sc_hd__dlymetal6s4s_1                                                 
+sky130_fd_sc_hd__dlymetal6s6s_1                                                 
+sky130_fd_sc_hd__lpflow_clkbufkapwr_1                                           
+sky130_fd_sc_hd__lpflow_clkbufkapwr_16                                          
+sky130_fd_sc_hd__lpflow_clkbufkapwr_2                                           
+sky130_fd_sc_hd__lpflow_clkbufkapwr_4                                           
+sky130_fd_sc_hd__lpflow_clkbufkapwr_8                                           
+sky130_fd_sc_hd__probe_p_8                                                      
+sky130_fd_sc_hd__probec_p_8                                                     
+[10:48:38] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/56-odb-cellfrequencytables/odb-cellfre             
+                    quencytables.log'…                                          
