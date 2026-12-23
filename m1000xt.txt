@@ -1,46 +1,46 @@
-Wed Dec 23 02:58:31 UTC 2026
+Wed Dec 23 02:58:56 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-    elapsed time = 00:11:23, memory = 5102.14 (MB).                             
-[INFO DRT-0199]   Number of violations = 90232.                                 
-Viol/Layer         li1   mcon   met1    via   met2   via2   met3   via3   met4  
-met5                                                                            
-Cut Spacing          0     20      0      6      0      3      0      0      0  
-0                                                                               
-Metal Spacing        0      0   5654      0   2317      0    893      0     79  
-9                                                                               
-Min Hole             0      0      5      0      1      0      0      0      0  
-0                                                                               
-Recheck             17      0   2047      0    707      0    277      0    663  
-1                                                                               
-Short                0      1  56441     60  18034      4   2662     12    318  
-1                                                                               
-[INFO DRT-0267] cpu time = 00:40:54, elapsed time = 00:11:26, memory = 5102.23  
-(MB), peak = 5108.18 (MB)                                                       
-Total wire length = 20910355 um.                                                
-Total wire length on LAYER li1 = 0 um.                                          
-Total wire length on LAYER met1 = 8524518 um.                                   
-Total wire length on LAYER met2 = 9039737 um.                                   
-Total wire length on LAYER met3 = 2422216 um.                                   
-Total wire length on LAYER met4 = 843254 um.                                    
-Total wire length on LAYER met5 = 80629 um.                                     
-Total number of vias = 709966.                                                  
-Up-via summary (total 709966):                                                  
-                                                                                
--------------------------                                                       
- FR_MASTERSLICE         0                                                       
-            li1    271541                                                       
-           met1    351688                                                       
-           met2     63487                                                       
-           met3     18676                                                       
-           met4      4574                                                       
--------------------------                                                       
-               709966                                                           
-                                                                                
-                                                                                
-[INFO DRT-0195] Start 1st optimization iteration.                               
-    Completing 10% with 89606 violations.                                       
-    elapsed time = 00:00:13, memory = 5102.27 (MB).                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12112_/X in openroad.py:314
+                    net _00179_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold75431/A  openroad.py:314
+                    in net _00179_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12112_/X in openroad.py:314
+                    net _00179_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold61240/A  openroad.py:314
+                    in net _00180_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12113_/X in openroad.py:314
+                    net _00180_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold61240/A  openroad.py:314
+                    in net _00180_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12113_/X in openroad.py:314
+                    net _00180_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold61240/A  openroad.py:314
+                    in net _00180_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12113_/X in openroad.py:314
+                    net _00180_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold58440/A  openroad.py:314
+                    in net _00181_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12114_/X in openroad.py:314
+                    net _00181_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold58440/A  openroad.py:314
+                    in net _00181_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12114_/X in openroad.py:314
+                    net _00181_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold58440/A  openroad.py:314
+                    in net _00181_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12114_/X in openroad.py:314
+                    net _00181_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold58152/A  openroad.py:314
+                    in net _00182_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12115_/X in openroad.py:314
+                    net _00182_.                                                
+[02:58:52] WARNING  [EST-0026] Missing route to pin hold58152/A  openroad.py:314
+                    in net _00182_.                                             
+[02:58:52] WARNING  [EST-0026] Missing route to pin _12115_/X in openroad.py:314
+                    net _00182_.                                                
+[02:58:52] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
+                    This message will no longer print.                          
