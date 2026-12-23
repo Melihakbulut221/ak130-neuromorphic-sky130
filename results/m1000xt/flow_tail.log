@@ -30,7 +30,7 @@
 │ sky130_fd_sc_hd__bufinv_16                                 │ 26              │
 │ sky130_fd_sc_hd__clkbuf_1                                  │ 698             │
 │ sky130_fd_sc_hd__clkbuf_16                                 │ 91              │
-│ sky130_fd_sc_hd__clkbuf_2                                  │ 45864           │
+│ sky130_fd_sc_hd__clkbuf_2                                  │ 46075           │
 │ sky130_fd_sc_hd__clkbuf_4                                  │ 24754           │
 │ sky130_fd_sc_hd__clkbuf_8                                  │ 5888            │
 │ sky130_fd_sc_hd__clkinv_1                                  │ 2               │
@@ -39,14 +39,14 @@
 │ sky130_fd_sc_hd__clkinv_4                                  │ 9               │
 │ sky130_fd_sc_hd__clkinvlp_4                                │ 11              │
 │ sky130_fd_sc_hd__conb_1                                    │ 3               │
-│ sky130_fd_sc_hd__decap_3                                   │ 11450524        │
+│ sky130_fd_sc_hd__decap_3                                   │ 11450048        │
 │ sky130_fd_sc_hd__dfstp_2                                   │ 1               │
 │ sky130_fd_sc_hd__dfstp_4                                   │ 1               │
 │ sky130_fd_sc_hd__dfxtp_2                                   │ 2112            │
 │ sky130_fd_sc_hd__dfxtp_4                                   │ 185             │
-│ sky130_fd_sc_hd__diode_2                                   │ 112075          │
-│ sky130_fd_sc_hd__fill_1                                    │ 635842          │
-│ sky130_fd_sc_hd__fill_2                                    │ 42290           │
+│ sky130_fd_sc_hd__diode_2                                   │ 112338          │
+│ sky130_fd_sc_hd__fill_1                                    │ 635848          │
+│ sky130_fd_sc_hd__fill_2                                    │ 42316           │
 │ sky130_fd_sc_hd__inv_1                                     │ 1               │
 │ sky130_fd_sc_hd__inv_2                                     │ 127             │
 │ sky130_fd_sc_hd__inv_4                                     │ 9               │
@@ -159,15 +159,15 @@
 │ sky130_fd_sc_hd__and4bb                                  │ 11                │
 │ sky130_fd_sc_hd__buf                                     │ 24370             │
 │ sky130_fd_sc_hd__bufinv                                  │ 26                │
-│ sky130_fd_sc_hd__clkbuf                                  │ 77295             │
+│ sky130_fd_sc_hd__clkbuf                                  │ 77506             │
 │ sky130_fd_sc_hd__clkinv                                  │ 50                │
 │ sky130_fd_sc_hd__clkinvlp                                │ 11                │
 │ sky130_fd_sc_hd__conb                                    │ 3                 │
-│ sky130_fd_sc_hd__decap                                   │ 11450524          │
+│ sky130_fd_sc_hd__decap                                   │ 11450048          │
 │ sky130_fd_sc_hd__dfstp                                   │ 2                 │
 │ sky130_fd_sc_hd__dfxtp                                   │ 2297              │
-│ sky130_fd_sc_hd__diode                                   │ 112075            │
-│ sky130_fd_sc_hd__fill                                    │ 678132            │
+│ sky130_fd_sc_hd__diode                                   │ 112338            │
+│ sky130_fd_sc_hd__fill                                    │ 678164            │
 │ sky130_fd_sc_hd__inv                                     │ 150               │
 │ sky130_fd_sc_hd__mux2                                    │ 1844              │
 │ sky130_fd_sc_hd__mux4                                    │ 551               │
@@ -214,7 +214,7 @@
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ SCL                                             ┃ Count                      ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 13010701                   │
+│ sky130_fd_sc_hd                                 │ 13010731                   │
 └─────────────────────────────────────────────────┴────────────────────────────┘
                              Buffers by Cell Master                             
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
@@ -228,73 +228,73 @@
 │ sky130_fd_sc_hd__buf_8                                       │ 223           │
 │ sky130_fd_sc_hd__clkbuf_1                                    │ 698           │
 │ sky130_fd_sc_hd__clkbuf_16                                   │ 91            │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 45864         │
+│ sky130_fd_sc_hd__clkbuf_2                                    │ 46075         │
 │ sky130_fd_sc_hd__clkbuf_4                                    │ 24754         │
 │ sky130_fd_sc_hd__clkbuf_8                                    │ 5888          │
 └──────────────────────────────────────────────────────────────┴───────────────┘
 ───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[04:20:59] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
+[04:44:15] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
                     'runs/ci/57-openroad-rcx'…                                  
-[04:20:59] INFO     Running RCX for corners matching nom_*      openroad.py:2147
+[04:44:15] INFO     Running RCX for corners matching nom_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
                     /nom/rcx.log)…                                              
-[04:20:59] VERBOSE  Logging subprocess to                           step.py:1338
+[04:44:15] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-rcx/nom/rcx.log'…                      
-[04:28:12] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-[04:28:12] INFO     Running RCX for corners matching min_*      openroad.py:2147
+[04:49:03] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
+[04:49:03] INFO     Running RCX for corners matching min_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
                     /min/rcx.log)…                                              
-[04:28:12] VERBOSE  Logging subprocess to                           step.py:1338
+[04:49:03] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-rcx/min/rcx.log'…                      
-[04:35:21] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[04:35:21] INFO     Running RCX for corners matching max_*      openroad.py:2147
+[04:53:49] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
+[04:53:49] INFO     Running RCX for corners matching max_*      openroad.py:2147
                     (/work/flow/m1000xt/runs/ci/57-openroad-rcx                 
                     /max/rcx.log)…                                              
-[04:35:21] VERBOSE  Logging subprocess to                           step.py:1338
+[04:53:49] VERBOSE  Logging subprocess to                           step.py:1338
                     'runs/ci/57-openroad-rcx/max/rcx.log'…                      
-[04:42:36] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
-[04:42:36] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
-[04:42:36] INFO     Gating variable for step                   sequential.py:362
+[04:58:28] INFO     Finished RCX for corners matching max_*.    openroad.py:2156
+[04:58:29] INFO     Skipping step 'STA (Post-PnR)'…            sequential.py:370
+[04:58:29] INFO     Gating variable for step                   sequential.py:362
                     'OpenROAD.IRDropReport' set to 'False'-                     
                     the step will be skipped.                                   
-[04:42:36] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
-[04:42:36] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
-[04:42:36] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
+[04:58:29] INFO     Skipping step 'IR Drop Report'…            sequential.py:370
+[04:58:29] INFO     Skipping step 'GDSII Stream Out (Magic)'…  sequential.py:370
+[04:58:29] INFO     Skipping step 'GDSII Stream Out            sequential.py:370
                     (KLayout)'…                                                 
-[04:42:36] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
-[04:42:36] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[04:42:36] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+[04:58:29] INFO     Skipping step 'Render Image (w/ KLayout)'… sequential.py:370
+[04:58:29] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[04:58:29] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
                     Pins in The Generated Design LEF view'…                     
-[04:42:36] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
-[04:42:36] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
-[04:42:36] INFO     Skipping step 'DRC'…                       sequential.py:370
-[04:42:36] INFO     Skipping step 'Design Rule Check           sequential.py:370
+[04:58:29] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[04:58:29] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
+[04:58:29] INFO     Skipping step 'DRC'…                       sequential.py:370
+[04:58:29] INFO     Skipping step 'Design Rule Check           sequential.py:370
                     (KLayout)'…                                                 
-[04:42:36] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
-[04:42:36] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
-[04:42:36] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[04:42:36] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[04:42:36] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[04:42:36] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[04:42:36] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+[04:58:29] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[04:58:29] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[04:58:29] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[04:58:29] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[04:58:29] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[04:58:29] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[04:58:29] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
                     to 'False'- the step will be skipped.                       
-[04:42:36] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[04:42:36] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+[04:58:29] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[04:58:29] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
                     Checker'…                                                   
-[04:42:36] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+[04:58:29] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
                     Checker'…                                                   
-[04:42:36] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+[04:58:29] INFO     Skipping step 'Max Slew Violations         sequential.py:370
                     Checker'…                                                   
-[04:42:36] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+[04:58:29] INFO     Skipping step 'Max Cap Violations          sequential.py:370
                     Checker'…                                                   
-[04:42:36] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[04:42:36] INFO     Saving views to                                 state.py:209
+[04:58:29] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[04:58:29] INFO     Saving views to                                 state.py:209
                     '/work/flow/m1000xt/runs/ci/final'…                         
-[04:43:19] INFO     Flow complete.                             sequential.py:413
-Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:35:24
+[04:59:22] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:25:55
 
-[04:43:19] WARNING  The following warnings were generated by the     flow.py:699
+[04:59:22] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[04:43:19] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+[04:59:22] WARNING  [Checker.WireLength] Threshold for               flow.py:701
                     Threshold-surpassing long wires is not set. The             
                     checker will be skipped.                                    

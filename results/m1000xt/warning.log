@@ -1619,6 +1619,12 @@ Cell 'ak_tile' has (5) input pin(s) without antenna gate information. They might
 [EST-0026] Missing route to pin _09691_/X in net _00013_.
 [EST-0026] Missing route to pin hold40640/A in net _00013_.
 [EST-0026] Missing route to pin _09691_/X in net _00013_.
+[EST-0026] Missing route to pin hold53557/A in net _00014_.
+[EST-0026] Missing route to pin _09687_/X in net _00014_.
+[EST-0026] Missing route to pin hold53557/A in net _00014_.
+[EST-0026] Missing route to pin _09687_/X in net _00014_.
+[EST-0026] Missing route to pin hold53557/A in net _00014_.
+[EST-0026] Missing route to pin _09687_/X in net _00014_.
 [EST-0026] Missing route to pin hold53202/A in net _00016_.
 [EST-0026] Missing route to pin _09671_/X in net _00016_.
 [EST-0026] Missing route to pin hold53202/A in net _00016_.
@@ -1703,11 +1709,11 @@ Cell 'ak_tile' has (5) input pin(s) without antenna gate information. They might
 [EST-0026] Missing route to pin _11535_/X in net _00032_.
 [EST-0026] Missing route to pin hold40801/A in net _00032_.
 [EST-0026] Missing route to pin _11535_/X in net _00032_.
-[EST-0026] Missing route to pin hold48150/A in net _00033_.
+[EST-0026] Missing route to pin hold101176/A in net _00033_.
 [EST-0026] Missing route to pin _09750_/X in net _00033_.
-[EST-0026] Missing route to pin hold48150/A in net _00033_.
+[EST-0026] Missing route to pin hold101176/A in net _00033_.
 [EST-0026] Missing route to pin _09750_/X in net _00033_.
-[EST-0026] Missing route to pin hold48150/A in net _00033_.
+[EST-0026] Missing route to pin hold101176/A in net _00033_.
 [EST-0026] Missing route to pin _09750_/X in net _00033_.
 [EST-0026] Missing route to pin hold53710/A in net _00034_.
 [EST-0026] Missing route to pin _09748_/X in net _00034_.
@@ -1721,11 +1727,11 @@ Cell 'ak_tile' has (5) input pin(s) without antenna gate information. They might
 [EST-0026] Missing route to pin _11303_/X in net _00036_.
 [EST-0026] Missing route to pin hold66987/A in net _00036_.
 [EST-0026] Missing route to pin _11303_/X in net _00036_.
-[EST-0026] Missing route to pin hold65258/A in net _00037_.
+[EST-0026] Missing route to pin hold101133/A in net _00037_.
 [EST-0026] Missing route to pin _11324_/X in net _00037_.
-[EST-0026] Missing route to pin hold65258/A in net _00037_.
+[EST-0026] Missing route to pin hold101133/A in net _00037_.
 [EST-0026] Missing route to pin _11324_/X in net _00037_.
-[EST-0026] Missing route to pin hold65258/A in net _00037_.
+[EST-0026] Missing route to pin hold101133/A in net _00037_.
 [EST-0026] Missing route to pin _11324_/X in net _00037_.
 [EST-0026] Missing route to pin hold66732/A in net _00038_.
 [EST-0026] Missing route to pin _11344_/X in net _00038_.
@@ -1853,11 +1859,11 @@ Cell 'ak_tile' has (5) input pin(s) without antenna gate information. They might
 [EST-0026] Missing route to pin _11867_/X in net _00058_.
 [EST-0026] Missing route to pin hold72316/A in net _00058_.
 [EST-0026] Missing route to pin _11867_/X in net _00058_.
-[EST-0026] Missing route to pin hold71167/A in net _00059_.
+[EST-0026] Missing route to pin hold101180/A in net _00059_.
 [EST-0026] Missing route to pin _11870_/X in net _00059_.
-[EST-0026] Missing route to pin hold71167/A in net _00059_.
+[EST-0026] Missing route to pin hold101180/A in net _00059_.
 [EST-0026] Missing route to pin _11870_/X in net _00059_.
-[EST-0026] Missing route to pin hold71167/A in net _00059_.
+[EST-0026] Missing route to pin hold101180/A in net _00059_.
 [EST-0026] Missing route to pin _11870_/X in net _00059_.
 [EST-0026] Missing route to pin hold50526/A in net _00060_.
 [EST-0026] Missing route to pin _11873_/X in net _00060_.
@@ -2511,14 +2517,7 @@ Cell 'ak_tile' has (5) input pin(s) without antenna gate information. They might
 [EST-0026] Missing route to pin _12114_/X in net _00181_.
 [EST-0026] Missing route to pin hold58440/A in net _00181_.
 [EST-0026] Missing route to pin _12114_/X in net _00181_.
-[EST-0026] Missing route to pin hold58440/A in net _00181_.
-[EST-0026] Missing route to pin _12114_/X in net _00181_.
-[EST-0026] Missing route to pin hold58152/A in net _00182_.
-[EST-0026] Missing route to pin _12115_/X in net _00182_.
-[EST-0026] Missing route to pin hold58152/A in net _00182_.
-[EST-0026] Missing route to pin _12115_/X in net _00182_.
 [EST-0026] message limit (1000) reached. This message will no longer print.
-[GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
@@ -2529,4 +2528,5 @@ Cell 'ak_tile' has (5) input pin(s) without antenna gate information. They might
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
 [DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[GRT-0243] Unable to repair antennas on net with diodes.
 Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
