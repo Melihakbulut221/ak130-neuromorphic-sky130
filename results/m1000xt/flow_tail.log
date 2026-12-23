@@ -190,6 +190,8 @@ $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__a21o_4 from                         
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
+   Copying output for cell sky130_fd_sc_hd__nor4b_1 from                        
+$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__and3b_4 from                        
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__nor3_4 from                         
@@ -212,11 +214,9 @@ $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__a221oi_4 from                       
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__nand3_4 from                        
-$PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__and4bb_4 from                       
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
-   Copying output for cell sky130_fd_sc_hd__nand4b_2 from                       
+   Copying output for cell sky130_fd_sc_hd__nand4b_1 from                       
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
    Copying output for cell sky130_fd_sc_hd__nand2_8 from                        
 $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds                       
@@ -225,12 +225,12 @@ $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
    Generating output for cell ak130_1000x                                       
 [INFO] GDS Write Complete                                                       
 ────────────────────────── GDSII Stream Out (KLayout) ──────────────────────────
-[05:24:41] VERBOSE  Running 'KLayout.StreamOut' at                  step.py:1138
-                    'runs/ci/59-klayout-streamout'…                             
-[05:24:41] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/59-klayout-streamout/klayout-streamout             
+[05:29:55] VERBOSE  Running 'KLayout.StreamOut' at                  step.py:1138
+                    'runs/ci/60-klayout-streamout'…                             
+[05:29:55] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/60-klayout-streamout/klayout-streamout             
                     .log'…                                                      
-Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=13002388,   
+Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=13033006,   
 cell=, file=ak130_1000x.def)                                                    
 [INFO] Clearing cells…                                                          
 [INFO] Merging GDS files…                                                       
@@ -238,63 +238,63 @@ cell=, file=ak130_1000x.def)
 [INFO] Checking for missing GDS…                                                
 [INFO] All LEF cells have matching GDS cells.                                   
 [INFO] Writing out GDS                                                          
-'/work/flow/m1000xt/runs/ci/59-klayout-streamout/ak130_1000x.klayout.gds'…      
+'/work/flow/m1000xt/runs/ci/60-klayout-streamout/ak130_1000x.klayout.gds'…      
 [INFO] Done.                                                                    
 ────────────────────────── Render Image (w/ KLayout) ───────────────────────────
-[05:25:37] VERBOSE  Running 'KLayout.Render' at                     step.py:1138
-                    'runs/ci/60-klayout-render'…                                
-[05:25:37] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/60-klayout-render/klayout-render.log'…             
-[05:26:26] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
-[05:26:26] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+[05:30:33] VERBOSE  Running 'KLayout.Render' at                     step.py:1138
+                    'runs/ci/61-klayout-render'…                                
+[05:30:33] VERBOSE  Logging subprocess to                           step.py:1338
+                    'runs/ci/61-klayout-render/klayout-render.log'…             
+[05:31:06] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[05:31:06] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
                     Pins in The Generated Design LEF view'…                     
-[05:26:26] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[05:31:06] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
 ─────────────────── Magic vs. KLayout XOR Difference Checker ───────────────────
-[05:26:26] VERBOSE  Running 'Checker.XOR' at                        step.py:1138
-                    'runs/ci/61-checker-xor'…                                   
-[05:26:26] WARNING  The XOR differences metric was not found. Are checker.py:133
+[05:31:06] VERBOSE  Running 'Checker.XOR' at                        step.py:1138
+                    'runs/ci/62-checker-xor'…                                   
+[05:31:06] WARNING  The XOR differences metric was not found. Are checker.py:133
                     you sure the relevant step was run?                         
-[05:26:26] INFO     Skipping step 'DRC'…                       sequential.py:370
-[05:26:26] INFO     Skipping step 'Design Rule Check           sequential.py:370
+[05:31:06] INFO     Skipping step 'DRC'…                       sequential.py:370
+[05:31:06] INFO     Skipping step 'Design Rule Check           sequential.py:370
                     (KLayout)'…                                                 
 ────────────────────────── Magic Design Rule Checker ───────────────────────────
-[05:26:26] VERBOSE  Running 'Checker.MagicDRC' at                   step.py:1138
-                    'runs/ci/62-checker-magicdrc'…                              
-[05:26:26] WARNING  The Magic DRC errors metric was not found.    checker.py:133
+[05:31:06] VERBOSE  Running 'Checker.MagicDRC' at                   step.py:1138
+                    'runs/ci/63-checker-magicdrc'…                              
+[05:31:06] WARNING  The Magic DRC errors metric was not found.    checker.py:133
                     Are you sure the relevant step was run?                     
 ───────────────────────── KLayout Design Rule Checker ──────────────────────────
-[05:26:26] VERBOSE  Running 'Checker.KLayoutDRC' at                 step.py:1138
-                    'runs/ci/63-checker-klayoutdrc'…                            
-[05:26:26] WARNING  The KLayout DRC errors metric was not found.  checker.py:133
+[05:31:06] VERBOSE  Running 'Checker.KLayoutDRC' at                 step.py:1138
+                    'runs/ci/64-checker-klayoutdrc'…                            
+[05:31:06] WARNING  The KLayout DRC errors metric was not found.  checker.py:133
                     Are you sure the relevant step was run?                     
-[05:26:26] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
-[05:26:26] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
-[05:26:26] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
-[05:26:26] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
-[05:26:26] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+[05:31:06] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[05:31:06] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[05:31:06] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[05:31:06] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[05:31:06] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
                     to 'False'- the step will be skipped.                       
-[05:26:26] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
-[05:26:26] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+[05:31:06] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[05:31:06] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
                     Checker'…                                                   
-[05:26:26] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+[05:31:06] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
                     Checker'…                                                   
-[05:26:26] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+[05:31:06] INFO     Skipping step 'Max Slew Violations         sequential.py:370
                     Checker'…                                                   
-[05:26:26] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+[05:31:06] INFO     Skipping step 'Max Cap Violations          sequential.py:370
                     Checker'…                                                   
-[05:26:26] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
-[05:26:26] INFO     Saving views to                                 state.py:209
+[05:31:06] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[05:31:06] INFO     Saving views to                                 state.py:209
                     '/work/flow/m1000xt/runs/ci/final'…                         
-[05:28:30] INFO     Flow complete.                             sequential.py:413
-Classic' - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━ 80/80 0:32:26
+[05:32:40] INFO     Flow complete.                             sequential.py:413
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:23:30
 
-[05:28:30] WARNING  The following warnings were generated by the     flow.py:699
+[05:32:40] WARNING  The following warnings were generated by the     flow.py:699
                     flow:                                                       
-[05:28:30] WARNING  [Checker.XOR] The XOR differences metric was not flow.py:701
+[05:32:40] WARNING  [Checker.XOR] The XOR differences metric was not flow.py:701
                     found. Are you sure the relevant step was run?              
-[05:28:30] WARNING  [Checker.MagicDRC] The Magic DRC errors metric   flow.py:701
+[05:32:40] WARNING  [Checker.MagicDRC] The Magic DRC errors metric   flow.py:701
                     was not found. Are you sure the relevant step               
                     was run?                                                    
-[05:28:30] WARNING  [Checker.KLayoutDRC] The KLayout DRC errors      flow.py:701
+[05:32:40] WARNING  [Checker.KLayoutDRC] The KLayout DRC errors      flow.py:701
                     metric was not found. Are you sure the relevant             
                     step was run?                                               
