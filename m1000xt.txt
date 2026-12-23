@@ -1,46 +1,46 @@
-Wed Dec 23 01:14:23 UTC 2026
+Wed Dec 23 01:17:45 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-┃ SCL                                             ┃ Count                      ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd                                 │ 12980044                   │
-└─────────────────────────────────────────────────┴────────────────────────────┘
-                             Buffers by Cell Master                             
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
-┃ Buffer                                                       ┃ Count         ┃
-┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
-│ sky130_fd_sc_hd__buf_1                                       │ 747           │
-│ sky130_fd_sc_hd__buf_12                                      │ 178           │
-│ sky130_fd_sc_hd__buf_2                                       │ 1163          │
-│ sky130_fd_sc_hd__buf_4                                       │ 6241          │
-│ sky130_fd_sc_hd__buf_6                                       │ 15824         │
-│ sky130_fd_sc_hd__buf_8                                       │ 222           │
-│ sky130_fd_sc_hd__clkbuf_1                                    │ 694           │
-│ sky130_fd_sc_hd__clkbuf_16                                   │ 95            │
-│ sky130_fd_sc_hd__clkbuf_2                                    │ 46053         │
-│ sky130_fd_sc_hd__clkbuf_4                                    │ 24773         │
-│ sky130_fd_sc_hd__clkbuf_8                                    │ 5887          │
-└──────────────────────────────────────────────────────────────┴───────────────┘
-───────────────── Parasitic Resistance/Capacitance Extraction ──────────────────
-[01:02:55] VERBOSE  Running 'OpenROAD.RCX' at                       step.py:1138
-                    'runs/ci/56-openroad-rcx'…                                  
-[01:02:55] INFO     Running RCX for corners matching nom_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
-                    /nom/rcx.log)…                                              
-[01:02:55] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-rcx/nom/rcx.log'…                      
-[01:07:20] INFO     Finished RCX for corners matching nom_*.    openroad.py:2156
-[01:07:20] INFO     Running RCX for corners matching min_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
-                    /min/rcx.log)…                                              
-[01:07:20] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-rcx/min/rcx.log'…                      
-[01:11:46] INFO     Finished RCX for corners matching min_*.    openroad.py:2156
-[01:11:46] INFO     Running RCX for corners matching max_*      openroad.py:2147
-                    (/work/flow/m1000xt/runs/ci/56-openroad-rcx                 
-                    /max/rcx.log)…                                              
-[01:11:47] VERBOSE  Logging subprocess to                           step.py:1338
-                    'runs/ci/56-openroad-rcx/max/rcx.log'…                      
+[01:16:12] INFO     Skipping step 'Write LEF (Magic)'…         sequential.py:370
+[01:16:12] INFO     Skipping step 'Check Antenna Properties of sequential.py:370
+                    Pins in The Generated Design LEF view'…                     
+[01:16:12] INFO     Skipping step 'KLayout vs. Magic XOR'…     sequential.py:370
+[01:16:12] INFO     Skipping step 'XOR Difference Checker'…    sequential.py:370
+[01:16:12] INFO     Skipping step 'DRC'…                       sequential.py:370
+[01:16:12] INFO     Skipping step 'Design Rule Check           sequential.py:370
+                    (KLayout)'…                                                 
+[01:16:12] INFO     Skipping step 'Magic DRC Checker'…         sequential.py:370
+[01:16:12] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:370
+[01:16:13] INFO     Skipping step 'SPICE Extraction'…          sequential.py:370
+[01:16:13] INFO     Skipping step 'Illegal Overlap Checker'…   sequential.py:370
+[01:16:13] INFO     Skipping step 'Netgen LVS'…                sequential.py:370
+[01:16:13] INFO     Skipping step 'LVS Error Checker'…         sequential.py:370
+[01:16:13] INFO     Gating variable for step 'Yosys.EQY' set   sequential.py:362
+                    to 'False'- the step will be skipped.                       
+[01:16:13] INFO     Skipping step 'Equivalence Check'…         sequential.py:370
+[01:16:13] INFO     Skipping step 'Setup Timing Violations     sequential.py:370
+                    Checker'…                                                   
+[01:16:13] INFO     Skipping step 'Hold Timing Violations      sequential.py:370
+                    Checker'…                                                   
+[01:16:13] INFO     Skipping step 'Max Slew Violations         sequential.py:370
+                    Checker'…                                                   
+[01:16:13] INFO     Skipping step 'Max Cap Violations          sequential.py:370
+                    Checker'…                                                   
+[01:16:13] INFO     Skipping step 'Report Manufacturability'…  sequential.py:370
+[01:16:13] INFO     Saving views to                                 state.py:209
+                    '/work/flow/m1000xt/runs/ci/final'…                         
+Classic' - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━ 80/80 0:24:22
+[01:17:05] WARNING  The following warnings were generated by the     flow.py:699
+                    flow:                                                       
+[01:17:05] WARNING  [Checker.WireLength] Threshold for               flow.py:701
+                    Threshold-surpassing long wires is not set. The             
+                    checker will be skipped.                                    
+[01:17:05] ERROR    The following error was encountered while    __main__.py:189
+                    running the flow:                                           
+                    One or more deferred errors were                            
+                    encountered:                                                
+                    3 Routing DRC errors found.                                 
+[01:17:05] ERROR    LibreLane will now quit.                     __main__.py:190
