@@ -1,46 +1,46 @@
-Wed Dec 23 07:59:14 UTC 2026
+Wed Dec 23 08:02:36 UTC 2026
 final
 flow.log
 resolved.json
 tmp
 warning.log
-[07:57:52] WARNING  [EST-0026] Missing route to pin _12112_/X in openroad.py:314
-                    net _00179_.                                                
-[07:57:52] WARNING  [EST-0026] Missing route to pin hold75431/A  openroad.py:314
-                    in net _00179_.                                             
-[07:57:52] WARNING  [EST-0026] Missing route to pin _12112_/X in openroad.py:314
-                    net _00179_.                                                
-[07:57:52] WARNING  [EST-0026] Missing route to pin hold61240/A  openroad.py:314
-                    in net _00180_.                                             
-[07:57:52] WARNING  [EST-0026] Missing route to pin _12113_/X in openroad.py:314
-                    net _00180_.                                                
-[07:57:52] WARNING  [EST-0026] Missing route to pin hold61240/A  openroad.py:314
-                    in net _00180_.                                             
-[07:57:52] WARNING  [EST-0026] Missing route to pin _12113_/X in openroad.py:314
-                    net _00180_.                                                
-[07:57:52] WARNING  [EST-0026] Missing route to pin hold61240/A  openroad.py:314
-                    in net _00180_.                                             
-[07:57:52] WARNING  [EST-0026] Missing route to pin _12113_/X in openroad.py:314
-                    net _00180_.                                                
-[07:57:52] WARNING  [EST-0026] Missing route to pin hold58440/A  openroad.py:314
-                    in net _00181_.                                             
-[07:57:52] WARNING  [EST-0026] Missing route to pin _12114_/X in openroad.py:314
-                    net _00181_.                                                
-[07:57:52] WARNING  [EST-0026] Missing route to pin hold58440/A  openroad.py:314
-                    in net _00181_.                                             
-[07:57:52] WARNING  [EST-0026] Missing route to pin _12114_/X in openroad.py:314
-                    net _00181_.                                                
-[07:57:52] WARNING  [EST-0026] message limit (1000) reached.     openroad.py:314
-                    This message will no longer print.                          
-[INFO GRT-0102] Start extra iteration 4/50                                      
-[INFO GRT-0102] Start extra iteration 5/50                                      
-[INFO GRT-0102] Start extra iteration 6/50                                      
-[INFO GRT-0102] Start extra iteration 7/50                                      
-[INFO GRT-0102] Start extra iteration 8/50                                      
-[INFO GRT-0102] Start extra iteration 9/50                                      
-[INFO GRT-0102] Start extra iteration 10/50                                     
-[INFO GRT-0102] Start extra iteration 11/50                                     
-[INFO GRT-0102] Start extra iteration 12/50                                     
-[INFO GRT-0102] Start extra iteration 13/50                                     
-[INFO GRT-0102] Start extra iteration 14/50                                     
-[INFO GRT-0102] Start extra iteration 15/50                                     
+.*u_tile matched with g_node\[10\].u_tile                                       
+.*u_tile matched with g_node\[11\].u_tile                                       
+.*u_tile matched with g_node\[12\].u_tile                                       
+.*u_tile matched with g_node\[13\].u_tile                                       
+.*u_tile matched with g_node\[14\].u_tile                                       
+.*u_tile matched with g_node\[15\].u_tile                                       
+.*u_tile matched with g_node\[16\].u_tile                                       
+.*u_tile matched with g_node\[17\].u_tile                                       
+.*u_tile matched with g_node\[18\].u_tile                                       
+.*u_tile matched with g_node\[19\].u_tile                                       
+.*u_tile matched with g_node\[1\].u_tile                                        
+.*u_tile matched with g_node\[2\].u_tile                                        
+.*u_tile matched with g_node\[3\].u_tile                                        
+.*u_tile matched with g_node\[4\].u_tile                                        
+.*u_tile matched with g_node\[5\].u_tile                                        
+.*u_tile matched with g_node\[6\].u_tile                                        
+.*u_tile matched with g_node\[7\].u_tile                                        
+.*u_tile matched with g_node\[8\].u_tile                                        
+.*u_tile matched with g_node\[9\].u_tile                                        
+[INFO ODB-0403] 988 connections made, 0 conflicts skipped.                      
+Updating metrics…                                                               
+Cell type report:                       Count       Area                        
+  Macro                                    22 103769076.95                      
+  Fill cell                             40530  152133.41                        
+  Tap cell                             656483  821391.53                        
+  Antenna cell                         112017  280311.34                        
+  Buffer                                   32     120.12                        
+  Clock buffer                            906   12410.65                        
+  Timing Repair Buffer                 100938  730360.47                        
+  Inverter                                139     570.55                        
+  Clock inverter                           98    1362.56                        
+  Sequential cell                        2299   49377.36                        
+  Multi-Input combinational cell         9286  101247.10                        
+  Total                                922750 105918362.03                      
+Writing OpenROAD database to                                                    
+'/work/flow/m1000xt/runs/ci/45-openroad-resizertimingpostgrt/ak130_1000x.odb'…  
+Writing netlist to                                                              
+'/work/flow/m1000xt/runs/ci/45-openroad-resizertimingpostgrt/ak130_1000x.nl.v'… 
+Writing powered netlist to                                                      
+'/work/flow/m1000xt/runs/ci/45-openroad-resizertimingpostgrt/ak130_1000x.pnl.v'…
