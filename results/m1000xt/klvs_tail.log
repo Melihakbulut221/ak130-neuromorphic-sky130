@@ -2,59 +2,59 @@ Flatten layout cell (no schematic): VIA_via5_6_1740_1600_1_1_1600_1600
 Flatten schematic circuit (no layout): SKY130_SRAM_1KBYTE_1RW1R_32X256_8
 Writing netlist: /lvs/ak130_1000x.ext.cir ..
 Writing LVS database: /lvs/ak130_1000x.lvsdb ..
-Total elapsed: 845.030s  Memory: 2889.00M
-2026-12-23 05:53:43 +0000: Extracting sky130_fd_pr__cap_vpp_03p9x03p9_m1m2_shieldl1_floatm3
-2026-12-23 05:53:43 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_l1m1m2_noshield
-2026-12-23 05:53:43 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_l1m1m2_noshield_o2subcell
-2026-12-23 05:53:43 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_l1m1m2_shieldpo_floatm3
-2026-12-23 05:53:43 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2m3_shieldl1
-2026-12-23 05:53:44 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2m3_shieldl1m5_floatm4
-2026-12-23 05:53:44 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2_noshield
-2026-12-23 05:53:44 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2_noshield_o2
-2026-12-23 05:53:44 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2_shieldl1
-2026-12-23 05:53:45 +0000: Extracting sky130_fd_pr__cap_vpp_05p9x05p9_m1m2m3m4_shieldl1_wafflecap
-2026-12-23 05:53:45 +0000: Extracting sky130_fd_pr__cap_vpp_06p8x06p1_l1m1m2m3_shieldpom4
-2026-12-23 05:53:45 +0000: Extracting sky130_fd_pr__cap_vpp_06p8x06p1_m1m2m3_shieldl1m4
-2026-12-23 05:53:45 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_l1m1m2_noshield
-2026-12-23 05:53:45 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_l1m1m2_noshield_o2subcell
-2026-12-23 05:53:46 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_l1m1m2_shieldpo_floatm3
-2026-12-23 05:53:46 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2m3_shieldl1
-2026-12-23 05:53:46 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2m3_shieldl1m5_floatm4
-2026-12-23 05:53:46 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2_noshield
-2026-12-23 05:53:47 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2_shieldl1
-2026-12-23 05:53:47 +0000: Extracting sky130_fd_pr__cap_vpp_11p3x11p3_m1m2m3m4_shieldl1_wafflecap
-2026-12-23 05:53:47 +0000: Extracting vpp cap sky130_fd_pr__cap_vpp_11p3x11p8_l1m1m2m3m4_shieldm5_nhv
-2026-12-23 05:53:47 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3m4_shieldm5
-2026-12-23 05:53:48 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3m4_shieldpom5
-2026-12-23 05:53:48 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3m4_shieldpom5_x
-2026-12-23 05:53:48 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3_shieldm4
-2026-12-23 05:53:48 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3_shieldpom4
-2026-12-23 05:53:48 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2_noshield
-2026-12-23 05:53:49 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2_shieldpom3
-2026-12-23 05:53:49 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3m4_shieldl1m5
-2026-12-23 05:53:49 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3m4_shieldm5
-2026-12-23 05:53:49 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3_shieldl1
-2026-12-23 05:53:50 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3_shieldl1m5_floatm4
-2026-12-23 05:53:50 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2_noshield
-2026-12-23 05:53:50 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2_shieldl1
-2026-12-23 05:53:50 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m4_noshield
-2026-12-23 05:53:51 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:51 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x23p1_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:51 +0000: Extracting sky130_fd_pr__cap_vpp_22p5x11p7_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:51 +0000: Extracting sky130_fd_pr__cap_vpp_22p5x23p1_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:51 +0000: Extracting sky130_fd_pr__cap_vpp_33p6x11p7_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:52 +0000: Extracting sky130_fd_pr__cap_vpp_33p6x23p1_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:52 +0000: Extracting sky130_fd_pr__cap_vpp_44p7x11p7_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:52 +0000: Extracting sky130_fd_pr__cap_vpp_44p7x23p1_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:52 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x11p7_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:53 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x11p7_pol1m1m2m3m4m5_noshield_m5pullin
-2026-12-23 05:53:53 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x23p1_pol1m1m2m3m4m5_noshield
-2026-12-23 05:53:53 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x23p1_pol1m1m2m3m4m5_noshield_m5pullin
-2026-12-23 05:53:53 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x23p1_pol1m1m2m3m4m5_noshield_test
-2026-12-23 05:53:53 +0000: Starting SONOS EXTRACTION
-2026-12-23 05:53:53 +0000: Extracting Build space flash special SONOSFET star
-2026-12-23 05:53:54 +0000: Starting SKY130 LVS comparison section
-2026-12-23 05:55:50 +0000: LVS Total Run time 805.420987 seconds
-2026-12-23 05:56:04 +0000: ==========================================
-2026-12-23 05:56:04 +0000: INFO : Congratulations! Netlists match.
-2026-12-23 05:56:04 +0000: ==========================================
+Total elapsed: 793.760s  Memory: 2891.00M
+2026-12-23 05:54:55 +0000: Extracting sky130_fd_pr__cap_vpp_03p9x03p9_m1m2_shieldl1_floatm3
+2026-12-23 05:54:56 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_l1m1m2_noshield
+2026-12-23 05:54:56 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_l1m1m2_noshield_o2subcell
+2026-12-23 05:54:56 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_l1m1m2_shieldpo_floatm3
+2026-12-23 05:54:56 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2m3_shieldl1
+2026-12-23 05:54:56 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2m3_shieldl1m5_floatm4
+2026-12-23 05:54:57 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2_noshield
+2026-12-23 05:54:57 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2_noshield_o2
+2026-12-23 05:54:57 +0000: Extracting sky130_fd_pr__cap_vpp_04p4x04p6_m1m2_shieldl1
+2026-12-23 05:54:57 +0000: Extracting sky130_fd_pr__cap_vpp_05p9x05p9_m1m2m3m4_shieldl1_wafflecap
+2026-12-23 05:54:57 +0000: Extracting sky130_fd_pr__cap_vpp_06p8x06p1_l1m1m2m3_shieldpom4
+2026-12-23 05:54:58 +0000: Extracting sky130_fd_pr__cap_vpp_06p8x06p1_m1m2m3_shieldl1m4
+2026-12-23 05:54:58 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_l1m1m2_noshield
+2026-12-23 05:54:58 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_l1m1m2_noshield_o2subcell
+2026-12-23 05:54:58 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_l1m1m2_shieldpo_floatm3
+2026-12-23 05:54:58 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2m3_shieldl1
+2026-12-23 05:54:59 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2m3_shieldl1m5_floatm4
+2026-12-23 05:54:59 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2_noshield
+2026-12-23 05:54:59 +0000: Extracting sky130_fd_pr__cap_vpp_08p6x07p8_m1m2_shieldl1
+2026-12-23 05:54:59 +0000: Extracting sky130_fd_pr__cap_vpp_11p3x11p3_m1m2m3m4_shieldl1_wafflecap
+2026-12-23 05:54:59 +0000: Extracting vpp cap sky130_fd_pr__cap_vpp_11p3x11p8_l1m1m2m3m4_shieldm5_nhv
+2026-12-23 05:55:00 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3m4_shieldm5
+2026-12-23 05:55:00 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3m4_shieldpom5
+2026-12-23 05:55:00 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3m4_shieldpom5_x
+2026-12-23 05:55:00 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3_shieldm4
+2026-12-23 05:55:00 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2m3_shieldpom4
+2026-12-23 05:55:01 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2_noshield
+2026-12-23 05:55:01 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_l1m1m2_shieldpom3
+2026-12-23 05:55:01 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3m4_shieldl1m5
+2026-12-23 05:55:01 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3m4_shieldm5
+2026-12-23 05:55:01 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3_shieldl1
+2026-12-23 05:55:02 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2m3_shieldl1m5_floatm4
+2026-12-23 05:55:02 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2_noshield
+2026-12-23 05:55:02 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m2_shieldl1
+2026-12-23 05:55:02 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_m1m4_noshield
+2026-12-23 05:55:02 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x11p7_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:03 +0000: Extracting sky130_fd_pr__cap_vpp_11p5x23p1_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:03 +0000: Extracting sky130_fd_pr__cap_vpp_22p5x11p7_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:03 +0000: Extracting sky130_fd_pr__cap_vpp_22p5x23p1_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:03 +0000: Extracting sky130_fd_pr__cap_vpp_33p6x11p7_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:03 +0000: Extracting sky130_fd_pr__cap_vpp_33p6x23p1_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:04 +0000: Extracting sky130_fd_pr__cap_vpp_44p7x11p7_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:04 +0000: Extracting sky130_fd_pr__cap_vpp_44p7x23p1_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:04 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x11p7_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:04 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x11p7_pol1m1m2m3m4m5_noshield_m5pullin
+2026-12-23 05:55:04 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x23p1_pol1m1m2m3m4m5_noshield
+2026-12-23 05:55:05 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x23p1_pol1m1m2m3m4m5_noshield_m5pullin
+2026-12-23 05:55:05 +0000: Extracting sky130_fd_pr__cap_vpp_55p8x23p1_pol1m1m2m3m4m5_noshield_test
+2026-12-23 05:55:05 +0000: Starting SONOS EXTRACTION
+2026-12-23 05:55:05 +0000: Extracting Build space flash special SONOSFET star
+2026-12-23 05:55:05 +0000: Starting SKY130 LVS comparison section
+2026-12-23 05:57:08 +0000: LVS Total Run time 753.061206 seconds
+2026-12-23 05:57:25 +0000: ==========================================
+2026-12-23 05:57:25 +0000: INFO : Congratulations! Netlists match.
+2026-12-23 05:57:25 +0000: ==========================================
